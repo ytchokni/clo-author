@@ -1,0 +1,362 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc} % higher quality font encoding
+\usepackage[sfdefault]{universalis} % load the font and set it to default{helvet}
+
+%------------------------------------------------------------------------------------------------------------------------------------ PACKAGES
+\usepackage{amsmath, amsfonts, amsthm, amssymb, array, bm, bbm, booktabs, color, enumerate, mathrsfs, mdframed, mathtools, graphicx, longtable, mathabx, multirow, natbib, parskip, setspace, statmath, subfigure, tabularx, tikz, multirow, array, tcolorbox,soul}
+
+
+
+%\usepackage[symbol]{footmisc}
+%\renewcommand{\thefootnote}{\fnsymbol{footnote}}
+
+\doublespacing 
+
+\usepackage[backref, colorlinks=true, linkcolor=HSG, urlcolor=HSG, citecolor=HSG]{hyperref}
+\usepackage[left=2.5cm, right=2.5cm, top=2.3cm, bottom=2.3cm]{geometry}
+%\usepackage[english]{babel}
+%\usepackage[ddmmyyyy]{datetime}
+%\usepackage[tocflat]{tocstyle} % TOC Styles
+\usepackage[mathscr]{euscript}
+\usepackage{bbm} %indicator
+\usepackage{pgfplots}
+%\numberwithin{equation}{section} % Number within section
+\usepackage{amsmath}
+\tcbuselibrary{breakable}
+\bibliographystyle{chicago}
+% \setlength{\parindent}{20pt} % No spacing after breaks
+\setlength{\parskip}{6pt}
+\definecolor{HSG}{rgb}{0.18, 0.45, 0.28} % Customize color
+\tcbset{colback=green!2.5!white}
+\tcbsetforeverylayer{colframe=HSG!85!white}
+\newcommand{\ssq}{\sigma^2}
+\newcommand{\Cov}{\mathrm{Cov}}
+%\newcommand{}{}
+\newcommand{\nn}{\nonumber}
+\newcommand{\mtxb}{\begin{bmatrix}}
+\newcommand{\mtxe}{\end{bmatrix}}
+\renewcommand{\E}{\mathbb{E}}
+\newenvironment{myproof}[1][\proofname]{%
+  \begin{proof}[#1]$ $\par\nobreak\ignorespaces
+}{%
+  \end{proof}
+}
+\newcommand{\var}{\mathbb{V}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\b}{\beta}
+\renewcommand{\t}{\theta}
+\newcommand{\e}{\epsilon}
+\newcommand{\bhat}{\hat{\beta}}
+\newcommand{\that}{\hat{\theta}}
+\newcommand{\xxinv}{(X'X)^{-1}}
+\addtolength{\jot}{10pt}
+\pgfplotsset{compat=1.18} 
+\newtheorem{proposition}{Proposition}
+
+
+%------------------------------------------------------------------------------------------------------------------------------------ TITLE
+\title{\vspace{-1cm}\textbf{
+\Large{Strategic and Emotional Decision-making of Institutions in Response to Social Unrest}}
+}
+\author {\href{mailto:ytchokni@diw.de}{Yogam Tchokni\footnote{DIW Berlin, \href{mailto:ytchokni@diw.de}{ytchokni@diw.de}}}}
+\date{\today}
+
+%------------------------------------------------------------------------------------------------------------------------------------ MAIN TEXT BODY
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+
+Since 2015, refugee policy has become omnipresent in the political discourse and policy agendas of governments in the EU. As anti-immigration sentiment has increased and given rise to populism and the far-right, governments have taken notice and implemented an increasing number of policies to satisfy the demands of their constituents. These measures have grown more severe over time, and in certain instances, nations have turned to actions that have been invalidated in legal proceedings (such as the UK Rwanda program) or resorted to extra-judicial methods (e.g. pushbacks) in reaction to the arrival of refugees.
+
+In this paper, we examine the impact of social unrest and dissatisfaction at the local level on decision-making within a legal framework that prohibits their consideration. To that end, we examine the decisions on asylum applications in Germany since 2013. In this setting, we assess whether changes in decision-making by institutions are strategic or stem from alterations in personal biases and emotional states.
+
+Decision-making within various legal frameworks that prohibit judgment based on personal biases are nonetheless influenced by them. \cite{shayo2011judicial} demonstrated that terrorist attacks near courthouses increase the in-group racial biases of judges. Within the asylum process, emotions can play a substantial role in decision-making. \cite{brodeur2019terrorism} showed that 9/11 affected the asylum application decisions of Muslim refugees. \cite{emeriau2022victim} focuses on French asylum applications and reveals that news of shipwrecks increases the likelihood of acceptance by up to 4 percentage points. External emotional shocks that are not directly related to decisions also have an impact; \cite{eren2018emotional} revealed that unexpected losses in local football games provoke tougher sentencing decisions in juvenile cases.
+
+Moreover, political campaigns and inflammatory rhetoric affect decisions made by civil servants. In the context of policing, \cite{grosjean2023inflammatory} demonstrates that inflammatory political campaigns make police more likely to target black drivers. External political events may therefore shape decision-making within government institutions.
+
+It remains unclear what motivates these changes in decision-making in these instances. While it is evident that emotions are an important mediator \citep{eren2018emotional}, it is not clear whether some of this behaviour is also strategic and deliberate.
+
+We study the behaviour of civil servants using novel application-level administrative data that covers the universe of foreigners in Germany. The dataset allows us to determine the full history of residency status of foreigners from which we can infer the results of the asylum application process. 
+
+Using variation in the salience of immigration discourse, this setting allows us to determine what the mediators and mechanisms are, that determine the behaviour of central decision-makers.
+
+In Section \ref{sec:back} we give some background on refugee migration to Germany and the asylum application process. In Section \ref{sec:data} we outline our data sources and our measurements used for social unrest. In Section \ref{sec:emp} present our empirical strategy and potential threats to our identification. In Section \ref{sec:res} we present some evidence for the feasibility of our study and present some very preliminary results, and finally in Section \ref{sec:out} we give an outlook of potential avenues of research that could be explored.
+
+\section{Background}\label{sec:back}
+
+Germany has received over 2.4 million asylum applications since 2013, and migration has been an especially contentious topic since Angela Merkel's 2015 policies aimed at welcoming refugees who were stranded in Hungary, a country that had adopted a hardline anti-refugee approach.
+
+In the aftermath, the political landscape in Germany experienced a significant transformation. Angela Merkel's party (CDU) lost 9 percentage points in the subsequent election, and the resulting anti-refugee sentiment paved the way for the emergence of the far-right party AfD. As a consequence, most parties have adopted a much stricter stance on refugee-related issues.
+
+% The German government implemented policies to restrict the influx of refugees arriving in Germany through various measures, some of which have been struck down by the courts. One such measure involved a policy revision in the asylum application process. In 2016, the Federal Ministry for Migration and Refugees ceased to grant full refugee status to Syrians and Eritreans, opting instead to provide only subsidiary protection status. This limited the opportunities for family reunification. Subsequent legal action frequently overturned these rulings and reinstated full protections.
+
+\subsection{Asylum Application Process}\label{sec:process}
+
+We give a brief overview of the stages in the German asylum application process:
+
+\begin{enumerate}
+
+\item \textbf{Arrival and Registration}: Refugees first report to a state organisation on arrival and are then sent to federal initial arrival centres, which then issue a proof of arrival certificate that acts as the first residency permit.
+
+\item \textbf{Initial distribution}: Refugees are initially distributed using a computerized algorithm that assigns refugees to reception centres. The allocation to a specific reception centre also determines which federal immigration office will process the refugee’s application.
+
+\item \textbf{Personal Interview}: Refugees have to undergo a personal interview at the federal immigration office.
+
+\item \textbf{Decision}: The federal immigration office awards some form of protection (refugee status per the Geneva Refugee Convention, acknowledges entitlement to asylum, awards subsidiary protection imposes a ban on deportation) or rejects the application as unfounded or manifestly unfounded. In the latter case, the individual only has one week to leave the country.
+
+\item \textbf{Appeals}: After receiving the decision refugees can make an appeal in court, which can rescind a negative notice and oblige the government to provide protection.
+\end{enumerate}
+
+Each stage (except the personal interview) results in a change in the residency status of the applicant and appears as an entry in our dataset. The possibility to determine the result of appeals decisions also sheds light not only on changes in decision-making but also on the quality of those decisions by evaluating wrongful rejections.
+
+\section{Data and Measurement} \label{sec:data}
+
+\subsection{Data Sources}
+
+\textbf{Ausländerzentralregister (AZR)}: The AZR is a nationwide personnel file that is centrally managed by a federal office. It contains the residence status history of non-EU foreigners who spend more than 90 days in Germany. The Ministry for Migration and Refugees (BAMF) provides a 20\% random sample for research purposes.  The sample was drawn from the AZR on the 30th of June 2021. Entries from individuals who are deceased or have left the country are deleted after 10 years. Foreigners who attain citizenship are immediately stricken from the data. The residence status history of refugees can be used to infer locations, points in time, and decisions in the asylum application process.  The dataset also contains some socio-demographic information such as age, gender, country of origin, education, and previous employment. The dataset does not contain agent-level information on who processes applications.
+
+\textbf{Mut gegen rechts (MGR)}: We use a dataset complied the project \textit{Mut Gegen Rechte Gewalt} by the Amadeu Antonio Foundation. The project compiled information from newspaper articles, press releases by the German police, parliamentary interpellations, and reports by organizations offering advice to victims of right-wing violence. The dataset contains geo-coded entries on anti-refugee violence and social unrest such as assaults, attacks against refugee housing, and arson, as well as anti-immigrant demonstrations. The dataset contains 92 cases of arson, 2226 other attacks on accommodations, 2068 Assaults, and 363 protests. Most cases of arson occur in the years following 2015.
+
+
+\textbf{Parliamentary interpellations}: Yearly parliamentary interpellations offer administrative data on attacks and protests against refugees from 2015 onwards. 700 cases of property damage, 500 uses of unconstitutional symbols, 100 cases of arson, and 150 cases of assault.
+
+
+\textbf{News Data}: Nexis offers historical records of news articles published in Germany that can be used to determine the salience of anti-immigrant sentiment.
+
+\textbf{SOEP-IAB-BAMF Sample}: A longitudinal and nationally representative survey that collects information on the socio-economic characteristics as well as information on the asylum applications of around 8,000 refugees from 2013 to 2018. We use this sample to validate our findings and perform some preliminary tests to motivate this research proposal.
+
+\textbf{FragDenStaat}: We have made several freedom of information requests to the Federal Immigration Office to get detailed information about the number of employees in each branch and what areas they are responsible for.
+
+\textbf{Additional datasets}: Additional datasets on election cycles and anti-immigrant sentiment are used. 
+
+\subsection{Treatment}
+
+In our analysis, we want to measure the following factors and identify how they affect the decision-making of civil servants: (1) anti-immigrant sentiment, (2) salience of the anti-immigration debate (or level of dissatisfaction), and (3) risk of harm to refugees. Toward this goal, we use the following set of measurements:
+
+\textbf{Elections}: State-level elections can be used to measure the salience of refugee policy. However, these do not occur at the granularity needed for analysis at the county level. 
+
+\textbf{Protests}: Protests are a measure of anti-immigrant sentiment and the salience of the issue.
+
+\textbf{Attacks}: Anti-immigrant attacks can be used as a measure of sentiment and as a measure of the risk of harm towards refugees.
+
+\textbf{News Reports}: News reports about crimes committed by refugees could be used as a measure of the salience of the issue at the local level.
+
+However, it is clear that all three factors influence these measurements to some extent.
+
+\subsection{Decision-making Quality}
+
+The appeals process in the asylum application process can be used as a measurement of decision-making quality by using the rate at which application outcomes are overturned. 
+ 
+Note that the decision-making quality can only be measured in one direction, that is wrongly rejected applications. Falsely accepted applications do not go through the appeals process and are therefore not captured by overturned applications.
+
+
+\subsection{Sample Description}
+
+Our sample includes all individuals who have entered Germany after 2013 and completed an asylum application by June 2021. Individuals must be at least 16 at the time of application. Individuals who arrive in Germany through family reunification policies are also excluded. 
+
+The working sample contains ~150k applications, of which ~90k applications have positive applications. The majority of applications stem from the period 2015-2017 which saw a large spike in applications following the civil war in Syria.
+
+\section{Empirical Strategy} \label{sec:emp}
+
+
+\subsection{Identification}
+
+
+The key property of the asylum application process that will be used in the identification is that decision-makers for asylum applications are not situated in the same location as the place of residence of refugees. The Federal Ministry for Migration and Refugees has 48 offices across Germany that are responsible for 294 counties. 
+
+Using this property of the asylum application process we can map out the following testable predictions:
+
+\begin{itemize}
+
+    \item \textbf{Statement 1}: Acceptance rates respond to treatment in the county of residence of the federal immigration office when compared to other federal immigration offices.
+
+    \item \textbf{Statement 2}: Acceptance rates respond to the treatment of a county in the service area of the federal immigration office when compared to other federal immigration offices.
+
+    \item \textbf{Statement 3}: Acceptance rates respond to the treatment of the county of residence of the applicant when compared to applicants from other counties applying to the same authority.
+\end{itemize}
+
+The possible combinations of results from testing these predictions yield different conclusions.
+
+\begin{itemize}
+
+    \item Statement 1 being true is in line with much of the literature on how decision-makers are affected by emotional shocks or primed on biases \citep{shayo2011judicial,grosjean2023inflammatory}
+
+    \item Statement 3 being true indicates that changes of decision-makers act strategically in response to local discontent in an attempt to manage local sentiment or potential risks to applicants.
+
+    \item Statement 2 being true and statement 3 being false indicates that treatment in service area changes the overall decision-making of civil servants but that changes are not specifically designed and targeted to respond to local conditions.
+\end{itemize}
+
+Strategic behaviour could lead acceptance rates to both increase and decrease. Empathy towards refugees due to the increased risk of harm could lead decision-makers to increase acceptance rates and allow individuals to move out of their assigned counties. If however, the aim is to satisfy calls for deportations, acceptance rates may decrease.
+
+\subsection{Estimating Equations}
+
+To study whether there is any response to treatment by civil servants we estimate:
+
+\subsubsection{Baseline Model}
+
+\begin{align}
+\label{eq:st_1} Y_{idrt} =  \beta_1 \: treat_{rt}+  X_{it} + Z_{rt}  + \gamma_r + \gamma_d + \gamma_t  + \epsilon_{irdt} 
+\end{align}
+
+where $Y$ is the application outcome of refugee $i$, residing in county d and applying in county $r$ at time $t$. $X_{it}$ contains personal characteristics such as gender, age, and country of origin, $Z_{rt}$ contains institution-level controls such as the number of employees in a specific year. $\gamma_r$, $\gamma_d$, and $\gamma_t$ are regional and time-fixed effects. Note that $t$ refers to the time of application and not the time of decision.
+
+Equation (\ref{eq:st_1}) assigns treatment to the county where the federal immigration office resides. The coefficient $\beta$ captures the effect of treatment on the acceptance rate. If $|\beta_1| > 0 $ we consider statement 1 to be true.
+
+
+\subsubsection{Mechanism}
+
+For further tests on the mechanism behind the changes in the decision-making behavior we estimate:
+
+\begin{align}
+\label{eq:st_2} Y_{isdrt} =  \beta_2 \: treat_{st}+  X_{it} + Z_{rt} + \gamma_r  + \gamma_d +  \gamma_t   + \epsilon_{irdt} \\
+\label{eq:st_3} Y_{idrt} =   \beta_3 \: treat_{dt}+  X_{it} + Z_{rt}  + \gamma_{rt} + \gamma_d   +  \gamma_t  + \epsilon_{irt} 
+\end{align}
+
+ where $s$ corresponds to the entire region serviced by the federal immigration office.  The main difference between the three equations is the location of treatment. 
+ 
+Equation (\ref{eq:st_2}) displays whether at least one county in the service area of the federal immigration office was treated and equation (\ref{eq:st_3}) uses treatment at the county of residence of the refugee, while also using regional-time fixed effect to identify differential acceptance rates across the same service area.  If $|\beta_2| > 0 $ we consider statement 2 to be true, and we proceed analogously for statement 3.
+ 
+ For several city-states (Berlin, Bremen, Hamburg) equations (\ref{eq:st_2}) and (\ref{eq:st_3}) are not feasible as the place of residence of the applicant and the federal immigration office are the same. These city-states are therefore excluded from the analysis.
+
+\subsubsection{Decision-making Quality}
+
+To study the quality of decision-making we repeat the analysis for equations (\ref{eq:st_1}), (\ref{eq:st_2}), and (\ref{eq:st_3}) and use the overturn-rate instead.
+
+\subsection{Threats to Identification}
+
+\subsubsection{Allocation of refugees}
+
+To identify effects we use the close to random allocation of refugees. Some counties specialize in refugee applications from certain origin countries. However, these specializations should largely remain constant across time.
+
+The identifying assumption behind this strategy is that the allocation of refugees across German regions does not change over time in a way that is correlated to local anti-immigrant sentiment or depending on local election cycles.
+
+To test this assumption we can examine distributions of our observables over time by region. It is of course possible that there is some selection on unobservables that we cannot perceive, however, similar assumptions have previously been used in the German context context \citep{jaschke2022scared}.
+
+\subsubsection{Sample Selectivity}
+
+In the AZR, entries from individuals who are deceased or have left the country are deleted after 10 years and individuals who have naturalized are also deleted and the minimal time of residency for naturalization is 8 years. Using the AZR, we therefore run into sample selectivity issues when using data pre-2013.
+
+Entries in the AZR do not occur automatically when a new residence permit is issued. Instead, the local state immigration office must input changes manually. Therefore, there may be variation in terms of data completeness for local state immigration offices that could be correlated with unobservables such as staffing. However, it is important to note that these state immigration offices have no decision-making power, as that authority resides with federal immigration offices.
+
+\subsubsection{Two-way Fixed Effects Estimation}
+
+Recent econometric literature on staggered DID shows that two-way fixed effects estimation is sometimes falsely identified as it provides a weighted average of individual treatment effects, where weights can take on negative values. 
+
+To test for negative weights, we follow the recommended methodology by \cite{de2020two}. We then follow the estimation procedure proposed by \cite{sun2021estimating} to compare our results to our baseline specifications.
+
+
+\subsubsection{No agent-level information}
+
+Most papers in the literature have agent level identifiers \citep{emeriau2022victim,eren2018emotional} to identify effects. It is therefore not possible to account for agent-fixed effects and changes in the composition of civil servants in federal immigration offices
+
+However, \cite{grosjean2023inflammatory}, has similar data limitations and only includes data on police stops by county. Similarly, the AZR only provides the county of residence for each individual.
+
+\subsubsection{Timing}
+
+The exact date of the interview (as used by \cite{emeriau2022victim}) or other decision-making dates, cannot be extracted from AZR as it only covers changes in residency permits. Correctly timing the shock is therefore not straightforward which may cause issues with identification.
+
+\cite{emeriau2022victim} indicates that the emotional shocks such as shipwrecks only have very short-lived effects, such effects therefore become difficult to capture with the proposed identification method. However, \cite{shayo2011judicial} use much longer timeframes and the authors show that terrorism intensity in the year preceding court decisions increases judicial in-group bias in the following year.
+
+\subsubsection{Exogeneity of Social Unrest}
+
+Social unrest as is, is not exogenous. Omitted variable bias is therefore a valid concern in the proposed empirical strategy. It is important to exclude other channels that could both impact the decision-making in federal immigration offices and initiate actions such as protests or the intensity of violence. As an example, a decision by the Federal Ministry to be more accommodating towards refugees could induce protests. For equation (\ref{eq:st_3}) the fixed-effects estimation should control for any such effects. However, if there were state-specific directives issued by the Federal Ministry, identification for equations (\ref{eq:st_1}) and (\ref{eq:st_2}) may be in jeopardy.
+
+\section{Results} \label{sec:res}
+
+To analyze the feasibility of the research proposal, we conduct the following tests: (1) An analysis of acceptance rates by state in Germany using the Socio-Economic Panel, and (2) a preliminary analysis of acceptance rates using the AZR to observe their response to anti-immigrant attacks, state elections, and protests.
+
+
+\subsection{Spatial Heterogeneity in Acceptance Rates using the SOEP}
+
+For the first analysis, we test whether we can find any spatial heterogeneity in acceptance rates that is not due to differences in allocations. To test this we use the following specification:
+
+\begin{align}
+    Y_{irt} = \gamma_{r} + \gamma_t  +  X_{it}  +  \epsilon_{irt} \label{eq:soep}
+\end{align}
+
+where $Y$ is the application outcome of refugee $i$, residing in state $r$ at time $t$. $X_{it}$ contains personal characteristics such as gender, age, and country of origin. $\gamma_r$, and $\gamma_t$ are state- and time-fixed effects. 
+
+The estimates for the state-fixed effects indicate that there is significant variation in terms of acceptance rates between different states, showing an up to 15 percentage point difference in the point estimates between the lowest and highest coefficients. The confidence intervals and point estimates are reported in Figure \ref{fig:soep_coefs}. 
+
+
+
+\subsection{Preliminary Analysis using the AZR}
+
+In our preliminary analysis, we tested the following equation:
+
+\begin{align}
+     Y_{idrym} =   \beta \: treat_{dt}+  X_{it}   + \gamma_{sy} + \gamma_d   +  \gamma_m  + \epsilon_{irt} 
+\end{align}
+
+where $Y$ is the application outcome of refugee $i$, residing in county $d$ and applying in year $y$ and year-month $m$. $X_{it}$ contains personal characteristics such as gender, age, and country of origin, $\gamma_r$, $\gamma_d$, and $\gamma_t$ are regional and time-fixed effects. The coefficient $\beta$ captures the effect of treatment on the acceptance rate.
+
+We test three different treatment variables individually: protests, state-elections, and attacks against refugees. Results are reported in Table \ref{tbl:azr_prelim}, we find significant positive effects for protests, and attacks against refugees, and find negative effects for state elections within 6 months.
+
+Contrary to the results found by \cite{emeriau2022victim} where changes in acceptance rates dissipate within a week, these effects seem to be persistent over a longer period of time.
+
+These results should be regarded as preliminary and subject to change as the data formatting has not been finalized.
+
+\section{Outlook} \label{sec:out}
+
+Another analysis that is possible using the AZR is looking at deportations. Deportations are another decision-making process that can be influenced by strategic or emotional ceonsiderations. However, the decision-making power for deportations does not lie with the same individuals or institutions as asylum applications. While the threat of deportation is also issued at the federal level, the responsibility for their execution lies squarely within state immigration offices. The analysis may therefore lie outside of the scope of this project. 
+
+Media analysis of the reporting of crimes could also be a future avenue for research. More specifically, whether news articles involving the counties of application influence acceptance rates. \cite{emeriau2022victim} already finds that mentions of shipwrecks only affect acceptance rates if they are reported in the nightly news.
+
+The current methodology focuses on how civil servants perceive the local population. It may also be important to shed light on how civil servants perceive refugees. Media analysis on crime committed by refugees may be another avenue for future research.
+
+The next wave of the AZR will be published end of 2022 / beginning of 2023 and include a refugee module that will include additional variables. Additional information on refugees may be helpful to control for behavioural changes of the applicants in response to social unrest that may also impact the acceptance rate of applications.
+
+
+
+(3,112 words)
+
+\newpage
+\bibliography{library}
+
+\newpage
+\section{Appendix}
+
+\begin{figure}[httb]
+    \centering
+    \caption{Comparison of acceptance rates by state using IAB-BAMF SOEP Sample}
+    \label{fig:soep_coefs}
+    \includegraphics[width=0.9\textwidth]{Figures/gc_bse_coef_plot.png}
+     \begin{minipage}{\textwidth} {\scriptsize \textit{Notes}: The sample consists of 5,549 observations and spans 1987 to 2020 (90\% of observations are between 2015-2017). The figure reports coefficients and confidence intervals for state dummies when regressing application outcome with a set of controls base state is Baden-Württemberg. Individual level controls contain country of origin, year of application interacted with country of origin, gender and age.     \par}
+     \end{minipage}
+\end{figure}
+
+
+\begin{table}[h]
+\centering
+\caption{Preliminary analysis using the AZR}
+\label{tbl:azr_prelim}
+\begin{tabularx}{\textwidth}{l *{4}{>{\centering\arraybackslash}X}}
+\toprule
+                        & (1)       & (2)       & (3)          & (4) \\
+\midrule
+\textbf{protests}           &   0.012   &  0.015    &              &           \\
+                        &  (0.004)  & (0.004)   &               &           \\
+\textbf{election}       &  -0.039   &           &  -0.040       &     \\
+                        &  (0.006)  &           &  (0.006)      &           \\
+\textbf{attacks}        &   0.008        &           &              &   0.008   \\
+                        &  (0.003)  &           &              &  (0.003)  \\
+\midrule
+\textbf{Observations}   & 155,699 & 155,699 & 155,699 & 155,699 \\
+\textbf{Fixed Effects}  & Yes     & Yes     & Yes     & Yes        \\
+\textbf{Individual level controls} & Yes & Yes  & Yes     & Yes        \\
+\bottomrule
+\end{tabularx}
+
+     \begin{minipage}{\textwidth} {\scriptsize \textit{Notes}: The sample consists of 155,699 observations from the period 2015-2021. The dependent variable is acceptance of the application (i.e. the applicant is given some form of protection as described in Section \ref{sec:process}). All regressions include state-year, state-season, county, and monthly fixed effects. The table reports coefficients and standard errors in parentheses.)  \par}
+     \end{minipage}
+     
+\end{table}
+
+
+
+\end{document}

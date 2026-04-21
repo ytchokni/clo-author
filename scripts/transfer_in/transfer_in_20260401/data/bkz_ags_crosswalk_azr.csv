@@ -1,0 +1,2048 @@
+bkz,bkz_name,ags_azr,ags_name
+1,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+2,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+3,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+100,STV Aalen,8136,Ostalbkreis
+101,ZAB Regierungspraesidium Kassel,6611,"Kassel, kreisfreie Stadt"
+200,STV Backnang,8119,Rems-Murr-Kreis
+300,STV Boeblingen,8115,Boeblingen
+400,STV Esslingen,8116,Esslingen
+500,STV Fellbach,8119,Rems-Murr-Kreis
+600,BGM Geislingen,8117,Goeppingen
+700,STV Goeppingen,8117,Goeppingen
+800,STV Heidenheim,8135,Heidenheim
+900,STV Heilbronn,8121,"Heilbronn, Stadtkreis"
+1000,BGM Kirchheim unter Teck,8116,Esslingen
+1100,STV Kornwestheim,8118,Ludwigsburg
+1200,STV Leonberg,8115,Boeblingen
+1300,STV Ludwigsburg,8118,Ludwigsburg
+1400,STV Nuertingen,8116,Esslingen
+1500,STV Schwaebisch Gmuend,8136,Ostalbkreis
+1600,STV Schwaebisch Hall,8127,Schwaebisch Hall
+1700,STV Sindelfingen,8115,Boeblingen
+1800,STV Ulm,8421,"Ulm, Stadtkreis"
+1900,LHS Stuttgart,8111,"Stuttgart, Stadtkreis"
+2000,STV Waiblingen,8119,Rems-Murr-Kreis
+2100,LRA Ostalbkreis,8136,Ostalbkreis
+2200,STV Herrenberg,8115,Boeblingen
+2300,BGM Stutensee,8215,"Karlsruhe, Landkreis"
+2400,LRA Boeblingen,8115,Boeblingen
+2500,STV Dormagen,5162,Rhein-Kreis Neuss
+2600,LRA Esslingen,8116,Esslingen
+2700,LRA Goeppingen,8117,Goeppingen
+2800,LRA Heidenheim,8135,Heidenheim
+2900,LRA Heilbronn,8121,"Heilbronn, Stadtkreis"
+3000,LRA Hohenlohekreis,8126,Hohenlohekreis
+3200,LRA Ludwigsburg,8118,Ludwigsburg
+3300,RP Stuttgart,8111,"Stuttgart, Stadtkreis"
+3301,LEA Ellwangen,8136,Ostalbkreis
+3303,EAE Heidelberg,8221,"Heidelberg, Stadtkreis"
+3304,EAE Mannheim,8221,"Heidelberg, Stadtkreis"
+3305,RP Tuebingen (15.2 LEA),8437,Sigmaringen
+3315,RP Tuebingen (15.2 ABH),8437,Sigmaringen
+3400,LRA Potsdam - Mittelmark,12069,Potsdam-Mittelmark
+3600,LRA Schwaebisch Hall,8127,Schwaebisch Hall
+3700,LRA Alb-Donau Kreis in Ulm,8421,"Ulm, Stadtkreis"
+3701,LRA Alb-Donau-Kreis in Ehingen,8425,Alb-Donau-Kreis
+3707,EAE Bamberg,9461,"Bamberg, kreisfreie Stadt"
+3900,LRA Rems-Murr-Kreis,8119,Rems-Murr-Kreis
+4000,STV Bruchsal,8215,"Karlsruhe, Landkreis"
+4100,STV Ettlingen,8215,"Karlsruhe, Landkreis"
+4200,STV Heidelberg,8221,"Heidelberg, Stadtkreis"
+4300,STV Karlsruhe,8212,"Karlsruhe, Stadtkreis"
+4400,Stadt Mannheim,8222,"Mannheim, Stadtkreis"
+4500,STV Pforzheim,8231,"Pforzheim, Stadtkreis"
+4600,STV Weinheim,8226,Rhein-Neckar-Kreis
+4700,STV Waldkirch,8316,Emmendingen
+4900,LRA Rhein-Neckar-Kreis,8221,"Heidelberg, Stadtkreis"
+5000,LRA Karlsruhe,8212,"Karlsruhe, Stadtkreis"
+5200,LRA Neckar-Odenw.Kreis,8225,Neckar-Odenwald-Kreis
+5300,LRA Enzkreis,8231,"Pforzheim, Stadtkreis"
+5400,STV Achern,8317,Ortenaukreis
+5500,LRA Main-Tauber-Kreis,8128,Main-Tauber-Kreis
+5600,STV Baden-Baden,8211,"Baden-Baden, Stadtkreis"
+5700,STV Freiburg,8311,"Freiburg im Breisgau, Stadtkreis"
+5800,STV Konstanz,8335,Konstanz
+5900,STV Lahr,8317,Ortenaukreis
+6000,STV Loerrach,8336,Loerrach
+6100,BGM Offenburg,8317,Ortenaukreis
+6200,STV Rastatt,8216,Rastatt
+6300,STV Singen,8335,Konstanz
+6400,STV Villingen-Schwenningen,8326,Schwarzwald-Baar-Kreis
+6501,LAB NI EAE Bramsche,3459,"Osnabrueck, Landkreis"
+6502,LAB NI EAE Oldenburg,3403,"Oldenburg, kreisfreie Stadt"
+6503,LAB NI EAE Osnabrueck,3404,"Osnabrueck, kreisfreie Stadt"
+6504,LAB Ni EAE Bad Fallingbostel-Oerbke,3358,Heidekreis
+6600,STV Unna,5978,Unna
+6700,LRA Emmendingen,8316,Emmendingen
+6800,LRA Breisgau/Hochschwarzwald,8311,"Freiburg im Breisgau, Stadtkreis"
+7000,LRA Konstanz,8335,Konstanz
+7100,STV Leimen,8226,Rhein-Neckar-Kreis
+7200,LRA Loerrach,8336,Loerrach
+7300,RP Tuebingen (15.1 ABH),8416,"Tuebingen, Landkreis"
+7400,RP Freiburg (Hoehere Auslaenderbehoerde),8311,"Freiburg im Breisgau, Stadtkreis"
+7401,RP Freiburg (LEA Erstaufnahme),8311,"Freiburg im Breisgau, Stadtkreis"
+7403,LaZuF - LUK Boostedt,1060,Segeberg
+7404,LaZuF - LUK  Rendsburg,1058,Rendsburg-Eckernfoerde
+7405,LaZuF - LUK Bad Segeberg,1060,Segeberg
+7406,LaZuF - LUK Seeth,1054,Nordfriesland
+7407,LaZuF - LUK Gluecksstadt,1061,Steinburg
+7408,LaZuF - LUK Kiel,1002,"Kiel, kreisfreie Stadt"
+7500,LRA Ortenaukreis,8317,Ortenaukreis
+7600,LRA Rastatt,8216,Rastatt
+7800,RP Karlsruhe,8212,"Karlsruhe, Stadtkreis"
+7801,EAE Karlsruhe,8212,"Karlsruhe, Stadtkreis"
+7900,STV Rheinstetten,8215,"Karlsruhe, Landkreis"
+8000,LRA Schwarzwald-Baar-Kreis,8326,Schwarzwald-Baar-Kreis
+8100,LRA Waldshut,8337,Waldshut
+8200,Stadt Leutkirch im Allgaeu,8436,Ravensburg
+8300,STV Biberach a.d.Riss,8426,Biberach
+8400,STV Albstadt,8417,Zollernalbkreis
+8500,STV Friedrichshafen,8435,Bodenseekreis
+8600,STV Ravensburg,8436,Ravensburg
+8700,STV Reutlingen,8415,Reutlingen
+8900,STV Tuebingen,8416,"Tuebingen, Landkreis"
+9000,STV Tuttlingen,8327,Tuttlingen
+9100,LRA Zollernalbkreis,8417,Zollernalbkreis
+9200,LRA Biberach,8426,Biberach
+9300,LRA Calw,8235,Calw
+9400,STV Oehringen,8126,Hohenlohekreis
+9500,LRA Freudenstadt,8237,Freudenstadt
+9600,STV Balingen,8417,Zollernalbkreis
+9700,STV Ehingen,8425,Alb-Donau-Kreis
+9800,STV Calw,8235,Calw
+9900,LRA Ravensburg,8436,Ravensburg
+10000,LRA Reutlingen,8415,Reutlingen
+10100,LRA Rottweil,8325,Rottweil
+10200,STV Ueberlingen,8435,Bodenseekreis
+10300,LRA Sigmaringen,8437,Sigmaringen
+10500,LRA Tuebingen/STV Moessingen,8416,"Tuebingen, Landkreis"
+10600,LRA Tuttlingen,8327,Tuttlingen
+10700,STV Weingarten,8436,Ravensburg
+10900,LAB NI Auslaenderrecht,3101,"Braunschweig, kreisfreie Stadt"
+11000,STV Ingolstadt,9161,"Ingolstadt, kreisfreie Stadt"
+11100,LAB NI Rueckfuehrung,3101,"Braunschweig, kreisfreie Stadt"
+11200,Auslaenderbehoerde Muenchen,9162,"Muenchen, kreisfreie Stadt"
+11300,STV Rosenheim,9163,"Rosenheim, kreisfreie Stadt"
+11400,TLVwA - Clearingstelle,16055,"Weimar, kreisfreie Stadt"
+11401,LEA Thueringer LVA,16071,Weimarer Land
+11402,TLVwA - EAE Suhl,16054,"Suhl, kreisfreie Stadt"
+11500,STV Wesel,5170,Wesel
+11600,LRA Altoetting,9171,Altoetting
+11700,STV Schwetzingen,8226,Rhein-Neckar-Kreis
+11800,LRA Bad Toelz,9173,Bad Toelz-Wolfratshausen
+11900,ZAB Wuerzburg,9663,"Wuerzburg, kreisfreie Stadt"
+12000,LRA Dachau,9174,Dachau
+12100,LRA Ebersberg,9175,Ebersberg
+12200,LRA Erding,9177,Erding
+12300,LRA Freising,9178,Freising
+12400,LRA Fuerstenfeldbruck,9179,Fuerstenfeldbruck
+12500,LRA Garmisch-Partenkirchen,9180,Garmisch-Partenkirchen
+12600,ZAB und EAE Bielefeld,5711,"Bielefeld, kreisfreie Stadt"
+12601,ZAB und EAE Bielefeld - DiAs NRW,5113,"Essen, kreisfreie Stadt"
+12700,LRA Landsberg,9181,Landsberg am Lech
+12800,STV Donaueschingen,8326,Schwarzwald-Baar-Kreis
+12900,LRA Miesbach,9182,Miesbach
+13000,LRA Muehldorf a. Inn,9183,Muehldorf a. Inn
+13100,LRA Muenchen,9162,"Muenchen, kreisfreie Stadt"
+13200,LRA Pfaffenhofen,9186,Pfaffenhofen a. d. Ilm
+13300,LRA Rosenheim,9163,"Rosenheim, kreisfreie Stadt"
+13400,ZAST Bremen,4011,"Bremen, kreisfreie Stadt"
+13600,LRA Starnberg,9188,Starnberg
+13700,LRA Traunstein,9189,Traunstein
+13800,LRA ZAB Deggendorf,9271,Deggendorf
+13900,LRA Weilheim-Schongau,9190,Weilheim-Schongau
+13901,LRA Weilheim-Schongau 1,9190,Weilheim-Schongau
+14200,STV Landshut,9261,"Landshut, kreisfreie Stadt"
+14300,STV Passau,9262,"Passau, kreisfreie Stadt"
+14400,STV Straubing,9263,"Straubing, kreisfreie Stadt"
+14600,LRA Deggendorf,9271,Deggendorf
+14700,STV Kerpen,5362,Rhein-Erft-Kreis
+14800,STV Bergheim,5362,Rhein-Erft-Kreis
+14900,EAE Hessen,6531,"Giessen, Landkreis"
+15000,STV Bad Rappenau,8125,"Heilbronn, Landkreis"
+15100,LRA Kelheim,9273,Kelheim
+15200,ZAB Mittelfranken AST Zirndorf,9573,"Fuerth, Landkreis"
+15201,ZAB Mittelfranken AST Nuernberg,9564,"Nuernberg, kreisfreie Stadt"
+15203,ZAB Oberfranken,9462,"Bayreuth, kreisfreie Stadt"
+15204,ANKER-Einrichtung Zirndorf,9573,"Fuerth, Landkreis"
+15206,ZAB Oberfranken 2,9461,"Bamberg, kreisfreie Stadt"
+15207,ZAB Mittelfranken AST Ansbach,9561,"Ansbach, kreisfreie Stadt"
+15300,ZAB Oberbayern Muenchen,9162,"Muenchen, kreisfreie Stadt"
+15301,ZAB Oberbayern AS: Ingolstadt,9161,"Ingolstadt, kreisfreie Stadt"
+15302,EAE Muenchen,9162,"Muenchen, kreisfreie Stadt"
+15400,LRA Landshut,9261,"Landshut, kreisfreie Stadt"
+15500,ABH Remseck a. N.,8118,Ludwigsburg
+15600,ZAB Niederbayern,9271,Deggendorf
+15700,LRA Passau,9262,"Passau, kreisfreie Stadt"
+15900,LRA Regen,9276,Regen
+16000,STV Oberkirch,8317,Ortenaukreis
+16700,STV Amberg,9361,"Amberg, kreisfreie Stadt"
+16900,Stadt Regensburg,9362,"Regensburg, kreisfreie Stadt"
+17100,STV Weiden,9363,"Weiden i. d. OPf., kreisfreie Stadt"
+17200,LRA Amberg-Sulzbach,9361,"Amberg, kreisfreie Stadt"
+17300,BGM Eppingen,8125,"Heilbronn, Landkreis"
+17500,LRA Cham,9372,Cham
+17900,LRA Neumarkt i.d. OPf.,9373,Neumarkt i. d. OPf.
+18100,LRA Neustadt/Waldnaab,9374,Neustadt a. d. Waldnaab
+18400,LRA Regensburg,9362,"Regensburg, kreisfreie Stadt"
+18800,LRA Tirschenreuth,9377,Tirschenreuth
+19100,STV Bamberg,9461,"Bamberg, kreisfreie Stadt"
+19200,STV Bayreuth,9462,"Bayreuth, kreisfreie Stadt"
+19300,STV Coburg,9463,"Coburg, kreisfreie Stadt"
+19500,STV Hof,9464,"Hof, kreisfreie Stadt"
+19600,STV Giengen,8135,Heidenheim
+20000,LRA Bamberg,9461,"Bamberg, kreisfreie Stadt"
+20100,LRA Bayreuth,9462,"Bayreuth, kreisfreie Stadt"
+20200,LRA Coburg,9463,"Coburg, kreisfreie Stadt"
+20400,LRA Forchheim,9474,Forchheim
+20600,LRA Hof,9464,"Hof, kreisfreie Stadt"
+20700,LRA Kronach,9476,Kronach
+20800,LRA Kulmbach,9477,Kulmbach
+20900,LRA Lichtenfels,9478,Lichtenfels
+21600,LRA Wunsiedel i.F.,9479,Wunsiedel i. Fichtelgebirge
+21700,STV Ansbach,9561,"Ansbach, kreisfreie Stadt"
+21900,STV Erlangen,9562,"Erlangen, kreisfreie Stadt"
+22000,STV Fuerth,9563,"Fuerth, kreisfreie Stadt"
+22100,STV Nuernberg,9564,"Nuernberg, kreisfreie Stadt"
+22300,STV Schwabach,9565,"Schwabach, kreisfreie Stadt"
+22500,LRA Ansbach,9561,"Ansbach, kreisfreie Stadt"
+22800,LRA Erlangen-Hoechstadt,9562,"Erlangen, kreisfreie Stadt"
+23000,LRA Fuerth,9573,"Fuerth, Landkreis"
+23400,LRA Nuernberger Land,9574,Nuernberger Land
+23500,LRA Neustadt / Bad Windsheim,9575,Neustadt a. d. Aisch-Bad Windsheim
+24100,LRA Weissenburg-Gunzenhausen,9577,Weissenburg-Gunzenhausen
+24200,STV Aschaffenburg,9661,"Aschaffenburg, kreisfreie Stadt"
+24500,STV Schweinfurt,9662,"Schweinfurt, kreisfreie Stadt"
+24600,STV Wuerzburg,9663,"Wuerzburg, kreisfreie Stadt"
+24800,LRA Aschaffenburg,9661,"Aschaffenburg, kreisfreie Stadt"
+24900,LRA Bad Kissingen,9672,Bad Kissingen
+25000,LRA Rhoen-Grabfeld,9673,Rhoen-Grabfeld
+25900,LRA Kitzingen,9675,Kitzingen
+26400,LRA Miltenberg,9676,Miltenberg
+26700,LRA Schweinfurt,9662,"Schweinfurt, kreisfreie Stadt"
+26701,ZAB Unterfranken,9678,"Schweinfurt, Landkreis"
+26702,ANKER-Einrichtung Unterfranken,9678,"Schweinfurt, Landkreis"
+26800,LRA Wuerzburg,9663,"Wuerzburg, kreisfreie Stadt"
+26900,STV Augsburg,9761,"Augsburg, kreisfreie Stadt"
+27200,STV Kaufbeuren,9762,"Kaufbeuren, kreisfreie Stadt"
+27300,STV Kempten,9763,"Kempten (Allgaeu), kreisfreie Stadt"
+27500,STV Memmingen,9764,"Memmingen, kreisfreie Stadt"
+28000,LRA Dillingen,9773,Dillingen a. d. Donau
+28100,STV Hockenheim,8226,Rhein-Neckar-Kreis
+28900,LRA Lindau / Bodensee,9776,Lindau (Bodensee)
+29000,LRA Ostallgaeu,9777,Ostallgaeu
+29200,LRA Unterallgaeu,9778,Unterallgaeu
+29800,LAF Berlin (EAE),11000,Berlin
+29801,LAF Berlin (ABH),11000,Berlin
+29900,LEA Berlin,11000,Berlin
+30000,STV Bremen,4011,"Bremen, kreisfreie Stadt"
+30001,Freie Hansestadt Bremen,4011,"Bremen, kreisfreie Stadt"
+30100,STV Bremerhaven,4012,"Bremerhaven, kreisfreie Stadt"
+30200,Stadt Hamburg - BIS (Auslaenderbehoerde),2000,Hamburg
+30201,Stadt Hamburg - BIS (Erstaufnahmeeinrichtung),2000,Hamburg
+30300,OB Darmstadt,6411,"Darmstadt, kreisfreie Stadt"
+30400,OB Frankfurt am Main,6412,"Frankfurt am Main, kreisfreie Stadt"
+30500,ABH STV und KRV Kassel,6611,"Kassel, kreisfreie Stadt"
+30600,OB Offenbach am Main,6413,"Offenbach am Main, kreisfreie Stadt"
+30700,OB Wiesbaden,6414,"Wiesbaden, kreisfreie Stadt"
+30900,STV Giessen,6531,"Giessen, Landkreis"
+31000,RP Darmstadt,6411,"Darmstadt, kreisfreie Stadt"
+31300,LR Kreis Bergstrasse,6431,Bergstrasse
+31500,LR Kreis Darmstadt-Dieburg,6432,Darmstadt-Dieburg
+31700,LR Odenwaldkreis,6437,Odenwaldkreis
+31800,LR Wetteraukreis,6440,Wetteraukreis
+31900,LRA Giessen,6531,"Giessen, Landkreis"
+32000,LR Kreis Gross-Gerau,6433,Gross-Gerau
+32100,LRA Vogelsbergkreis,6535,Vogelsbergkreis
+32200,LR Kreis Offenbach,6438,"Offenbach, Landkreis"
+32300,LRA Werra-Meissner-Kreis,6636,Werra-Meissner-Kreis
+32500,LRA Schwalm-Eder-Kreis,6634,Schwalm-Eder-Kreis
+32600,LKR Fulda,6631,Fulda
+32700,LRA Hersfeld-Rotenburg,6632,Hersfeld-Rotenburg
+33100,ABH Marburg-Biedenkopf (HS Marburg),6534,Marburg-Biedenkopf
+33400,LRA Waldeck-Frankenberg,6635,Waldeck-Frankenberg
+34100,LR Main-Kinzig-Kreis,6435,Main-Kinzig-Kreis
+34200,LRA Limburg-Weilburg,6533,Limburg-Weilburg
+34300,LR Main-Taunus-Kreis,6436,Main-Taunus-Kreis
+34500,LR Hochtaunuskreis,6434,Hochtaunuskreis
+34800,LR Rheingau-Taunus-Kreis,6439,Rheingau-Taunus-Kreis
+35000,LRA Lahn-Dill-Kreis,6532,Lahn-Dill-Kreis
+35100,STV Hameln,3252,Hameln-Pyrmont
+35200,LHH Hannover,3241,Region Hannover
+35300,STV Kehl,8317,Ortenaukreis
+35400,BGM Weil am Rhein,8336,Loerrach
+35500,KRV Diepholz,3251,Diepholz
+35501,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+35800,KRV Hameln-Pyrmont,3252,Hameln-Pyrmont
+35900,Auslaenderbehoerde Region Hannover,3241,Region Hannover
+36100,KRV Nienburg/Weser,3256,Nienburg (Weser)
+36300,KRV Schaumburg,3257,Schaumburg
+36400,STV Goettingen,3159,Goettingen
+36500,STV Hildesheim,3254,Hildesheim
+36600,STV Crailsheim,8127,Schwaebisch Hall
+36700,LAB NI EAE Braunschweig,3101,"Braunschweig, kreisfreie Stadt"
+37300,KRV Goettingen,3159,Goettingen
+37400,KRV Hildesheim,3254,Hildesheim
+37500,KRV Holzminden,3255,Holzminden
+37600,LAB NI GDL Friedland,3159,Goettingen
+37700,LKR Northeim,3155,Northeim
+37900,KRV Peine,3157,Peine
+38100,STV Celle,3351,Celle
+38200,STV Schramberg,8325,Rottweil
+38300,Hansestadt Lueneburg,3355,"Lueneburg, Landkreis"
+38400,BGM Ellwangen,8136,Ostalbkreis
+38500,STV Wolfsburg,3103,"Wolfsburg, kreisfreie Stadt"
+38700,KRV Celle,3351,Celle
+38800,Landkreis Heidekreis,3358,Heidekreis
+38900,KRV Gifhorn,3151,Gifhorn
+39000,KRV Harburg,3353,Harburg
+39100,KRV Luechow-Dannenberg,3354,Luechow-Dannenberg
+39400,KRV Uelzen,3360,Uelzen
+39500,STV Cuxhaven,3352,Cuxhaven
+39600,STV Rottenburg,8416,"Tuebingen, Landkreis"
+39700,BGM Bretten,8215,"Karlsruhe, Landkreis"
+40000,KRV Osterholz,3356,Osterholz
+40100,KRV Rotenburg,3357,Rotenburg (Wuemme)
+40200,KRV Stade,3359,Stade
+40300,KRV Verden,3361,Verden
+40500,STV Osnabrueck,3404,"Osnabrueck, kreisfreie Stadt"
+40600,BGM Radolfzell,8335,Konstanz
+40700,ABH Stadt Rheinfelden,8336,Loerrach
+41000,KRV Grafschaft Bentheim,3456,Grafschaft Bentheim
+41100,STV Lingen,3454,Emsland
+41400,KRV Osnabrueck,3404,"Osnabrueck, kreisfreie Stadt"
+41600,STV Emden,3402,"Emden, kreisfreie Stadt"
+41700,STV Bad Mergentheim,8128,Main-Tauber-Kreis
+41800,STV Wertheim,8128,Main-Tauber-Kreis
+41900,KRV Aurich,3452,Aurich
+42000,KRV Leer,3457,Leer
+42200,KRV Wittmund,3462,Wittmund
+42300,STV Braunschweig,3101,"Braunschweig, kreisfreie Stadt"
+42500,STV Leinfelden-Echterdingen,8116,Esslingen
+42600,STV Salzgitter,3102,"Salzgitter, kreisfreie Stadt"
+42700,STV Filderstadt,8116,Esslingen
+43100,KRV Goslar,3153,Goslar
+43200,KRV Helmstedt,3154,Helmstedt
+43300,KRV Wolfenbuettel,3158,Wolfenbuettel
+43400,STV Delmenhorst,3401,"Delmenhorst, kreisfreie Stadt"
+43500,STV Ostfildern,8116,Esslingen
+43600,STV Oldenburg,3403,"Oldenburg, kreisfreie Stadt"
+43700,STV Wilhelmshaven,3405,"Wilhelmshaven, kreisfreie Stadt"
+43800,KRV Ammerland,3451,Ammerland
+43900,KRV Cloppenburg,3453,Cloppenburg
+44000,KRV Friesland,3455,Friesland
+44100,LKR Oldenburg,3458,"Oldenburg, Landkreis"
+44200,LKR Vechta,3460,Vechta
+44300,LK Wesermarsch,3461,Wesermarsch
+44500,StaedteRegion Aachen,5334,Staedteregion Aachen
+44600,KRV Dueren,5358,Dueren
+44700,STV Troisdorf,5382,Rhein-Sieg-Kreis
+44800,KRV Heinsberg,5370,Heinsberg
+45200,STV Bochum,5911,"Bochum, kreisfreie Stadt"
+45201,LEA NRW,5911,"Bochum, kreisfreie Stadt"
+45202,Landeserstaufnahmeeinrichtung NRW - DiAs NRW,5911,"Bochum, kreisfreie Stadt"
+45300,STV Castrop-Rauxel,5562,Recklinghausen
+45400,STV Dortmund,5913,"Dortmund, kreisfreie Stadt"
+45500,STV Hagen,5914,"Hagen, kreisfreie Stadt"
+45600,Stadt Hamm Auslaender- und Fluechtlingsamt,5915,"Hamm, kreisfreie Stadt"
+45700,STV Herne,5916,"Herne, kreisfreie Stadt"
+45800,STV Iserlohn,5962,Maerkischer Kreis
+46000,STV Luenen,5978,Unna
+46100,STV Mosbach,8225,Neckar-Odenwald-Kreis
+46400,STV Witten,5954,Ennepe-Ruhr-Kreis
+46500,KRV Maerkischer Kreis,5962,Maerkischer Kreis
+46800,KRV Ennepe-Ruhr-Kreis,5954,Ennepe-Ruhr-Kreis
+47100,KRV Hochsauerlandkreis,5958,Hochsauerlandkreis
+47200,KRV Olpe,5966,Olpe
+47300,KRV Siegen-Wittgenstein,5970,Siegen-Wittgenstein
+47400,KRV Soest,5974,Soest
+47500,KRV Unna,5978,Unna
+47501,EAE KRV Unna,5978,Unna
+47502,ZAB Kreis Unna,5978,Unna
+47503,ZAB Unna - DiAs NRW,5978,Unna
+47510,EAE Unna - DiAs NRW,5978,Unna
+47700,STV Bielefeld,5711,"Bielefeld, kreisfreie Stadt"
+47800,STV Herford,5758,Herford
+48100,KRV Lippe,5766,Lippe
+48300,KRV Herford,5758,Herford
+48400,KRV Hoexter,5762,Hoexter
+48700,KRV Minden-Luebbecke,5770,Minden-Luebbecke
+48800,KRV Paderborn,5774,Paderborn
+49000,KRV Guetersloh,5754,Guetersloh
+49100,STV Duesseldorf,5111,"Duesseldorf, kreisfreie Stadt"
+49200,STV Duisburg,5112,"Duisburg, kreisfreie Stadt"
+49300,ABH Stadt Essen,5113,"Essen, kreisfreie Stadt"
+49301,EAE Essen,5113,"Essen, kreisfreie Stadt"
+49302,ZAB Essen,5113,"Essen, kreisfreie Stadt"
+49400,STV Krefeld,5114,"Krefeld, kreisfreie Stadt"
+49500,STV Leverkusen,5316,"Leverkusen, kreisfreie Stadt"
+49600,STV Moenchengladbach,5116,"Moenchengladbach, kreisfreie Stadt"
+49601,EAE Moenchengladbach,5116,"Moenchengladbach, kreisfreie Stadt"
+49603,BezReg Muenster RRK,5515,"Muenster, kreisfreie Stadt"
+49700,STV Muelheim/Ruhr,5117,"Muelheim an der Ruhr, kreisfreie Stadt"
+49800,Integrationsamt Neuss,5162,Rhein-Kreis Neuss
+49900,STV Oberhausen,5119,"Oberhausen, kreisfreie Stadt"
+50000,STV Remscheid,5120,"Remscheid, kreisfreie Stadt"
+50200,STV Solingen,5122,"Solingen, kreisfreie Stadt"
+50300,STV Viersen,5166,Viersen
+50400,STV Wuppertal,5124,"Wuppertal, kreisfreie Stadt"
+50600,KRV Mettmann,5158,Mettmann
+50800,Rhein-Kreis Neuss,5162,Rhein-Kreis Neuss
+50900,KRV Viersen,5166,Viersen
+51000,KRV Kleve,5154,Kleve
+51200,KRV Wesel,5170,Wesel
+51400,STV Bonn,5314,"Bonn, kreisfreie Stadt"
+51500,STV Koeln,5315,"Koeln, kreisfreie Stadt"
+51510,ZAB Koeln,5315,"Koeln, kreisfreie Stadt"
+51511,EAE Koeln,5315,"Koeln, kreisfreie Stadt"
+51512,EAE Bonn,5314,"Bonn, kreisfreie Stadt"
+51517,EAE Bonn - DiAs NRW,5314,"Bonn, kreisfreie Stadt"
+51600,KRV Rhein-Erft-Kreis,5362,Rhein-Erft-Kreis
+51800,KRV Euskirchen,5366,Euskirchen
+52000,KRV Oberbergischer Kreis,5374,Oberbergischer Kreis
+52100,KRV Rheinisch-Bergischer Kreis,5378,Rheinisch-Bergischer Kreis
+52200,KRV Rhein-Sieg-Kreis,5382,Rhein-Sieg-Kreis
+52300,STV Bocholt,5554,Borken
+52400,STV Bottrop,5512,"Bottrop, kreisfreie Stadt"
+52500,STV Gelsenkirchen,5513,"Gelsenkirchen, kreisfreie Stadt"
+52600,STV Gladbeck,5562,Recklinghausen
+52700,STV Muenster,5515,"Muenster, kreisfreie Stadt"
+52800,STV Recklinghausen,5562,Recklinghausen
+53100,KRV Borken,5554,Borken
+53200,KRV Coesfeld,5558,Coesfeld
+53201,ZAB Coesfeld,5558,Coesfeld
+53500,KRV Recklinghausen,5562,Recklinghausen
+53600,KRV Steinfurt,5566,Steinfurt
+53800,KRV Warendorf,5570,Warendorf
+53900,STV Ludwigshafen,7314,"Ludwigshafen am Rhein, kreisfreie Stadt"
+54000,STV Frankenthal,7311,"Frankenthal (Pfalz), kreisfreie Stadt"
+54100,STV Kaiserslautern,7312,"Kaiserslautern, kreisfreie Stadt"
+54111,ZABH fuer Fachkraefteeinwanderung Rheinland-Pfalz,7312,"Kaiserslautern, kreisfreie Stadt"
+54200,STV Landau,7337,Suedliche Weinstrasse
+54300,STV Neustadt/Weinstrasse,7316,"Neustadt an der Weinstrasse, kreisfreie Stadt"
+54400,STV Pirmasens,7317,"Pirmasens, kreisfreie Stadt"
+54500,STV Speyer,7318,"Speyer, kreisfreie Stadt"
+54501,ABH Stadt Speyer Aussenstelle LEA,7318,"Speyer, kreisfreie Stadt"
+54600,STV Zweibruecken,7320,"Zweibruecken, kreisfreie Stadt"
+54800,KRV Bad Duerkheim,7332,Bad Duerkheim
+54900,KRV Germersheim,7334,Germersheim
+55000,KRV Kaiserslautern,7312,"Kaiserslautern, kreisfreie Stadt"
+55100,KRV Donnersbergkreis,7333,Donnersbergkreis
+55200,ABH Kusel (Standort KRV Kusel),7336,Kusel
+55201,ABH Kusel (Standort AfA Kusel),7336,Kusel
+55300,KRV Suedliche Weinstrasse,7337,Suedliche Weinstrasse
+55400,KRV Rhein-Pfalz-Kreis,7314,"Ludwigshafen am Rhein, kreisfreie Stadt"
+55600,KRV Suedwestpfalz,7317,"Pirmasens, kreisfreie Stadt"
+56000,STV Koblenz,7111,"Koblenz, kreisfreie Stadt"
+56100,KRV Ahrweiler,7131,Ahrweiler
+56200,KRV Altenkirchen,7132,Altenkirchen (Westerwald)
+56300,KRV Birkenfeld,7134,Birkenfeld
+56400,KRV Cochem-Zell,7135,Cochem-Zell
+56500,KRV Mayen-Koblenz,7111,"Koblenz, kreisfreie Stadt"
+56600,KRV Bad Kreuznach,7133,Bad Kreuznach
+56800,KRV Neuwied,7138,Neuwied
+56900,ABH Rhein-Hunsrueck-Kreis,7140,Rhein-Hunsrueck-Kreis
+57200,STV Mainz,7315,"Mainz, kreisfreie Stadt"
+57300,STV Worms,7319,"Worms, kreisfreie Stadt"
+57400,KRV Alzey-Worms,7331,Alzey-Worms
+57600,KRV Mainz-Bingen,7339,Mainz-Bingen
+57800,KRV Westerwaldkreis,7143,Westerwaldkreis
+58000,KRV Rhein-Lahn-Kreis,7141,Rhein-Lahn-Kreis
+58001,EAE Diez,7141,Rhein-Lahn-Kreis
+58200,STV Trier (ABH Thyrsusstrasse),7211,"Trier, kreisfreie Stadt"
+58202,STV Trier (ABH Aussenstelle),7211,"Trier, kreisfreie Stadt"
+58300,LEA Trier,7211,"Trier, kreisfreie Stadt"
+58302,LEA Ingelheim,7339,Mainz-Bingen
+58304,LEA Speyer,7318,"Speyer, kreisfreie Stadt"
+58305,LEA Hermeskeil,7231,Bernkastel-Wittlich
+58400,ABH Bitburg-Pruem (Trierer Str),7232,Eifelkreis Bitburg-Pruem
+58401,ABH Bitburg-Pruem (AfA),7232,Eifelkreis Bitburg-Pruem
+58500,KRV Vulkaneifel,7233,Vulkaneifel
+58800,KRV Trier-Saarburg,7211,"Trier, kreisfreie Stadt"
+58801,LK Trier-Saarburg AfA,7231,Bernkastel-Wittlich
+58900,KRV Bernkastel-Wittlich,7231,Bernkastel-Wittlich
+59800,STV Flensburg,1059,Schleswig-Flensburg
+59900,LHS Kiel,1002,"Kiel, kreisfreie Stadt"
+60000,STV Neumuenster,1004,"Neumuenster, kreisfreie Stadt"
+60100,Hansestadt Luebeck,1003,"Luebeck, kreisfreie Stadt"
+60400,KRV Ostholstein,1055,Ostholstein
+60600,KRV Nordfriesland,1054,Nordfriesland
+60700,KRV Herzogtum Lauenburg,1053,Herzogtum Lauenburg
+60800,KRV Dithmarschen,1051,Dithmarschen
+61000,KRV Pinneberg,1056,Pinneberg
+61100,KRV Ploen,1057,Ploen
+61200,KRV Rendsburg-Eckernfoerde,1058,Rendsburg-Eckernfoerde
+61300,KRV Schleswig-Flensburg,1059,Schleswig-Flensburg
+61400,KRV Segeberg,1060,Segeberg
+61500,KRV Steinburg,1061,Steinburg
+61600,KRV Stormarn,1062,Stormarn
+61700,BGM Gaggenau,8216,Rastatt
+61800,STV Rottweil,8325,Rottweil
+61900,BGM Schorndorf,8119,Rems-Murr-Kreis
+62000,BGM Bietigheim-Bissingen,8118,Ludwigsburg
+62100,LRA Berchtesgadener Land,9172,Berchtesgadener Land
+62200,LRA Eichstaett,9176,Eichstaett
+62300,LRA Neuburg-Schrobenhausen,9185,Neuburg-Schrobenhausen
+62400,LRA Freyung-Grafenau,9272,Freyung-Grafenau
+62500,LRA Rottal-Inn,9277,Rottal-Inn
+62600,LRA Straubing-Bogen,9263,"Straubing, kreisfreie Stadt"
+62700,LRA Dingolfing-Landau,9279,Dingolfing-Landau
+62800,LRA Schwandorf,9376,Schwandorf
+62900,LRA Roth,9576,Roth
+63000,LRA Hassberge,9674,Hassberge
+63100,LRA Main-Spessart-Kreis,9677,Main-Spessart
+63200,LRA Aichach-Friedberg,9771,Aichach-Friedberg
+63300,LRA Augsburg,9761,"Augsburg, kreisfreie Stadt"
+63400,LRA Guenzburg,9774,Guenzburg
+63500,LRA Neu-Ulm,9775,Neu-Ulm
+63600,LRA Donau-Ries,9779,Donau-Ries
+63700,LRA Oberallgaeu,9780,Oberallgaeu
+63800,LRA Bodenseekreis,8435,Bodenseekreis
+63900,STV Neckarsulm,8125,"Heilbronn, Landkreis"
+64000,STV Muehlacker,8236,Enzkreis
+64100,STV Vaihingen,8118,Ludwigsburg
+64200,STV Winnenden,8119,Rems-Murr-Kreis
+64300,STV Buehl,8216,Rastatt
+64400,BGM Sinsheim,8226,Rhein-Neckar-Kreis
+64500,STV Wiesloch,8226,Rhein-Neckar-Kreis
+64600,BGM Emmendingen,8316,Emmendingen
+64700,STV Wangen,8436,Ravensburg
+64800,STV Waldshut-Tiengen,8337,Waldshut
+64900,STV Ditzingen,8118,Ludwigsburg
+65000,STV Arnsberg,5958,Hochsauerlandkreis
+65100,STV Lippstadt,5974,Soest
+65200,STV Siegen,5970,Siegen-Wittgenstein
+65300,STV Detmold,5766,Lippe
+65400,STV Wetzlar,6532,Lahn-Dill-Kreis
+65500,LKR Cuxhaven,3352,Cuxhaven
+65600,KRV Emsland,3454,Emsland
+65700,STV Weinstadt,8119,Rems-Murr-Kreis
+66000,OB Hanau,6435,Main-Kinzig-Kreis
+66100,OB Bad Homburg v. d. Hoehe,6434,Hochtaunuskreis
+66200,STV Marburg,6534,Marburg-Biedenkopf
+66300,OB Ruesselsheim am Main,6433,Gross-Gerau
+66400,STV Guetersloh,5754,Guetersloh
+66500,STV Minden,5770,Minden-Luebbecke
+66600,STV Paderborn,5774,Paderborn
+66700,STV Moers,5170,Wesel
+66800,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+67200,STV Dorsten,5562,Recklinghausen
+67300,STV Herten,5562,Recklinghausen
+67400,STV Marl,5562,Recklinghausen
+67500,STV Rheine,5566,Steinfurt
+67600,BGM Horb a.N.,8237,Freudenstadt
+67700,Stadtverwaltung Nagold,8235,Calw
+67900,STV Dinslaken,5170,Wesel
+68100,ZAB Lebach,10044,Saarlouis
+68101,EAE Lebach,10044,Saarlouis
+68200,BGM Freudenstadt,8237,Freudenstadt
+68300,STV Metzingen,8415,Reutlingen
+68403,LaZuF - Neumuenster,1004,"Neumuenster, kreisfreie Stadt"
+68404,LaZuF - ZSFE,1004,"Neumuenster, kreisfreie Stadt"
+68500,LKR Harz-Aussenstelle ZASt,15085,Harz
+68800,Stadtamt Hansestadt Rostock,13003,"Rostock, kreisfreie Stadt"
+68900,ZAST Sachsen-Anhalt,15085,Harz
+68902,LAE Klietz,15090,Stendal
+68903,LAE Magdeburg,15003,"Magdeburg, kreisfreie Stadt"
+69000,LKR Rostock,13072,Landkreis Rostock
+69100,LKR Vorpommern-Greifswald,13075,Vorpommern-Greifswald
+69200,LKR Nordwestmecklenburg,13074,Nordwestmecklenburg
+69500,LAiV Nostorf (ABH),13076,Ludwigslust-Parchim
+69501,LAiV Schwerin-Stern Buchholz (ABH),13004,"Schwerin, kreisfreie Stadt"
+69502,LAiV Nostorf (EAE),13076,Ludwigslust-Parchim
+69503,LAiV Schwerin-Stern Buchholz (EAE),13004,"Schwerin, kreisfreie Stadt"
+69600,LKR Vorpommern-Ruegen,13073,Vorpommern-Ruegen
+70600,LKR Ludwigslust - Parchim,13076,Ludwigslust-Parchim
+70700,KRV Prignitz,12070,Prignitz
+70800,STV Schwerin,13004,"Schwerin, kreisfreie Stadt"
+71400,LKR Mecklenburg Seenplatte Neubrandenburg,13071,Mecklenburgische Seenplatte
+71700,LKR Uckermark,12073,Uckermark
+72500,STV Brandenburg,12051,"Brandenburg an der Havel, kreisfreie Stadt"
+73000,KRV Teltow-Flaeming,12072,Teltow-Flaeming
+73200,KRV Ostprignitz - Ruppin,12068,Ostprignitz-Ruppin
+73300,LKR Oberhavel,12065,Oberhavel
+73400,STV Potsdam,12054,"Potsdam, kreisfreie Stadt"
+73600,KRV Havelland,12063,Havelland
+74000,KRV Oder-Spree,12067,Oder-Spree
+74200,LKR Barnim,12060,Barnim
+74301,ZABH und EAE Brandenburg,12067,Oder-Spree
+74302,EAE Brandenburg (Erstaufnahmeeinrichtung),12067,Oder-Spree
+74600,STV Frankfurt/Oder,12053,"Frankfurt (Oder), kreisfreie Stadt"
+74800,LKR Maerkisch-Oderland,12064,Maerkisch-Oderland
+74900,STV Schwedt,12073,Uckermark
+75400,StV Cottbus,12052,"Cottbus, kreisfreie Stadt"
+75600,LKR Elbe-Elster,12062,Elbe-Elster
+76000,KRV Dahme - Spreewald,12061,Dahme-Spreewald
+76100,LKR Oberspreewald-Lausitz,12066,Oberspreewald-Lausitz
+76400,LKR Jerichower Land,15086,Jerichower Land
+76700,LKR Harz,15085,Harz
+76800,LKR Boerde,15083,Boerde
+77100,LHS Magdeburg,15003,"Magdeburg, kreisfreie Stadt"
+77400,LKR Altmarkkreis Salzwedel,15081,Altmarkkreis Salzwedel
+77700,LRA Stendal,15090,Stendal
+78100,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+78400,Salzlandkreis,15089,Salzlandkreis
+78600,STV Dessau-Rosslau,15001,"Dessau-Rosslau, kreisfreie Stadt"
+78900,STV Halle,15002,"Halle (Saale), kreisfreie Stadt"
+79200,LKR Anhalt - Bitterfeld,15082,Anhalt-Bitterfeld
+79300,LKR Saalekreis,15088,Saalekreis
+79400,Burgenlandkreis,15084,Burgenlandkreis
+79900,LKR Mansfeld - Suedharz,15087,Mansfeld-Suedharz
+80105,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+80400,LKR Wittenberg,15091,Wittenberg
+80600,LRA Weimarer Land,16071,Weimarer Land
+80900,STV Erfurt,16051,"Erfurt, kreisfreie Stadt"
+81000,LRA Gotha,16067,Gotha
+81300,LRA Unstrut-Hainich-Kreis,16064,Unstrut-Hainich-Kreis
+81400,LRA Nordhausen,16062,Nordhausen
+81500,LRA Soemmerda,16068,Soemmerda
+81600,LRA Kyffhaeuserkreis,16065,Kyffhaeuserkreis
+81700,STV Weimar,16055,"Weimar, kreisfreie Stadt"
+81800,LRA Eichsfeld,16061,Eichsfeld
+81900,LRA Saale-Holzland-Kreis,16074,Saale-Holzland-Kreis
+82000,STV Gera,16052,"Gera, kreisfreie Stadt"
+82100,LRA Greiz,16076,Greiz
+82200,STV Jena,16053,"Jena, kreisfreie Stadt"
+82600,LRA Saalfeld-Rudolstadt,16073,Saalfeld-Rudolstadt
+82700,LRA Saale-Orla-Kreis,16075,Saale-Orla-Kreis
+83000,LRA Bautzen,14625,Bautzen
+83300,STV Dresden,14612,"Dresden, kreisfreie Stadt"
+83900,LRA Meissen,14627,Meissen
+84000,LKR Goerlitz,14626,Goerlitz
+84100,LRA Saechs. Schweiz-Osterzgeb.,14628,Saechsische Schweiz-Osterzgebirge
+84500,STV Suhl / Thueringen,16054,"Suhl, kreisfreie Stadt"
+84600,ABH LRA Wartburgkreis,16063,Wartburgkreis
+84700,LRA Hildburghausen,16069,Hildburghausen
+84800,LRA Ilm-Kreis,16070,Ilm-Kreis
+84900,LRA Schmalkalden-Meiningen,16066,Schmalkalden-Meiningen
+85300,LRA Sonneberg,16072,Sonneberg
+85400,ABH LRA Altenburger Land,16077,Altenburger Land
+86100,ABH Landkreis Leipzig,14729,Leipzig
+86200,ABH Stadt Leipzig,14713,"Leipzig, kreisfreie Stadt"
+86500,LKR Nordsachsen,14730,Nordsachsen
+86700,LRA Erzgebirgskreis,14521,Erzgebirgskreis
+87000,LfAR Bayern,9161,"Ingolstadt, kreisfreie Stadt"
+87200,LKR Mittelsachsen,14522,Mittelsachsen
+87300,Landratsamt Zwickau,14524,Zwickau
+87600,STV Chemnitz,14511,"Chemnitz, kreisfreie Stadt"
+87601,ZAB Chemnitz,14511,"Chemnitz, kreisfreie Stadt"
+87602,Buergeramt Chemnitz,14511,"Chemnitz, kreisfreie Stadt"
+87603,EAE Dresden,14612,"Dresden, kreisfreie Stadt"
+87604,EAE Chemnitz,14511,"Chemnitz, kreisfreie Stadt"
+87605,EAE Leipzig,14713,"Leipzig, kreisfreie Stadt"
+88100,LRA Vogtlandkreis,14523,Vogtlandkreis
+88600,ZAB Giessen beim RP,6531,"Giessen, Landkreis"
+89400,Stadtverwaltung Waghaeusel,8215,"Karlsruhe, Landkreis"
+89500,EAE Deggendorf,9271,Deggendorf
+89600,ZAB Schwaben Augsburg,9761,"Augsburg, kreisfreie Stadt"
+89700,AE Reg. v. Schwaben Augsburg,9761,"Augsburg, kreisfreie Stadt"
+89801,ZAB Oberpfalz,9362,"Regensburg, kreisfreie Stadt"
+89803,Auslaenderbehoerde Stadt Laupheim,8426,Biberach
+89900,ANKER-Einrichtung Regensburg,9362,"Regensburg, kreisfreie Stadt"
+90000,BAMF Nuernberg,9564,"Nuernberg, kreisfreie Stadt"
+90003,BAMF Nuernberg (INPOL),9564,"Nuernberg, kreisfreie Stadt"
+90004,BAMF Rueckkehrfoerderung,9564,"Nuernberg, kreisfreie Stadt"
+90005,BAMF Humanitaere Aufnahme,9564,"Nuernberg, kreisfreie Stadt"
+90010,BAMF Integration,9564,"Nuernberg, kreisfreie Stadt"
+90101,BAMF-Aussenst. Karlsruhe,8212,"Karlsruhe, Stadtkreis"
+90102,BAMF-Aussenst. Bramsche,3459,"Osnabrueck, Landkreis"
+90103,BAMF AS Schwerin,13004,"Schwerin, kreisfreie Stadt"
+90105,"BAMF, inaktive AS",9564,"Nuernberg, kreisfreie Stadt"
+90106,BAMF DLZ 5,9163,"Rosenheim, kreisfreie Stadt"
+90201,BAMF-Aussenst. Zirndorf,9573,"Fuerth, Landkreis"
+90202,BAMF-Aussenst. Muenchen,9162,"Muenchen, kreisfreie Stadt"
+90204,BAMF-Aussenst. Wuerzburg,9663,"Wuerzburg, kreisfreie Stadt"
+90207,BAMF-Aussenst. Deggendorf,9271,Deggendorf
+90300,BAMF - 72E Passersatzbeschaffung,11000,Berlin
+90301,BAMF AS Berlin Ankunftszentrum,11000,Berlin
+90302,BAMF AS Berlin Landesasylstelle,11000,Berlin
+90303,BAMF AS Berlin Dublinzentrum,11000,Berlin
+90401,BAMF-Aussenst. Bremen,4011,"Bremen, kreisfreie Stadt"
+90501,BAMF AS: Hamburg,2000,Hamburg
+90602,BAMF-Aussenst. Giessen,6531,"Giessen, Landkreis"
+90606,BAMF-Aussenst. Flgh. Frankfurt,6412,"Frankfurt am Main, kreisfreie Stadt"
+90700,BAMF AS Braunschweig II,3101,"Braunschweig, kreisfreie Stadt"
+90701,BAMF AS Braunschweig I,3101,"Braunschweig, kreisfreie Stadt"
+90702,BAMF-Aussenst. Friedland,3159,Goettingen
+90802,BAMF-Aussenst. Dortmund,5913,"Dortmund, kreisfreie Stadt"
+90803,BAMF-Aussenst. Duesseldorf,5111,"Duesseldorf, kreisfreie Stadt"
+90804,BAMF-Aussenst. Koeln,5315,"Koeln, kreisfreie Stadt"
+90805,BAMF-Aussenst. Bielefeld,5711,"Bielefeld, kreisfreie Stadt"
+90807,BAMF-Aussenst. Ellwangen,8136,Ostalbkreis
+90903,BAMF-Aussenst. Trier,7211,"Trier, kreisfreie Stadt"
+90905,BAMF-Aussenst. Manching,9186,Pfaffenhofen a. d. Ilm
+91001,BAMF Aussenstelle Lebach,10044,Saarlouis
+91103,BAMF-Aussenst. Neumuenster,1004,"Neumuenster, kreisfreie Stadt"
+91201,BAMF-Aussenst. Eisenhuettenst.,12067,Oder-Spree
+91302,BAMF Aussenst. Nostorf - Horst,13076,Ludwigslust-Parchim
+91401,BAMF-Aussenst. Chemnitz,14511,"Chemnitz, kreisfreie Stadt"
+91501,BAMF-Aussenst. Halberstadt,15085,Harz
+91602,BAMF-Aussenst. Jena-Hermsdorf,16074,Saale-Holzland-Kreis
+99032,BAMF im AnkER-Zentrum Schweinfurt,9678,"Schweinfurt, Landkreis"
+99037,BAMF- Aussenst. Bamberg,9461,"Bamberg, kreisfreie Stadt"
+99038,BAMF AS: Unna,5978,Unna
+99039,BAMF AS: Mannheim,8222,"Mannheim, Stadtkreis"
+99042,BAMF-Aussenst. Leipzig,14713,"Leipzig, kreisfreie Stadt"
+99043,BAMF-Aussenst. Oldenburg,3403,"Oldenburg, kreisfreie Stadt"
+99044,BAMF-Aussenst. Regensburg,9362,"Regensburg, kreisfreie Stadt"
+99045,BAMF-Aussenst. Dresden,14612,"Dresden, kreisfreie Stadt"
+99046,BAMF-Aussenst. Heidelberg,8221,"Heidelberg, Stadtkreis"
+99047,BAMF-Aussenst. Suhl,16054,"Suhl, kreisfreie Stadt"
+99048,BAMF-Aussenst. Buedingen,6440,Wetteraukreis
+99050,BAMF-Aussenst. Augsburg,9761,"Augsburg, kreisfreie Stadt"
+99051,BAMF-Aussenst. Bayreuth,9462,"Bayreuth, kreisfreie Stadt"
+99053,BAMF-Aussenst. Essen,5113,"Essen, kreisfreie Stadt"
+99055,BAMF-Aussenst. Bad Fallingbostel,3358,Heidekreis
+99057,BAMF-Aussenst. Neustadt,6534,Marburg-Biedenkopf
+99065,BAMF-Aussenst. Bonn,5314,"Bonn, kreisfreie Stadt"
+99066,BAMF- Aussenst. Freiburg,8311,"Freiburg im Breisgau, Stadtkreis"
+99067,BAMF - Aussenst. Moenchengladbach,5116,"Moenchengladbach, kreisfreie Stadt"
+99069,BAMF AS: Sigmaringen,8437,Sigmaringen
+99072,BAMF AS Bochum,5911,"Bochum, kreisfreie Stadt"
+99075,BAMF: Ankunftszentrum Koeln-Bonn,5314,"Bonn, kreisfreie Stadt"
+99078,BAMF AS Speyer,7318,"Speyer, kreisfreie Stadt"
+99079,BAMF AS Stuttgart,8111,"Stuttgart, Stadtkreis"
+99172,BAMF AS Bochum Dublinzentrum,5911,"Bochum, kreisfreie Stadt"
+100000,BPOLP,12054,"Potsdam, kreisfreie Stadt"
+100010,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+110101,BPOLD Berlin,11000,Berlin
+110200,GPI Nuernberg-Flughafen,9564,"Nuernberg, kreisfreie Stadt"
+110700,BPOLI Aachen,5334,Staedteregion Aachen
+110900,BPOLI Bad Bentheim,3456,Grafschaft Bentheim
+112112,BPOLI FH Berlin Brandenburg,12061,Dahme-Spreewald
+112200,BPOLD Sankt Augustin,5382,Rhein-Sieg-Kreis
+113014,HZA Frankfurt am Main - SG C,6412,"Frankfurt am Main, kreisfreie Stadt"
+113700,BPOLI FH Duesseldorf,5111,"Duesseldorf, kreisfreie Stadt"
+114200,BPOLI Flensburg,1059,Schleswig-Flensburg
+116200,BPOLD Stuttgart,8115,Boeblingen
+116700,BPOLD FH Frankfurt/Main,6412,"Frankfurt am Main, kreisfreie Stadt"
+116701,BPOLI I FH Frankfurt am Main,6412,"Frankfurt am Main, kreisfreie Stadt"
+116702,BPOLI II  FH Frankfurt am Main,6412,"Frankfurt am Main, kreisfreie Stadt"
+116703,BPOLI III FH  Frankfurt am Main,6412,"Frankfurt am Main, kreisfreie Stadt"
+116704,BPOLI IV FH Frankfurt am Main,6412,"Frankfurt am Main, kreisfreie Stadt"
+116705,BPOLI V FH Frankfurt am Main,6412,"Frankfurt am Main, kreisfreie Stadt"
+118100,BPOLI Passau,9262,"Passau, kreisfreie Stadt"
+118200,BPOLI FH Hamburg,2000,Hamburg
+118600,BPOLI FH Hannover,3241,Region Hannover
+118700,BPOLD Hannover,3241,Region Hannover
+119700,GPI Passau,9262,"Passau, kreisfreie Stadt"
+119900,PSt Fahndung Simbach a. Inn,9277,Rottal-Inn
+120400,BPOLI Offenburg,8317,Ortenaukreis
+121200,BPOLI Kiel,1002,"Kiel, kreisfreie Stadt"
+121900,BPOL MUC,9178,Freising
+121903,BPOLI FH MUC II,9178,Freising
+121904,BPOLI FH MUC IV,9178,Freising
+122000,BPOLI FH Koeln/Bonn,5315,"Koeln, kreisfreie Stadt"
+122300,BPOLI Konstanz,8335,Konstanz
+123500,BPOLI Weil am Rhein,8336,Loerrach
+124600,BPOLI Trier,7211,"Trier, kreisfreie Stadt"
+125000,BPOLD Muenchen,9162,"Muenchen, kreisfreie Stadt"
+127600,BPOLI Ludwigsdorf,14626,Goerlitz
+128100,GPI Lindau,9776,Lindau (Bodensee)
+128900,BPOLI Saarbruecken,10045,Saarpfalz-Kreis
+129500,BPOLI Waidhaus,9374,Neustadt a. d. Waldnaab
+129700,BPOLD Koblenz,7111,"Koblenz, kreisfreie Stadt"
+129800,BPOLI Kaiserslautern,7312,"Kaiserslautern, kreisfreie Stadt"
+130200,BPOLI FH Stuttgart,8111,"Stuttgart, Stadtkreis"
+130900,BPOLI Wuerzburg,9663,"Wuerzburg, kreisfreie Stadt"
+131400,BPOLI Selb,9479,Wunsiedel i. Fichtelgebirge
+131800,BPOLI Waldmuenchen,9372,Cham
+132900,PI Hassfurt,9674,Hassberge
+136500,BPOLI Dortmund,5913,"Dortmund, kreisfreie Stadt"
+136600,BPOLI Muenster,5515,"Muenster, kreisfreie Stadt"
+136800,BPOLI Duesseldorf,5111,"Duesseldorf, kreisfreie Stadt"
+137600,BPOLI Muenchen,9162,"Muenchen, kreisfreie Stadt"
+137900,BPOLI Bremen,4011,"Bremen, kreisfreie Stadt"
+139100,Direktion der Bayerischen Grenzpolizei,9262,"Passau, kreisfreie Stadt"
+170030,BPOLI KB Halle,15002,"Halle (Saale), kreisfreie Stadt"
+170050,BPOLI Chemnitz,14511,"Chemnitz, kreisfreie Stadt"
+170150,BPOLI Kleve,5154,Kleve
+170170,BPOLI KB Hamburg,2000,Hamburg
+170200,BPOLD Pirna,14628,Saechsische Schweiz-Osterzgebirge
+170600,BPOLI Frankfurt (Oder),12067,Oder-Spree
+171200,BPOLI Forst,12071,Spree-Neisse
+171800,BPOLI Stralsund,13073,Vorpommern-Ruegen
+171900,BPOLI Rostock,13003,"Rostock, kreisfreie Stadt"
+172200,BPOLI Dresden,14612,"Dresden, kreisfreie Stadt"
+172600,BPOLI Berggiesshuebel,14628,Saechsische Schweiz-Osterzgebirge
+173300,BPOLI Ebersbach,14626,Goerlitz
+173500,BPOLI Klingenthal,14523,Vogtlandkreis
+173800,BPOLI Erfurt,16051,"Erfurt, kreisfreie Stadt"
+174300,BPOLI Hamburg,2000,Hamburg
+174400,BPOLI Hannover,3241,Region Hannover
+174600,BPOLI Koeln,5315,"Koeln, kreisfreie Stadt"
+175000,BPOLI Frankfurt am Main,6412,"Frankfurt am Main, kreisfreie Stadt"
+175200,BPOLI Berlin-Ostbahnhof,11000,Berlin
+175400,BPOLI Berlin Hauptbahnhof,11000,Berlin
+175600,BPOLI Nuernberg,9564,"Nuernberg, kreisfreie Stadt"
+175700,BPOLI Stuttgart,8111,"Stuttgart, Stadtkreis"
+175800,BPOLI Karlsruhe,8212,"Karlsruhe, Stadtkreis"
+176000,BPOLI Pasewalk,13075,Vorpommern-Greifswald
+177000,BPOLI Angermuende,12073,Uckermark
+177700,BPOLI Kassel,6611,"Kassel, kreisfreie Stadt"
+178000,BPOLI Magdeburg,15003,"Magdeburg, kreisfreie Stadt"
+178100,BPOLI Leipzig,14713,"Leipzig, kreisfreie Stadt"
+178300,BPOLI Rosenheim,9163,"Rosenheim, kreisfreie Stadt"
+178401,BPOLD 11,11000,Berlin
+178402,BPOLI Freilassing,9172,Berchtesgadener Land
+178403,BPOLI Kempten,9763,"Kempten (Allgaeu), kreisfreie Stadt"
+180000,BPOLI Berlin-Bundeskanzleramt,11000,Berlin
+200000,BKA Wiesbaden,6414,"Wiesbaden, kreisfreie Stadt"
+200001,LKA Schleswig-Holstein,1002,"Kiel, kreisfreie Stadt"
+200002,LKA Hamburg,2000,Hamburg
+200003,LKA Niedersachsen,3241,Region Hannover
+200004,LKA Bremen,4011,"Bremen, kreisfreie Stadt"
+200005,LKA Nordrhein-Westfalen,5111,"Duesseldorf, kreisfreie Stadt"
+200006,LKA Hessen,6414,"Wiesbaden, kreisfreie Stadt"
+200007,LKA Rheinland-Pfalz,7315,"Mainz, kreisfreie Stadt"
+200008,LKA Baden-Wuerttemberg,8111,"Stuttgart, Stadtkreis"
+200009,LKA Bayern,9162,"Muenchen, kreisfreie Stadt"
+200010,LKA Saarland,10041,Regionalverband Saarbruecken
+200012,LKA Brandenburg,12060,Barnim
+200013,LKA Mecklenburg-Vorpommern,13076,Ludwigslust-Parchim
+200014,LKA Sachsen,14612,"Dresden, kreisfreie Stadt"
+200015,LKA Sachsen-Anhalt,15003,"Magdeburg, kreisfreie Stadt"
+200016,LKA Thueringen,16051,"Erfurt, kreisfreie Stadt"
+210100,PP Aachen,5334,Staedteregion Aachen
+210300,PP Aalen,8136,Ostalbkreis
+210400,PP Nordhessen,6611,"Kassel, kreisfreie Stadt"
+211000,PP Berlin,11000,Berlin
+211200,PP Bielefeld,5711,"Bielefeld, kreisfreie Stadt"
+211400,PP Bochum,5911,"Bochum, kreisfreie Stadt"
+211649,autom. AZR-Meldung nach INPOL-Speicherung (BKA),5315,"Koeln, kreisfreie Stadt"
+211700,"PP Bonn, K-Fuest",5314,"Bonn, kreisfreie Stadt"
+212000,PD Braunschweig,3101,"Braunschweig, kreisfreie Stadt"
+212200,KPB Rhein-Kreis Neuss,5162,Rhein-Kreis Neuss
+212400,OPB Bremerhaven,4012,"Bremerhaven, kreisfreie Stadt"
+212800,PP Dortmund,5913,"Dortmund, kreisfreie Stadt"
+212900,PI Hameln,3252,Hameln-Pyrmont
+213000,PP Duesseldorf,5111,"Duesseldorf, kreisfreie Stadt"
+213200,PI Hildesheim,3254,Hildesheim
+213400,PP Duisburg,5112,"Duisburg, kreisfreie Stadt"
+213800,PD Erlangen,9562,"Erlangen, kreisfreie Stadt"
+213900,PP Essen,5113,"Essen, kreisfreie Stadt"
+214000,PI Oldenburg-Stadt,3403,"Oldenburg, kreisfreie Stadt"
+214001,PD Oldenburg,3403,"Oldenburg, kreisfreie Stadt"
+214400,PP Frankfurt am Main,6412,"Frankfurt am Main, kreisfreie Stadt"
+214700,PP Freiburg,8311,"Freiburg im Breisgau, Stadtkreis"
+215200,PP Gelsenkirchen,5513,"Gelsenkirchen, kreisfreie Stadt"
+215300,AsylKon KPI Augsburg,9761,"Augsburg, kreisfreie Stadt"
+215600,PP Hagen,5914,"Hagen, kreisfreie Stadt"
+216000,PP Hamm,5915,"Hamm, kreisfreie Stadt"
+216100,PD Hannover,3241,Region Hannover
+216300,LPI Erfurt,16051,"Erfurt, kreisfreie Stadt"
+216600,PP Heilbronn,8121,"Heilbronn, Stadtkreis"
+216800,PP Karlsruhe,8212,"Karlsruhe, Stadtkreis"
+217100,LPI Gotha,16067,Gotha
+217200,LPI Jena,16053,"Jena, kreisfreie Stadt"
+217300,PP Koblenz,7111,"Koblenz, kreisfreie Stadt"
+217400,PP Koeln,5315,"Koeln, kreisfreie Stadt"
+217500,LPI Nordhausen,16062,Nordhausen
+217600,PP Konstanz,8335,Konstanz
+217700,LPI Saalfeld,16073,Saalfeld-Rudolstadt
+217800,PP Krefeld,5114,"Krefeld, kreisfreie Stadt"
+218300,PP Ludwigsburg,8118,Ludwigsburg
+218500,PI Lueneburg,3355,"Lueneburg, Landkreis"
+218600,PP Mannheim,8222,"Mannheim, Stadtkreis"
+218700,PP Mittelfranken,9564,"Nuernberg, kreisfreie Stadt"
+218800,PP Moenchengladbach,5116,"Moenchengladbach, kreisfreie Stadt"
+218900,LPI Suhl,16054,"Suhl, kreisfreie Stadt"
+219200,PP Muenster,5515,"Muenster, kreisfreie Stadt"
+219700,PP Oberhausen,5119,"Oberhausen, kreisfreie Stadt"
+219800,PP Suedosthessen,6413,"Offenbach am Main, kreisfreie Stadt"
+219900,PP Offenburg,8317,Ortenaukreis
+220500,PP Recklinghausen,5562,Recklinghausen
+220700,PP Reutlingen,8415,Reutlingen
+221800,PP Stuttgart,8111,"Stuttgart, Stadtkreis"
+222200,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+222300,PP Ulm,8421,"Ulm, Stadtkreis"
+222700,PP Westhessen,6414,"Wiesbaden, kreisfreie Stadt"
+223000,PP Wuppertal,5124,"Wuppertal, kreisfreie Stadt"
+223700,RP Giessen,6531,"Giessen, Landkreis"
+223800,PP Mittelhessen,6531,"Giessen, Landkreis"
+223900,PP Suedhessen,6411,"Darmstadt, kreisfreie Stadt"
+224300,PI Aurich,3452,Aurich
+224400,PI Wolfsburg / Helmstedt,3103,"Wolfsburg, kreisfreie Stadt"
+224500,PI Celle,3351,Celle
+224600,PI Stade,3359,Stade
+224700,PI Verden,3361,Verden
+225000,PI Osnabrueck,3404,"Osnabrueck, kreisfreie Stadt"
+225500,Polizeipraesidium des Landes Brandenburg,12054,"Potsdam, kreisfreie Stadt"
+225700,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+225900,Polizeidirektion Ost,12053,"Frankfurt (Oder), kreisfreie Stadt"
+225901,Polizeidirektion Nord,12068,Ostprignitz-Ruppin
+225902,Polizeidirektion Sued,12052,"Cottbus, kreisfreie Stadt"
+225903,Polizeidirektion West,12051,"Brandenburg an der Havel, kreisfreie Stadt"
+226200,PD Chemnitz,14511,"Chemnitz, kreisfreie Stadt"
+226400,PD Zwickau,14524,Zwickau
+226700,PD Goerlitz,14626,Goerlitz
+226800,PD Dresden,14612,"Dresden, kreisfreie Stadt"
+226901,PD Goettingen,3159,Goettingen
+226904,PD Osnabrueck,3404,"Osnabrueck, kreisfreie Stadt"
+227400,PD Leipzig,14713,"Leipzig, kreisfreie Stadt"
+228200,PP Osthessen,6631,Fulda
+229100,PP Mainz,7315,"Mainz, kreisfreie Stadt"
+229200,PP Rheinpfalz,7314,"Ludwigshafen am Rhein, kreisfreie Stadt"
+229300,PP Westpfalz,7312,"Kaiserslautern, kreisfreie Stadt"
+229400,PP Trier,7211,"Trier, kreisfreie Stadt"
+229600,KPB Rhein-Erft-Kreis,5362,Rhein-Erft-Kreis
+229700,KPB Rheinisch-Bergischer Kreis,5378,Rheinisch-Bergischer Kreis
+229800,KPB Borken,5554,Borken
+229900,KPB Coesfeld,5558,Coesfeld
+230001,KPB Lippe,5766,Lippe
+230100,KPB Dueren,5358,Dueren
+230200,KPB Euskirchen,5366,Euskirchen
+230300,KPB Oberbergischer Kreis,5374,Oberbergischer Kreis
+230400,KPB Guetersloh,5754,Guetersloh
+230500,KPB Heinsberg,5370,Heinsberg
+230700,KPB Hoexter,5762,Hoexter
+230800,KPB Kleve,5154,Kleve
+231000,KPB Hochsauerlandkreis,5958,Hochsauerlandkreis
+231100,KPB Mettmann,5158,Mettmann
+231400,KPB Paderborn,5774,Paderborn
+231500,KPB Ennepe-Ruhr-Kreis,5954,Ennepe-Ruhr-Kreis
+231600,KPB Rhein-Sieg-Kreis,5382,Rhein-Sieg-Kreis
+231700,KPB Siegen-Wittgenstein,5970,Siegen-Wittgenstein
+231800,KPB Soest,5974,Soest
+232000,KPB Unna,5978,Unna
+232100,KPB Viersen,5166,Viersen
+232200,KPB Warendorf,5570,Warendorf
+232300,KPB Wesel,5170,Wesel
+232500,Polizeiinspektion Magdeburg,15003,"Magdeburg, kreisfreie Stadt"
+232700,Polizeiinspektion Halle,15002,"Halle (Saale), kreisfreie Stadt"
+232900,Polizeiinspektion Dessau-Rosslau,15001,"Dessau-Rosslau, kreisfreie Stadt"
+233500,PP Neubrandenburg,13071,Mecklenburgische Seenplatte
+234600,PI Diepholz,3251,Diepholz
+234900,KPB Minden-Luebbecke,5770,Minden-Luebbecke
+235800,PD Itzehoe,1061,Steinburg
+235801,PD Flensburg,1001,"Flensburg, kreisfreie Stadt"
+235802,PD Neumuenster,1004,"Neumuenster, kreisfreie Stadt"
+235803,PD Kiel,1002,"Kiel, kreisfreie Stadt"
+235804,PD Bad Segeberg,1060,Segeberg
+235805,PD Luebeck,1003,"Luebeck, kreisfreie Stadt"
+235806,PD Ratzeburg,1053,Herzogtum Lauenburg
+235807,LPA Schleswig- Holstein,1002,"Kiel, kreisfreie Stadt"
+236000,PI Gifhorn,3151,Gifhorn
+236400,PI Leer,3457,Leer
+238001,PI WHV-FRI,3405,"Wilhelmshaven, kreisfreie Stadt"
+239000,AsylKon KPI Oberpfalz - Zentralaufgaben -,9362,"Regensburg, kreisfreie Stadt"
+239200,PI Goettingen,3159,Goettingen
+239300,PI Salzgitter/Peine/Wolfenb.,3102,"Salzgitter, kreisfreie Stadt"
+239500,Bayer. BPP,9461,"Bamberg, kreisfreie Stadt"
+240500,PI Ebersberg,9175,Ebersberg
+240700,PI Freising,9178,Freising
+243400,AsylKon KPI Ingolstadt,9161,"Ingolstadt, kreisfreie Stadt"
+246000,AsylKon KPI Oberbayern Sued - Zentralaufgaben -,9189,Traunstein
+246700,PI Murnau,9180,Garmisch-Partenkirchen
+246900,PI Schongau,9190,Weilheim-Schongau
+247000,PI Weilheim 2,9190,Weilheim-Schongau
+247700,PI Dingolfing,9279,Dingolfing-Landau
+249300,AsylKon KPI Niederbayern - Zentralaufgaben -,9262,"Passau, kreisfreie Stadt"
+251800,VPI Amberg,9361,"Amberg, kreisfreie Stadt"
+253100,VPI Regensburg,9362,"Regensburg, kreisfreie Stadt"
+253400,PD Weiden i.d. Oberpfalz,9363,"Weiden i. d. OPf., kreisfreie Stadt"
+255600,VPI Bayreuth,9462,"Bayreuth, kreisfreie Stadt"
+256200,PI Ludwigsstadt,9476,Kronach
+256500,VPI Coburg,9463,"Coburg, kreisfreie Stadt"
+257600,PI Ansbach,9561,"Ansbach, kreisfreie Stadt"
+258700,PI Erlangen-Land,9562,"Erlangen, kreisfreie Stadt"
+259400,PI Zirndorf,9573,"Fuerth, Landkreis"
+262000,PP Unterfranken,9663,"Wuerzburg, kreisfreie Stadt"
+265700,PI Aichach,9771,Aichach-Friedberg
+267800,PI Marktoberdorf,9777,Ostallgaeu
+269100,PI Memmingen-GPG,9778,Unterallgaeu
+269500,VPI Neu-Ulm,9775,Neu-Ulm
+269600,AsylKon KPI Memmingen,9764,"Memmingen, kreisfreie Stadt"
+269700,PP Muenchen,9162,"Muenchen, kreisfreie Stadt"
+270100,PP Schwaben Nord,9761,"Augsburg, kreisfreie Stadt"
+270200,PP Schwaben Sued / West,9763,"Kempten (Allgaeu), kreisfreie Stadt"
+270300,PP Oberbayern-Sued,9163,"Rosenheim, kreisfreie Stadt"
+270400,PP Oberbayern-Nord,9161,"Ingolstadt, kreisfreie Stadt"
+270500,PP Oberpfalz,9362,"Regensburg, kreisfreie Stadt"
+270600,PP Niederbayern,9263,"Straubing, kreisfreie Stadt"
+271300,KPI Gera,16052,"Gera, kreisfreie Stadt"
+277201,Asylkon PP Trier EG Migration,7211,"Trier, kreisfreie Stadt"
+277202,Asylkon PP Mainz EG Migration Ingelheim,7339,Mainz-Bingen
+277203,Asylkon PP Westpfalz EG Migration Kusel,7336,Kusel
+277204,Asylkon PP Rheinpfalz EG Migration Rheinpfalz,7318,"Speyer, kreisfreie Stadt"
+277205,Asylkon PP Koblenz K18 Koblenz,7111,"Koblenz, kreisfreie Stadt"
+284100,KP SB Oder-Spree/Frankfurt (O),12067,Oder-Spree
+284600,PP Berlin - Direktion 1,11000,Berlin
+284800,PP Berlin -Direktion 3,11000,Berlin
+285400,PP Muenchen - KFD 9,9162,"Muenchen, kreisfreie Stadt"
+285700,AsylKon KPI Oberbayern Nord - Zentralaufgaben -,9162,"Muenchen, kreisfreie Stadt"
+285900,AsylKon KPI Oberfranken - Zentralaufgaben -,9462,"Bayreuth, kreisfreie Stadt"
+286000,Asylkon PP Nuernberg KFD 1-3,9564,"Nuernberg, kreisfreie Stadt"
+286200,KPI Unterfranken - Zentralaufgaben -,9663,"Wuerzburg, kreisfreie Stadt"
+286300,AsylKon KPI Schwaben Nord - Zentralaufgaben -,9761,"Augsburg, kreisfreie Stadt"
+286400,AsylKon KPI Schwaben Sued/West - Zentralaufgaben -,9775,Neu-Ulm
+287000,PI KK Ludwigslust,13076,Ludwigslust-Parchim
+287200,PI KK Rostock,13003,"Rostock, kreisfreie Stadt"
+300000,BT Polizei Berlin,11000,Berlin
+389012,PI Fuerstenfeldbruck,9179,Fuerstenfeldbruck
+389019,PD Muenchen-Sued,9162,"Muenchen, kreisfreie Stadt"
+389025,PP Pforzheim,8231,"Pforzheim, Stadtkreis"
+400100,GenStA Stuttgart OLG,8111,"Stuttgart, Stadtkreis"
+400200,GenStA Karlsruhe OLG,8212,"Karlsruhe, Stadtkreis"
+400400,GenStA Muenchen,9162,"Muenchen, kreisfreie Stadt"
+400900,GenStA Hamburg,2000,Hamburg
+401000,GenStA Frankfurt am Main OLG,6412,"Frankfurt am Main, kreisfreie Stadt"
+401100,GenStA Braunschweig OLG,3101,"Braunschweig, kreisfreie Stadt"
+401400,GenStA Duesseldorf,5111,"Duesseldorf, kreisfreie Stadt"
+401600,GenStA Koeln,5315,"Koeln, kreisfreie Stadt"
+402401,GenStA des Landes Brandenburg,12051,"Brandenburg an der Havel, kreisfreie Stadt"
+410501,GenStAnw Berlin,11000,Berlin
+412400,StAnw Hildesheim,3254,Hildesheim
+500500,Bukarest (Botschaft),11000,Berlin
+500900,Kairo (Botschaft),11000,Berlin
+501200,Peking (Botschaft),11000,Berlin
+502300,Amman (Botschaft),11000,Berlin
+502900,Teheran (Botschaft),11000,Berlin
+503100,Istanbul (Generalkonsulat),11000,Berlin
+503200,Izmir (Generalkonsulat),11000,Berlin
+504700,Dhaka (Botschaft),11000,Berlin
+505000,Colombo (Botschaft),11000,Berlin
+505400,Manila (Botschaft),11000,Berlin
+505500,Bangkok (Botschaft),11000,Berlin
+506400,Hongkong (Generalkonsulat),11000,Berlin
+506800,Kiew (Botschaft),11000,Berlin
+507000,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+507600,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+509200,Belgrad (Botschaft),11000,Berlin
+511000,Daressalam (Botschaft),11000,Berlin
+512400,Hanoi (Botschaft),11000,Berlin
+515800,Chisinau (Botschaft),11000,Berlin
+521800,Tallinn (Botschaft),11000,Berlin
+522500,Taschkent (Botschaft),11000,Berlin
+523600,Bischkek (Botschaft),11000,Berlin
+523800,Eriwan (Botschaft),11000,Berlin
+524000,Baku (Botschaft),11000,Berlin
+524800,Sarajewo (Botschaft),11000,Berlin
+550000,BfA Massendatenverarbeitung - Bundesagentur fuer Arbeit (IT43),9564,"Nuernberg, kreisfreie Stadt"
+550001,AfA Landshut-Pfarrkirchen,9261,"Landshut, kreisfreie Stadt"
+550002,AfA Traunstein,9189,Traunstein
+550003,AfA Ahlen-Muenster,5515,"Muenster, kreisfreie Stadt"
+550004,AfA Passau,9262,"Passau, kreisfreie Stadt"
+550005,AfA Berlin Sued,11000,Berlin
+550006,AfA Weilheim,9190,Weilheim-Schongau
+550007,AfA Montabaur,7143,Westerwaldkreis
+550008,AfA Herford,5758,Herford
+550009,AfA Chemnitz,14511,"Chemnitz, kreisfreie Stadt"
+550010,AfA Weissenfels,15084,Burgenlandkreis
+550011,AfA Bad Doberan,13072,Landkreis Rostock
+550012,AfA Demmin,13071,Mecklenburgische Seenplatte
+550013,AfA Grevesmuehlen,13074,Nordwestmecklenburg
+550014,AfA Grimmen,13073,Vorpommern-Ruegen
+550015,AfA Hagenow,13076,Ludwigslust-Parchim
+550017,AfA Landau,9279,Dingolfing-Landau
+550019,AfA Ludwigslust,13076,Ludwigslust-Parchim
+550021,AfA Neustrelitz,13071,Mecklenburgische Seenplatte
+550022,AfA  Parchim,13076,Ludwigslust-Parchim
+550023,AfA  Wismar,13074,Nordwestmecklenburg
+550024,AfA Deggendorf Gst. Regen,9276,Regen
+550025,AfA Achern,8317,Ortenaukreis
+550026,AfA Adenau,7131,Ahrweiler
+550027,AfA Ahaus,5554,Borken
+550028,AfA Ahrensburg,1062,Stormarn
+550029,AfA Aichach,9771,Aichach-Friedberg
+550030,AfA Albstadt,8417,Zollernalbkreis
+550031,AfA Alfeld,3254,Hildesheim
+550032,AfA Alsdorf,5334,Staedteregion Aachen
+550034,AfA Altenburg-Gera,16052,"Gera, kreisfreie Stadt"
+550035,AfA Altenkirchen,7132,Altenkirchen (Westerwald)
+550036,AfA Altentreptow,13071,Mecklenburgische Seenplatte
+550037,AfA Altona,2000,Hamburg
+550038,AfA Altoetting,9171,Altoetting
+550039,AfA Alzenau,9671,"Aschaffenburg, Landkreis"
+550040,AfA Alzey,7331,Alzey-Worms
+550041,AfA Amberg,9361,"Amberg, kreisfreie Stadt"
+550042,AfA Andernach,7137,Mayen-Koblenz
+550044,AfA Anklam,13075,Vorpommern-Greifswald
+550045,AfA Apolda,16071,Weimarer Land
+550046,AfA Arnsberg,5958,Hochsauerlandkreis
+550047,AfA Arnstadt,16070,Ilm-Kreis
+550048,AfA Aschaffenburg,9661,"Aschaffenburg, kreisfreie Stadt"
+550049,AfA Aschersleben,15089,Salzlandkreis
+550050,AfA Aue,14521,Erzgebirgskreis
+550051,AfA Auerbach,14523,Vogtlandkreis
+550052,AfA Aurich,3452,Aurich
+550053,AfA Backnang,8119,Rems-Murr-Kreis
+550056,AfA Bad Belzig,12069,Potsdam-Mittelmark
+550057,AfA Bad Berleburg,5970,Siegen-Wittgenstein
+550058,AfA Bad Duerkheim,7332,Bad Duerkheim
+550060,AfA Bad Freienwalde,12064,Maerkisch-Oderland
+550061,AfA Bad Hersfeld-Fulda,6631,Fulda
+550062,AfA Bad Kissingen,9672,Bad Kissingen
+550063,AfA Bad Koetzting,9372,Cham
+550064,AfA Bad Langensalza,16064,Unstrut-Hainich-Kreis
+550065,AfA Bad Liebenwerda,12062,Elbe-Elster
+550067,AfA Bad Mergentheim,8128,Main-Tauber-Kreis
+550068,AfA Bad Neuenahr-Ahrweiler,7131,Ahrweiler
+550069,AfA Bad Neustadt/S.,9673,Rhoen-Grabfeld
+550070,AfA Bad Oeynhausen,5770,Minden-Luebbecke
+550071,AfA Bad Oldesloe,1062,Stormarn
+550072,AfA Bad Pyrmont,3252,Hameln-Pyrmont
+550074,AfA Bad Salzuflen,5766,Lippe
+550075,AfA Bad Salzungen,16063,Wartburgkreis
+550076,AfA Bad Segeberg,1060,Segeberg
+550077,AfA Bad Toelz,9173,Bad Toelz-Wolfratshausen
+550078,AfA Bad Urach,8415,Reutlingen
+550079,AfA Bad Vilbel,6440,Wetteraukreis
+550080,AfA Bad Wildbad,8235,Calw
+550081,AfA Bad Windsheim,9575,Neustadt a. d. Aisch-Bad Windsheim
+550082,AfA Bad Zwischenahn,3451,Ammerland
+550083,AfA Baden-Baden,8211,"Baden-Baden, Stadtkreis"
+550084,AfA Barsinghausen,3241,Region Hannover
+550086,AfA Beckum,5570,Warendorf
+550087,AfA Bensheim,6431,Bergstrasse
+550088,AfA Berchtesgadener Land,9172,Berchtesgadener Land
+550089,AfA Bergedorf,2000,Hamburg
+550090,AfA Bergen (Ruegen),13073,Vorpommern-Ruegen
+550091,AfA Bergheim,5362,Rhein-Erft-Kreis
+550092,AfA Berlin Mitte,11000,Berlin
+550093,AfA Berlin Nord,11000,Berlin
+550094,AfA Bernau,12060,Barnim
+550095,AfA Bernburg,15089,Salzlandkreis
+550096,AfA Bernkastel-Kues,7231,Bernkastel-Wittlich
+550097,AfA Bersenbrueck,3459,"Osnabrueck, Landkreis"
+550098,AfA Betzdorf,7132,Altenkirchen (Westerwald)
+550099,AfA Beuthstrasse,11000,Berlin
+550100,ZAV Bonn,5314,"Bonn, kreisfreie Stadt"
+550124,AfA Biberach,8426,Biberach
+550125,AfA Biedenkopf,6534,Marburg-Biedenkopf
+550126,AfA Bietigheim-Bissingen,8118,Ludwigsburg
+550127,AfA Bingen,7339,Mainz-Bingen
+550128,AfA Birkenfeld,7134,Birkenfeld
+550130,AfA Bitburg,7232,Eifelkreis Bitburg-Pruem
+550131,AfA Bitterfeld,15082,Anhalt-Bitterfeld
+550132,AfA Blomberg,5766,Lippe
+550133,AfA Boeblingen,8115,Boeblingen
+550134,AfA Bocholt,5554,Borken
+550136,AfA Boppard,7140,Rhein-Hunsrueck-Kreis
+550137,AfA Borken,5554,Borken
+550139,AfA Borna,14729,Leipzig
+550140,AfA Brake,3461,Wesermarsch
+550141,AfA Brandenburg,12051,"Brandenburg an der Havel, kreisfreie Stadt"
+550142,AfA Braunschweig-Goslar,3101,"Braunschweig, kreisfreie Stadt"
+550143,AfA Bremen-Bremerhaven,4011,"Bremen, kreisfreie Stadt"
+550144,AfA Bremen-Vegesack,4011,"Bremen, kreisfreie Stadt"
+550145,AfA Bremervoerde,3357,Rotenburg (Wuemme)
+550146,AfA Bretten,8215,"Karlsruhe, Landkreis"
+550147,AfA Bruchsal,8215,"Karlsruhe, Landkreis"
+550149,AfA Brunsbuettel,1051,Dithmarschen
+550150,AfA Buchen,8225,Neckar-Odenwald-Kreis
+550151,AfA Buchholz,3353,Harburg
+550152,AfA Buedingen,6440,Wetteraukreis
+550153,AfA Buehl,8216,Rastatt
+550154,AfA Buende,5758,Herford
+550156,AfA Burg,15086,Jerichower Land
+550157,AfA Burgdorf,3241,Region Hannover
+550158,AfA Burgwedel,3241,Region Hannover
+550159,AfA Buxtehude,3359,Stade
+550160,AfA Calw,8235,Calw
+550161,AfA Castrop-Rauxel,5562,Recklinghausen
+550162,AfA Cham,9372,Cham
+550163,AfA Clausthal-Zellerfeld,3153,Goslar
+550164,AfA Cochem,7135,Cochem-Zell
+550165,AfA Cottbus,12052,"Cottbus, kreisfreie Stadt"
+550166,AfA Crailsheim,8127,Schwaebisch Hall
+550167,AfA Cuxhaven,3352,Cuxhaven
+550168,AfA Dachau,9174,Dachau
+550169,AfA Dahn,7340,Suedwestpfalz
+550170,AfA Datteln,5562,Recklinghausen
+550172,AfA Delitzsch,14730,Nordsachsen
+550173,AfA Delmenhorst,3401,"Delmenhorst, kreisfreie Stadt"
+550174,AfA Dessau-Rosslau-Wittenberg,15001,"Dessau-Rosslau, kreisfreie Stadt"
+550175,AfA Dieburg,6432,Darmstadt-Dieburg
+550176,AfA Diepholz,3251,Diepholz
+550177,AfA Diez,7141,Rhein-Lahn-Kreis
+550178,AfA Dillenburg,6532,Lahn-Dill-Kreis
+550179,AfA Dingolfing,9279,Dingolfing-Landau
+550180,AfA Dinkelsbuehl,9571,"Ansbach, Landkreis"
+550181,AfA Dinslaken,5170,Wesel
+550182,AfA Dippoldiswalde,14628,Saechsische Schweiz-Osterzgebirge
+550184,AfA Doebeln,14522,Mittelsachsen
+550185,AfA Donaueschingen,8326,Schwarzwald-Baar-Kreis
+550186,AfA Donauwoerth,9779,Donau-Ries
+550187,AfA Dormagen,5162,Rhein-Kreis Neuss
+550188,AfA Dorsten,5562,Recklinghausen
+550189,AfA Duderstadt,3159,Goettingen
+550190,AfA Duelmen,5558,Coesfeld
+550191,AfA Eberbach,8226,Rhein-Neckar-Kreis
+550192,AfA Ebersberg,9175,Ebersberg
+550193,AfA Eberswalde,12060,Barnim
+550194,AfA Eckernfoerde,1058,Rendsburg-Eckernfoerde
+550195,AfA Ehingen,8425,Alb-Donau-Kreis
+550196,AfA Eichstaett,9176,Eichstaett
+550197,AfA Eilenburg,14730,Nordsachsen
+550198,AfA Eimsbuettel,2000,Hamburg
+550199,AfA Einbeck,3155,Northeim
+550221,Agentur fuer Arbeit Bochum,5911,"Bochum, kreisfreie Stadt"
+550225,AfA  Aachen,5334,Staedteregion Aachen
+550241,AfA Emmendingen,8316,Emmendingen
+550244,AfA Dillingen,9773,Dillingen a. d. Donau
+550249,AfA Cloppenburg,3453,Cloppenburg
+550250,AfA Gifhorn,3151,Gifhorn
+550256,Agentur fuer Arbeit Halle,15002,"Halle (Saale), kreisfreie Stadt"
+550258,AfA Neuwied/Rheinland-Pfalz,7138,Neuwied
+550259,AfA Essen,5113,"Essen, kreisfreie Stadt"
+550260,AfA Eisenach,16063,Wartburgkreis
+550261,AfA Eisenberg,16074,Saale-Holzland-Kreis
+550262,AfA Eisenhuettenstadt,12067,Oder-Spree
+550263,AfA Eisleben,15087,Mansfeld-Suedharz
+550264,AfA Eitorf,5382,Rhein-Sieg-Kreis
+550265,AfA Ellwangen,8136,Ostalbkreis
+550266,AfA Emden,3402,"Emden, kreisfreie Stadt"
+550267,AfA Emden-Leer,3457,Leer
+550268,AfA Emmerich,5154,Kleve
+550269,AfA Emsdetten,5566,Steinfurt
+550270,AfA Erbach,6437,Odenwaldkreis
+550271,AfA Erding,9177,Erding
+550272,AfA Erfurt,16051,"Erfurt, kreisfreie Stadt"
+550273,AfA Erkelenz,5370,Heinsberg
+550274,AfA Erlangen,9562,"Erlangen, kreisfreie Stadt"
+550275,AfA Eschenbach,9374,Neustadt a. d. Waldnaab
+550276,AfA Eschwege,6636,Werra-Meissner-Kreis
+550277,AfA Eschweiler,5334,Staedteregion Aachen
+550278,AfA Esslingen,8116,Esslingen
+550279,AfA Ettlingen,8215,"Karlsruhe, Landkreis"
+550280,AfA Euskirchen,5366,Euskirchen
+550281,AfA Eutin,1055,Ostholstein
+550282,AfA Finsterwalde,12062,Elbe-Elster
+550284,AfA Forchheim,9474,Forchheim
+550285,AfA Forst,12071,Spree-Neisse
+550286,AfA Frankenberg,6635,Waldeck-Frankenberg
+550287,AfA Frankenthal,7311,"Frankenthal (Pfalz), kreisfreie Stadt"
+550288,AfA Frankfurt (Oder),12053,"Frankfurt (Oder), kreisfreie Stadt"
+550289,AfA Frankfurt a.M.,6412,"Frankfurt am Main, kreisfreie Stadt"
+550290,AfA Frechen,5362,Rhein-Erft-Kreis
+550291,AfA Freiberg,14522,Mittelsachsen
+550292,AfA Freiburg,8311,"Freiburg im Breisgau, Stadtkreis"
+550293,AfA Freital,14628,Saechsische Schweiz-Osterzgebirge
+550294,AfA Freudenstadt,8237,Freudenstadt
+550295,AfA Friedberg,6440,Wetteraukreis
+550296,AfA Friedrichshafen,8435,Bodenseekreis
+550297,AfA Friesoythe,3453,Cloppenburg
+550298,AfA Fritzlar-Homberg,6634,Schwalm-Eder-Kreis
+550299,AfA Fuerstenfeldbruck,9179,Fuerstenfeldbruck
+550300,AfA Fuerstenwalde/Spree,12067,Oder-Spree
+550301,AfA Fuerth,9563,"Fuerth, kreisfreie Stadt"
+550302,AfA Fuessen,9777,Ostallgaeu
+550304,AfA Gaggenau,8216,Rastatt
+550305,AfA Garbsen,3241,Region Hannover
+550306,AfA Gardelegen,15081,Altmarkkreis Salzwedel
+550307,AfA Garmisch-Partenkirchen,9180,Garmisch-Partenkirchen
+550308,AfA Geesthacht,1053,Herzogtum Lauenburg
+550309,AfA Geilenkirchen,5370,Heinsberg
+550310,AfA Geislingen,8117,Goeppingen
+550311,AfA Geldern,5154,Kleve
+550313,AfA Gelsenkirchen-Buer,5513,"Gelsenkirchen, kreisfreie Stadt"
+550314,AfA Genthin,15086,Jerichower Land
+550315,AfA Georgsmarienhuette,3459,"Osnabrueck, Landkreis"
+550316,AfA Germersheim,7334,Germersheim
+550317,AfA Gerolstein,7233,Vulkaneifel
+550318,AfA Giessen,6531,"Giessen, Landkreis"
+550319,AfA Gladbeck,5562,Recklinghausen
+550320,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+550321,AfA Goch,5154,Kleve
+550322,AfA Goerlitz,14626,Goerlitz
+550323,AfA Goslar,3153,Goslar
+550324,AfA Gotha,16067,Gotha
+550325,AfA Grafenau,9272,Freyung-Grafenau
+550326,AfA Gransee,12065,Oberhavel
+550327,AfA Greifswald,13075,Vorpommern-Greifswald
+550328,AfA Greiz,16076,Greiz
+550329,AfA Greven,5566,Steinfurt
+550330,AfA Grevenbroich,5162,Rhein-Kreis Neuss
+550331,AfA Grimma,14729,Leipzig
+550332,AfA Gronau,5554,Borken
+550333,AfA Grossenhain,14627,Meissen
+550334,AfA Gross-Gerau,6433,Gross-Gerau
+550335,AfA Guben,12071,Spree-Neisse
+550336,AfA Gummersbach,5374,Oberbergischer Kreis
+550337,AfA Guenzburg,9774,Guenzburg
+550338,AfA Gunzenhausen,9577,Weissenburg-Gunzenhausen
+550339,AfA Guestrow,13072,Landkreis Rostock
+550340,AfA Guetersloh,5754,Guetersloh
+550341,AfA Hachenburg,7143,Westerwaldkreis
+550342,AfA Hainichen,14522,Mittelsachsen
+550343,AfA Halberstadt,15085,Harz
+550344,AfA Haldensleben,15083,Boerde
+550345,AfA Hamburg-Nord,2000,Hamburg
+550346,AfA Hamburg-Wandsbek,2000,Hamburg
+550347,AfA Hannover,3241,Region Hannover
+550348,AfA Hannoversch Muenden,3159,Goettingen
+550349,AfA Harburg,2000,Hamburg
+550350,AfA Hassfurt,9674,Hassberge
+550352,AfA Hausach,8317,Ortenaukreis
+550354,AfA Heide,1051,Dithmarschen
+550355,AfA Heidenheim,8135,Heidenheim
+550356,AfA Heinsberg,5370,Heinsberg
+550357,AfA Hermannsburg,3351,Celle
+550359,AfA Herne,5916,"Herne, kreisfreie Stadt"
+550360,AfA Herrenberg,8115,Boeblingen
+550361,AfA Herten,5562,Recklinghausen
+550362,AfA Herzberg,12062,Elbe-Elster
+550363,AfA Hettstedt,15087,Mansfeld-Suedharz
+550365,AfA Hildburghausen,16069,Hildburghausen
+550366,AfA Hilden,5158,Mettmann
+550367,AfA Hofgeismar,6633,"Kassel, Landkreis"
+550368,AfA Hofheim,6436,Main-Taunus-Kreis
+550369,AfA Hohenstein-Ernstthal,14524,Zwickau
+550371,AfA Holzkirchen,9182,Miesbach
+550372,AfA Holzminden,3255,Holzminden
+550373,AfA Homburg,10045,Saarpfalz-Kreis
+550374,AfA Horb,8237,Freudenstadt
+550375,AfA Hoexter,5762,Hoexter
+550376,AfA Hoya,3256,Nienburg (Weser)
+550377,AfA Hoyerswerda,14625,Bautzen
+550378,AfA Husum,1054,Nordfriesland
+550379,AfA Ibbenbueren,5566,Steinfurt
+550380,AfA Idar-Oberstein,7134,Birkenfeld
+550381,AfA Idstein,6439,Rheingau-Taunus-Kreis
+550382,AfA Illertissen,9775,Neu-Ulm
+550383,AfA Ilmenau,16070,Ilm-Kreis
+550384,AfA Itzehoe,1061,Steinburg
+550385,AfA Jever,3455,Friesland
+550386,AfA Juelich,5358,Dueren
+550387,AfA Kall,5366,Euskirchen
+550388,AfA Kaltenkirchen,1060,Segeberg
+550389,AfA Kamen,5978,Unna
+550390,AfA Kamenz,14625,Bautzen
+550391,AfA Kamp-Lintfort,5170,Wesel
+550392,AfA Kandel,7334,Germersheim
+550393,AfA Kappeln,1059,Schleswig-Flensburg
+550394,AfA Karlsruhe-Rastatt,8212,"Karlsruhe, Stadtkreis"
+550395,AfA Kaufbeuren,9762,"Kaufbeuren, kreisfreie Stadt"
+550396,AfA Kehl,8317,Ortenaukreis
+550397,AfA Kelheim,9273,Kelheim
+550398,AfA Kempen,5166,Viersen
+550399,AfA Kempten-Memmingen,9763,"Kempten (Allgaeu), kreisfreie Stadt"
+550400,AfA Kiel,1002,"Kiel, kreisfreie Stadt"
+550401,AfA Kieler Umland,1002,"Kiel, kreisfreie Stadt"
+550403,AfA Kirchheim,8116,Esslingen
+550404,AfA Kirchheimbolanden,7333,Donnersbergkreis
+550405,AfA Kirn,7133,Bad Kreuznach
+550406,AfA Kitzingen,9675,Kitzingen
+550407,AfA Kleve,5154,Kleve
+550408,AfA Klingenthal,14523,Vogtlandkreis
+550410,AfA Koenigswinter,5382,Rhein-Sieg-Kreis
+550411,AfA Koenigs-Wusterhausen,12061,Dahme-Spreewald
+550412,AfA Konstanz-Ravensburg,8335,Konstanz
+550413,AfA Korbach,6635,Waldeck-Frankenberg
+550414,AfA Koethen,15082,Anhalt-Bitterfeld
+550415,AfA Kronach,9476,Kronach
+550416,AfA Kulmbach,9477,Kulmbach
+550417,AfA Kuenzelsau,8126,Hohenlohekreis
+550418,AfA Kusel,7336,Kusel
+550420,AfA Laatzen,3241,Region Hannover
+550421,AfA Lahnstein,7141,Rhein-Lahn-Kreis
+550422,AfA Lahr,8317,Ortenaukreis
+550423,AfA Lampertheim,6431,Bergstrasse
+550424,AfA Landsberg,9181,Landsberg am Lech
+550425,AfA Landstuhl,7335,"Kaiserslautern, Landkreis"
+550426,AfA Langen,6438,"Offenbach, Landkreis"
+550427,AfA Langenfeld,5158,Mettmann
+550428,AfA Langenhagen,3241,Region Hannover
+550429,AfA Lauf,9574,Nuernberger Land
+550430,AfA Lauterbach,6535,Vogelsbergkreis
+550431,AfA Lebach,10044,Saarlouis
+550432,AfA Lehrte,3241,Region Hannover
+550433,AfA Leinefelde-Worbis,16061,Eichsfeld
+550434,AfA Leinfelden-Echterdingen,8116,Esslingen
+550435,AfA Lemgo,5766,Lippe
+550436,AfA Lengerich,5566,Steinfurt
+550437,AfA Leonberg,8115,Boeblingen
+550438,AfA Leverkusen,5316,"Leverkusen, kreisfreie Stadt"
+550439,AfA Lichtenberg,11000,Berlin
+550440,AfA Lichtenfels,9478,Lichtenfels
+550441,AfA Lindau,9776,Lindau (Bodensee)
+550442,AfA Lingen,3454,Emsland
+550443,AfA Linz,7138,Neuwied
+550444,AfA Lippstadt,5974,Soest
+550445,AfA Loebau,14626,Goerlitz
+550446,AfA Lohr,9677,Main-Spessart
+550447,AfA Luebbecke,5770,Minden-Luebbecke
+550448,AfA Luebben,12061,Dahme-Spreewald
+550449,AfA Luebbenau,12066,Oberspreewald-Lausitz
+550451,AfA Luechow,3354,Luechow-Dannenberg
+550452,AfA Luckau,12061,Dahme-Spreewald
+550453,AfA Luckenwalde,12072,Teltow-Flaeming
+550454,AfA Luedenscheid,5962,Maerkischer Kreis
+550455,AfA Luedinghausen,5558,Coesfeld
+550456,AfA Lueneburg-Uelzen,3355,"Lueneburg, Landkreis"
+550457,AfA Luenen,5978,Unna
+550458,AfA Mainburg,9273,Kelheim
+550459,AfA Malchin,13071,Mecklenburgische Seenplatte
+550460,AfA Marienberg,14521,Erzgebirgskreis
+550461,AfA Marktoberdorf,9777,Ostallgaeu
+550462,AfA Marktredwitz,9479,Wunsiedel i. Fichtelgebirge
+550463,AfA Marl,5562,Recklinghausen
+550464,AfA Marsberg,5958,Hochsauerlandkreis
+550465,AfA Marzahn-Hellersdorf,11000,Berlin
+550466,AfA Meiningen,16066,Schmalkalden-Meiningen
+550467,AfA Meissen,14627,Meissen
+550468,AfA Meldorf,1051,Dithmarschen
+550469,AfA Melle,3459,"Osnabrueck, Landkreis"
+550470,AfA Melsungen,6634,Schwalm-Eder-Kreis
+550471,AfA Menden,5962,Maerkischer Kreis
+550472,AfA Meppen,3454,Emsland
+550473,AfA Merseburg,15088,Saalekreis
+550474,AfA Merzig,10042,Merzig-Wadern
+550476,AfA Mindelheim,9778,Unterallgaeu
+550477,AfA Minden,5770,Minden-Luebbecke
+550478,AfA Moers,5170,Wesel
+550479,AfA Moelln,1053,Herzogtum Lauenburg
+550480,AfA Monschau,5334,Staedteregion Aachen
+550482,AfA Moerlenbach,6431,Bergstrasse
+550483,AfA Mosbach,8225,Neckar-Odenwald-Kreis
+550484,AfA Muehlacker,8236,Enzkreis
+550485,AfA Muehldorf,9183,Muehldorf a. Inn
+550486,AfA Muehlhausen,16064,Unstrut-Hainich-Kreis
+550487,AfA Muelheim a. d. Ruhr,5117,"Muelheim an der Ruhr, kreisfreie Stadt"
+550488,AfA Muellheim,8315,Breisgau-Hochschwarzwald
+550490,AfA Muensingen,8415,Reutlingen
+550493,AfA Nauen,12063,Havelland
+550494,AfA Naumburg,15084,Burgenlandkreis
+550495,AfA Nettetal,5166,Viersen
+550496,AfA Neubrandenburg,13071,Mecklenburgische Seenplatte
+550497,AfA Neuburg,9185,Neuburg-Schrobenhausen
+550499,AfA Neumarkt,9373,Neumarkt i. d. OPf.
+550500,AfA Dueren,5358,Dueren
+550501,AfA Duesseldorf,5111,"Duesseldorf, kreisfreie Stadt"
+550503,AfA Bad Hersfeld,6632,Hersfeld-Rotenburg
+550504,AfA Goeppingen,8117,Goeppingen
+550505,AfA Schwaebisch Gmuend,8136,Ostalbkreis
+550508,AfA Hamburg,2000,Hamburg
+550509,AfA Elmshorn,1056,Pinneberg
+550511,AfA Moenchengladbach,5116,"Moenchengladbach, kreisfreie Stadt"
+550514,AfA Coesfeld,5558,Coesfeld
+550515,AfA Osnabrueck,3404,"Osnabrueck, kreisfreie Stadt"
+550517,AfA Gelsenkirchen,5513,"Gelsenkirchen, kreisfreie Stadt"
+550518,AfA Meschede-Soest,5974,Soest
+550519,AfA Paderborn,5774,Paderborn
+550520,AfA Bielefeld,5711,"Bielefeld, kreisfreie Stadt"
+550521,AfA Koeln,5315,"Koeln, kreisfreie Stadt"
+550522,AfA Bergisch Gladbach,5378,Rheinisch-Bergischer Kreis
+550523,AfA Bonn,5314,"Bonn, kreisfreie Stadt"
+550525,AfA Solingen,5122,"Solingen, kreisfreie Stadt"
+550526,AfA Hagen,5914,"Hagen, kreisfreie Stadt"
+550529,AfA Mannheim,8222,"Mannheim, Stadtkreis"
+550530,AfA Offenburg,8317,Ortenaukreis
+550531,AfA Ravensburg,8436,Ravensburg
+550532,AfA Deggendorf,9271,Deggendorf
+550533,AfA Nuernberg,9564,"Nuernberg, kreisfreie Stadt"
+550536,AfA Vechta,3460,Vechta
+550537,AfA Bremerhaven,4012,"Bremerhaven, kreisfreie Stadt"
+550538,AfA Oldenburg,3403,"Oldenburg, kreisfreie Stadt"
+550539,AfA Nienburg,3256,Nienburg (Weser)
+550544,AfA Bad Kreuznach,7133,Bad Kreuznach
+550545,AfA Waiblingen,8119,Rems-Murr-Kreis
+550546,AfA Aalen,8136,Ostalbkreis
+550547,AfA Heilbronn,8121,"Heilbronn, Stadtkreis"
+550548,AfA Memmingen,9764,"Memmingen, kreisfreie Stadt"
+550550,AfA Balingen,8417,Zollernalbkreis
+550552,AfA Neumuenster,1004,"Neumuenster, kreisfreie Stadt"
+550553,AfA Celle,3351,Celle
+550554,AfA Helmstedt,3154,Helmstedt
+550555,AfA Goettingen,3159,Goettingen
+550556,AfA Marburg,6534,Marburg-Biedenkopf
+550557,AfA Duisburg,5112,"Duisburg, kreisfreie Stadt"
+550558,AfA Krefeld,5114,"Krefeld, kreisfreie Stadt"
+550561,AfA Ahlen,5570,Warendorf
+550564,AfA Mayen,7137,Mayen-Koblenz
+550565,AfA Meschede,5958,Hochsauerlandkreis
+550566,AfA Siegen,5970,Siegen-Wittgenstein
+550567,AfA Heidelberg,8221,"Heidelberg, Stadtkreis"
+550568,AfA Stuttgart,8111,"Stuttgart, Stadtkreis"
+550569,AfA Ludwigsburg,8118,Ludwigsburg
+550573,AfA Ulm,8421,"Ulm, Stadtkreis"
+550574,AfA  Muenchen,9162,"Muenchen, kreisfreie Stadt"
+550577,AfA Flensburg,1059,Schleswig-Flensburg
+550579,AfA Luebeck,1003,"Luebeck, kreisfreie Stadt"
+550580,AfA Hildesheim,3254,Hildesheim
+550582,AfA Kassel,6611,"Kassel, kreisfreie Stadt"
+550583,AfA Wesel,5170,Wesel
+550584,AfA Recklinghausen,5562,Recklinghausen
+550585,AfA Hamm,5915,"Hamm, kreisfreie Stadt"
+550586,AfA Detmold,5766,Lippe
+550587,AfA Darmstadt,6411,"Darmstadt, kreisfreie Stadt"
+550588,AfA Wetzlar,6532,Lahn-Dill-Kreis
+550590,AfA Saarlouis,10044,Saarlouis
+550591,AfA Neunkirchen,10043,Neunkirchen
+550592,AfA Landau i. d. Pf.,7337,Suedliche Weinstrasse
+550593,AfA Rottweil,8325,Rottweil
+550594,AfA Nagold,8235,Calw
+550596,AfA Loerrach,8336,Loerrach
+550597,AfA Ingolstadt,9161,"Ingolstadt, kreisfreie Stadt"
+550598,AfA Pfarrkirchen,9277,Rottal-Inn
+550599,AfA Regensburg,9362,"Regensburg, kreisfreie Stadt"
+550600,AfA Bogen,9278,Straubing-Bogen
+550601,AfA Weiden,9363,"Weiden i. d. OPf., kreisfreie Stadt"
+550603,AfA Schweinfurt,9662,"Schweinfurt, kreisfreie Stadt"
+550605,AfA Hanau,6435,Main-Kinzig-Kreis
+550606,AfA  Jena,16053,"Jena, kreisfreie Stadt"
+550607,AfA  Rosenheim,9163,"Rosenheim, kreisfreie Stadt"
+550608,AfA  Rastatt,8216,Rastatt
+550611,AfA Trier,7211,"Trier, kreisfreie Stadt"
+550612,AfA  Bautzen,14625,Bautzen
+550613,AfA  Bamberg,9461,"Bamberg, kreisfreie Stadt"
+550617,AfA  Limburg-Wetzlar,6533,Limburg-Weilburg
+550618,AfA  Altenburg,16077,Altenburger Land
+550619,Afa Suhl,16054,"Suhl, kreisfreie Stadt"
+550622,AfA Leipzig,14713,"Leipzig, kreisfreie Stadt"
+550625,AfA Augsburg,9761,"Augsburg, kreisfreie Stadt"
+550626,AfA Bayreuth,9462,"Bayreuth, kreisfreie Stadt"
+550628,AfA Rostock,13003,"Rostock, kreisfreie Stadt"
+550629,AfA  Stade,3359,Stade
+550632,AfA Bottrop,5512,"Bottrop, kreisfreie Stadt"
+550633,AfA Kaiserslautern-Pirmasens,7312,"Kaiserslautern, kreisfreie Stadt"
+550634,Agentur fuer Arbeit Mainz,7315,"Mainz, kreisfreie Stadt"
+550635,AfA Dortmund,5913,"Dortmund, kreisfreie Stadt"
+550643,AfA Sachsen-Anhalt Nord,15003,"Magdeburg, kreisfreie Stadt"
+550644,AfA Dresden,14612,"Dresden, kreisfreie Stadt"
+550647,AfA Iserlohn,5962,Maerkischer Kreis
+550648,AfA Ansbach-Weissenburg,9561,"Ansbach, kreisfreie Stadt"
+550649,AfA Oldenburg-Wilhelmshaven,3403,"Oldenburg, kreisfreie Stadt"
+550650,AfA Wuerzburg,9663,"Wuerzburg, kreisfreie Stadt"
+550651,AfA Freising,9178,Freising
+550652,AfA Ludwigshafen,7314,"Ludwigshafen am Rhein, kreisfreie Stadt"
+550653,AfA Annaberg-Buchholz,14521,Erzgebirgskreis
+550654,AfA Reutlingen,8415,Reutlingen
+550655,AfA Bamberg-Coburg,9463,"Coburg, kreisfreie Stadt"
+550656,AfA Koblenz-Mayen,7111,"Koblenz, kreisfreie Stadt"
+550657,AfA Wiesbaden,6414,"Wiesbaden, kreisfreie Stadt"
+550658,AfA Bad Homburg,6434,Hochtaunuskreis
+550659,AfA Mettmann,5158,Mettmann
+550660,AfA Hameln,3252,Hameln-Pyrmont
+550661,AfA Oberhausen,5119,"Oberhausen, kreisfreie Stadt"
+550662,AfA Schwandorf,9376,Schwandorf
+550663,AfA Solingen-Wuppertal,5124,"Wuppertal, kreisfreie Stadt"
+550664,AfA Saarland,10041,Regionalverband Saarbruecken
+550665,AfA Rheine,5566,Steinfurt
+550666,AfA Bayreuth-Hof,9462,"Bayreuth, kreisfreie Stadt"
+550667,AfA Bruehl,5362,Rhein-Erft-Kreis
+550668,AfA Neuruppin,12068,Ostprignitz-Ruppin
+550669,AfA Neuss,5162,Rhein-Kreis Neuss
+550671,AfA Neustadt / Aisch,9575,Neustadt a. d. Aisch-Bad Windsheim
+550672,AfA Neustadt am Ruebenberge,3241,Region Hannover
+550673,AfA Neustadt/Weinstrasse,7316,"Neustadt an der Weinstrasse, kreisfreie Stadt"
+550674,AfA Neu-Ulm,9775,Neu-Ulm
+550675,AfA Niebuell,1054,Nordfriesland
+550676,AfA Nienburg-Verden,3361,Verden
+550677,AfA Niesky,14626,Goerlitz
+550678,AfA Norden,3452,Aurich
+550679,AfA Nordenham,3461,Wesermarsch
+550680,AfA Norderstedt,1060,Segeberg
+550681,AfA Nordhausen,16062,Nordhausen
+550682,AfA Nordhorn,3456,Grafschaft Bentheim
+550683,AfA Noerdlingen,9779,Donau-Ries
+550684,AfA Northeim,3155,Northeim
+550685,AfA Nuertingen,8116,Esslingen
+550686,AfA Oberkirch,8317,Ortenaukreis
+550687,AfA Obernburg,9676,Miltenberg
+550689,AfA Oelsnitz,14523,Vogtlandkreis
+550690,AfA Offenbach,6413,"Offenbach am Main, kreisfreie Stadt"
+550691,AfA Olpe,5966,Olpe
+550692,AfA Olsberg,5958,Hochsauerlandkreis
+550693,AfA Oranienburg,12065,Oberhavel
+550694,AfA Oschatz,14730,Nordsachsen
+550695,AfA Oschersleben,15083,Boerde
+550696,AfA Osterburg,15090,Stendal
+550697,AfA Osterholz-Scharmbeck,3356,Osterholz
+550698,AfA Osterode,3159,Goettingen
+550699,AfA Otterndorf,3352,Cuxhaven
+550700,AfA Pankow,11000,Berlin
+550701,AfA Papenburg,3454,Emsland
+550703,AfA Pegnitz,9472,"Bayreuth, Landkreis"
+550704,AfA Peine,3157,Peine
+550705,AfA Perleberg,12070,Prignitz
+550706,AfA Pfaffenhofen,9186,Pfaffenhofen a. d. Ilm
+550707,AfA Pforzheim,8231,"Pforzheim, Stadtkreis"
+550708,AfA Pinneberg,1056,Pinneberg
+550709,AfA Pirmasens,7317,"Pirmasens, kreisfreie Stadt"
+550710,AfA Pirna,14628,Saechsische Schweiz-Osterzgebirge
+550711,AfA Plauen,14523,Vogtlandkreis
+550712,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+550713,AfA Ploen,1057,Ploen
+550714,AfA Pocking,9275,"Passau, Landkreis"
+550715,AfA Poessneck,16075,Saale-Orla-Kreis
+550716,AfA Potsdam,12054,"Potsdam, kreisfreie Stadt"
+550717,AfA Prenzlau,12073,Uckermark
+550719,AfA Pruem,7232,Eifelkreis Bitburg-Pruem
+550720,AfA Quedlinburg,15085,Harz
+550722,AfA Radebeul,14627,Meissen
+550723,AfA Rathenow,12063,Havelland
+550724,AfA Ratingen,5158,Mettmann
+550726,AfA Reinbek,1062,Stormarn
+550727,AfA Reinickendorf,11000,Berlin
+550728,AfA Remscheid,5120,"Remscheid, kreisfreie Stadt"
+550729,AfA Rendsburg,1058,Rendsburg-Eckernfoerde
+550730,AfA Ribnitz-Damgarten,13073,Vorpommern-Ruegen
+550731,AfA Riesa,14627,Meissen
+550732,AfA Rinteln,3257,Schaumburg
+550733,AfA Roebel,13071,Mecklenburgische Seenplatte
+550736,AfA Rodgau,6438,"Offenbach, Landkreis"
+550737,AfA Rotenburg,3357,Rotenburg (Wuemme)
+550738,AfA Roth,9576,Roth
+550739,AfA Rothenburg o.d.T.,9571,"Ansbach, Landkreis"
+550740,AfA Rottenburg,9274,"Landshut, Landkreis"
+550741,AfA Rottweil - Villingen-Schwenningen,8326,Schwarzwald-Baar-Kreis
+550742,AfA Ruedesheim,6439,Rheingau-Taunus-Kreis
+550743,AfA Ruesselsheim,6433,Gross-Gerau
+550744,AfA Saalfeld,16073,Saalfeld-Rudolstadt
+550745,AfA Saarburg,7235,Trier-Saarburg
+550746,AfA Salzgitter,3102,"Salzgitter, kreisfreie Stadt"
+550747,AfA Salzwedel,15081,Altmarkkreis Salzwedel
+550748,AfA Sangerhausen,15087,Mansfeld-Suedharz
+550749,AfA Schleiz,16075,Saale-Orla-Kreis
+550750,AfA Schleswig,1059,Schleswig-Flensburg
+550751,AfA Schluechtern,6435,Main-Kinzig-Kreis
+550752,AfA Schmalkalden,16066,Schmalkalden-Meiningen
+550753,AfA Schmallenberg,5958,Hochsauerlandkreis
+550754,AfA Schoenebeck,15089,Salzlandkreis
+550755,AfA Schongau,9190,Weilheim-Schongau
+550756,AfA Schorndorf,8119,Rems-Murr-Kreis
+550757,AfA Schwabach,9565,"Schwabach, kreisfreie Stadt"
+550758,AfA Schwaebisch Hall-Tauberbischofsheim,8127,Schwaebisch Hall
+550759,AfA Schwabmuenchen,9772,"Augsburg, Landkreis"
+550760,AfA Schwalmstadt,6634,Schwalm-Eder-Kreis
+550761,AfA Schwarzenberg,14521,Erzgebirgskreis
+550762,AfA Schwedt,12073,Uckermark
+550763,AfA Schwelm,5954,Ennepe-Ruhr-Kreis
+550764,AfA Schwerin,13004,"Schwerin, kreisfreie Stadt"
+550765,AfA Schwerte,5978,Unna
+550766,AfA Schwetzingen,8226,Rhein-Neckar-Kreis
+550768,AfA Seelow (Mark),12064,Maerkisch-Oderland
+550769,AfA Seesen,3153,Goslar
+550770,AfA Selb,9479,Wunsiedel i. Fichtelgebirge
+550771,AfA Seligenstadt,6438,"Offenbach, Landkreis"
+550772,AfA Senftenberg,12066,Oberspreewald-Lausitz
+550773,AfA Siegburg,5382,Rhein-Sieg-Kreis
+550774,AfA Sigmaringen,8437,Sigmaringen
+550775,AfA Simmern,7140,Rhein-Hunsrueck-Kreis
+550776,AfA Singen,8335,Konstanz
+550777,AfA Sinsheim,8226,Rhein-Neckar-Kreis
+550778,AfA Soegel,3454,Emsland
+550779,AfA Soltau,3358,Heidekreis
+550780,AfA Soemmerda,16068,Soemmerda
+550781,AfA Sondershausen,16065,Kyffhaeuserkreis
+550782,AfA Sonneberg,16072,Sonneberg
+550783,AfA Sonthofen,9780,Oberallgaeu
+550784,AfA Spandau,11000,Berlin
+550785,AfA Speyer,7318,"Speyer, kreisfreie Stadt"
+550787,AfA Springe,3241,Region Hannover
+550789,AfA Stadtallendorf,6534,Marburg-Biedenkopf
+550790,AfA Stadthagen,3257,Schaumburg
+550791,AfA Starnberg,9188,Starnberg
+550792,AfA Stassfurt,15089,Salzlandkreis
+550793,AfA Steglitz-Zehlendorf,11000,Berlin
+550794,AfA Steinfurt,5566,Steinfurt
+550795,AfA Stendal,15090,Stendal
+550796,AfA Stockach,8335,Konstanz
+550797,AfA Stolberg,5334,Staedteregion Aachen
+550798,AfA Stollberg,14521,Erzgebirgskreis
+550799,AfA Stolzenau,3256,Nienburg (Weser)
+550800,AfA Stralsund,13073,Vorpommern-Ruegen
+550801,AfA Straubing,9263,"Straubing, kreisfreie Stadt"
+550802,AfA Strausberg,12064,Maerkisch-Oderland
+550803,AfA Sulingen,3251,Diepholz
+550805,AfA Sulzbach-Rosenberg,9371,Amberg-Sulzbach
+550806,AfA Sundern,5958,Hochsauerlandkreis
+550807,AfA Syke,3251,Diepholz
+550808,AfA Tauberbischofsheim,8128,Main-Tauber-Kreis
+550809,AfA Tempelhof-Schoeneberg,11000,Berlin
+550810,AfA Templin,12073,Uckermark
+550813,AfA Tirschenreuth,9377,Tirschenreuth
+550814,AfA Titisee-Neustadt,8315,Breisgau-Hochschwarzwald
+550815,AfA Toenning,1054,Nordfriesland
+550816,AfA Torgau,14730,Nordsachsen
+550817,AfA Treptow-Koepenick,11000,Berlin
+550818,AfA Tuebingen,8416,"Tuebingen, Landkreis"
+550819,AfA Tuttlingen,8327,Tuttlingen
+550820,AfA Ueberlingen,8435,Bodenseekreis
+550821,AfA Ueckermuende,13075,Vorpommern-Greifswald
+550822,AfA Uelzen,3360,Uelzen
+550823,AfA Uetersen,1056,Pinneberg
+550824,AfA Unna,5978,Unna
+550825,AfA Uslar,3155,Northeim
+550826,AfA Varel,3455,Friesland
+550827,AfA Velbert,5158,Mettmann
+550829,AfA Viersen,5166,Viersen
+550830,AfA Vilsbiburg,9274,"Landshut, Landkreis"
+550832,AfA Vohenstrauss,9374,Neustadt a. d. Waldnaab
+550833,AfA Voelklingen,10041,Regionalverband Saarbruecken
+550835,AfA Waghaeusel,8215,"Karlsruhe, Landkreis"
+550836,AfA Waldbroel,5374,Oberbergischer Kreis
+550837,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+550838,AfA Waldkirchen,9272,Freyung-Grafenau
+550839,AfA Waldshut-Tiengen,8337,Waldshut
+550840,AfA Walsrode,3358,Heidekreis
+550841,AfA Wangen,8436,Ravensburg
+550842,AfA Wanzleben,15083,Boerde
+550843,AfA Warburg,5762,Hoexter
+550844,AfA Waren,13071,Mecklenburgische Seenplatte
+550845,AfA Warendorf,5570,Warendorf
+550846,AfA Warstein,5974,Soest
+550847,AfA Weimar,16055,"Weimar, kreisfreie Stadt"
+550848,AfA Weinheim,8226,Rhein-Neckar-Kreis
+550849,AfA Weissenburg i.Bay,9577,Weissenburg-Gunzenhausen
+550851,AfA Weisswasser,14626,Goerlitz
+550852,AfA Wendel,10046,St. Wendel
+550853,AfA Werdau,14524,Zwickau
+550854,AfA Werdohl,5962,Maerkischer Kreis
+550855,AfA Werl,5974,Soest
+550856,AfA Wermelskirchen,5378,Rheinisch-Bergischer Kreis
+550857,AfA Wernigerode,15085,Harz
+550858,AfA Wertheim,8128,Main-Tauber-Kreis
+550859,AfA Wesermuende,4012,"Bremerhaven, kreisfreie Stadt"
+550860,AfA Westerburg,7143,Westerwaldkreis
+550861,AfA Westerland,1054,Nordfriesland
+550862,AfA Wiesloch,8226,Rhein-Neckar-Kreis
+550863,AfA Wildeshausen,3458,"Oldenburg, Landkreis"
+550864,AfA Wilhelmshaven,3405,"Wilhelmshaven, kreisfreie Stadt"
+550865,AfA Winsen,3353,Harburg
+550866,AfA Wipperfuerth,5374,Oberbergischer Kreis
+550867,AfA Witten,5954,Ennepe-Ruhr-Kreis
+550868,AfA Wittenberg,15091,Wittenberg
+550869,AfA Wittlich,7231,Bernkastel-Wittlich
+550870,AfA Wittmund,3462,Wittmund
+550872,AfA Witzenhausen,6636,Werra-Meissner-Kreis
+550873,AfA Wolfenbuettel,3158,Wolfenbuettel
+550874,AfA Wolfhagen,6633,"Kassel, Landkreis"
+550875,AfA Wolfratshausen,9173,Bad Toelz-Wolfratshausen
+550876,AfA Wolfsburg,3103,"Wolfsburg, kreisfreie Stadt"
+550877,AfA Wolgast,13075,Vorpommern-Greifswald
+550878,AfA Wolmirstedt,15083,Boerde
+550879,AfA Worms,7319,"Worms, kreisfreie Stadt"
+550880,AfA Wunstorf,3241,Region Hannover
+550881,AfA Wurzen,14729,Leipzig
+550882,AfA Zeitz,15084,Burgenlandkreis
+550884,AfA Zeven,3357,Rotenburg (Wuemme)
+550885,AfA Zittau,14626,Goerlitz
+550886,AfA Zossen,12072,Teltow-Flaeming
+550887,AfA Zschopau,14521,Erzgebirgskreis
+550888,AfA Zweibruecken,7320,"Zweibruecken, kreisfreie Stadt"
+550889,AfA Zwickau,14524,Zwickau
+551001,Jobcenter Wesermarsch,3461,Wesermarsch
+551004,Jobcenter LK Rottal-Inn,9277,Rottal-Inn
+551006,Jobcenter Dachau,9174,Dachau
+551010,Jobcenter Passau Land,9262,"Passau, kreisfreie Stadt"
+551011,Jobcenter Freyung-Grafenau,9272,Freyung-Grafenau
+551012,Jobcenter Forchheim,9474,Forchheim
+551013,Jobcenter Traunstein,9189,Traunstein
+551014,Jobcenter Berchtesgadener Land,9172,Berchtesgadener Land
+551016,Jobcenter Muehldorf am Inn,9183,Muehldorf a. Inn
+551025,Jobcenter LK Konstanz,8335,Konstanz
+551028,Jobcenter Dortmund,5913,"Dortmund, kreisfreie Stadt"
+551032,Jobcenter LK Neustadt a.d.Aisch,9575,Neustadt a. d. Aisch-Bad Windsheim
+551041,Jobcenter Muenchen,9162,"Muenchen, kreisfreie Stadt"
+551043,Jobcenter Pirmasens,7317,"Pirmasens, kreisfreie Stadt"
+551044,Jobcenter Tirschenreuth,9377,Tirschenreuth
+551045,Jobcenter Koeln,5315,"Koeln, kreisfreie Stadt"
+551046,Jobcenter Dresden,14612,"Dresden, kreisfreie Stadt"
+551047,Jobcenter LK Cham,9372,Cham
+551049,Jobcenter Stendal,15090,Stendal
+551052,Jobcenter Duesseldorf,5111,"Duesseldorf, kreisfreie Stadt"
+551053,Jobcenter Bochum,5911,"Bochum, kreisfreie Stadt"
+551054,Jobcenter Rhein-Sieg,5382,Rhein-Sieg-Kreis
+551058,Jobcenter Gelsenkirchen,5513,"Gelsenkirchen, kreisfreie Stadt"
+551059,Jobcenter Maerkischer Kreis,5962,Maerkischer Kreis
+551061,Jobcenter ARUSO Erding,9177,Erding
+551062,Jobcenter Wittelsbacher Land,9771,Aichach-Friedberg
+551063,Jobcenter Landkreis Kelheim,9273,Kelheim
+551064,Jobcenter Stadt Ansbach,9561,"Ansbach, kreisfreie Stadt"
+551067,Jobcenter Nuernberg Stadt,9564,"Nuernberg, kreisfreie Stadt"
+551072,Jobcenter Passau-Stadt,9262,"Passau, kreisfreie Stadt"
+551073,Jobcenter Heidenheim,8135,Heidenheim
+551075,Jobcenter Bad Toelz-Wolfratshausen,9173,Bad Toelz-Wolfratshausen
+551076,Jobcenter Kreis Viersen,5166,Viersen
+551077,Jobcenter Weiden-Neustadt,9363,"Weiden i. d. OPf., kreisfreie Stadt"
+551078,Jobcenter Fuerth Stadt,9563,"Fuerth, kreisfreie Stadt"
+551080,Jobcenter LK Neuwied,7138,Neuwied
+551081,Jobcenter Westerwald,7143,Westerwaldkreis
+551084,Jobcenter LK Reutlingen,8415,Reutlingen
+551085,Jobcenter Fuerth Land,9563,"Fuerth, kreisfreie Stadt"
+551086,Jobcenter Staedteregion Aachen,5334,Staedteregion Aachen
+551089,Jobcenter Ebersberg,9175,Ebersberg
+551091,Jobcenter Kitzingen,9675,Kitzingen
+551092,Jobcenter Leipzig,14713,"Leipzig, kreisfreie Stadt"
+551095,Jobcenter Arbeitplus Bielefeld,5711,"Bielefeld, kreisfreie Stadt"
+551097,Jobcenter Chemnitz,14511,"Chemnitz, kreisfreie Stadt"
+551099,Jobcenter Oberhausen,5119,"Oberhausen, kreisfreie Stadt"
+551100,Jobcenter LK Calw,8235,Calw
+551101,Jobcenter Kreis Wesel,5170,Wesel
+551102,Jobcenter Augsburg-Stadt,9761,"Augsburg, kreisfreie Stadt"
+551103,Jobcenter Berlin Treptow-Koepenick,11000,Berlin
+551104,Jobcenter Stadt Regensburg,9362,"Regensburg, kreisfreie Stadt"
+551105,Jobcenter Main-Spessart,9677,Main-Spessart
+551108,Jobcenter Trier-Saarburg,7211,"Trier, kreisfreie Stadt"
+551109,Jobcenter Kempten,9763,"Kempten (Allgaeu), kreisfreie Stadt"
+551111,Jobcenter Berlin Tempelhof-Schoeneberg,11000,Berlin
+551112,Jobcenter Landkreis Birkenfeld,7134,Birkenfeld
+551113,Jobcenter LK Ahrweiler,7131,Ahrweiler
+551115,Jobcenter Moenchengladbach,5116,"Moenchengladbach, kreisfreie Stadt"
+551116,Jobcenter Rhein-Berg,5378,Rheinisch-Bergischer Kreis
+551117,Jobcenter Giessen,6531,"Giessen, Landkreis"
+551119,Jobcenter Duisburg,5112,"Duisburg, kreisfreie Stadt"
+551120,Jobcenter Krefeld,5114,"Krefeld, kreisfreie Stadt"
+551121,Jobcenter Darmstadt,6411,"Darmstadt, kreisfreie Stadt"
+551122,Jobcenter ME-aktiv,5158,Mettmann
+551124,Jobcenter LK Goeppingen,8117,Goeppingen
+551126,Jobcenter Waldeck-Frankenberg,6635,Waldeck-Frankenberg
+551128,Jobcenter LK Regensburg,9362,"Regensburg, kreisfreie Stadt"
+551129,Jobcenter Berlin Steglitz-Zehlendorf,11000,Berlin
+551138,Jobcenter Werra-Meissner,6636,Werra-Meissner-Kreis
+551139,Jobcenter LK Heilbronn,8121,"Heilbronn, Stadtkreis"
+551143,Jobcenter Kreis Heinsberg,5370,Heinsberg
+551144,Jobcenter Neckar-Odenwaldkreis,8225,Neckar-Odenwald-Kreis
+551145,Jobcenter Mainz,7315,"Mainz, kreisfreie Stadt"
+551146,Jobcenter Hohenlohekreis,8126,Hohenlohekreis
+551147,Jobcenter Rhein-Lahn,7141,Rhein-Lahn-Kreis
+551150,Jobcenter LK Lichtenfels,9478,Lichtenfels
+551152,Jobcenter Stadt Koblenz,7111,"Koblenz, kreisfreie Stadt"
+551153,Jobcenter LK Rosenheim,9163,"Rosenheim, kreisfreie Stadt"
+551154,Jobcenter Deutsche Weinstrasse,7316,"Neustadt an der Weinstrasse, kreisfreie Stadt"
+551156,Jobcenter Bitburg-Pruem,7232,Eifelkreis Bitburg-Pruem
+551157,Jobcenter LK Germersheim,7334,Germersheim
+551158,Jobcenter Dithmarschen,1051,Dithmarschen
+551159,Jobcenter Hof Stadt,9464,"Hof, kreisfreie Stadt"
+551160,Jobcenter Landau-Suedl. Weinstrasse,7337,Suedliche Weinstrasse
+551161,Jobcenter LK Neumarkt i.d.Opf.,9373,Neumarkt i. d. OPf.
+551164,Jobcenter Nordsachsen,14730,Nordsachsen
+551165,Jobcenter Oberberg,5374,Oberbergischer Kreis
+551167,Jobcenter Landkreis Erlangen-Hoechstadt,9562,"Erlangen, kreisfreie Stadt"
+551168,Jobcenter Berlin Mitte,11000,Berlin
+551169,Jobcenter Mittelsachsen,14522,Mittelsachsen
+551170,Jobcenter Garmisch-Partenkirchen,9180,Garmisch-Partenkirchen
+551172,Jobcenter Region Hannover,3241,Region Hannover
+551173,Jobcenter Zwickau,14524,Zwickau
+551174,Jobcenter Freiburg,8311,"Freiburg im Breisgau, Stadtkreis"
+551175,Jobcenter Rhein-Hunsrueck,7140,Rhein-Hunsrueck-Kreis
+551178,Jobcenter Berlin Charlottenburg-Wilmersdorf,11000,Berlin
+551179,Jobcenter Prignitz,12070,Prignitz
+551180,Jobcenter Kreis Unna,5978,Unna
+551181,Jobcenter Arbeit fuer Bottrop,5512,"Bottrop, kreisfreie Stadt"
+551182,Jobcenter Berlin Pankow,11000,Berlin
+551183,Jobcenter Herford,5758,Herford
+551184,Jobcenter Landsberg a. Lech,9181,Landsberg am Lech
+551186,Jobcenter LK Miltenberg,9676,Miltenberg
+551187,Jobcenter LHS Potsdam,12054,"Potsdam, kreisfreie Stadt"
+551189,Jobcenter Limburg-Weilburg,6533,Limburg-Weilburg
+551190,Jobcenter Stadt Aschaffenburg,9661,"Aschaffenburg, kreisfreie Stadt"
+551191,Jobcenter Weilheim-Schongau,9190,Weilheim-Schongau
+551192,Jobcenter LK Aschaffenburg,9661,"Aschaffenburg, kreisfreie Stadt"
+551194,Jobcenter Remscheid,5120,"Remscheid, kreisfreie Stadt"
+551195,Jobcenter Bayreuth Stadt,9462,"Bayreuth, kreisfreie Stadt"
+551196,Jobcenter Team.Arbeit.Hamburg,2000,Hamburg
+551197,Jobcenter LK Ammerland,3451,Ammerland
+551198,Jobcenter Berlin Spandau,11000,Berlin
+551202,Jobcenter Nuernberger Land,9574,Nuernberger Land
+551203,Jobcenter LK Schwandorf,9376,Schwandorf
+551206,Jobcenter Hof Land,9464,"Hof, kreisfreie Stadt"
+551208,Jobcenter LK Nienburg,3256,Nienburg (Weser)
+551209,Jobcenter Rhein-Erft,5362,Rhein-Erft-Kreis
+551211,Jobcenter Berlin Reinickendorf,11000,Berlin
+551213,Jobcenter Ostholstein,1055,Ostholstein
+551214,Jobcenter LK Schweinfurt,9662,"Schweinfurt, kreisfreie Stadt"
+551215,Jobcenter LK Esslingen,8116,Esslingen
+551218,Jobcenter Weimar,16055,"Weimar, kreisfreie Stadt"
+551219,Hanse-Jobcenter Rostock,13003,"Rostock, kreisfreie Stadt"
+551220,Jobcenter Alb-Donau,8421,"Ulm, Stadtkreis"
+551221,Jobcenter Altenburger Land,16077,Altenburger Land
+551222,Jobcenter Altoetting,9171,Altoetting
+551223,Jobcenter AM-AS,9361,"Amberg, kreisfreie Stadt"
+551224,Jobcenter Arbeit Hellweg Aktiv Soest,5974,Soest
+551225,Jobcenter Arbeit und Grundsicherung Leverkusen (Jobcenter AGL),5316,"Leverkusen, kreisfreie Stadt"
+551226,Jobcenter Augsburg Land,9761,"Augsburg, kreisfreie Stadt"
+551228,Jobcenter Bad Doberan,13072,Landkreis Rostock
+551229,Jobcenter Bad Kreuznach,7133,Bad Kreuznach
+551230,Jobcenter Baden - Baden,8211,"Baden-Baden, Stadtkreis"
+551231,Jobcenter Barnim,12060,Barnim
+551232,Jobcenter Bayreuth Land,9462,"Bayreuth, kreisfreie Stadt"
+551233,Jobcenter Berlin Friedrichshain-Kreuzberg,11000,Berlin
+551234,Jobcenter Berlin Marzahn-Hellersdorf,11000,Berlin
+551235,Jobcenter Berlin Neukoelln,11000,Berlin
+551236,Jobcenter Bernkastel-Wittlich,7231,Bernkastel-Wittlich
+551237,Jobcenter Bonn,5314,"Bonn, kreisfreie Stadt"
+551238,Jobcenter Boerde,15083,Boerde
+551240,Jobcenter Brandenburg a.d.H.,12051,"Brandenburg an der Havel, kreisfreie Stadt"
+551241,Jobcenter Braunschweig,3101,"Braunschweig, kreisfreie Stadt"
+551242,Jobcenter Breisgau-Hochschwarzwald,8311,"Freiburg im Breisgau, Stadtkreis"
+551243,Jobcenter Bremen,4011,"Bremen, kreisfreie Stadt"
+551244,Jobcenter Bremerhaven,4012,"Bremerhaven, kreisfreie Stadt"
+551245,Jobcenter Cloppenburg,3453,Cloppenburg
+551246,Jobcenter Coburg Land,9463,"Coburg, kreisfreie Stadt"
+551247,Jobcenter Coburg Stadt,9463,"Coburg, kreisfreie Stadt"
+551248,Jobcenter Cottbus,12052,"Cottbus, kreisfreie Stadt"
+551249,Jobcenter Cuxhaven,3352,Cuxhaven
+551250,Jobcenter Dahme-Spreewald,12061,Dahme-Spreewald
+551251,Jobcenter Delmenhorst,3401,"Delmenhorst, kreisfreie Stadt"
+551252,Jobcenter Dessau-Rosslau,15001,"Dessau-Rosslau, kreisfreie Stadt"
+551253,Jobcenter Dillingen a.d. Donau,9773,Dillingen a. d. Donau
+551254,Jobcenter Dingolfing-Landau,9279,Dingolfing-Landau
+551255,Jobcenter Donau-Ries,9779,Donau-Ries
+551256,Jobcenter Donnersbergkreis,7333,Donnersbergkreis
+551257,Jobcenter Eichstaett,9176,Eichstaett
+551259,Jobcenter Elbe-Elster,12062,Elbe-Elster
+551260,Jobcenter Emden,3402,"Emden, kreisfreie Stadt"
+551261,Jobcenter Emmendingen,8316,Emmendingen
+551262,Jobcenter Erfurt,16051,"Erfurt, kreisfreie Stadt"
+551263,Jobcenter EU-aktiv (Euskirchen),5366,Euskirchen
+551264,Jobcenter Fichtelgebirge,9479,Wunsiedel i. Fichtelgebirge
+551265,Jobcenter Flensburg,1001,"Flensburg, kreisfreie Stadt"
+551266,Jobcenter Frankfurt (Oder),12053,"Frankfurt (Oder), kreisfreie Stadt"
+551267,Jobcenter Frankfurt a.M.,6412,"Frankfurt am Main, kreisfreie Stadt"
+551268,Jobcenter Freising,9178,Freising
+551269,Jobcenter fuer Arbeitsmarktintegration Alzey-Worms,7331,Alzey-Worms
+551270,Jobcenter fuer Arbeitsmarktintegration Worms,7319,"Worms, kreisfreie Stadt"
+551271,Jobcenter Fuerstenfeldbruck,9179,Fuerstenfeldbruck
+551272,Jobcenter Gera,16052,"Gera, kreisfreie Stadt"
+551273,Jobcenter Gifhorn,3151,Gifhorn
+551274,Jobcenter Goslar,3153,Goslar
+551275,Jobcenter Guestrow,13072,Landkreis Rostock
+551276,Jobcenter Hagen,5914,"Hagen, kreisfreie Stadt"
+551277,Jobcenter Halle,15002,"Halle (Saale), kreisfreie Stadt"
+551278,Jobcenter Hameln-Pyrmont,3252,Hameln-Pyrmont
+551279,Jobcenter Hassberge,9674,Hassberge
+551280,Jobcenter Heidelberg,8221,"Heidelberg, Stadtkreis"
+551281,Jobcenter Helmstedt,3154,Helmstedt
+551282,Jobcenter Herne,5916,"Herne, kreisfreie Stadt"
+551283,Jobcenter Herzogtum-Lauenburg,1053,Herzogtum Lauenburg
+551284,Jobcenter Hildesheim,3254,Hildesheim
+551285,Jobcenter Holzminden,3255,Holzminden
+551286,Jobcenter Ilm-Kreis,16070,Ilm-Kreis
+551287,Jobcenter LK Bad Kissingen,9672,Bad Kissingen
+551288,Jobcenter LK Celle,3351,Celle
+551290,Jobcenter LK Diepholz,3251,Diepholz
+551291,Jobcenter LK Gotha,16067,Gotha
+551293,Jobcenter LK Rhoen Grabfeld,9673,Rhoen-Grabfeld
+551294,Jobcenter LK Schwaebisch Hall,8127,Schwaebisch Hall
+551296,Jobcenter Jerichower Land,15086,Jerichower Land
+551297,Jobcenter Kiel,1002,"Kiel, kreisfreie Stadt"
+551298,Jobcenter Kreis Altenkirchen,7132,Altenkirchen (Westerwald)
+551299,Jobcenter Kreis Hoexter,5762,Hoexter
+551300,Jobcenter Kreis Olpe,5966,Olpe
+551301,Jobcenter Kreis Paderborn,5774,Paderborn
+551302,Jobcenter Kreis Pinneberg,1056,Pinneberg
+551303,Jobcenter Kreis Ploen,1057,Ploen
+551304,Jobcenter Kreis Rendsburg-Eckernfoerde,1058,Rendsburg-Eckernfoerde
+551305,Jobcenter Kreis Siegen-Wittgenstein,5970,Siegen-Wittgenstein
+551306,Jobcenter Kulmbach,9477,Kulmbach
+551307,Jobcenter Kyffhaeuserkreis,16065,Kyffhaeuserkreis
+551309,Jobcenter LHS Magdeburg,15003,"Magdeburg, kreisfreie Stadt"
+551313,Jobcenter LK Bamberg,9461,"Bamberg, kreisfreie Stadt"
+551314,Jobcenter LK Boeblingen,8115,Boeblingen
+551316,Jobcenter LK Cochem-Zell,7135,Cochem-Zell
+551317,Jobcenter LK Deggendorf,9271,Deggendorf
+551319,Jobcenter LK Freudenstadt,8237,Freudenstadt
+551322,Jobcenter LK Harburg,3353,Harburg
+551324,Jobcenter LK Hildburghausen,16069,Hildburghausen
+551325,Jobcenter LK Kaiserslautern,7312,"Kaiserslautern, kreisfreie Stadt"
+551326,Jobcenter LK Karlsruhe,8212,"Karlsruhe, Stadtkreis"
+551327,Jobcenter LK Kassel,6611,"Kassel, kreisfreie Stadt"
+551329,Jobcenter LK Kronach,9476,Kronach
+551330,Jobcenter LK Landshut,9261,"Landshut, kreisfreie Stadt"
+551332,Jobcenter LK Lindau,9776,Lindau (Bodensee)
+551333,Jobcenter LK Loerrach,8336,Loerrach
+551334,Jobcenter LK Lueneburg,3355,"Lueneburg, Landkreis"
+551339,Jobcenter LK Northeim,3155,Northeim
+551340,Jobcenter LK Regen,9276,Regen
+551344,Jobcenter LK Rottweil,8325,Rottweil
+551346,Jobcenter LK Sonneberg,16072,Sonneberg
+551347,Jobcenter LK Tuebingen,8416,"Tuebingen, Landkreis"
+551348,Jobcenter LK Uelzen,3360,Uelzen
+551349,Jobcenter Landshut-Stadt,9261,"Landshut, kreisfreie Stadt"
+551350,Jobcenter LK Neuburg-Schrobenhausen,9185,Neuburg-Schrobenhausen
+551351,Jobcenter LK Pfaffenhofen a.d. Ilm,9186,Pfaffenhofen a. d. Ilm
+551352,Jobcenter LK Starnberg,9188,Starnberg
+551353,Jobcenter LK Unterallgaeu,9778,Unterallgaeu
+551354,Jobcenter Luebeck,1003,"Luebeck, kreisfreie Stadt"
+551355,Jobcenter Luechow-Dannenberg,3354,Luechow-Dannenberg
+551356,Jobcenter Ludwigslust-Parchim,13076,Ludwigslust-Parchim
+551357,Jobcenter Main-Tauber,8128,Main-Tauber-Kreis
+551358,Jobcenter Mannheim,8222,"Mannheim, Stadtkreis"
+551359,Jobcenter Mansfeld-Suedharz,15087,Mansfeld-Suedharz
+551360,Jobcenter Maerkisch-Oderland,12064,Maerkisch-Oderland
+551361,Jobcenter Mecklenburgische Seenplatte-Nord,13071,Mecklenburgische Seenplatte
+551362,Jobcenter Mecklenburgische Seenplatte-Sued,13071,Mecklenburgische Seenplatte
+551363,Jobcenter Memmingen,9764,"Memmingen, kreisfreie Stadt"
+551364,Jobcenter Merzig-Wadern,10042,Merzig-Wadern
+551366,Jobcenter Neumuenster,1004,"Neumuenster, kreisfreie Stadt"
+551367,Jobcenter Neunkirchen,10043,Neunkirchen
+551368,Jobcenter Neu-Ulm,9775,Neu-Ulm
+551369,Jobcenter Nordhausen,16062,Nordhausen
+551370,Jobcenter Nordwestmecklenburg,13074,Nordwestmecklenburg
+551372,Jobcenter Oberspreewald-Lausitz,12066,Oberspreewald-Lausitz
+551373,Jobcenter Oldenburg,3403,"Oldenburg, kreisfreie Stadt"
+551374,Jobcenter Osnabrueck,3404,"Osnabrueck, kreisfreie Stadt"
+551375,Jobcenter Ostallgaeu,9777,Ostallgaeu
+551377,Jobcenter Rastatt,8216,Rastatt
+551378,Jobcenter Regionalverband Saarbruecken,10041,Regionalverband Saarbruecken
+551379,Jobcenter Rems-Murr,8119,Rems-Murr-Kreis
+551380,Jobcenter Rhein-Kreis Neuss,5162,Rhein-Kreis Neuss
+551381,Jobcenter Rhein-Neckar-Kreis,8221,"Heidelberg, Stadtkreis"
+551382,Jobcenter Rosenheim,9163,"Rosenheim, kreisfreie Stadt"
+551383,Jobcenter Roth,9576,Roth
+551384,Jobcenter Saale-Holzland-Kreis,16074,Saale-Holzland-Kreis
+551385,Jobcenter Saale-Orla-Kreis,16075,Saale-Orla-Kreis
+551386,Jobcenter Saalfeld-Rudolstadt,16073,Saalfeld-Rudolstadt
+551387,Jobcenter Saechsische Schweiz - Osterzgebirge,14628,Saechsische Schweiz-Osterzgebirge
+551388,Jobcenter Salzgitter,3102,"Salzgitter, kreisfreie Stadt"
+551389,Jobcenter Schwabach,9565,"Schwabach, kreisfreie Stadt"
+551390,Jobcenter Schwalm-Eder,6634,Schwalm-Eder-Kreis
+551391,Jobcenter Schwarzwald-Baar-Kreis,8326,Schwarzwald-Baar-Kreis
+551392,Jobcenter Schwerin,13004,"Schwerin, kreisfreie Stadt"
+551393,Jobcenter Segeberg,1060,Segeberg
+551394,Jobcenter SGB II Weissenburg - Gunzenhausen,9577,Weissenburg-Gunzenhausen
+551395,Jobcenter Sigmaringen,8437,Sigmaringen
+551396,Jobcenter Soemmerda,16068,Soemmerda
+551397,Jobcenter Stade,3359,Stade
+551398,Jobcenter Stadt Bamberg,9461,"Bamberg, kreisfreie Stadt"
+551399,Jobcenter Stadt Heilbronn,8121,"Heilbronn, Stadtkreis"
+551400,Jobcenter Stadt Kaiserslautern,7312,"Kaiserslautern, kreisfreie Stadt"
+551401,Jobcenter Stadt Karlsruhe,8212,"Karlsruhe, Stadtkreis"
+551402,Jobcenter Stadt Kassel,6611,"Kassel, kreisfreie Stadt"
+551403,Jobcenter Steinburg,1061,Steinburg
+551404,Jobcenter Stormarn,1062,Stormarn
+551405,Jobcenter Straubing-Bogen,9263,"Straubing, kreisfreie Stadt"
+551406,Jobcenter Suhl,16054,"Suhl, kreisfreie Stadt"
+551407,Jobcenter Teltow-Flaeming,12072,Teltow-Flaeming
+551408,Jobcenter Trier Stadt,7211,"Trier, kreisfreie Stadt"
+551409,Jobcenter Ulm,8421,"Ulm, Stadtkreis"
+551410,Jobcenter Unstrut-Hainich-Kreis,16064,Unstrut-Hainich-Kreis
+551411,Jobcenter Vechta,3460,Vechta
+551412,Jobcenter Vogtland,14523,Vogtlandkreis
+551413,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+551414,Jobcenter Vorpommern - Greifswald Nord,13075,Vorpommern-Greifswald
+551415,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+551416,Jobcenter Wartburgkreis,16063,Wartburgkreis
+551418,Jobcenter Weimarer Land,16071,Weimarer Land
+551419,Jobcenter Wetterau,6440,Wetteraukreis
+551420,Jobcenter Wilhelmshaven,3405,"Wilhelmshaven, kreisfreie Stadt"
+551421,Jobcenter Wittenberg,15091,Wittenberg
+551422,Jobcenter Wolfenbuettel,3158,Wolfenbuettel
+551423,Jobcenter Wolfsburg,3103,"Wolfsburg, kreisfreie Stadt"
+551424,Jobcenter Stadt Wuerzburg,9663,"Wuerzburg, kreisfreie Stadt"
+551425,Jobcenter Zollernalbkreis,8417,Zollernalbkreis
+551426,Jobcenter Zweibruecken,7320,"Zweibruecken, kreisfreie Stadt"
+551429,Jobcenter LK Vorpommern-Ruegen,13073,Vorpommern-Ruegen
+622100,EinbB STV Nuernberg,9564,"Nuernberg, kreisfreie Stadt"
+643200,EinbB KRV Helmstedt,3154,Helmstedt
+645300,EinbB STV Castrop-Rauxel,5562,Recklinghausen
+646800,EinbB KRV Ennepe-Ruhr-Kreis,5954,Ennepe-Ruhr-Kreis
+661600,EinbB KRV Stormarn,1062,Stormarn
+810501,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+811432,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+813024,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+813277,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich
+840878,STADTVERWALTUNG WEIL AM RHEIN,8336,Loerrach
+841764,Stadt Ansbach,9561,"Ansbach, kreisfreie Stadt"
+842935,STADTVERWALTUNG RHEINFELDEN (BADEN),8336,Loerrach
+875023,Jobcenter Vorderpfalz,7314,"Ludwigshafen am Rhein, kreisfreie Stadt"
+875098,Jobcenter Berlin Lichtenberg,11000,Berlin
+880046,AsylbLG Gemeinde Juechen,5162,Rhein-Kreis Neuss
+880482,AsylbLG KV d. Eifelkreises Bitburg-Pruem,7232,Eifelkreis Bitburg-Pruem
+900600,BVA Ref. SI5,5315,"Koeln, kreisfreie Stadt"
+999614,Behoerdenname unbekannt,-96,keine regionale Zuordnung moeglich

@@ -1,0 +1,164 @@
+[
+  {
+    "title": "\"130,000 applicants\" used inconsistently across abstract, intro, data, results, and conclusion",
+    "quote": "Using administrative data on approximately 130,000 applicants (2016--2018), I compare offices exposed to a first nearby attack against not-yet-treated offices in an event-study design.",
+    "explanation": "The figure \"~130,000 applicants\" is deployed as if it describes the full administrative dataset used in the paper, but Section 4 is explicit that this is only the event-study estimation sample (\"the event-study estimation sample is smaller (approximately 130,000 applicants) because it restricts to applications where the processing office can be linked to a treatment event window and excludes observations outside the event-study support\"). The total descriptive sample is \\descN (currently [TBD], previously 173,126). The abstract and intro therefore invite readers to believe that 130,000 is the 20% AZR population, when in reality it is a substantially restricted subsample. The conclusion compounds this: \"The estimation sample contains approximately 130,000 applicants (a 20\\% random sample of the registry), implying roughly 650,000 applicants in the full population over the sample period\" literally equates the estimation sample with the 20% sample, but Section 4 makes clear the estimation sample is strictly smaller than the 20% sample. The scale-up factor of 5 only recovers the full population if 130,000 is the full 20% draw; since it is a subset, 650,000 is not a valid population estimate.",
+    "comment_type": "technical",
+    "confidence": "high",
+    "source_section": "Abstract / Introduction / Data / Results / Conclusion",
+    "related_sections": ["Section 4 (Data)", "Section 7 (Conclusion BOTE)"]
+  },
+  {
+    "title": "BOTE scale-up to 650,000 applicants is inconsistent with the 20% AZR totals in 2016-2018",
+    "quote": "The estimation sample contains approximately 130,000 applicants (a 20\\% random sample of the registry), implying roughly 650,000 applicants in the full population over the sample period.",
+    "explanation": "Beyond the internal inconsistency with Section 4 (see prior comment), the implied full-population number is also implausible against published BAMF statistics. BAMF recorded roughly 745,000 applications in 2016 alone, ~222,000 in 2017, and ~186,000 in 2018 (applications filed), with decisions numbering ~695,000 (2016), ~603,000 (2017), and ~217,000 (2018). The 2016-2018 applicant population decided on is thus well over 1 million, and 20% of it is far more than 130,000. If 130,000 is indeed 20% of an underlying 650,000, then either (a) the authors are implicitly conditioning on the event-study sample restrictions (in which case 650,000 is not \"the full population over the sample period\"), or (b) the arithmetic double-counts the restriction. In either case the BOTE's headline quantity is misleading.",
+    "comment_type": "technical",
+    "confidence": "high",
+    "source_section": "Section 7 (Conclusion)",
+    "related_sections": ["Section 4 (Data)"]
+  },
+  {
+    "title": "Three distinct \"approval rates\" (5.2%, 4.5%, and \\descApprovalRate=58% prior) never reconciled for the reader",
+    "quote": "relative to a baseline mean of 4.5\\% in the collapsed sample (lower than the 5.2\\% event-study mean due to the longer observation window and different sample composition)",
+    "explanation": "The paper introduces three baselines that play different roles and are never reconciled:\n(a) 5.2% — the \"baseline monthly approval rate\" used in the event-study denominator (Section 6, intro, conclusion).\n(b) 4.5% — the \"baseline mean\" for the collapsed DiD, explained as lower because of the longer window plus \"different sample composition\".\n(c) \\descApprovalRate (TBD, previously 58%) — the overall share of applications receiving a positive outcome in Section 4 (\"A majority of applications (\\descApprovalRate) received a positive outcome\").\nFor a careful reader these are reconcilable only with effort: 5.2% and 4.5% are per-applicant-month hazards (probability a decision is issued positively in a specific calendar month), while 58% is the cumulative probability that an applicant receives a positive decision over the full process. The gap (5.2 vs 4.5) is attributed entirely to \"longer observation window and different sample composition\", but the size of each component is not given. The explanation is also partial: a collapsed DiD typically collapses multiple calendar months into one, so the denominator should mechanically be comparable to 5.2% only if the denominator of the collapsed model is also a single-month probability — which is not explicitly stated. The collapsed-sample baseline may be measured on a per-applicant (ever-approved) basis, in which case 4.5% is NOT a monthly hazard and comparing it to 5.2% is apples-to-oranges. The paper needs to state explicitly what the denominator is for each baseline.",
+    "comment_type": "technical",
+    "confidence": "high",
+    "source_section": "Section 6 (Results)",
+    "related_sections": ["Abstract", "Introduction", "Section 4 (Data)", "Section 7 (Conclusion)"]
+  },
+  {
+    "title": "\"29--38%\" decline computed against 5.2% is inconsistent with the alternate 4.5% and \\descApprovalRate baselines",
+    "quote": "a 29--38\\% decline relative to the baseline monthly approval rate of 5.2\\%",
+    "explanation": "1.5/5.2 = 28.8% and 2.0/5.2 = 38.5%, so 29-38% is consistent with the 5.2% anchor. However, the same event-study coefficients would give very different relative declines against the other baselines:\n• Against 4.5% (collapsed DiD): 1.5/4.5 = 33.3% and 2.0/4.5 = 44.4% — a 33-44% decline, not 29-38%.\n• Against the \\descApprovalRate of 58% (descriptive sample): 1.5/58 = 2.6% and 2.0/58 = 3.4% — an essentially negligible relative decline.\nBecause the intro headlines \"29-38% decline\" without telling readers which denominator is economically meaningful, the same finding can be spun as nearly-vanishing or nearly-halving depending on the baseline chosen. This is an interpretive choice that should be made transparent. Moreover, the collapsed DiD itself reports a 20% decline against a 4.5% base, for a -0.9 pp point estimate, implicitly endorsing a different denominator. The paper should justify why 5.2% is the correct economic denominator for interpreting monthly event-study coefficients.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Abstract / Introduction / Results",
+    "related_sections": ["Section 6 (Results)", "Section 7 (Conclusion)"]
+  },
+  {
+    "title": "Subsample collapsed effects against 4.5% imply 36-49% declines, overshadowing headline \"29-38%\"",
+    "quote": "it is concentrated among applicants from majority nationalities ($-0.022$, s.e.\\ $= 0.011$) and those with higher baseline approval probability ($-0.016$, s.e.\\ $= 0.006$).",
+    "explanation": "Taken at face value, the heterogeneity results imply effect sizes that would DOMINATE the headline 29-38%. With the collapsed DiD baseline of 4.5%: -0.022/0.045 = 48.9% decline for majority nationalities; -0.016/0.045 = 35.6% for high-baseline-approval applicants. The majority-nationality subsample's baseline must actually be higher than 4.5% (Syrians, Afghans have higher protection rates), but the paper never states the subsample baseline. If the Syrian/Afghan monthly approval baseline is, say, ~8-10%, then -0.022 pp is still a 22-28% relative decline — competitive with the full-sample effect against 5.2%. Without subsample baselines reported, the reader cannot evaluate whether the heterogeneity reflects a larger absolute point estimate on a larger base (mechanical) or a genuinely larger relative response. This is a standard heterogeneity-analysis omission that the paper should fix.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 6 (Results)",
+    "related_sections": ["Abstract", "Introduction"]
+  },
+  {
+    "title": "2016 Syrian footnote is arithmetically inconsistent with the narrative \"Syrian applicants were rarely rejected\" plus \"only 165,754 received full protection\"",
+    "quote": "In 2016, only 167 of 266,866 Syrian applications were rejected, but only 165,754 received full protection status---the remainder received subsidiary protection, which restricts family reunification.",
+    "explanation": "Applying the numbers: 266,866 - 167 - 165,754 = 100,945 Syrian applicants in the \"remainder\" category. The text asserts \"the remainder received subsidiary protection\", but this assumes no other disposition category. In fact 2016 BAMF statistics for Syrians also include deportation ban (nationales Abschiebungsverbot, ~§60(5/7) AufenthG), \"formal decisions\" (formelle Entscheidungen, mostly Dublin transfers), and \"otherwise resolved\" cases. So the remainder is not all subsidiary protection. Second, 165,754/266,866 = 62.1% — but the text describes this as \"only 165,754\" received full protection while simultaneously calling 167 rejections a demonstration that Syrians were \"rarely rejected\". Combining these: roughly 62% got full protection, ~38% got something between rejection and full protection (subsidiary + deportation ban + Dublin + withdrawal), and essentially nothing (0.06%) got rejected. The word \"only\" misleads: 62% is a clear majority, not a small share. The argument intended — that officers still exercise discretion between full and lesser protection — is correct, but the framing of 165,754 as a small number undercuts the \"rarely rejected\" framing that is the main claim of the sentence. Phrasing like \"165,754 (62%) received full protection; another 100,945 received lesser protection or Dublin/formal disposition\" would be more accurate.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 3 (Institutional Setting)",
+    "related_sections": []
+  },
+  {
+    "title": "\"400 German counties\" and \"48 BAMF branch offices\" are approximate figures that may not match official administrative counts",
+    "quote": "In total, just 48 branch offices process claims for all 400 German counties.",
+    "explanation": "Germany had 401 Kreise (294 Landkreise + 107 kreisfreie Städte) as of 2016; the count is 400 only if one excludes some recent reforms or uses a different definition (e.g., 400 pre-2011 after Mecklenburg-Vorpommern consolidation). The paper uses 400 without citation. More importantly, the 48 \"branch offices\" is not cited to a source. BAMF publicly lists ~52-57 Außenstellen (branch offices including ankunftszentren) over 2015-2018, with the network being in flux. Some counts include central arrival centers (Ankunftszentren), some do not; some include sub-offices (Außenstellen) with fewer functions. If 48 reflects a particular snapshot or a specific subset (e.g., main Außenstellen only), this should be stated, because readers may encounter different counts in BAMF reports.",
+    "comment_type": "technical",
+    "confidence": "medium",
+    "source_section": "Section 3 (Institutional Setting)",
+    "related_sections": ["Abstract", "Section 5 (Empirical Strategy)"]
+  },
+  {
+    "title": "\\descArsonCount = 266 arson attacks (2015-2021) appears low against published KPMD-PMK totals",
+    "quote": "The data capture \\descArsonCount{} arson attacks on refugee accommodations.",
+    "explanation": "266 arson attacks over 2015-2021 is at the low end of commonly cited figures. Official KPMD-PMK / BKA / Amadeu Antonio Stiftung reports typically give 2015 alone as containing 150-180 arson attacks against refugee homes (e.g., BMI parliamentary responses on \"Brandanschläge auf Asylunterkünfte\" have reported >170 for 2015). The stewarded 7-year total (2015-2021) is therefore expected to exceed 300-400 if the definition is \"arson/Brandstiftung attacks on refugee accommodations (inhabited or under construction)\". A count of 266 may reflect a narrower definition (e.g., only attacks with an identified PMK-rechts motive, or only certain StGB paragraphs, or only attacks with confirmed arson classification after trial). Since the LaTeX note says \"was 266\" as a placeholder, this needs verification against BKA figures. Moreover, when the count is updated, so too will downstream numbers (treated offices, effective number of first-treatment events) and the paper needs to check that the 48 treated offices claim follows from the actual arson count.",
+    "comment_type": "technical",
+    "confidence": "medium",
+    "source_section": "Section 4 (Data)",
+    "related_sections": ["Abstract", "Section 5 (Empirical Strategy)"]
+  },
+  {
+    "title": "BOTE \"3.5 pp cumulative\" is a simple sum of monthly hazards, implicitly treating an applicant as reentering the risk pool each month",
+    "quote": "With a baseline monthly approval rate of 5.2\\% and an average decline of approximately 1.8 percentage points across the two individually significant months (months 6--7), the implied cumulative reduction in approval probability for a treated applicant would be on the order of 3.5 percentage points",
+    "explanation": "The BOTE literally sums 1.5 + 2.0 = 3.5 pp across two months. But asylum decisions exit the sample once rendered: an applicant who receives a positive decision in month 6 is no longer at risk in month 7. Correctly, the cumulative probability of approval over months 6-7 is approximately 1 - (1-h_6)(1-h_7) ≈ h_6 + h_7 - h_6·h_7, and the treatment effect on this cumulative probability is approximately the sum of the h-treatment-effects corrected for the cross-term. Since the monthly hazards are ~5%, the cross-term correction is small (~0.1 pp), so 3.5 pp is approximately right AS A FIRST-ORDER APPROXIMATION. However, the paper calls it an \"average decline of approximately 1.8 pp\" and then says the cumulative is 3.5 pp — this phrasing is internally inconsistent (1.8 × 2 = 3.6, not 3.5). The issue is the author is averaging -2.0 and -1.5 to get -1.75, rounding to 1.8, and then reporting the SUM (3.5) with the AVERAGE justification. Reader confusion is likely: readers may ask why a 1.8 pp average monthly effect generates a 3.5 pp cumulative effect in TWO months — the answer is that it's a sum-over-months, not an average-effect-size interpretation. The paper should either (a) report \"cumulative reduction summed over two months\" explicitly, or (b) state the average is 1.75 pp and the summed cumulative is 3.5 pp.",
+    "comment_type": "logical",
+    "confidence": "medium",
+    "source_section": "Section 7 (Conclusion)",
+    "related_sections": []
+  },
+  {
+    "title": "BOTE 5.6 pp (months 6-9) inconsistent with intro claim that 8-9 effects are \"of similar magnitude\"",
+    "quote": "including months 8--9, where effects of similar magnitude are estimated but not individually significant, the cumulative effect would be approximately 5.6 percentage points.",
+    "explanation": "Intro (chunk 1) says: \"Effects of similar magnitude persist in months 8--9 but are not individually statistically significant.\" Conclusion BOTE: months 6-7 cumulative 3.5 pp; months 6-9 cumulative 5.6 pp. Therefore months 8-9 contribute 5.6 - 3.5 = 2.1 pp, i.e. an average of ~1.05 pp per month for months 8-9 versus ~1.75 pp per month for months 6-7. This is a ~40% reduction in average effect size, not \"similar magnitude\". The \"similar magnitude\" claim in the intro is either referring to qualitative rather than quantitative similarity, or else the BOTE's 5.6 pp is inconsistent with it. Either way, the paper should quantify the 8-9 effects (e.g., \"-1.0 and -1.1 pp, compared with -2.0 and -1.5 for months 6-7\") so the reader can judge \"similar magnitude\" for themselves.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 7 (Conclusion BOTE)",
+    "related_sections": ["Introduction", "Section 6 (Results)"]
+  },
+  {
+    "title": "Collapsed DiD \"20% decline\" not reproducible from -0.9 pp / 4.5% = 20%, but other rounding plausibilities require verification",
+    "quote": "relative to a baseline mean of 4.5\\% in the collapsed sample (lower than the 5.2\\% event-study mean due to the longer observation window and different sample composition)---equivalent to a 20\\% decline in the monthly approval rate.",
+    "explanation": "0.9/4.5 = 0.2 exactly, so 20% is consistent. But there is an ambiguity: the text says \"a 20% decline in the monthly approval rate\" — if the collapsed DiD baseline of 4.5% is NOT a monthly rate (e.g., is an average of monthly rates, or is a per-applicant once-ever rate over a longer window), then calling this a decline in \"the monthly approval rate\" is incorrect. The parenthetical \"longer observation window\" hints that the collapsed denominator is NOT monthly in the same sense as 5.2%. If so, \"20% decline in the monthly approval rate\" is not what the numbers show; it would be \"20% decline in the per-applicant-per-period approval probability\", which is economically a different object.",
+    "comment_type": "technical",
+    "confidence": "medium",
+    "source_section": "Section 6 (Results)",
+    "related_sections": []
+  },
+  {
+    "title": "Duration claims (interview at 4-6 months, appeals 7.4/12.4 months) — internal consistency OK but sources mixed",
+    "quote": "interviews occur on average 4--6 months after application, and initial decisions follow shortly thereafter, placing most first-instance rulings within the 12-month window. Appeals, by contrast, take substantially longer---parliamentary inquiries report that administrative court proceedings averaged 7.4 months in 2016, rising to 12.4 months in 2018, measured from the date of filing",
+    "explanation": "The 4-6 month interview claim and 7.4-12.4 month appeals claim are each presented without a specific numerical citation. The 4-6 month figure is also referenced at chunks 6 and 7 (\"interviews occur roughly 4--6 months after application\"), consistent across uses. Appendix Figure \\ref{fig:dur_application_interview} and \\ref{fig:dur_total} are cited as the source for these durations (2014 Q4-2018 Q3). However, there is a timeline tension: if interviews occur 4-6 months after application and initial decisions \"shortly thereafter\", then an applicant who appeals a negative decision at month ~6-8 has at most 4-6 months of remaining 12-month window. With appeals averaging 7.4 months in 2016, many would indeed fall outside the 12-month window — but an applicant who filed in month 0 and was rejected in month 5 would have appeal resolution at ~12.4 months (2016) or 17.4 months (2018), potentially leaking a few appeal-win observations into the 12-month window in 2016. The paper's robustness analysis with 18- and 24-month windows (mentioned) is the right check, and it finds coefficients \"essentially unchanged\", which is reassuring. But the internal number 7.4 months is suspiciously close to 12-month-minus-5-month interview lag, so the \"appeals take substantially longer than 12 months\" argument holds for 2017-2018 but is tight in 2016.",
+    "comment_type": "logical",
+    "confidence": "medium",
+    "source_section": "Section 5 (Empirical Strategy)",
+    "related_sections": ["Section 6 (Results, Robustness)"]
+  },
+  {
+    "title": "786,000 person-months vs. ~130,000 applicants implies 6.05 months per applicant — internally consistent with event window but under-reported",
+    "quote": "Sample: approximately 130,000 applicants observed over 786,000 person-months, 2016--2018.",
+    "explanation": "786,000 / 130,000 = 6.05 person-months per applicant on average. With a 12-month maximum window and applications exiting upon a decision, a ~6-month average dwell time is plausible (median decision time is 4-6 months per the paper's durations). This is broadly internally consistent. However, the paper doesn't spell this out, and the ratio is a useful sanity check for readers. Also: the event window is k ∈ {-5, ..., 10}, i.e. up to 16 event-time bins per applicant, but most applicants span only a few bins; the 6 months average reflects the distribution of bins. Not a contradiction, but the figure is unexplained to the reader.",
+    "comment_type": "technical",
+    "confidence": "low",
+    "source_section": "Section 6 (Results - Figure 1 caption)",
+    "related_sections": ["Section 5 (Empirical Strategy)"]
+  },
+  {
+    "title": "\"20% random sample of the registry\" misidentifies what the 20% sample is a subset of",
+    "quote": "The estimation sample contains approximately 130,000 applicants (a 20\\% random sample of the registry)",
+    "explanation": "Two issues. First, per Section 4: \"BAMF provides a 20\\% random sample for research purposes\". The 20% sample is drawn from the full AZR (all non-German citizens residing in or having resided in Germany), not from \"the registry\" of asylum applicants specifically. This matters because the scale-up factor differs by what is being sampled. Second, even accepting 20% as the sampling rate, the estimation sample (130,000) is NOT the full 20% sample — Section 4 is clear that the descriptive sample (\\descN) is larger because the estimation sample is restricted to applications linkable to a treatment event window. Multiplying 130,000 by 5 therefore does not recover the asylum-applicant population; it recovers a hypothetical \"5× the estimation sample\", which is not a meaningful quantity. The BOTE is built on this invalid scale-up.",
+    "comment_type": "technical",
+    "confidence": "high",
+    "source_section": "Section 7 (Conclusion)",
+    "related_sections": ["Section 4 (Data)"]
+  },
+  {
+    "title": "Descriptive placeholders left TBD but referenced in final prose as if reliable",
+    "quote": "Most of the application decisions occurred in 2016 and 2017 (\\descYearSixteenSeventeen); an additional \\descYearNineteen{} of decisions fall in 2019, reflecting applications filed in late 2018 whose decisions were recorded the following year. A majority of applications (\\descApprovalRate) received a positive outcome.",
+    "explanation": "All five placeholders (\\descN, \\descApprovalRate, \\descRefugeeShare, \\descRefugeeAll, \\descSubsidiaryShare, \\descSubsidiaryAll, \\descAsylumShare, \\descYearSixteenSeventeen, \\descYearNineteen, \\descArsonCount) are TBD, with prior values recorded in LaTeX comments. The narrative around them presumes qualitative claims (e.g., \"majority received a positive outcome\", \"most common form of protection is refugee status\") that only hold if the new FDZ values land close to the old ones. If, for example, the new data show that most applications received a negative outcome, the sentence \"A majority of applications (\\descApprovalRate) received a positive outcome\" will become false. Numerical consistency across sections cannot be evaluated until these TBDs are resolved, and the 5.2% / 4.5% / 58% reconciliation hinges directly on \\descApprovalRate.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 4 (Data)",
+    "related_sections": ["Abstract", "Section 6 (Results)", "Section 7 (Conclusion)"]
+  },
+  {
+    "title": "\"Baseline monthly approval rate of 5.2%\" never explicitly defined (mean over which observations?)",
+    "quote": "a 29--38\\% decline relative to the baseline monthly approval rate of 5.2\\%.",
+    "explanation": "The paper uses 5.2% as the denominator for the 29-38% calculation but never defines it. Candidates: (a) the unconditional sample mean of Y_{irdt}; (b) the pre-treatment mean at treated offices; (c) the mean at k=-1 across all specifications; (d) the mean at never-treated offices. Each gives a slightly different number, and the choice matters for interpretation: a rate of 5.2% suggests mean over person-months, in which case the denominator mixes applicants still awaiting decisions (low approval hazard) with applicants about to be decided (high hazard). If 5.2% is the overall mean over 786,000 person-months, then the event-time coefficients -1.5 to -2.0 pp represent 29-38% of a figure that is itself a blend, not a clean hazard at k=-1. This is a subtle but important definitional ambiguity affecting how effect sizes should be interpreted.",
+    "comment_type": "technical",
+    "confidence": "medium",
+    "source_section": "Section 6 (Results)",
+    "related_sections": ["Abstract", "Introduction", "Section 7 (Conclusion)"]
+  },
+  {
+    "title": "Intro claim of \"48 Federal Office branch offices\" is flagged in abstract but silent on 400 counties",
+    "quote": "geographic separation between residences and the 48 Federal Office branch offices isolates decision-maker exposure.",
+    "explanation": "The abstract mentions 48 offices but not 400 counties; Section 3 introduces both together; Section 5 repeats \"48 BAMF branch offices\". The 400-vs-48 ratio (8.3 counties per office) is what makes the separation argument work. The abstract would be stronger, and the claim more clearly anchored, if both figures appeared together there. This is a minor issue of presentation but affects consistency of the main identification claim's framing.",
+    "comment_type": "logical",
+    "confidence": "low",
+    "source_section": "Abstract",
+    "related_sections": ["Section 3 (Institutional Setting)", "Section 5 (Empirical Strategy)"]
+  },
+  {
+    "title": "Effect magnitudes across event study, collapsed DiD, and subsamples not cross-walked",
+    "quote": "The overall effect is a reduction of 0.9 percentage points in approval probability (s.e.\\ $= 0.004$), relative to a baseline mean of 4.5\\% in the collapsed sample",
+    "explanation": "The event study finds peak effects of -2.0 and -1.5 pp in specific months; the collapsed DiD pools across all post-treatment months and finds -0.9 pp. Mechanically, if the event-study effect is concentrated in months 6-9 (2-2.5 pp peak, attenuating to ~1 pp thereafter) and is ~0 elsewhere, averaging over 11 post-treatment event-time bins (k=0 to k=10) should give somewhere around -(0+0+0+0+0+0+2+1.5+1+1+0)/11 ≈ -0.5 pp, which is SMALLER than the -0.9 pp collapsed estimate. Conversely, if the collapsed DiD averages over calendar-time periods in which treated offices remain treated (not over event-time bins), the denominator differs from the event study. The paper does not explain how -0.9 pp (collapsed) reconciles with peaks of -2.0 pp (event study). A useful check would be to demonstrate that the event-study coefficients, appropriately weighted, approximate the collapsed estimate.",
+    "comment_type": "technical",
+    "confidence": "medium",
+    "source_section": "Section 6 (Results)",
+    "related_sections": []
+  }
+]

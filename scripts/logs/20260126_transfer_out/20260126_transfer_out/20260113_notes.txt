@@ -1,0 +1,17 @@
+*// Dieses Dokument wurde durch das BAMF-FDZ hinsichtlich stat. Geheimhaltung geprüft. Es wurden keine Änderungen vorgenommen. \\*
+
+
+bkz_treatment for some reason shows doubled values
+
+
+binarize protesters
+
+replace protesters_25km = 0 if protesters_25km < 500
+
+Karlsruhe 8212 wird nicht bezogen
+München 9162 wird auch nicht
+
+Ausländerbehörde münchen -> Landkreis
+LRA München auch -> Landkreis
+
+Find a way to use csdid with propensity weighting and controls

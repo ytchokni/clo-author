@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Nine \\desc* placeholders all render as [TBD] in the compiled PDF",
+    "quote": "\\newcommand{\\descN}{[TBD]}              % Total descriptive sample N (was 173,126)\n\\newcommand{\\descApprovalRate}{[TBD]}   % Overall approval rate (was 58\\%)\n\\newcommand{\\descRefugeeShare}{[TBD]}   % Refugee status share of positive (was 67\\%)\n\\newcommand{\\descRefugeeAll}{[TBD]}     % Refugee status share of all (was 39\\%)\n\\newcommand{\\descSubsidiaryShare}{[TBD]} % Subsidiary share of positive (was 31\\%)\n\\newcommand{\\descSubsidiaryAll}{[TBD]} % Subsidiary share of all (was 18\\%)\n\\newcommand{\\descAsylumShare}{[TBD]}    % Asylum share of positive (was ~2\\%)\n\\newcommand{\\descYearSixteenSeventeen}{[TBD]} % Share in 2016--2017 (was 62\\%)\n\\newcommand{\\descYearNineteen}{[TBD]}   % Share in 2019 (was 11\\%)\n\\newcommand{\\descArsonCount}{[TBD]}     % Total arson attacks 2015--2021 (was 266)",
+    "explanation": "The preamble defines nine descriptive-statistic macros, every one of which currently expands to the literal string `[TBD]`. Every use of these macros in the body (see Section 4) therefore prints `[TBD]` in the compiled PDF. A referee skimming the Data section will see sentences like `A majority of applications ([TBD]) received a positive outcome' and `The data capture [TBD] arson attacks on refugee accommodations' -- an embarrassing signal that the draft was circulated without a working data extract. This is by far the most visible red flag in the paper.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Preamble comment reveals FDZ data not yet obtained, contradicting the paper's empirical claims",
+    "quote": "% ── Descriptive statistics placeholders (update when FDZ data arrives) ──",
+    "explanation": "The comment `update when FDZ data arrives' in the preamble explicitly admits that the FDZ (Forschungsdatenzentrum) data are not yet in the author's hands. Yet the abstract, introduction, and results sections all present quantitative findings `Using administrative data on approximately 130,000 applicants' and coefficient estimates (−0.020, −0.015, etc.) as if estimated on a finalised sample. Either (a) the analysis was run on an earlier release and the descriptive stats are being re-generated, in which case the paper should say so explicitly; or (b) the current results are themselves provisional. As written, the mismatch between `FDZ pending' and `I estimate ...' will be flagged by any careful referee.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Tables/tbl_desc_appl.tex is a stub filled with literal [TBD] entries",
+    "quote": "Year 2016 & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\\nYear 2017 & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\\n...\nAccepted & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\\n- Subsidiary protection & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\\n- Refugee status & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\\n- Asylum & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\",
+    "explanation": "The file `Tables/tbl_desc_appl.tex` that the body inputs via `\\input{Tables/tbl_desc_appl}` is not merely partially missing -- every Mean, SD, and N cell is the literal string `[TBD]`. In the compiled PDF this renders a Table 1 that is effectively blank. Since this is the paper's primary descriptive table for the asylum application sample, its stub status is as visible as the `\\desc*` placeholders themselves.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Tables/tbl_desc_county.tex reports N = 173,126 -- the OLD descriptive-sample size that the preamble says is superseded",
+    "quote": "AfD \\% at resid & 0.11 & 0.06 & 0.03 & 0.36 & 173126 \\\\\nAfD \\% at branch & 0.10 & 0.05 & 0.04 & 0.25 & 173126 \\\\\nArson at resid. L1M & 0.17 & 0.57 & 0 & 5 & 173126 \\\\\nArson at branch. L1M & 0.12 & 0.49 & 0 & 4 & 173126 \\\\\nArson at resid. L6M & 1.46 & 4.07 & 0 & 42 & 173126 \\\\\nArson at branch. L6M & 1.35 & 4.78 & 0 & 42 & 173126 \\\\",
+    "explanation": "While `tbl_desc_appl.tex` was blanked to `[TBD]`, the companion county descriptive table still shows the *old* N = 173,126 -- the exact value the preamble marks as superseded (`% Total descriptive sample N (was 173,126)`). This creates three problems: (1) internal inconsistency between the two descriptive tables (one says `[TBD]`, the other says 173,126); (2) the paper's prose in the same paragraph reports `0.17 times`, `0.12 times`, `10%`, `11%` -- all drawn from this county table -- meaning the author tacitly relies on the old data while claiming it is TBD elsewhere; (3) a referee will conclude either the old numbers are still trustworthy (in which case why is the appl table blank?) or they are not (in which case the prose numbers should also be placeholders).",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Abstract and intro claim 130,000 applicants while descriptive sample N is TBD",
+    "quote": "Using administrative data on approximately 130,000 applicants (2016--2018), I compare offices exposed to a first nearby attack against not-yet-treated offices in an event-study design.",
+    "explanation": "The abstract states `approximately 130,000 applicants' and the introduction repeats `approximately 130,000 asylum applicants'. This is the event-study estimation sample size. But the descriptive sample N (`\\descN`) is marked `[TBD]`. If the underlying FDZ extract is truly unavailable, then the 130,000 figure must itself be an approximation of an older extract and should also be re-verified once the data arrive. The paper should either (a) commit to the 130,000 number and remove the TBD placeholders, or (b) mark 130,000 as provisional as well. Currently the paper is neither consistent.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Commented-out 'was X' values signal the paper was rewritten but not recomputed",
+    "quote": "\\newcommand{\\descArsonCount}{[TBD]}     % Total arson attacks 2015--2021 (was 266)",
+    "explanation": "The comments `(was 173,126)`, `(was 58\\%)`, `(was 67\\%)`, `(was 39\\%)`, `(was 31\\%)`, `(was 18\\%)`, `(was ~2\\%)`, `(was 62\\%)`, `(was 11\\%)`, `(was 266)` reveal that a prior, fully populated version of the descriptive section existed and has been deliberately wiped pending re-verification. Paired with the county table that still shows 173,126, this strongly suggests an incomplete rewrite. A referee will not see the comments, only the `[TBD]` outputs -- but they will notice that one table reports real numbers drawn from the superseded sample and the other reports nothing.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Arson count: summary.md, the Treatment-section prose and the preamble disagree on whether 266 is current",
+    "quote": "The data capture \\descArsonCount{} arson attacks on refugee accommodations.",
+    "explanation": "In `review_results/01-main_review/summary.md` the research-summary notes `266 arson attacks (2015--2021)' as the headline figure; the preamble comment says `was 266' (implying the current value is unknown); the rendered sentence prints `The data capture [TBD] arson attacks'. If the author has not finalised this count, then the abstract-like framing of the paper as being about `arson attacks within 25km' relies on a count that cannot currently be stated. For a descriptive statistic of the *treatment variable itself*, this is a significant gap.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Appendix F is referenced in the body but exists only as a short half-page subsection",
+    "quote": "Appendix F provides details on the GDELT methodology.",
+    "explanation": "Section 6 (Mechanisms) points readers to `Appendix F' for GDELT news-coverage methodology. Appendix F (chunk 10) is only a single paragraph on `News Coverage Data' plus the severity-interaction figure `fig:severity_event'. It does not provide: (i) the exact theme codes / keyword filters used against GDELT GKG, (ii) the matching procedure linking GDELT records to specific arson incidents, (iii) sample sizes or coverage rates (e.g. how many of the \\descArsonCount{} attacks received any GDELT coverage), (iv) how readership-weighted totals are constructed, (v) any validation against external newspaper archives. The reference `Appendix F provides details' therefore over-promises relative to what is actually there, and a referee will ask for the missing reproduction content.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Downstream claims that quietly depend on unreported magnitudes",
+    "quote": "The largest group by country of origin is Syrian nationals.",
+    "explanation": "Several qualitative claims in Section 4 are only meaningful against the concrete magnitudes the paper now hides. (i) `The largest group by country of origin is Syrian nationals' -- the magnitude of Syrian dominance matters for the heterogeneity section, which leans on a `Majority SYR/AFG' subsample; (ii) `Asylum for political refugees under Art.~16a of the Basic Law is very rarely granted (approximately \\descAsylumShare)' -- prints as `approximately [TBD]', which is unreadable; (iii) `a majority of applications (\\descApprovalRate) received a positive outcome' -- prints as `a majority of applications ([TBD]) received a positive outcome', which is doubly awkward because `a majority' is a qualitative claim that has been promoted to quantitative and then blanked. Each of these sentences becomes ungrammatical or meaningless under [TBD] substitution.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Introduction preamble comments contain unresolved structural markers",
+    "quote": "% STRUCTURE (per Bellemare): Hook → Question → Context/Method → Finding → Mechanism\n% [HOOK: Why it matters]\n...\n% [QUESTION]\n...\n% [CONTEXT + METHOD]\n...\n% [FINDING]\n...\n% [MECHANISM]",
+    "explanation": "The abstract and much of the introduction are interleaved with writing-guide structural markers (`% [HOOK]`, `% [QUESTION]`, `% [MECHANISM]`, `% STRUCTURE (per Bellemare)`, `% [LITERATURE 1: Discretion responds to outgroup violence...]`, `% [VALUE ADDED]`, `% [ROADMAP]`). These compile away, so they are not reader-visible. But they are signs that the author treats the paper as still-a-draft rather than ready for external circulation. A referee with access to source would note this; a coauthor would ask for them to be cleaned up before submission. Not a blocking issue, but consistent with the `TBD' pattern throughout.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Descriptive year-share sentence is incoherent once TBDs expand",
+    "quote": "Most of the application decisions occurred in 2016 and 2017 (\\descYearSixteenSeventeen); an additional \\descYearNineteen{} of decisions fall in 2019, reflecting applications filed in late 2018 whose decisions were recorded the following year.",
+    "explanation": "As printed, this sentence reads `Most of the application decisions occurred in 2016 and 2017 ([TBD]); an additional [TBD] of decisions fall in 2019'. Without the numbers the sentence fails to deliver its own claim -- `Most' is asserted without proof, and `an additional' has no referent. This is one of the most obvious proof-reading failures that would surface in a first-read pass. (Relates also to the fact that 2019 decisions are included in the descriptive sample despite the estimation sample being 2016--2018, which the preamble comment `was 62\\%' confirms was previously reported.)",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Descriptive table also contains year rows inconsistent with the estimation sample window",
+    "quote": "Year 2016 & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\\nYear 2017 & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\\nYear 2018 & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\\nYear 2019 & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\",
+    "explanation": "The stub descriptive table includes a `Year 2019' row. The paper explicitly states the estimation sample is 2016--2018 and the descriptive sample is applications `filed between 2016 and 2018' (per the table note), yet 2019 is listed as a separate year. The prose even tries to rationalise: `\\descYearNineteen{} of decisions fall in 2019, reflecting applications filed in late 2018 whose decisions were recorded the following year.' Once the true numbers arrive the table note must be updated to say `filed 2016--2018, decisions may fall in 2019', or the 2019 row must be dropped. The current stub leaves this unresolved.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Stub table's 'Muslim-majority country' and 'Asylum' rows imply variables not discussed elsewhere",
+    "quote": "Muslim-majority country & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\\n...\n- Asylum & [TBD] & [TBD] & 0 & 1 & [TBD] \\\\",
+    "explanation": "The stub `tbl_desc_appl.tex` has rows for `Muslim-majority country` and `- Asylum`. Neither term is defined in the body text (which instead uses `MENA`, `Syrian`, `Afghan`, and `Art.~16a`). When the real numbers are filled in, variable definitions will be needed, or the table/body text will be unaligned. Right now both sides are placeholders so the mismatch is hidden. Additionally, the subsidiary-protection SD in the archived presentation (0.71, >1 for a 0/1 variable) and refugee-status SD (1.02, also >1) suggest that the underlying table formatting may have reported shares of applicants rather than binary indicators -- the author will need to re-derive consistent statistics.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Explicit 'PRELIMINARY VERSION' banner is commented out on a draft with widespread TBDs",
+    "quote": "% \\begin{center}\n% \\textbf{PRELIMINARY VERSION. DO NOT CITE OR CIRCULATE.}\n% \\end{center}",
+    "explanation": "The title page's `PRELIMINARY VERSION. DO NOT CITE OR CIRCULATE.' banner is commented out, so the compiled paper carries no warning. Given the ten unresolved `[TBD]` placeholders, the stub Table 1, and the author's own preamble comment that the FDZ data has not yet arrived, the paper should at minimum restore this banner while circulating to reviewers. A referee reading a version without the banner but with visible `[TBD]` throughout will treat the inconsistency as a second-order embarrassment on top of the missing numbers.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Counties cited in prose (0.17, 0.12, 10%, 11%) come from the same old-N table the author otherwise labels TBD",
+    "quote": "On average, arson attacks in the county of residence occurred 0.17 times in the month prior to application, compared to 0.12 times in the county where the application was processed. AfD vote shares are also lower in branch office counties (10\\% vs.\\ 11\\%), consistent with BAMF offices being located predominantly in larger, more urban counties where far-right vote shares tend to be lower.",
+    "explanation": "These prose statistics match the *old* (N = 173,126) county table cell-for-cell. If the preamble's TBDs reflect a genuine data refresh, these sentences are likewise stale and must be regenerated alongside the population size, share figures, and arson count. If they are *not* stale, then the TBDs should be filled in (since the same underlying extract presumably yields those descriptives too). Either way, the draft is internally inconsistent about which numbers are live and which are pending.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Back-of-the-envelope in Conclusion scales from 130,000 to 'roughly 650,000 in the full population'",
+    "quote": "The estimation sample contains approximately 130,000 applicants (a 20\\% random sample of the registry), implying roughly 650,000 applicants in the full population over the sample period.",
+    "explanation": "The conclusion performs a policy-magnitude calculation that takes the event-study N (130,000), multiplies by five to recover `the full population', and then multiplies by the effect size (`1.8 pp average') to report `on the order of 3.5 pp' or `approximately 5.6 pp' cumulative. If the event-study N is itself revised (e.g. once the FDZ data lands and the descriptive N changes from the old 173,126 to something else), the 130,000 and the 650,000 both shift. Because the paper headlines this calculation in its Conclusion, any placeholder uncertainty in the descriptive-sample N propagates directly into the paper's policy takeaway.",
+    "comment_type": "logical"
+  },
+  {
+    "title": "Footnote asserting specific 2016 Syrian approval counts may also need re-verification",
+    "quote": "In 2016, only 167 of 266,866 Syrian applications were rejected, but only 165,754 received full protection status---the remainder received subsidiary protection, which restricts family reunification.",
+    "explanation": "This footnote cites precise counts (167, 266,866, 165,754) for 2016 Syrian applications but does not cite a source. Given that every other descriptive statistic in the section is currently `[TBD]`, the provenance of these sharp numbers is unclear -- they may come from published BAMF statistics (external) rather than the AZR 20% sample, but the paper does not say so. A referee will ask whether these are BAMF published counts or AZR-derived counts, and if the latter, whether they have been re-verified against the updated extract.",
+    "comment_type": "logical"
+  }
+]

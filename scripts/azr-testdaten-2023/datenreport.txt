@@ -1,0 +1,990 @@
+Datenreport zum
+AZR-Forschungsdatensatz 2023
+Veröffentlichungen des BAMF-FDZ
+01/2024
+Patrick Gleiser / Tina Hinz
+Forschung
+Forschungs
+DatenZentrum
+BAMF2Zusammenfassung
+Zusammenfassung
+Für wissenschaftliche Forschungsvorhaben werden ano-
+nymisierte Daten des Ausländerzentralregisters (AZR) in
+Form des AZR-Forschungsdatensatzes 2023 durch das
+BAMF-Forschungsdatenzentrum bereitgestellt. Das AZR
+ist eines der größten Register in Deutschland und enthält
+Informationen über Ausländerinnen und Ausländer, die sich
+in Deutschland aufhalten oder aufgehalten haben. Es dient
+allen an der Verwaltung beteiligten Behörden zur Durch-
+führung von ausländer- und asylrechtlichen Aufgaben,
+sowie als Informationsquelle und Entscheidungsgrundlage.
+For scientific research projects, the BAMF Research Data
+Center provides anonymized data from the Central Register
+of Foreigners (AZR) called the AZR Research Dataset 2023.
+The AZR is one of the largest registers in Germany and
+contains information on foreigners who are residing or have
+resided in Germany. It is used by authorities to carry out
+tasks related to immigration and asylum law, as well as a
+source of information and a basis for decision-making.
+Abstract
+Der AZR-Forschungsdatensatz 2023 basiert auf einer
+20 %-Zufallsstichprobe aller volljährigen Personen, die
+zum Stichtag 31.12.2023 im AZR enthalten sind. Mit dem
+Datensatz können quantitative Analysen zu Fragestellun-
+gen im Bereich der Migrations- und Integrationsforschung
+durchgeführt werden.
+Schlagworte: Migration, Integration, Migrationsforschung,
+prozessproduzierte Daten, Datendokumentation
+The AZR Research Dataset 2023 is based on a 20 % random
+sample of persons of legal age who are registered in the
+AZR as of December 31 2023. The dataset enables quan-
+titative analyses in the field of migration and integration
+research.
+Keywords: migration, integration, migration research,
+process-produced data, data documentation3Inhaltsverzeichnis
+Inhaltsverzeichnis
+Zusammenfassung / Abstract 2
+AZR-Forschungsdatensatz 2023 auf einen Blick 4
+1 Einleitung 5
+2 Datengrundlage und Stichprobenziehung 6
+2.1 Das Ausländerzentralregister 6
+2.2 Grundgesamtheit und Stichprobenziehung 6
+3 Inhalt, Speicherart und Aufbau 7
+3.1 Module und Merkmale 7
+3.2 Speicherart und Datenstruktur 7
+3.2.1 Speicherart 7
+3.2.2 Datenstruktur 9
+4 Anonymisierung der AZR-Stichprobe 10
+4.1 Stichprobenabgrenzung 10
+4.2 Informationsreduzierende Verfahren 10
+5 Regionale Analysen mit dem AZR-Forschungsdatensatz 2023 12
+5.1 Zuordnung von Bundesland- und Kreisinformationen 12
+5.2 Einschränkungen 13
+6 Änderungen im Vergleich zum AZR-Forschungsdatensatz 2021 14
+7 Datenzugang 15
+7.1 Voraussetzung 15
+7.2 Weitere Schritte zur Datennutzung 15
+7.3 Datennutzung am Gastwissenschaftsarbeitsplatz 15
+Literaturverzeichnis 16
+Abkürzungsverzeichnis 17
+Anhang 184AZR-Forschungsdatensatz 2023 auf einen Blick
+AZR-Forschungsdatensatz 2023 auf einen
+Blick
+Name AZR-Forschungsdatensatz 2023
+Datensatzversion 1.0
+DOI 10.48570/bamf.fdz.azr2023.on.1.0
+Untersuchungseinheit Ausländische Personen, die mindestens 18 Jahre alt sind und nach § 2 AZRG im Ausländerzentralregister erfasst
+werden. Dazu zählen vor allem Personen aus Dritt- und EU-Staaten mit einer Aufenthaltsdauer von mindestens
+drei Monaten sowie Personen, die ein Asylgesuch geäußert oder einen Asylantrag gestellt haben.
+Stichtag 31. Dezember 2023
+Stichprobe 20 %-Zufallsstichprobe aller volljährigen Personen im AZR
+Dateiformate .dta (Stata), .rds (R)
+Dateistruktur Modularisiert
+Datenzugang Gastaufenthalt nach Antragstellung und Vertragsunterzeichnung
+Anonymisierungsgrad Faktisch anonymisiert
+Zitierung des Datensatzes Gleiser, P. & Salas Escobar, C. (2024). AZR-Forschungsdatensatz 2023 (Version 1.0, Datensatz des BAMF-FDZ).
+Nürnberg. Bundesamt für Migration und Flüchtlinge. https://doi.org/10.48570/bamf.fdz.azr2023.on.1.0
+Quellenangabe für Tabellen und Grafiken:
+Quelle: AZR-Forschungsdatensatz 2023 (Version 1.0) (doi: 10.48570/bamf.fdz.azr2023.on.1.0), eigene Berechnun-
+gen
+Zitierung der Datendokumentationen Gleiser, P. & Hinz, T. (2024). Datenreport zum AZR-Forschungsdatensatz 2023 (Veröffentlichungen des BAMF-FDZ
+01/2024). Nürnberg. Bundesamt für Migration und Flüchtlinge.
+https://doi.org/10.48570/bamf.fdz.voe.01/2024.d.2024.azrdatenreport.1.0
+Gleiser, P., Salas Escobar, C. & Hinz, T. (2024). Codebuch zum AZR-Forschungsdatensatz 2023 (Veröffentlichungen
+des BAMF-FDZ 02/2024). Nürnberg. Bundesamt für Migration und Flüchtlinge.
+https://doi.org/10.48570/bamf.fdz.voe.01/2024.d.2024.azrcodebuch.1.05Einleitung
+1 Einleitung
+Das Ausländerzentralregister (AZR) ist das zentrale Register
+zur Durchführung von ausländer- und asylrechtlichen
+Vorschriften in Deutschland. Mit dem AZR-Forschungs-
+datensatz 2023 sind diese Daten für die Wissenschaft
+zugänglich und ermöglichen die Analyse von Fragestellun-
+gen im Bereich der Migrations- und Integrationsforschung.
+Der AZR-Forschungsdatensatz 2023 ist eine anonymi-
+sierte 20%-Stichprobe aller volljährigen ausländischen
+Personen aus dem AZR. Die Größe des Stichprobenumfangs
+erlaubt umfassende Analysen nach Staatsangehörigkeiten,
+Geschlecht, Altersgruppen und Aufenthaltsgründen. Regi-
+onale Auswertungen können auf Ebene der Bundesländer,
+Landkreise und Behörden erfolgen. Das inhaltliche Analyse-
+potenzial umfasst 18 Themenblöcke und ermöglicht unter
+anderem Auswertungen hinsichtlich
+ des gesamten Migrationsverlaufes in räumlicher und
+zeitlicher Perspektive
+ Art, Veränderungen und Gültigkeitszeiträume von verge-
+benen Aufenthaltstiteln, Duldungen und Asylstatus
+ soziodemographischer Merkmale und Staatsangehörig-
+keiten
+ Bildung und Sprachkenntnissen sowie Berufserfahrun-
+gen von Asylsuchenden
+ räumlicher Verteilung und Mobilität ausländischer
+Personen innerhalb Deutschlands.
+Dieser Datenreport beschreibt sowohl den AZR-
+Forschungs datensatz 2023 in Version 1.0 (AZR-Forschungs-
+datensatz 2023, https://doi.org/10.48570/bamf.fdz.azr2023.
+on.1.0) als auch allgemeine Informationen zur Datengrund-
+lage. Zusätzlich dokumentiert er die Änderungshistorie zum
+AZR-Forschungsdatensatz 2021 und erläutert den Daten-
+zugang.
+Mit Hilfe des Datenreports sollen Forschende vorab beur-
+teilen können, ob der AZR-Forschungsdatensatz 2023 für
+die Beantwortung ihrer Forschungsfragen geeignet ist und
+in welchem Umfang dieser für deren wissenschaftliches
+Forschungsvorhaben nutzbar ist. Des Weiteren dient er als
+Nachschlagewerk und soll Forschende bei der Vorbereitung
+ihrer Arbeit mit dem Datensatz unterstützen.
+Für detaillierte Informationen zu allen im Datensatz ent-
+haltenen Merkmalen stellt das Forschungsdatenzentrum
+des Bundesamts für Migration und Flüchtlinge (BAMF-FDZ)
+darüber hinaus ein umfangreiches Codebuch (Gleiser et al.,
+2024) zur Verfügung. Vor einer Antragsstellung empfiehlt
+das BAMF-FDZ beide Dokumentationen heranzuziehen und
+einen Beratungstermin zu vereinbaren.6Datengrundlage und Stichprobenziehung
+2 Datengrundlage und Stichprobenziehung
+2.1 Das Ausländerzentralregister
+Das AZR ist eines der größten Register in Deutschland.
+Rechtsgrundlage ist das Gesetz über das Ausländerzentral-
+register (AZRG) zusammen mit der Verordnung zur Durch-
+führung des Gesetzes über das Ausländerzentralregister
+(AZRG-DV) und der Allgemeinen Verwaltungsvorschrift
+zum Gesetz über das Ausländerzentralregister (AZRG-VV).
+Das AZR enthält alle ausländerrechtlich relevanten Infor-
+mationen über ausländische Personen, die sich in Deutsch-
+land aufhalten oder aufgehalten haben. Dazu zählen Perso-
+nen, die ein Asylgesuch geäußert, einen Asylantrag gestellt
+haben, unerlaubt eingereist sind oder eine Aufenthaltsdauer
+von über drei Monaten aufweisen.1 Nicht mehr aufhältige
+Personen umfassen Fortgezogene und Verstorbene.
+Das Register dient allen beteiligten Behörden zur Durch-
+führung ausländer- und asylrechtlicher Aufgaben sowie als
+Informationsquelle und Entscheidungsgrundlage. Die Erfas-
+sung von Informationen erfolgt hauptsächlich dezentral in
+den übermittlungsbefugten Behörden. Hierzu gehören allen
+voran Ausländerbehörden sowie Außenstellen des Bundes-
+amts für Migration und Flüchtlinge (BAMF), aber auch
+Dienststellen der Agentur für Arbeit, der Polizei und andere
+öffentliche Stellen. Im AZR werden alle übermittelten Ein-
+träge zentral zusammengeführt, verwaltet und ausgewertet.
+Personen und deren Einträge werden nur solange im AZR
+gespeichert, wie es für die Aufgabenerledigung der Behör-
+den notwendig ist. Anschließend werden alle gespeicherten
+Informationen einer Person gelöscht. Dies betrifft Auslän-
+derinnen und Ausländer, die sich seit mindestens zehn Jah-
+ren nicht mehr in Deutschland aufhalten, seit mindestens
+fünf Jahren verstorben sind oder eingebürgert wurden.
+Die Datenqualität des Registers hängt vor allem von den
+fachlichen und technischen Prozessen bei der Datenerfas-
+sung und Übermittlung der meldenden Behörden an das
+AZR ab. Dieser Datenfluss wird kontinuierlich optimiert und
+Inkonsistenzen anhand regelmäßiger Datenbereinigungen
+korrigiert. Ein weiterer Aspekt zur Datenqualität ist die
+Einhaltung von Meldepflichten der ausländischen Perso-
+nen. Beispielsweise können Umzüge nur korrekt abgebil-
+det werden, wenn die betroffenen Personen diese auch
+ordnungsgemäß melden. Spezifische Informationen zur
+1 Eine detaillierte Liste aller im AZR enthaltenen Personen ist in
+§ 2 AZRG aufgeführt.
+Datenqualität einzelner Merkmale finden sich im Codebuch
+(Gleiser et al., 2024).
+Zum Stichtag 31. Dezember 2023 sind im AZR Informa-
+tionen zu 19.294.455 volljährigen ausländischen Einzel-
+personen enthalten, welche die Datenbasis für den AZR-
+Forschungsdatensatz 2023 bilden.
+2.2 Grundgesamtheit und
+Stichprobenziehung
+Die Grundgesamtheit des AZR-Forschungsdatensatzes
+2023 umfasst alle aufhältigen und nicht mehr aufhältigen
+volljährigen Personen, die zum Stichtag 31. Dezember 2023
+im AZR enthalten waren (19.294.455 Personen).2 Aus dieser
+Grundgesamtheit wurde eine 20 %-Zufallsstichprobe gezo-
+gen. Diese umfasst insgesamt 3.852.235 Einzelpersonen.
+Im Anschluss wurden aus datenschutzrechtlichen Gründen
+folgende Personengruppen von der Stichprobe ausge-
+schlossen:
+ Personen, welchen aufgrund fehlender Informationen
+zum Geburtsdatum keine Volljährigkeit nachgewiesen
+werden konnte.
+ Personen, die sich für eine Beschäftigung aus religiösen
+Gründen in Deutschland aufhalten.
+ Personen, welche zu irgendeinem Zeitpunkt einen Auf-
+enthaltstitel, eine Duldung oder eine Wohnsitzauflage
+im Zusammenhang mit einer Strafverfolgung hatten.
+Nach Ausschluss umfasst der AZR-Forschungsdatensatz
+2023 insgesamt 3.849.298 Personen.
+2 Im AZR sind auch Minderjährige enthalten. Aus datenschutzrechtli-
+chen Aspekten wird bei der Erstellung des AZR-Forschungsdatensat-
+zes 2023 auf Minderjährige verzichtet.7Inhalt, Speicherart und Aufbau
+3 Inhalt, Speicherart und Aufbau
+3.1 Module und Merkmale
+Der AZR-Forschungsdatensatz 2023 besteht aus insgesamt
+18 Themenblöcken (nachfolgend Module genannt). Diese
+Module umfassen hauptsächlich Informationen zur Sozio-
+demographie, zum melde-, asyl- und aufenthaltsrechtlichen
+Status sowie zu Bildung und Beruf. Jedes Modul enthält
+einen Personenidentifikator (ID), welcher eine personenbe-
+zogene Verknüpfung zwischen allen Modulen ermöglicht.
+Einige Module enthalten sogenannte Zusatzmerkmale,
+welche besonders sensible Informationen beinhalten. Aus
+datenschutzrechtlichen Gründen werden diese nur bei
+begründeter Erforderlichkeit bereitgestellt. Eine ausführli-
+che Auflistung aller Module inklusive enthaltener Merkmale
+beinhaltet Tabelle A1 im Anhang. Ausführliche Informati-
+onen zu den Merkmalen des AZR-Forschungsdatensatzes
+2023 sind im Codebuch (Gleiser et al., 2024) verfügbar.
+3.2 Speicherart und Datenstruktur
+Die Module des AZR-Forschungsdatensatzes 2023 liegen je
+nach Speicherart in unterschiedlichen Datenstrukturen vor.
+3.2.1 Speicherart
+Die Speicherart beschreibt nach welchem Verfahren die
+Daten im Register gespeichert werden. Insgesamt kann
+zwischen folgenden Speicherarten unterschieden werden:
+ Aktive Daten: Die Merkmale bilden nur den aktu-
+ellsten Datenstand für die jeweilige Person ab. In der
+Vergangenheit gespeicherte Merkmalsausprägungen
+werden bei Änderungen stets überschrieben und sind
+nicht mehr verfügbar. Eine retrospektive Analyse dieser
+Sachverhalte ist daher nicht möglich. Ein Beispiel ist das
+Merkmal ‚Familienstand‘ (p_fam) des Moduls P Person-
+endaten. Ändert sich aufgrund einer Heirat der Familien-
+stand einer Person von ‚ledig‘ zu ‚verheiratet‘, wird dieses
+Merkmal mit dem aktuellen Zustand überschrieben.
+ Mehrfacheintragungen: Bei Mehrfacheintragungen
+kann ein Merkmal mehrfach für dieselbe Person mit
+unterschiedlichen Ausprägungen befüllt sein. Dabei ist
+für die Person pro zutreffender Ausprägung jeweils eine
+eigene Datenzeile befüllt. Ein Beispiel ist das Merkmal
+‚Art des Ausweisdokuments‘ (ad_pass) des Moduls AD
+Ausweisdokument. Eine Person kann mehrere Aus-
+weisdokumente führen (beispielsweise einen Reisepass
+sowie einen Personalausweis) und erhält entsprechend
+für jedes Dokument eine eigene Datenzeile.
+ Historisierte Daten: Für historisierte Merkmale liegen
+pro Person sowohl vergangene als auch die aktuellste
+Ausprägung eines Merkmals jeweils in eigenen Daten-
+zeilen vor. Dies ermöglicht eine chronologische Analyse
+der Sachverhalte. Ein Beispiel ist das Merkmal ‚Titel:
+Aufenthalts- und Niederlassungserlaubnis‘ (ane_titel)
+des Moduls ANE Aufenthalts- und Niederlassungs-
+erlaubnis: Erhält eine Person einen neuen Aufenthalts-
+titel oder eine Niederlassungserlaubnis, so wird dafür
+immer eine neue Datenzeile angelegt. Aufenthaltstitel
+und Erlaubnisse aus der Vergangenheit bleiben gespei-
+chert. In anderen Worten, die gesamte Historie bis zum
+Zeitpunkt der Stichprobenziehung ist ersichtlich.
+Module des AZR-Forschungsdatensatzes 2023
+Personendaten (P)
+Ausweisdokument (AD)
+Meldestatus (M)
+Aufenthalts- und Niederlassungserlaubnis (ANE)
+Duldungsstatus (DUL)
+Ankunftsnachweis (AKN)
+Aufenthaltsgestattung (AGE)
+Entscheidung der BA zur Erwerbstätigkeit (BA)
+Rechtsstellung: heimatloser Ausländer (RHA)
+Rechtsstellung: im Ausland anerkannter Flüchtling (RF)
+Ausreisenachweis (ARN)
+Ausreiseförderung (ARF)
+Bildung (BIL): Schulbildung (S), Ausbildung (AU), Studium
+(ST) & Beruf (B)
+Sprache (SP)
+Integrationsmaßnahmen (IM)
+Asyl (AS)
+Wohnsitzauflage (WSA)
+Visum (VIS)8Inhalt, Speicherart und Aufbau
+ Episodische Daten: Bei episodisch erfassten Merkma-
+len werden ebenfalls mehrere Einträge zu einer Person
+gespeichert, jedoch werden diese Daten in der Regel nur
+einmalig abgefragt und nicht fortlaufend aktualisiert.
+Somit sind die Angaben zum Zeitpunkt der Datener-
+fassung aktuell, aber nicht per se zum Zeitpunkt der
+Stichprobenziehung des AZR-Forschungsdatensatzes
+2023. Dies betrifft insbesondere retrospektive Datener-
+fassungen zu Schulbesuchen, Studium oder Berufserfah-
+rungen.
+In Tabelle 1 ist zu jedem Modul die Speicherart, sowie die
+Anzahl an Einträgen und Personen vermerkt.
+Tabelle 1: Module, Speicherart und Fallzahlen
+Modulbezeichnung Speicherart Anzahl Einträge Anzahl Personen
+Personendaten (P) Aktiv 3.849.298 3.849.298
+Ausweisdokument (AD) Mehrfacheintragung 5.055.863 2.791.352
+Meldestatus (M) Historisiert 10.330.444 3.772.281
+Aufenthalts- und Niederlassungserlaubnis (ANE) Historisiert 6.722.875 1.941.466
+Duldungsstatus (DUL) Historisiert 1.371.361 180.317
+Ankunftsnachweis (AKN) Historisiert 173.793 171.730
+Aufenthaltsgestattung (AGE) Aktiv 371.123 371.123
+Entscheidung der BA zur Erwerbstätigkeit (BA) Episodisch 121.865 114.551
+Rechtsstellung: heimatloser Ausländer (RHA) Aktiv 585 585
+Rechtsstellung: im Ausland anerkannter Flüchtling (RF) Aktiv 147 147
+Ausreisenachweis (ARN) Episodisch 12.552 11.720
+Ausreiseförderung (ARF) Mehrfacheintragung 3.678 2.521
+Bildung (BIL): Schulbildung (S) Episodisch 262.229 185.077
+Bildung (BIL): Ausbildung (AU) Episodisch 72.427 56.398
+Bildung (BIL): Studium (ST) Episodisch 60.566 49.496
+Bildung (BIL): Beruf (B) Episodisch 571.821 189.056
+Sprache (SP) Mehrfacheintragung 866.308 374.565
+Integrationsmaßnahmen (IM) Historisiert 298.851 136.036
+Asyl (AS) Historisiert 1.904.873 831.603
+Wohnsitzauflage (WSA) Historisiert 49.500 46.894
+Visum (VIS) Historisiert 1.359 1.349
+Hinweise: ‚Anzahl Einträge‘ beinhaltet die Gesamtzahl aller Einträge (Datenzeilen) im jeweiligen Modul, wohingegen ‚Anzahl Personen‘ die Anzahl der einzel-
+nen Personen angibt. Für Module, die historisiert, episodisch oder mit Mehrfacheintragungen vorliegen, können also mehrere Einträge pro Person gespeichert
+werden. Das Modul BIL Bildung besteht aus vier einzelnen Untermodulen: Schulbildung (S), Ausbildung (AU), Studium (ST) und Beruf (B). Details sind im
+Codebuch (Gleiser et al., 2024) zu finden.9Inhalt, Speicherart und Aufbau
+Tabelle 2: Beispielhafte Datenstruktur am Modul M Meldestatus
+ID Meldestatus Ereignisdatum Bundesland Kreis (Zusatzmerkmal) Meldende Behörde
+(Zusatzmerkmal)
+1 Ersteinreise 20020913 Nordrhein-Westfalen Solingen, Klingenstadt STV Solingen
+1 Fortzug ins Ausland 20040728 Nordrhein-Westfalen Solingen, Klingenstadt STV Solingen
+2 Ersteinreise 19990812 Nordrhein-Westfalen Dortmund, Stadt BAMF-Außenstelle Dortmund
+2 Zuzug von Ausländerbehörde 19991004 Nordrhein-Westfalen Siegen-Wittgenstein STV Siegen
+2 Zuzug von Ausländerbehörde 19991014 Nordrhein-Westfalen Unna ZAB Kreis Unna
+2 Fortzug nach unbekannt 20000731 Nordrhein-Westfalen Unna ZAB Kreis Unna
+3 Ersteinreise 19720901 Niedersachsen Celle KRV Celle
+3 Zuzug von Ausländerbehörde 19801001 Niedersachsen Celle KRV Celle
+4 Ersteinreise 20150312 Nordrhein-Westfalen Bielefeld, Stadt BAMF-Außenstelle Bielefeld
+4 Zuzug von Ausländerbehörde 20150520 Nordrhein-Westfalen Bielefeld, Stadt ZAB und EAE Bielefeld
+4 Zuzug von Ausländerbehörde 20150608 Nordrhein-Westfalen Oberbergischer Kreis KRV Oberbergischer Kreis
+Hinweis: Bei dieser Tabelle handelt es sich um ein fiktives Beispiel der Datensatzstruktur im Modul M Meldestatus.
+3.2.2 Datenstruktur
+Die Datenstruktur beschreibt, in welcher Form die Daten
+im AZR-Forschungsdatensatz 2023 aufgebaut sind. Je nach
+Speicherart liegen die Daten in folgenden zwei Strukturfor-
+men vor.
+ Aktive Module haben pro Person eine Datenzeile, und
+beinhalten in der Regel mehrere Merkmale. Beispiels-
+weise enthält das Modul P Personendaten Daten zur
+Soziodemographie wie beispielsweise Geschlecht,
+Staatsangehörigkeit und Familienstand.
+ In historisierten und episodischen Modulen sowie
+in Modulen mit Mehrfacheintragungen kann es pro
+Person mehrere Datenzeilen geben. Diese bestehen in
+der Regel aus einem Sachverhalt (beispielsweise dem
+Meldestatus), einem Ereignisdatum (seit welchem der
+jeweilige Sachverhalt gültig ist), sowie Informationen zu
+der Behörde, die den jeweiligen Sachverhalt gemeldet
+hat (Name und regionale Zuordnungen). Bildungsdaten
+enthalten statt einem Ereignisdatum ein Beginn- und
+Enddatum. Beispielsweise enthält das Modul S Schulbil-
+dung jeweils Einträge zu den erlangten Schulabschlüs-
+sen einer Person sowie die Zeitpunkte zu denen die
+jeweilige Schulzeit begann und endete.
+Tabelle 2 veranschaulicht die Struktur von historisierten
+Daten beispielhaft anhand des Moduls M Meldestatus. Das
+Modul besitzt einen Personenidentifikator (ID), Informati-
+onen zum Meldestatus, sowie ein Ereignisdatum im Format
+(JJJJMMTT) und Informationen zur meldenden Behörde
+(Bundesland, Kreis und Name der meldenden Behörde).
+Personen sind über die ID differenzierbar. Pro Person ist
+die gesamte Meldehistorie erfasst. Tabelle 2 kann wie folgt
+gelesen werden: Am 13. September 2002 ist die Person mit
+ID 1 das erste Mal nach Deutschland eingereist und am 28.
+Juli 2004 ins Ausland fortgezogen. Beide Einträge wurden
+von der ‚STV Solingen‘ übermittelt. Die Struktur und der
+Aufbau von Datensätzen mit episodischen Verläufen und
+Mehrfacheinträgen ist identisch.10Anonymisierung der AZR-Stichprobe
+4 Anonymisierung der AZR-Stichprobe
+Um unbefugte Zugriffe auf die Daten und eine Re-Identi-
+fikation von Personen auszuschließen, wird der AZR-For-
+schungsdatensatz 2023 des BAMF mehreren Schutzmaß-
+nahmen unterzogen. Dazu zählt neben einem strukturierten
+Antragsprozess (siehe Kapitel 7) auch die Anonymisierung
+der Daten.
+Dieses Kapitel beschreibt die an den Rohdaten vorgenom-
+menen Anonymisierungsschritte zur faktischen Anonymi-
+sierung. Neben dem Ausschluss sensibler Personengrup-
+pen und Merkmale (siehe Kapitel 4.1) wurden zusätzlich
+informationsreduzierende Verfahren wie Vergröberung oder
+Löschung von Merkmalen bzw. Merkmalsausprägungen
+angewendet (siehe Kapitel 4.2). Zudem sind sensible Merk-
+male als Zusatzmerkmale klassifiziert und müssen mit einer
+ausführlichen Begründung des Datenbedarfs gesondert
+beantragt werden. Eine Liste aller Zusatzmerkmale kann
+Tabelle A1 im Anhang entnommen werden.
+4.1 Stichprobenabgrenzung
+ Abgrenzung relevanter Personengruppen: Der AZR-
+Forschungsdatensatz 2023 enthält ausschließlich aus-
+ländische Personen aus EU- und Drittstaaten, die zum
+Stichtag der Stichprobenziehung ein Mindestalter von
+18 Jahren aufweisen. Zudem wurden Personen mit Auf-
+enthaltstiteln aus religiösen Gründen sowie Personen,
+welche zu irgendeinem Zeitpunkt einen aufenthalts-
+rechtlichen Titel oder eine Duldung im Zusammenhang
+mit Strafverfolgung hatten, aus dem AZR-Forschungs-
+datensatz 2023 entfernt (siehe auch Kapitel 2.2).
+ Abgrenzung relevanter Merkmale: Besonders sensible
+Merkmale nach Artikel 9 DS-GVO wurden ausgeschlos-
+sen. Dazu zählen beispielsweise die Religionszugehörig-
+keit und die ethnische Herkunft.
+ Stichprobenziehung: Beim AZR-Forschungsdatensatz
+2023 handelt es sich um eine 20 %-Zufallsstichprobe
+(siehe Kapitel 2.2). Eine Stichprobenziehung schützt
+insofern vor Re-Identifikation, als dass aus einmalig
+vorkommenden Merkmalskombinationen in der Stich-
+probe nicht darauf geschlossen werden kann, dass diese
+auch in der Grundgesamtheit nur einmalig vorkommen.
+Rückschlüsse auf einzelne Personen sind daher nicht
+möglich.
+4.2 Informationsreduzierende
+Verfahren
+ Personenidentifikator (ID): Im Register werden auslän-
+dische Personen mit der AZR-Nummer als Identifikati-
+onsnummer erfasst. Für den AZR-Forschungsdatensatz
+2023 wird die AZR-Nummer durch eine ID ersetzt,
+welche dem Format für Globally Unique Identifier
+(GUID) entspricht. Die GUID bestehen aus insgesamt 36
+Zeichen, davon 32 Buchstaben/Ziffern aus dem Hexa-
+dezimalsystem (A-F/0-9) sowie vier Bindestrichen, z.B.
+der Form 111AAA11-A1A1-AAA1-A111-11111111A111.
+Durch den Austausch der AZR-Nummer mit dieser ID ist
+eine Zuordnung zum AZR nicht mehr möglich.
+ Geschlecht: Im AZR wird das Geschlecht in vier Katego-
+rien erhoben: weiblich, männlich, divers oder unbekannt.
+Im AZR-Forschungsdatensatz 2023 sind die Ausprägun-
+gen divers und unbekannt zusammengefasst, um eine
+Re-Identifikation auszuschließen.
+ Regionale Angaben: Jedem Eintrag im AZR ist eine
+meldende Behörde zugeordnet, bspw. ‚Stadtverwaltung
+Aalen‘. Im AZR-Forschungsdatensatz 2023 wird stan-
+dardmäßig das Bundesland der meldenden Behörde
+bereitgestellt, für ‚Stadtverwaltung Aalen‘ demnach
+‚Baden-Württemberg‘. Der Name der meldenden
+Behörde ‚Stadtverwaltung Aalen‘ oder der zugehörige
+Kreis, hier ‚Ostalbkreis‘, ist lediglich als Zusatzmerkmal
+verfügbar.
+ Datumsangaben: Fristdaten beziehen sich in der Regel
+auf die zeitlichen Begrenzungen des aufenthaltsrechtli-
+chen Status. Diese Begrenzungen sind häufig individuell
+und erhöhen daher das Identifikationspotenzial. Fristda-
+ten werden daher nur als Zusatzmerkmale bereitgestellt.
+ Geburts- und Sterbedaten: Liegen im Register taggenau
+im Format (JJJJMMTT) vor. Diese Angaben gelten jedoch
+als allgemeine Identifizierungsmerkmale gemäß DS-
+GVO und werden daher nur auf Monatsebene im Format
+(JJJJMM) bereitgestellt.11Anonymisierung der AZR-Stichprobe
+ Angaben zu Berufen: Berufsrelevante Informationen
+sind als 5-Steller nach der Klassifikation der Berufe
+(Bundesagentur für Arbeit, 2021) im AZR erfasst. Im
+Modul BIL Bildung des AZR-Forschungsdatensatzes
+2023 ist lediglich der Berufsbereich (1-Steller) bereitge-
+stellt. Als Zusatzmerkmal kann zudem die Berufsgruppe
+(3-Steller) beantragt werden.
+Zudem werden Aufenthaltstitel im Modul ANE ano-
+nymisiert, sofern diese einen direkten Rückschluss auf
+den Beruf einer Person ermöglichen (Titel im Sinne des
+§ 19c AufenthG). Die Anonymisierung erfolgt durch
+Vergröberung, indem die Aufenthaltstitel mit direktem
+Berufsbezug zusammengefasst werden.
+ Sprache und Sprachkenntnis: Die Sprache einer Per-
+son ist in Kombination mit der Sprachkenntnis eine
+besondere Kategorie gemäß Art. 9 DS-GVO, da diese
+Rückschlüsse auf Angehörige von Minderheiten und
+Ethnien ermöglicht. Im AZR-Forschungsdatensatz 2023
+sind Einträge zu Sprache und Sprachkenntnis daher nur
+verfügbar, wenn für eine Sprache mindestens 1.000 Ein-
+träge vorliegen. Insgesamt sind etwa 1,5% der Einträge
+anonymisiert. Die Merkmale Sprache und Sprachkennt-
+nis können als Zusatzmerkmal ohne Einschränkungen
+auf die Anzahl der Einträge bereitgestellt werden.12Regionale Analysen mit dem AZR-Forschungsdatensatz 2023
+5 Regionale Analysen mit dem
+AZR-Forschungsdatensatz 2023
+Das Ausländerzentralregister enthält keine regionalen
+Zuordnungen von Meldungen. Stattdessen wird zu jedem
+Eintrag im AZR lediglich die Behörde gespeichert, welche
+den jeweiligen Sachverhalt gemeldet hat. Beispielsweise
+kann ein Eintrag zur Ersteinreise im Meldestatus einer Per-
+son von der Behörde mit dem Namen ‚STV Aalen‘ gemeldet
+werden. Um das Analysepotential des AZR-Forschungs-
+datensatzes 2023 zu erweitern, wurde im Aufbereitungs-
+prozess jedes Modul um die regionalen Merkmale ‚Kreis-
+kennziffer‘ und ‚Bundesland‘ erweitert. Diese können für
+Forschungsprojekte als zusätzliche geographische Zuord-
+nungen von Meldungen genutzt werden. So verweist bei-
+spielsweise ‚Meldende Behörde (Kreis)‘ (zas_mb_kr) aus dem
+Modul AS Asyl darauf, dass für eine Person die Meldung
+‚Asylantrag gestellt‘ aus dem jeweiligen Kreis stammt. Der
+letzte Wohnort einer Person lässt sich am besten anhand
+des Merkmals ‚Aktenführende Behörde (Kreis)‘ (zp_mb_kr)
+des Moduls P Personendaten approximieren.3
+Im Rahmen der Datenaufbereitung wird die Kreiskennziffer
+anhand der meldenden Behörde zugeordnet. Die folgenden
+Abschnitte beschreiben den Zuordnungsprozess von mel-
+denden Behörden zur Kreiskennziffer und dem Bundesland.
+5.1 Zuordnung von Bundesland-
+und Kreisinformationen
+Die Kreisinformation im AZR-Forschungsdatensatz 2023
+bezieht sich jeweils auf den zugehörigen Landkreis, Stadt-
+kreis, Regionalverband oder die kreisfreie Stadt nach der
+Staats- und Gebietssystematik zum Stand 31. Januar 2023
+(Statistisches Bundesamt, 2024), in dem bzw. in der die
+jeweilige Behörde tätig ist. Sie ist jeweils mit den ersten fünf
+Ziffern des amtlichen Gemeindeschlüssels codiert.
+Insgesamt enthält der Forschungsdatensatz 2.047 verschie-
+dene meldende Behörden. Diese umfassen neben Auslän-
+derbehörden vor allem auch Erstaufnahmeeinrichtungen
+und Arbeitsagenturen. Im Aufbereitungsprozess konnten
+3 In der Regel übernimmt die jeweils zuständige Ausländerbehörde
+einer Region bei Zuzug die Aktenführung. Zur Analyse der regionalen
+Mobilität einer Person kann das Merkmal ‚Meldestatus‘ (m_stat) und
+die meldende Behörde ‚Meldende Behörde: Meldestatus‘ (zm_abh) aus
+dem Modul M Meldestatus herangezogen werden.
+2.025 der 2.047 Behörden eine Bundesland- und Kreisinfor-
+mation zugeordnet werden. Die Zuordnung basiert auf einer
+Adressdatei des Bundesverwaltungsamtes mit Anschriften
+von Behörden in Deutschland.
+Die Zuordnung erfolgt in mehreren Schritten: Das primäre
+Merkmal zur Zuordnung eines Landkreises ist die Postleit-
+zahl einer Behörde. Im ersten Schritt wurde jeder Postleit-
+zahl eine NUTS-3 Kennung der europäischen Klassifikation
+von Gebietseinheiten (European Commission, 2023) zuge-
+ordnet. Diese NUTS-3 Kennung entspricht in Deutschland
+der Ebene von Kreisen und kreisfreien Städten. Hierzu wird
+die zum Zeitpunkt der Stichprobenziehung am 31. Dezem-
+ber 2023 gültige Gebietsgliederung der Kreise verwendet
+(Statistisches Bundesamt, 2024).
+Insgesamt konnte über dieses Verfahren 1.927 Behörden
+eine eindeutige Kreiskennziffer zugeordnet werden. Für die
+verbliebenen Behörden war eine Zuordnung der NUTS-3
+Kennung nicht möglich. Hauptsächlich handelte es sich
+dabei um Postleitzahlen, welche häufig für große Insti-
+tutionen speziell vergeben werden und nicht im NUTS-3
+Register enthalten sind, wie beispielsweise ‚BAMF Zentrale
+Nürnberg‘.
+In einem zweiten Schritt wurden daher Kreiskennziffern für
+die fehlenden Behörden imputiert. Die Imputation erfolgte
+auf Grundlage der vorhandenen Ortsinformationen aus der
+Adressdatei des Bundesverwaltungsamtes. Dabei wurde für
+Behörden mit fehlender Kreisinformation jeweils jener Kreis
+imputiert, welcher bei anderen Behörden mit derselben
+Ortsinformation am häufigsten vorkam. Dadurch konnte
+88 weiteren Behörden eine Kreisinformation zugeordnet
+werden.
+Im dritten Schritt konnten durch manuelle Recherchen
+anhand von Namens- und Adressinformationen weitere 10
+Kreisinformationen zugeordnet werden. Für die restlichen
+22 Behörden war aufgrund unvollständiger Informationen
+keine Zuordnung möglich.
+In einem letzten Schritt wurde anhand der Kreiskennziffer
+die Bundeslandinformation zugeordnet.13Regionale Analysen mit dem AZR-Forschungsdatensatz 2023
+5.2 Einschränkungen
+Dieser Abschnitt erläutert mögliche Fehlzuordnungen bei
+der Zuordnung der Kreise aufgrund der getroffenen Annah-
+men.
+Die Grundlage für die Zuordnung ist die Anschrift der
+Behörde. Diese bezieht sich in der Regel auf die Behörde als
+Ganzes und nicht zwingend auf die konkret meldende Stelle
+innerhalb der Behörde. Ist die meldende Stelle räumlich
+woanders als die übergeordnete Behörde verortet, kann
+dies zu einer fehlerhaften Kreiszuordnung führen. Beispiels-
+weise kann eine meldende Stelle einerseits innerhalb eines
+allgemeinen Bürgerbüros eingegliedert sein, jedoch räum-
+lich außerhalb des Bürgerbüros und damit auch in einem
+anderen Landkreis liegen.
+Eine weitere Annahme wurde hinsichtlich der räumlichen
+Gliederung von Postleitzahlen und Kreisen getroffen. Inner-
+halb der Postleitzahl-NUTS-3 Zuordnung wurde für jede
+Postleitzahl eine eindeutige NUTS-3 Kennung vergeben
+(European Commission, 2020). Die Gebiete von Postleit-
+zahlen und Landkreisen sind jedoch in ihren Grenzen nicht
+deckungsgleich. Somit erstrecken sich einzelne Postleitzah-
+len über mehrere Kreise hinweg (z.B. liegt die Postleitzahl
+98746 sowohl in den Kreisen ‚Saalfeld-Rudolstadt‘ als auch
+‚Sonneberg‘). Innerhalb der Postleitzahl-NUTS-3 Zuord-
+nung wurde eine Postleitzahl jeweils jenem Kreis zuge-
+ordnet, welcher als geographischer Mittelpunkt betrachtet
+werden kann. Dies kann dazu führen, dass einzelne Behör-
+den einem benachbarten Kreis zugeordnet wurden.
+Das operative Gebiet einer meldenden Behörde entspricht
+in den meisten Fällen dem Landkreis in dem die Behörde
+ansässig ist. In Einzelfällen kann das operative Gebiet
+jedoch auch über den Landkreis hinausgehen oder ihn nicht
+komplett umfassen. So haben beispielsweise einige größere
+kreisangehörige Städte zusätzlich eine separate Auslän-
+derbehörde, oder mehrere Landkreise eine gemeinsame
+Ausländerbehörde. Ein Beispiel ist die ‚ZAB Lebach‘ im Kreis
+Saarlouis, welche über Saarlouis hinaus für das gesamte
+Saarland zuständig ist.14Änderungen im Vergleich zum AZR-Forschungsdatensatz 2021
+6 Änderungen im Vergleich zum
+AZR-Forschungsdatensatz 2021
+Das BAMF-FDZ hat bereits im Jahr 2021 den AZR-
+Forschungsdatensatz 2021 (Hammerl & Janik, 2021) für die
+Wissenschaft bereitgestellt. Der AZR-Forschungsdatensatz
+2023 ist ein aktualisiertes und überarbeitetes Datenprodukt
+und unterscheidet sich in einigen Aspekten vom vorherigen
+Datensatz. Diese sind im Folgenden aufgeführt.
+ Der Stichtag der Stichprobenziehung des AZR-
+Forschungsdatensatzes 2023 ist der 31. Dezember 2023.
+Der Stichtag der Stichprobenziehung des AZR-
+Forschungsdatensatzes 2021 ist der 30. Juni 2021.
+ Die Grundgesamtheit des AZR-Forschungsdatensatzes
+2023 schließt zusätzlich ausländische Personen mit
+einer EU-Staatsangehörigkeit ein. Im AZR-Forschungs-
+datensatz 2021 waren ausschließlich Personen aus
+Drittstaaten enthalten.
+ Es sind weitere Merkmale aus dem Register für die
+Forschung verfügbar: Hinzu kamen Merkmale zu den
+Themenblöcken Asylverfahren, Integrationsmaßnah-
+men, Sprache, Wohnsitzregelung und Visum. Bei einzel-
+nen Merkmalen sind neue Ausprägungen hinzugekom-
+men, beispielsweise neue Aufenthaltstitel (Modul ANE
+Aufenthalts- und Niederlassungserlaubnis).
+ Das Modul AGE Aufenthaltsgestattung liegt nun aktiv
+gespeichert vor. Im AZR-Forschungsdatensatz 2021 lag
+es historisiert vor.
+ Die Methoden der Anonymisierung sind im Ver-
+gleich zum vorherigen AZR-Forschungsdatensatz
+forschungsfreundlicher ausgestaltet ohne dabei den
+Anonymisierungsgrad zu verringern. Im AZR-For-
+schungsdatensatz 2021 wurden Beginn- und Enddaten
+zu Bildungsinformationen anonymisiert, wenn die
+Datumsangabe nach dem Stichtag der Stichproben-
+ziehung lag. Im AZR-Forschungsdatensatz 2023 entfällt
+diese Anonymisierungsmaßnahme. Ebenso werden
+Datumsangaben in den aufenthalts- und asylrechtlich
+relevanten Modulen nun taggenau bereitgestellt. Des
+Weiteren erfolgt für Merkmalsausprägungen keine fall-
+zahlbezogene Anonymisierung mehr. Ausnahme ist die
+Anonymisierung im Modul SP Sprache. Die Details sind
+im Codebuch (Gleiser et al., 2024) beschrieben.
+ Die Bezeichnung der fehlenden Werte wurde überarbei-
+tet und an die geänderte Datenstruktur und die Anony-
+misierungsmaßnahmen angepasst. Weitere Informatio-
+nen zu fehlenden Werten sind im Codebuch (Gleiser et
+al., 2024) zu finden.
+ Die Zuordnung von meldenden Behörden zu Landkrei-
+sen wurde überarbeitet und präzisiert (siehe Kapitel 5).
+ Ein Modul im AZR-Forschungsdatensatz 2023 enthält
+nun grundsätzlich alle Einträge einer Person. Auf eine
+Bereitstellung von Standardmodulen4 wurde verzichtet.
+ Der AZR-Forschungsdatensatz 2023 enthält weiterhin
+eine Reihe von Zusatzmerkmalen. Diese werden auf-
+grund von sensibleren bzw. kleinteiligeren Informatio-
+nen nur mit gesonderter Begründung bereitgestellt. Das
+Merkmal ‚Staat des Voraufenthalts‘ (Modul ANE Aufent-
+halts- und Niederlassungserlaubnis) ist nun grundsätz-
+lich im AZR-Forschungsdatensatz 2023 enthalten.
+4 Ein Standardmodul des AZR-Forschungsdatensatzes 2021 enthielt
+jeweils nur die letzte Meldung pro Person, anstelle der gesamten
+Biographie.15Datenzugang
+7 Datenzugang
+Der Datenzugang zum AZR-Forschungsdatensatz 2023
+ist kostenfrei, unterliegt jedoch rechtlichen Regelungen
+und muss daher immer beantragt werden. Die rechtlichen
+Voraussetzungen sind in Abschnitt 7.1 erläutert. Weitere
+Schritte zur Datennutzung beschreibt Abschnitt 7.2.
+7.1 Voraussetzung
+Für die Datennutzung sind folgende Antragsvoraussetzun-
+gen zu beachten:
+ Die Nutzung der Daten ist ausschließlich für wissen-
+schaftliche Forschungsvorhaben zu Migrations- oder
+Integrationsfragen zulässig.
+ Die Daten sind ausschließlich für staatliche oder staat-
+lich anerkannte Hochschulen oder sonstige überwie-
+gend aus öffentlichen Mitteln finanzierte Forschungs-
+einrichtungen in Deutschland zugänglich.
+ Für jedes Forschungsvorhaben ist ein separater Antrag
+zu stellen und ein Nutzungsvertrag abzuschließen.
+7.2 Weitere Schritte zur
+Datennutzung
+Das BAMF-FDZ bietet vor Antragstellung eine kostenfreie
+und individuelle Beratung zum AZR-Forschungsdatensatz
+2023 an. Nach Klärung aller relevanten Fragen ist ein Antrag
+auf Datenzugang über das Webportal des BAMF-FDZ ein-
+zureichen. In diesem Antrag muss das Forschungsvorhaben
+ausführlich beschrieben und die Notwendigkeit zur Nut-
+zung des AZR-Forschungsdatensatzes 2023 begründet wer-
+den. Dabei soll nachvollziehbar hervorgehen, weshalb die
+beantragten Forschungsdaten, d.h. die jeweiligen Module
+und/oder Zusatzmerkmale, für die Beantwortung der For-
+schungsfrage zielführend sind und somit erforderlich sind.
+Hierzu gehört insbesondere eine ausführliche Beschreibung
+der Zielsetzung, Forschungsfragen, grundlegender Hypo-
+thesen und der Forschungsmethoden. Zusatzmerkmale
+müssen aufgrund ihrer höheren Sensibilität gesondert
+begründet werden. Die Merkmalsliste in Tabelle A1 beinhal-
+tet auch die Information, ob es sich um ein Zusatzmerkmal
+handelt. Zudem muss der Bezug zu Migrations- oder Integ-
+rationsfragen im Antrag erläutert werden.
+Nach positiv beschiedener Antragstellung durch das BAMF-
+FDZ wird mit der Forschungseinrichtung der antragstel-
+lenden Person ein Nutzungsvertrag geschlossen. Nach
+Vertragsunterzeichnung können Termine zum Gastaufent-
+halt vereinbart werden. Sollten an einem Forschungsvor-
+haben mehrere datennutzende Forschungseinrichtungen
+beteiligt sein (Kooperationsprojekt), muss für jede dieser
+Forschungseinrichtungen ein separater Antrag gestellt und
+Nutzungsvertrag geschlossen werden.
+7.3 Datennutzung am
+Gastwissenschaftsarbeitsplatz
+Die Arbeit mit dem AZR-Forschungsdatensatz 2023
+unterliegt technisch-organisatorischen Maßnahmen. Dazu
+gehört, dass Datennutzende den AZR-Forschungsdatensatz
+2023 nach Vertragsunterzeichnung ausschließlich im
+Gastraum des BAMF-FDZ in Nürnberg analysieren dürfen.
+Hierzu ist eine vorherige Terminvereinbarung notwendig.
+(Aggregat-)Datensätze oder vorbereitete Skripte der Daten-
+nutzenden werden zunächst über eine sichere Datenaus-
+tauschplattform dem BAMF-FDZ übermittelt und vor der
+Bereitstellung am Gastwissenschaftsarbeitsplatz daten-
+schutzrechtlich geprüft. Im Anschluss an die Datenauswer-
+tung im Gastraum erfolgt zur Sicherstellung der Geheim-
+haltung der Daten eine Ergebniskontrolle (Outputkontrolle).
+Näheres hierzu ist in den Richtlinien für Gastaufenthalte im
+Forschungsdatenzentrum des Bundesamts für Migration
+und Flüchtlinge zu finden (BAMF-Forschungsdatenzentrum,
+2021; Janik, im Erscheinen).
+Weitere Details zur Beantragung der gewünschten Daten
+können der FDZ-Homepage www.bamf.de/fdz entnommen
+und im Rahmen einer Beratung geklärt werden.
+Das BAMF-FDZ ist daran interessiert, die Qualität seines
+Daten- und Dokumentationsangebots stetig auszubauen
+und zu verbessern. Senden Sie gerne ein Feedback mit Kri-
+tik, Anregungen oder Verbesserungsvorschlägen an
+fdz@bamf.bund.de.16Literaturverzeichnis
+Literaturverzeichnis
+BAMF-Forschungsdatenzentrum (2021). Richtlinien für Gastaufenthalte im Forschungsdatenzentrum des Bundesamt für Migration und
+Flüchtlinge (Arbeitshilfen des BAMF-FDZ 01/2021). Nürnberg. Bundesamt für Migration und Flüchtlinge.
+Bundesagentur für Arbeit (2021). Klassifikation der Berufe 2010 – überarbeitete Fassung 2020. Band 1: Systematischer und alphabetischer Teil
+mit Erläuterungen. Nürnberg. Bundesagentur für Arbeit.
+European Commission (2020). TERCET NUTS 2021-postcodes matching tables – Methodological notes (Version 2.0). https://ec.europa.eu/
+eurostat/web/gisco/geodata/administrative-units/postal-codes (08.08.2024).
+European Commission (2023). Postal Codes for DE (Version 4.1). https://gisco-services.ec.europa.eu/tercet/flat-files (24.11.2023).
+Gleiser, P., Salas Escobar, C. & Hinz, T. (2024). Codebuch zum AZR-Forschungsdatensatz 2023 (Veröffentlichungen des BAMF-FDZ 02/2024).
+Nürnberg. Bundesamt für Migration und Flüchtlinge. https://doi.org/10.48570/bamf.fdz.voe.01/2024.d.2024.azrcodebuch.1.0
+Hammerl, A. & Janik, L. (2021). Datenreport zum AZR-Forschungsdatensatz 2021 (Veröffentlichungen des BAMF-FDZ 01/2021). Nürnberg.
+Bundesamt für Migration und Flüchtlinge.
+Janik, L. (im Erscheinen). Gastaufenthalte im Forschungsdatenzentrum des Bundesamts für Migration und Flüchtlinge (Arbeitshilfen des
+BAMF-FDZ 01/2025). Nürnberg. Bundesamt für Migration und Flüchtlinge.
+Statistisches Bundesamt (2024). Staats- und Gebietssystematik. Stand: August 2024. https://www.destatis.de/DE/Methoden/
+Klassifikationen/Staat-Gebietsystematik/staatsangehoerigkeit-gebietsschluessel.html (13.08.2024).17Abkürzungsverzeichnis
+AufenthG Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern
+im Bundesgebiet (Aufenthaltsgesetz)
+AZR Ausländerzentralregister
+AZRG Gesetz über das Ausländerzentralregister
+AZRG-DV Verordnung zur Durchführung des Gesetzes über das Ausländerzentralregister
+AZRG-VV Allgemeine Verwaltungsvorschrift zum Gesetz über das Ausländerzentralregister und
+zur Verordnung zur Durchführung des Gesetzes über das Ausländerzentralregister
+BA Bundesagentur für Arbeit
+BAMF Bundesamt für Migration und Flüchtlinge
+DS-GVO Datenschutz-Grundverordnung
+BAMF-FDZ Forschungsdatenzentrum des Bundesamts für Migration und Flüchtlinge
+GUID Globally Unique Identifier
+NUTS Nomenclature des Unités territoriales statistiques (Klassifikation der Gebietseinheiten)
+Abkürzungsverzeichnis18Anhang
+Anhang
+Tabelle A1: Merkmalsübersicht
+Variablenname Bezeichnung Zusatzmerkmal
+Modul Personendaten (P)
+id ID
+p_staat1 Erste Staatsangehoerigkeit
+zp_staat2 Zweite Staatsangehoerigkeit X
+p_geschl Geschlecht
+p_famst Familienstand
+p_hkl Herkunftsland
+p_gbl Geburtsland
+p_geb_gr Geburtsdatum (JJJJMM)
+p_sterb_gr Sterbedatum (JJJJMM)
+p_ab_bl Aktenfuehrende Behoerde: Bundesland
+zp_ab_kr Aktenfuehrende Behoerde: Kreis X
+zp_ab Aktenfuehrende Behoerde X
+zp_epstaat1 Erste Staatsangehoerigkeit Ehe- oder Lebenspartner/-in X
+Modul Ausweisdokument (AD)
+id ID
+ad_art Art des Ausweisdokuments
+ad_ej Erfassungsjahr: Ausweisdokument (JJJJ)
+ad_staat Ausstellender Staat: Ausweisdokument
+ad_mb_bl Meldende Behoerde: Bundesland
+zad_mb_kr Meldende Behoerde: Kreis X
+zad_mb Meldende Behoerde: Ausweisdokument X
+Modul Meldestatus (M)
+id ID
+m_stat Meldestatus
+m_ed Ereignisdatum: Meldestatus (JJJJMMTT)
+m_mb_bl Meldende Behoerde: Bundesland
+zm_mb_kr Meldende Behoerde: Kreis X
+zm_mb Meldende Behoerde: Meldestatus X
+Modul Aufenthalts- und Niederlassungserlaubnis (ANE)
+id ID
+ane_art Art: Aufenthalts- und Niederlassungserlaubnis
+ane_titel Titel: Aufenthalts- und Niederlassungserlaubnis
+ane_staat Staat des Voraufenthalts
+ane_ed Ereignisdatum: Aufenthalts- und Niederlassungserlaubnis (JJJJMMTT)
+zane_fd Fristdatum: Aufenthalts- und Niederlassungserlaubnis (JJJJMMTT) X
+ane_mb_bl Meldende Behoerde: Bundesland
+zane_mb_kr Meldende Behoerde: Kreis X
+zane_mb Meldende Behoerde: Aufenthalts- und Niederlassungserlaubnis X19Anhang
+Variablenname Bezeichnung Zusatzmerkmal
+Modul Duldungsstatus (DUL)
+id ID
+dul_stat Duldungsstatus
+dul_ed Ereignisdatum: Duldungsstatus (JJJJMMTT)
+zdul_fd Fristdatum: Duldungsstatus (JJJJMMTT) X
+dul_mb_bl Meldende Behoerde: Bundesland
+zdul_mb_kr Meldende Behoerde: Kreis X
+zdul_mb Meldende Behoerde: Duldungsstatus X
+Modul Ankunftsnachweis (AKN)
+id ID
+akn_ed Ereignisdatum: Ankunftsnachweis (JJJJMMTT)
+zakn_fd Fristdatum: Ankunftsnachweis (JJJJMMTT) X
+akn_mb_bl Meldende Behoerde: Bundesland
+zakn_mb_kr Meldende Behoerde: Kreis X
+zakn_mb Meldende Behoerde: Ankunftsnachweis X
+Modul Aufenthaltsgestattung (AGE)
+id ID
+age_gest Aufenthaltsgestattung
+age_ed Ereignisdatum: Aufenthaltsgestattung (JJJJMMTT)
+age_mb_bl Meldende Behoerde: Bundesland
+zage_mb_kr Meldende Behoerde: Kreis X
+zage_mb Meldende Behoerde: Aufenthaltsgestattung X
+Modul Entscheidung der BA zur Erwerbstätigkeit (BA)
+id ID
+ba_ent Entscheidung der BA zur Erwerbstaetigkeit
+ba_ed Ereignisdatum: Entscheidung der BA zur Erwerbstaetigkeit (JJJJMMTT)
+zba_fd Fristdatum: Entscheidung der BA zur Erwerbstaetigkeit (JJJJMMTT) X
+ba_agb Arbeitgeberbindung
+ba_nb Nebenbestimmung
+ba_mb_bl Meldende Behoerde: Bundesland
+zba_mb_kr Meldende Behoerde: Kreis X
+zba_mb Meldende Behoerde: Entscheidung der BA zur Erwerbstaetigkeit X
+Modul Rechtsstellung: heimatloser Ausländer (RHA)
+id ID
+rha Rechtsstellung: heimatloser Auslaender
+Modul Rechtsstellung: im Ausland anerkannter Flüchtling (RF)
+id ID
+rf Rechtsstellung: im Ausland anerkannter Fluechtling
+Modul Ausreisenachweis (ARN)
+id ID
+arn Ausreisenachweis
+arn_aus Ausreisestaat: Ausreisenachweis
+arn_ziel Zielstaat: Ausreisenachweis
+arn_ed Ereignisdatum: Ausreisenachweis (JJJJMMTT)
+arn_mb_bl Meldende Behoerde: Bundesland
+zarn_mb_kr Meldende Behoerde: Kreis X
+zarn_mb Meldende Behoerde: Ausreisenachweis X20Anhang
+Variablenname Bezeichnung Zusatzmerkmal
+Modul Ausreiseförderung (ARF)
+id ID
+arf_art Ausreisefoerderung
+arf_staat Zielstaat: Ausreisefoerderung
+arf_ed Ereignisdatum: Ausreisefoerderung (JJJJMMTT)
+arf_mb_bl Meldende Behoerde: Bundesland
+zarf_mb_kr Meldende Behoerde: Kreis X
+zarf_mb Meldende Behoerde: Ausreisefoerderung X
+Modul Bildung (BIL): Schulbildung (S)
+id ID
+s_art Schulart
+s_abs Schulabschluss
+s_b_gr Beginndatum: Schulbildung (JJJJMM)
+zs_b Beginndatum: Schulbildung (JJJJMMTT) X
+s_e_gr Enddatum: Schulbildung (JJJJMM)
+zs_e Enddatum: Schulbildung (JJJJMMTT) X
+s_mb_bl Meldende Behoerde: Bundesland
+zs_mb_kr Meldende Behoerde: Kreis X
+zs_mb Meldende Behoerde: Schulbildung X
+Modul Bildung (BIL): Ausbildung (AU)
+id ID
+au_ber1 Berufsbereich: Ausbildung (KldB 1-Steller)
+zau_ber3 Berufsgruppe: Ausbildung (KldB 3-Steller) X
+au_b_gr Beginndatum: Ausbildung (JJJJMM)
+zau_b Beginndatum: Ausbildung (JJJJMMTT) X
+au_e_gr Enddatum: Ausbildung (JJJJMM)
+zau_e Enddatum: Ausbildung (JJJJMMTT) X
+au_mb_bl Meldende Behoerde: Bundesland
+zau_mb_kr Meldende Behoerde: Kreis X
+zau_mb Meldende Behoerde: Ausbildung X
+Modul Bildung (BIL): Studium (ST)
+id ID
+st_ber1 Berufsbereich: Studium (KldB 1-Steller)
+zst_ber3 Berufsgruppe: Studium (KldB 3-Steller) X
+st_b_gr Beginndatum: Studium (JJJJMM)
+zst_b Beginndatum: Studium (JJJJMMTT) X
+st_e_gr Enddatum: Studium (JJJJMM)
+zst_e Enddatum: Studium (JJJJMMTT) X
+st_mb_bl Meldende Behoerde: Bundesland
+zst_mb_kr Meldende Behoerde: Kreis X
+zst_mb Meldende Behoerde: Studium X
+Modul Bildung (BIL): Beruf (B)
+id ID
+b_ber1 Berufsbereich: Beruf (KldB 1-Steller)
+zb_ber3 Berufsgruppe: Beruf (KldB 3-Steller) X
+b_b_gr Beginndatum: Beruf (JJJJMM)
+zb_b Beginndatum: Beruf (JJJJMMTT) X
+b_e_gr Enddatum: Beruf (JJJJMM)21Anhang
+Variablenname Bezeichnung Zusatzmerkmal
+zb_e Enddatum: Beruf (JJJJMMTT) X
+b_mb_bl Meldende Behoerde: Bundesland
+zb_mb_kr Meldende Behoerde: Kreis X
+zb_mb Meldende Behoerde: Beruf X
+Sprache (SP)
+id ID
+sp_sp_gr Sprache anonymisiert (SPR 3-Steller)
+zsp_sp Sprache (SPR 3-Steller) X
+sp_sk Sprachkenntnisse anonymisiert: Niveau
+zsp_sk Sprachkenntnisse: Niveau X
+sp_mb_bl Meldende Behoerde: Bundesland
+zsp_mb_kr Meldende Behoerde: Kreis X
+zsp_mb Meldende Behoerde: Sprache X
+Integrationsmaßnahmen (IM)
+id ID
+im_kart Kursart
+im_ber Art der Berechtigung/Verpflichtung
+im_b_gr Beginndatum: Integrationsmassnahmen (JJJJMM)
+zim_b Beginndatum: Integrationsmassnahmen (JJJJMMTT) X
+im_e_gr Enddatum: Integrationsmassnahmen (JJJJMM)
+zim_e Enddatum: Integrationsmassnahmen (JJJJMMTT) X
+im_ed Ereignisdatum: Berechtigung/Verpflichtung (JJJJMMTT)
+im_mb_bl Meldende Behoerde: Integrationsmassnahmen Bundesland
+zim_mb_kr Meldende Behoerde: Integrationsmassnahmen Kreis X
+zim_mb Meldende Behoerde: Integrationsmassnahmen X
+im_eb_bl Erteilende Behoerde: Berechtigung/Verpflichtung Bundesland
+zim_eb_kr Erteilende Behoerde: Berechtigung/Verpflichtung Kreis X
+zim_eb Erteilende Behoerde: Berechtigung/Verpflichtung X
+Modul Asyl (AS)
+id ID
+as_stat Asylstatus
+as_er Einreisestaat
+as_dub Dublinstaat
+as_ed Ereignisdatum: Asyl (JJJJMMTT)
+as_mb_bl Meldende Behoerde: Bundesland
+zas_mb_kr Meldende Behoerde: Kreis X
+zas_mb Meldende Behoerde: Asyl X
+Modul Wohnsitzauflage (WSA)
+id ID
+wsa_stat Wohnsitzauflage
+wsa_ed Ereignisdatum: Wohnsitzauflage (JJJJMMTT)
+zwsa_fd Fristdatum: Wohnsitzauflage (JJJJMMTT) X
+wsa_mb_bl Meldende Behoerde: Bundesland
+zwsa_mb_kr Meldende Behoerde: Kreis X
+zwsa_mb Meldende Behoerde: Wohnsitzauflage X
+Modul Visum (VIS)
+id ID
+vis_stat Visum22Anhang
+Variablenname Bezeichnung Zusatzmerkmal
+vis_ed Erteilungsdatum: Visum (JJJJMMTT)
+zvis_fd Fristdatum: Visum (JJJJMMTT) X
+vis_mb_bl Meldende Behoerde: Bundesland
+zvis_mb_kr Meldende Behoerde: Kreis X
+zvis_mb Meldende Behoerde: Visum XImpressum
+Herausgeber:
+Bundesamt für Migration und Flüchtlinge
+Forschungszentrum Migration, Integration und Asyl
+90461 Nürnberg
+Stand:
+12/2024
+Gestaltung:
+Bundesamt für Migration und Flüchtlinge, Nürnberg
+Zitation:
+Gleiser, P. & Hinz, T. (2024). Datenreport zum AZR-Forschungsdatensatz 2023 (Veröffentli-
+chungen des BAMF-FDZ 01/2024). Nürnberg. Bundesamt für Migration und Flüchtlinge.
+https://doi.org/10.48570/bamf.fdz.voe.01/2024.d.2024.azrdatenreport.1.0
+Verbreitung:
+Diese Publikation wird vom Bundesamt für Migration und Flüchtlinge im Rahmen seiner
+Öffentlichkeitsarbeit herausgegeben. Die Publikation wird kostenlos abgegeben und ist
+nicht zum Verkauf bestimmt. Sie darf weder von Parteien noch von Wahlwerbenden oder
+Wahlhelfenden während eines Wahlkampfes zum Zwecke der Wahlwerbung verwendet
+werden. Dies gilt für Bundestags-, Landtags- und Kommunalwahlen sowie für Wahlen zum
+Europäischen Parlament.
+Besuchen Sie uns auf
+www.facebook.com/bamf.socialmedia
+@BAMF_Dialog
+@bamf_bund
+www.bamf.de/forschung

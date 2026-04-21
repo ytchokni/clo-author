@@ -1,0 +1,880 @@
+{
+  "slug": "01-main_skill",
+  "title": "\\documentclass[12pt, a4paper]{article}",
+  "paragraphs": [
+    {
+      "index": 0,
+      "text": "\\documentclass[12pt, a4paper]{article}\n%------------------------------------------------------------------------------------------------------------------------------------ PACKAGES\n\\usepackage{amsmath, amsfonts, amsthm, amssymb, array, bm, bbm, booktabs, color, enumerate, mathrsfs, mdframed, mathtools, graphicx, longtable, lscape, mathabx, multirow, natbib, parskip, setspace, statmath, subfigure, tabularx, tikz, makecell, tcolorbox, soul}"
+    },
+    {
+      "index": 1,
+      "text": "%\\usepackage[symbol]{footmisc}\n%\\renewcommand{\\thefootnote}{\\fnsymbol{footnote}}\n\n\\usepackage[backref, colorlinks=true, linkcolor=HSG, urlcolor=HSG, citecolor=HSG]{hyperref}\n\\usepackage[left=2.5cm, right=2.5cm, top=2.3cm, bottom=2.3cm]{geometry}\n\\usepackage[english]{babel}\n\\usepackage[ddmmyyyy]{datetime}\n%\\usepackage[tocflat]{tocstyle} % TOC Styles\n\\usepackage[mathscr]{euscript}\n\\usepackage{pgfplots}\n\\usepackage{textcomp}\n\\usepackage{eurosym}\n\\usepackage{chngcntr}\n\\tcbuselibrary{breakable}\n\\bibliographystyle{chicago}\n% \\setlength{\\parindent}{20pt} % No spacing after breaks\n\\setlength{\\parskip}{6pt}\n\\definecolor{HSG}{rgb}{0.18, 0.45, 0.28} % Customize color\n\\tcbset{colback=green!2.5!white}\n\\tcbsetforeverylayer{colframe=HSG!85!white}\n\\newcommand{\\ssq}{\\sigma^2}\n\\newcommand{\\Cov}{\\mathrm{Cov}}\n%\\newcommand{}{}\n\\newcommand{\\nn}{\\nonumber}\n\\newcommand{\\mtxb}{\\begin{bmatrix}}\n\\newcommand{\\mtxe}{\\end{bmatrix}}\n\\renewcommand{\\E}{\\mathbb{E}}\n\\newenvironment{myproof}[1][\\proofname]{%\n  \\begin{proof}[#1]$ $\\par\\nobreak\\ignorespaces\n}{%\n  \\end{proof}\n}\n\\newcommand{\\var}{\\mathbb{V}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\N}{\\mathbb{N}}\n% Removed: \\b and \\t overrode built-in LaTeX commands and were unused\n% \\renewcommand{\\b}{\\beta}\n% \\renewcommand{\\t}{\\theta}\n\\newcommand{\\e}{\\epsilon}\n\\newcommand{\\bhat}{\\hat{\\beta}}\n\\newcommand{\\that}{\\hat{\\theta}}\n\\newcommand{\\xxinv}{(X'X)^{-1}}\n\\addtolength{\\jot}{10pt}\n\\pgfplotsset{compat=1.18}\n\\newtheorem{proposition}{Proposition}\n\\newcommand{\\sym}[1]{\\ifmmode^{#1}\\else\\(^{#1}\\)\\fi}"
+    },
+    {
+      "index": 2,
+      "text": "% \u2500\u2500 Descriptive statistics placeholders (update when FDZ data arrives) \u2500\u2500\n\\newcommand{\\descN}{[TBD]}              % Total descriptive sample N (was 173,126)\n\\newcommand{\\descApprovalRate}{[TBD]}   % Overall approval rate (was 58\\%)\n\\newcommand{\\descRefugeeShare}{[TBD]}   % Refugee status share of positive (was 67\\%)\n\\newcommand{\\descRefugeeAll}{[TBD]}     % Refugee status share of all (was 39\\%)\n\\newcommand{\\descSubsidiaryShare}{[TBD]} % Subsidiary share of positive (was 31\\%)\n\\newcommand{\\descSubsidiaryAll}{[TBD]} % Subsidiary share of all (was 18\\%)\n\\newcommand{\\descAsylumShare}{[TBD]}    % Asylum share of positive (was ~2\\%)\n\\newcommand{\\descYearSixteenSeventeen}{[TBD]} % Share in 2016--2017 (was 62\\%)\n\\newcommand{\\descYearNineteen}{[TBD]}   % Share in 2019 (was 11\\%)\n\\newcommand{\\descArsonCount}{[TBD]}     % Total arson attacks 2015--2021 (was 266)"
+    },
+    {
+      "index": 3,
+      "text": "%------------------------------------------------------------------------------------------------------------------------------------ TITLE\n\\title{\\vspace{-1cm}\\textbf{\n\\Large{Political Violence and Bureaucratic Discretion: Evidence from German Asylum Decisions}\n}"
+    },
+    {
+      "index": 4,
+      "text": "\\author {\n        \\href{mailto:ytchokni@diw.de}{Yogam Tchokni\\footnote{DIW Berlin, \\href{mailto:ytchokni@diw.de}{ytchokni@diw.de}}}}}\n\\date{\\today}"
+    },
+    {
+      "index": 5,
+      "text": "%------------------------------------------------------------------------------------------------------------------------------------ MAIN TEXT BODY\n\\begin{document}\n\\maketitle"
+    },
+    {
+      "index": 6,
+      "text": "% \\begin{center}\n% \\textbf{PRELIMINARY VERSION. DO NOT CITE OR CIRCULATE.}\n% \\end{center}\n\n\\begin{abstract}\n% STRUCTURE (per Bellemare): Hook \u2192 Question \u2192 Context/Method \u2192 Finding \u2192 Mechanism"
+    },
+    {
+      "index": 7,
+      "text": "% [HOOK: Why it matters]\nPolicy implementation depends on the people who carry it out. When implementers possess discretionary power, their decisions may respond to local conditions beyond what formal rules prescribe---yet whether popular sentiment systematically shapes bureaucratic discretion remains largely unexplored.\n% [QUESTION]\nI test this using German asylum decisions, where arson attacks against refugee accommodations provide salient, localized signals of anti-immigrant hostility.\n% [CONTEXT + METHOD]\nThe setting offers three identification advantages: asylum policy is federally determined, applicants are quasi-randomly allocated, and geographic separation between residences and the 48 Federal Office branch offices isolates decision-maker exposure. Using administrative data on approximately 130,000 applicants (2016--2018), I compare offices exposed to a first nearby attack against not-yet-treated offices in an event-study design.\n% [FINDING]\nApproval rates decline by 1.5--2.0 percentage points---a 29--38\\% decrease relative to baseline---in months 6--7 following an attack, timing consistent with the institutional lag between interviews and decisions.\n% [MECHANISM]\nThe effect is larger for attacks with greater news coverage, but severe attacks show a partial and imprecisely estimated offset, consistent with competing compliance and empathy responses."
+    },
+    {
+      "index": 8,
+      "text": "\\end{abstract}\n\n{\\bf Keywords}: Bureaucratic Discretion, Popular Sentiment, Immigration, Political Violence, Asylum"
+    },
+    {
+      "index": 9,
+      "text": "{\\bf JEL codes}: D73, J15, K37\n\n\\newpage\n\\fontsize{12}{18}\\selectfont\n\n\\section{Introduction}\n\n%=============================================================================\n% HOOK (2 paragraphs) - Per Keith Head: grab reader's attention, relate to real world\n%============================================================================="
+    },
+    {
+      "index": 10,
+      "text": "% [HOOK 1: Lipsky insight - policy implementation depends on implementers]\nPolicy implementation depends on the people who carry it out. Across courts, welfare offices, and government agencies, public servants exercise substantial discretion within the boundaries of formal rules \\citep{lipsky2010street}. This discretion shapes outcomes in consequential domains---judges determine sentences, case workers allocate benefits, and immigration officers decide asylum claims. When implementers possess such power, their decisions may respond not only to the merits of individual cases but also to the social and political conditions of the local environment in which they operate."
+    },
+    {
+      "index": 11,
+      "text": "% [HOOK 2: Popular sentiment and discretion - underexplored]\nWhether popular sentiment systematically shapes the exercise of bureaucratic discretion remains an open question. The canonical account of how public opinion affects policy runs through elected officials: voters signal preferences, politicians respond, and policy adjusts accordingly. But if local conditions also influence the implementers who apply these policies day-to-day, a \\textit{bottom-up} channel exists through which sentiment shapes outcomes---independent of any top-down policy change. Despite the potential significance of this channel, direct evidence on whether signals of popular sentiment affect bureaucratic decision-making remains scarce."
+    },
+    {
+      "index": 12,
+      "text": "%=============================================================================\n% RESEARCH QUESTION (1 paragraph) - State explicitly\n%============================================================================="
+    },
+    {
+      "index": 13,
+      "text": "% [EXPLICIT QUESTION]\nI test whether popular sentiment shapes bureaucratic discretion using German asylum decisions. Arson attacks against refugee accommodations---perpetrated by members of the majority population against a vulnerable minority---serve as salient, localized signals of anti-immigrant hostility. I ask: \\textbf{when decision-makers observe such signals of local sentiment, do they adjust their exercise of discretion?}"
+    },
+    {
+      "index": 14,
+      "text": "% [WHY THIS SETTING]\nThe German asylum system is well-suited to isolate this channel. First, asylum policy is determined at the federal level, so local variation in approval rates reflects bureaucratic discretion rather than policy change. Second, applicants are quasi-randomly allocated across Germany through a centralized distribution system, limiting sorting. Third, geographic separation between applicants' residences and the 48 Federal Office branch offices that process their claims allows me to disentangle decision-maker exposure to local sentiment from any direct effects of violence on applicants themselves."
+    },
+    {
+      "index": 15,
+      "text": "%=============================================================================\n% ANTECEDENTS (2-3 paragraphs) - Organize around closest literatures\n%============================================================================="
+    },
+    {
+      "index": 16,
+      "text": "% [LITERATURE 1: Discretion responds to outgroup violence or random events]\nA growing literature documents that decision-makers respond to external events, but focuses on two categories: \\textit{outgroup-perpetrated violence} or \\textit{random shocks}. \\cite{shayo2011judicial} show that judges exhibit heightened ingroup bias following terrorist attacks---violence perpetrated by members of the outgroup. \\cite{brodeur2019terrorism} find that the 9/11 attacks reduced asylum approval rates for Muslim applicants in the United States, again responding to outgroup violence. For random events, \\cite{eren2018emotional} document that unexpected losses in local football games lead to harsher juvenile sentencing, while \\cite{emeriau2024victim} shows that news of Mediterranean shipwrecks---tragic but exogenous events---increases asylum approval rates in France through empathy."
+    },
+    {
+      "index": 17,
+      "text": "% [LITERATURE 2: What's missing - ingroup violence toward outgroup]\nAbsent from this literature is how decision-makers respond to \\textit{ingroup violence directed at the outgroup}. When members of the majority population attack minorities, does this signal permissive social attitudes that encourage stricter bureaucratic treatment? Or does it trigger empathy for the targeted group? The distinction matters: outgroup-perpetrated violence may activate threat perceptions that justify harsher treatment, while ingroup violence against a vulnerable population could activate competing moral concerns."
+    },
+    {
+      "index": 18,
+      "text": "% [LITERATURE 3: Far-right violence effects - political only]\nRecent work on far-right political violence documents effects on voting behavior and political rhetoric \\citep{sabet2025terrorism, jomni2024terrorist}, establishing that such violence shapes the top-down political channel. Separately, a large literature documents substantial variation in asylum decisions across individual adjudicators \\citep{ramjinogales2007refugee, chen2022judicial}. Whether far-right violence also shapes bureaucratic decision-making---the bottom-up channel---remains unstudied."
+    },
+    {
+      "index": 19,
+      "text": "%=============================================================================\n% VALUE ADDED (2 paragraphs) - CRITICAL: The most important paragraphs for referees\n%============================================================================="
+    },
+    {
+      "index": 20,
+      "text": "% [SUBSTANTIVE CONTRIBUTION]\nUnlike prior work that documents decision-maker responses to outgroup-perpetrated violence \\citep{shayo2011judicial, brodeur2019terrorism} or random emotional shocks \\citep{eren2018emotional}, I provide evidence that popular sentiment---as signaled by \\textit{ingroup} violence against a vulnerable minority---shapes bureaucratic discretion. The finding that asylum offices respond to local anti-refugee hostility, independent of any policy change, establishes that the bottom-up channel operates empirically."
+    },
+    {
+      "index": 21,
+      "text": "% [MECHANISMS]\nI also present suggestive evidence on two competing responses to ingroup violence against minorities. The estimated effect is larger for attacks receiving substantial media coverage, suggestive of a \\textit{compliance} channel where officers respond to salient signals of local anti-immigrant sentiment. However, severe attacks---those endangering human life---show a partial offsetting effect, though institutional responses, changed legal representation, and other explanations remain plausible. This pattern connects to research on how violent tactics can backfire by triggering moral outrage \\citep{feinberg2020activist, wasow2020agenda}."
+    },
+    {
+      "index": 22,
+      "text": "%=============================================================================\n% RESULTS PREVIEW (3-4 paragraphs, 25-30% of intro!) - Per David Evans analysis\n%============================================================================="
+    },
+    {
+      "index": 23,
+      "text": "% [MAIN FINDING]\nUsing administrative data on approximately 130,000 asylum applicants processed by Federal Office for Migration and Refugees (BAMF) branch offices between 2016 and 2018, I find that \\textbf{approval rates decline by 1.5--2.0 percentage points in months 6--7 following an arson attack within 25km of the processing office}---a 29--38\\% decline relative to the baseline monthly approval rate of 5.2\\%. Effects of similar magnitude persist in months 8--9 but are not individually statistically significant. The timing of effects is consistent with the institutional lag between asylum interviews---when officer discretion is exercised---and the recording of decisions."
+    },
+    {
+      "index": 24,
+      "text": "% [ROBUSTNESS]\nThese results are robust across multiple specifications. Effects are similar when using alternative distance thresholds (same county, 10km) though less precisely estimated with smaller treatment radii. The pattern holds across different sample timeframes (restricting to decisions through 2016, 2017, or 2018). Effects persist when excluding applicants who reside in the same county as their processing office, indicating that results reflect changes in decision-maker behavior rather than applicant responses to local violence."
+    },
+    {
+      "index": 25,
+      "text": "% [MECHANISMS]\nI investigate mechanisms through two channels. First, I interact treatment effects with news coverage of attacks. The estimated effect is larger for attacks receiving substantial media coverage, compatible with an information channel where salience matters. Second, I examine attack severity. While the baseline effect is negative, more severe attacks (aggravated arson involving risk to life) show a partial offsetting effect at longer horizons---consistent with research showing extreme violence can backfire by activating sympathy for targets \\citep{feinberg2020activist}."
+    },
+    {
+      "index": 26,
+      "text": "% [HETEROGENEITY - optional paragraph]\nHeterogeneity analyses indicate that effects are concentrated among applicants from majority nationalities (Syrian and Afghan), consistent with attacks triggering stronger responses toward the groups most associated with the refugee crisis---though the concentration may also reflect higher baseline approval rates among these applicants, which leaves more room for decline."
+    },
+    {
+      "index": 27,
+      "text": "%=============================================================================\n% ROADMAP (1 paragraph)\n%============================================================================="
+    },
+    {
+      "index": 28,
+      "text": "The remainder of this paper proceeds as follows. Section \\ref{sec:theory} develops competing predictions from compliance and empathy channels. Section \\ref{sec:back} explains why Germany's allocation system creates geographic separation between applicants and decision-makers. Section \\ref{sec:data} describes the linked administrative and attack-level data. Section \\ref{sec:emp} presents the event-study design around first attacks near each branch office and discusses threats to identification, including pre-trends. Section \\ref{sec:res} reports the main results, tests for heterogeneity by origin region, and investigates news coverage and attack severity as mechanisms. Section \\ref{sec:conc} concludes."
+    },
+    {
+      "index": 29,
+      "text": "%=============================================================================\n%=============================================================================\n\\section{Conceptual Framework}\\label{sec:theory}\n%=============================================================================\n%============================================================================="
+    },
+    {
+      "index": 30,
+      "text": "% [FRAMING: Arson attacks as salience shocks]\nTo operationalize the general question---whether popular sentiment shapes bureaucratic discretion---I conceptualize arson attacks against refugee accommodations as salient events that increase the local visibility of anti-immigrant sentiment and social dissatisfaction. Such attacks signal that segments of the population hold strong anti-refugee views---views intense enough to motivate violent action. For asylum officers processing claims, these attacks may shift behavior through two opposing channels."
+    },
+    {
+      "index": 31,
+      "text": "%-----------------------------------------------------------------------------\n\\subsection{Compliance Channel}\n%-----------------------------------------------------------------------------"
+    },
+    {
+      "index": 32,
+      "text": "% [MECHANISM: Pressure \u2192 lower approvals]\nThe \\textbf{compliance channel} predicts that arson attacks \\textit{decrease} approval rates. Under this mechanism, attacks alter officers' perceptions of local public opinion, leading them to adjust decisions to appease perceived social tensions. Even if officers personally disagree with anti-refugee sentiment, awareness of local hostility may---consciously or unconsciously---shift their exercise of discretion toward stricter standards."
+    },
+    {
+      "index": 33,
+      "text": "% [WHY THIS MIGHT OPERATE]\nSeveral factors could drive compliance. Officers may experience social pressure from colleagues or acquaintances in the local community. They may perceive that stricter decisions are implicitly expected given the political climate. Or, following the logic of ``street-level bureaucracy'' \\citep{lipsky2010street}, they may adjust behavior to reduce conflict with the populations they serve."
+    },
+    {
+      "index": 34,
+      "text": "%-----------------------------------------------------------------------------\n\\subsection{Empathy Channel}\n%-----------------------------------------------------------------------------"
+    },
+    {
+      "index": 35,
+      "text": "% [MECHANISM: Threat \u2192 higher approvals]\nThe \\textbf{empathy channel} predicts that arson attacks \\textit{increase} approval rates. Under this mechanism, attacks serve as salient reminders that refugees face genuine threats to their physical safety. Violence directed at refugee accommodations may evoke sympathy among decision-makers, leading them to view applicants more favorably."
+    },
+    {
+      "index": 36,
+      "text": "% [CONNECTION TO VIOLENT PROTEST LITERATURE]\nThis channel connects to a broader literature on public responses to political violence. Research on social movements documents that extreme protest tactics frequently backfire: while violence may signal intensity of preferences, it also activates moral outrage and sympathy for targets \\citep{feinberg2020activist, simpson2018violent}. \\cite{wasow2020agenda} shows that violent versus nonviolent Black protests in the 1960s shifted public opinion and voting in opposite directions, with violence benefiting the opposition. \\cite{chenoweth2011civil} document that nonviolent resistance campaigns are more effective than violent ones precisely because violence alienates potential supporters."
+    },
+    {
+      "index": 37,
+      "text": "% [WHEN EMPATHY MIGHT DOMINATE]\nThe empathy channel may be particularly relevant for severe attacks that clearly endanger human life. Minor property damage may primarily signal political opposition, activating the compliance channel. But attacks that injure people or pose serious risk of harm shift the frame from ``refugees as burden'' to ``refugees as victims,'' activating empathy. This distinction mirrors the ``radical flank'' debate: \\cite{haines1984black} argued that radical tactics can benefit moderate factions by making their demands seem reasonable, but subsequent work suggests this depends critically on whether violence harms people or property \\citep{simpson2018violent}."
+    },
+    {
+      "index": 38,
+      "text": "%-----------------------------------------------------------------------------\n\\subsection{Predictions}\n%-----------------------------------------------------------------------------"
+    },
+    {
+      "index": 39,
+      "text": "% [TESTABLE PREDICTIONS]\nThe two channels generate opposing predictions about the sign of treatment effects:\n\\begin{itemize}\n    \\item If \\textbf{compliance dominates}: Negative treatment effect (lower approval rates following attacks)\n    \\item If \\textbf{empathy dominates}: Positive treatment effect (higher approval rates following attacks)\n    \\item If \\textbf{both channels operate}: Net effect depends on relative magnitudes; may vary by attack characteristics\n\\end{itemize}"
+    },
+    {
+      "index": 40,
+      "text": "% [HETEROGENEITY PREDICTIONS]\nI test for mechanism heterogeneity along two dimensions:\n\\begin{enumerate}\n    \\item \\textbf{News coverage}: If the compliance channel operates through information about local sentiment, effects should be larger for attacks receiving more media coverage.\n    \\item \\textbf{Attack severity}: If the empathy channel activates for threats to human life, severe attacks (aggravated arson, i.e., offenses under \\S 306a/306b/308 StGB that endanger human life; see Section~\\ref{sec:data}) should show different effects than minor property damage.\n\\end{enumerate}"
+    },
+    {
+      "index": 41,
+      "text": "%=============================================================================\n%=============================================================================\n\\section{Institutional Setting}\\label{sec:back}\n%=============================================================================\n%============================================================================="
+    },
+    {
+      "index": 42,
+      "text": "% [PURPOSE: Describe institutional features essential for identification]\n% Key elements: (1) quasi-random allocation, (2) geographic separation, (3) officer discretion"
+    },
+    {
+      "index": 43,
+      "text": "This section describes three institutional features of the German asylum system that are essential for the empirical strategy: the quasi-random allocation of applicants across Germany, the geographic separation between applicants and the offices that process their claims, and the discretionary power of decision-makers."
+    },
+    {
+      "index": 44,
+      "text": "%-----------------------------------------------------------------------------\n\\subsection{Allocation System and Geographic Separation}\\label{sec:process}\n%-----------------------------------------------------------------------------"
+    },
+    {
+      "index": 45,
+      "text": "% [QUASI-RANDOM ALLOCATION]\nGermany administers refugee arrivals through a centralized allocation system. Upon arrival, asylum seekers register at reception centers and are allocated to federal states via the EASY system (\\textit{Erstverteilung der Asylbegehrenden}), which follows the K\u00f6nigsteiner Schl\u00fcssel---a formula weighted by each state's population and tax revenue. States then distribute individuals to municipalities based on housing availability. Allocation decisions are largely independent of individual refugee characteristics \\citep{jaschke2022scared, aksoy2023first}."
+    },
+    {
+      "index": 46,
+      "text": "% [GEOGRAPHIC SEPARATION - KEY FOR IDENTIFICATION]\n\\textbf{Geographic separation between applicants and decision-makers.} Following municipal assignment, applicants are directed to one of 48 BAMF branch offices for processing. These branch offices are often located in different counties than applicants' residences. In total, just 48 branch offices process claims for all 400 German counties. This geographic separation is central to the identification strategy: an arson attack occurring near a BAMF office affects the decision-makers at that office, but not applicants residing in distant counties who happen to be processed there."
+    },
+    {
+      "index": 47,
+      "text": "%-----------------------------------------------------------------------------\n\\subsection{Decision Process and Officer Discretion}\\label{sec:discretion}\n%-----------------------------------------------------------------------------"
+    },
+    {
+      "index": 48,
+      "text": "% [INTERVIEW PROCESS]\nEach applicant undergoes a personal interview conducted by an asylum officer (the ``decision-maker''). The interview forms the basis for assessing eligibility for protection. Officers have substantial discretion: they control the line of questioning, assess the credibility of testimony, and ultimately determine both whether to grant protection and what level of protection to award."
+    },
+    {
+      "index": 49,
+      "text": "% [PROTECTION OUTCOMES]\nApplicants may receive one of several outcomes: full refugee status under the Geneva Convention (three-year permit, immediate family reunification), subsidiary protection (one-year permit, restricted reunification), a deportation ban, or rejection. Rejected applicants may appeal to administrative courts. See Appendix Table \\ref{tbl:protect_type} for detailed descriptions of protection levels."
+    },
+    {
+      "index": 50,
+      "text": "% [VARIATION IN DISCRETION]\nThe degree of discretion varies by applicant origin. During 2016--2018, Syrian applicants were rarely rejected outright, though officers exercised discretion over whether to grant full refugee status or the less favorable subsidiary protection.\\footnote{In 2016, only 167 of 266,866 Syrian applications were rejected, but only 165,754 received full protection status---the remainder received subsidiary protection, which restricts family reunification.} For applicants from other origins, officer discretion extends to the binary approval decision as well."
+    },
+    {
+      "index": 51,
+      "text": "\\section{Data and Measurement} \\label{sec:data}\n\n\\begin{figure}[htbp]\n\\centering\n\\includegraphics[width=\\textwidth]{Figures/arson_map.png}\n\\caption{Arson Attacks on Refugee Accommodations by County and Year}\n\\label{fig:arson_map}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Data from parliamentary interpellations (Kleine Anfragen) to the German federal government, compiled from Federal Criminal Police Office records. Counties are shaded by the number of arson attacks on refugee accommodations recorded in each year. The 2020--2023 panel aggregates the post-sample period for comparison.\n\\end{minipage}\n\\end{figure}"
+    },
+    {
+      "index": 52,
+      "text": "\\subsection{Asylum Applications}\nMy main data source is the Central Register of Foreign Nationals (\\textit{Ausl\u00e4nderzentralregister}, AZR), a nationwide administrative register that is centrally managed by a federal office. It contains personal data, nationality, residency status, and other legal matters such as asylum applications, for all non-German citizens residing in or having resided in the country. BAMF provides a 20\\% random sample for research purposes \\citep{gleiser2024azr}. The sample was drawn from the AZR on 31 December 2023. Entries from individuals who are deceased or have left the country are deleted after 10 years. Foreigners who attain citizenship are immediately removed from the data. The residence status history of refugees can be used to infer locations, points in time, and decisions in the asylum application process. The dataset also contains some socio-demographic information such as age, gender, country of origin, education, and previous employment. The dataset does not contain agent-level information on who processes applications. The records include basic demographic information, as well as the county of residence and the county of the Federal office branch where the application was processed."
+    },
+    {
+      "index": 53,
+      "text": "I restrict the estimation sample to applications decided between 2016 and 2018. During 2015, the unprecedented volume of asylum applications led BAMF to adopt simplified approval procedures for several nationalities, including expedited written decisions without individual interviews. Since the identification strategy relies on officer discretion exercised at the personal interview, including 2015 decisions---most of which bypassed the discretionary stage---would dilute the sample with outcomes unaffected by local conditions. Treatment timing is computed over the full 2015--2021 interpellation window, so offices that experienced their first nearby arson attack in 2015 enter the sample as already treated."
+    },
+    {
+      "index": 54,
+      "text": "Table \\ref{tbl:desc_app} reports summary statistics of the applications in the sample. Most of the application decisions occurred in 2016 and 2017 (\\descYearSixteenSeventeen); an additional \\descYearNineteen{} of decisions fall in 2019, reflecting applications filed in late 2018 whose decisions were recorded the following year. A majority of applications (\\descApprovalRate) received a positive outcome. The most common form of protection is refugee status as defined by the Geneva Convention, accounting for \\descRefugeeShare{} of positive decisions (\\descRefugeeAll{} of all applications), followed by subsidiary protection at \\descSubsidiaryShare{} of positive decisions (\\descSubsidiaryAll{} of all applications). Asylum for political refugees under Art.~16a of the Basic Law is very rarely granted (approximately \\descAsylumShare). The largest group by country of origin is Syrian nationals. The descriptive sample comprises \\descN{} applications; the event-study estimation sample is smaller (approximately 130,000 applicants) because it restricts to applications where the processing office can be linked to a treatment event window and excludes observations outside the event-study support."
+    },
+    {
+      "index": 55,
+      "text": "\\begin{table}[h]\n    \\centering\n    \\caption{Descriptive Statistics: Asylum Applications}\n    \\label{tbl:desc_app}\n    \\input{Tables/tbl_desc_appl}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Sample includes all asylum applications in the 20\\% AZR random sample filed between 2016 and 2018. Year indicates the calendar year of the decision, not the filing date; applications filed in late 2018 may have decisions recorded in 2019. Protection type shares are conditional on receiving a positive decision. Source: 20\\% random sample from the AZR.\n\\end{minipage}\n\\end{table}"
+    },
+    {
+      "index": 56,
+      "text": "\\subsection{Attacks Against Refugees}\nA key source of administrative data on anti-refugee violence comes from parliamentary interpellations (Kleine Anfragen) submitted to the German federal government. These interpellations are formal inquiries that require the government to provide detailed information on specific topics, in this case regarding attacks on refugee accommodations and asylum seekers."
+    },
+    {
+      "index": 57,
+      "text": "The federal government compiles responses using data from the Federal Criminal Police Office (Bundeskriminalamt, BKA) through the Criminal Police Reporting Service for Politically Motivated Crime (Kriminalpolizeilicher Meldedienst in F\u00e4llen Politisch motivierter Kriminalit\u00e4t, KPMD-PMK). These reports provide comprehensive incident-level data on:"
+    },
+    {
+      "index": 58,
+      "text": "\\begin{itemize}\n    \\item \\textbf{Attacks on asylum accommodations}: Including both occupied facilities and those under construction\n    \\item \\textbf{Attacks on asylum seekers}: Incidents targeting refugees in public spaces\n    \\item \\textbf{Far-right protests}: Organized events at or near refugee facilities, including participant counts and organizing groups\n\\end{itemize}"
+    },
+    {
+      "index": 59,
+      "text": "Each incident is recorded with the date, location (city and state), the specific criminal offense, and the number of identified suspects."
+    },
+    {
+      "index": 60,
+      "text": "I use quarterly interpellations covering 2015--2021, which provide the most systematic and comprehensive administrative record of anti-refugee violence during this period. The data capture \\descArsonCount{} arson attacks on refugee accommodations. The full 2015--2021 window is used to determine the timing of each office's first nearby attack, ensuring that offices attacked before the 2016--2018 estimation sample are correctly classified as already treated. Figure~\\ref{fig:arson_map} displays the geographic distribution of these attacks across German counties over time."
+    },
+    {
+      "index": 61,
+      "text": "Data quality considerations: The interpellation data have several advantages over media-based compilations. First, they are based on official police reports rather than media coverage, reducing concerns about selective reporting. Second, they provide standardized legal classifications of offenses. However, the data reflect reported and classified crimes; incidents that go unreported or are not classified as politically motivated will not appear in these statistics."
+    },
+    {
+      "index": 62,
+      "text": "\\textbf{Arson offense classifications.} The data classify arson incidents according to the German Criminal Code (\\textit{Strafgesetzbuch}, StGB). The relevant paragraphs include: \\S 306 (simple arson, \\textit{Brandstiftung}), which covers intentionally setting fire to property; \\S 306a (aggravated arson, \\textit{Schwere Brandstiftung}), which applies when fire endangers human life or involves occupied buildings; \\S 306b (especially aggravated arson, \\textit{Besonders schwere Brandstiftung}), which covers cases causing serious bodily harm; \\S 306d (negligent arson, \\textit{Fahrl\u00e4ssige Brandstiftung}); and \\S 308 (causing an explosion, \\textit{Herbeif\u00fchren einer Sprengstoffexplosion}). I construct an \\textit{aggravated arson} indicator for attacks classified under \\S 306a, \\S 306b, or \\S 308, representing offenses with higher potential risk to human life. This distinction allows me to examine whether the severity of attacks moderates their effect on asylum decisions."
+    },
+    {
+      "index": 63,
+      "text": "\\subsection{Asylum Process Durations and the Critical Role of the Interview}\n\nThe asylum application process in Germany consists of two primary stages: the period from application submission to the personal interview (\\textit{Anh\u00f6rung}), and the period from interview to final decision."
+    },
+    {
+      "index": 64,
+      "text": "Appendix Figures \\ref{fig:dur_application_interview} and \\ref{fig:dur_total} display the total durations of asylum applications until a decision by the BAMF branch office between the fourth quarter of 2014 and the third quarter of 2018."
+    },
+    {
+      "index": 65,
+      "text": "The interview serves as the primary opportunity for decision-makers to assess the credibility and substance of an asylum claim. During this meeting, officers evaluate the applicant's testimony, probe for inconsistencies, and form judgments about protection eligibility. While applications are filed and administrative processing occurs over extended periods, the interview represents the concentrated moment when subjective evaluation takes place. Events occurring close to this critical decision point are therefore most likely to influence officer judgments, whether through heightened threat perceptions following local violence or through increased empathy following humanitarian tragedies. \\footnote{\\cite{emeriau2023learning} uses interview dates to identify the timing of discretionary effects on asylum decisions.}"
+    },
+    {
+      "index": 66,
+      "text": "\\subsection{County Characteristics}\n\nI use the county-level vote share for the Alternative for Germany (AfD) in the 2017 federal election as a proxy for anti-immigrant sentiment. The AfD was founded in 2013 as a reaction to Eurozone bailouts but gradually evolved into an anti-immigration party, particularly after the 2015 refugee crisis, cementing its focus on nationalist and anti-immigration policies after a leadership change."
+    },
+    {
+      "index": 67,
+      "text": "The data are merged with the asylum applications at the county level. Table \\ref{tbl:desc_county} reports summary statistics at application level. On average, arson attacks in the county of residence occurred 0.17 times in the month prior to application, compared to 0.12 times in the county where the application was processed. AfD vote shares are also lower in branch office counties (10\\% vs.\\ 11\\%), consistent with BAMF offices being located predominantly in larger, more urban counties where far-right vote shares tend to be lower."
+    },
+    {
+      "index": 68,
+      "text": "\\begin{table}[h]\n    \\centering\n    \\caption{Descriptive Statistics: County Characteristics}\n    \\label{tbl:desc_county}\n    \\input{Tables/tbl_desc_county}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: County-level variables merged with asylum applications at the county level. ``Resid'' refers to the applicant's county of residence; ``branch'' refers to the county of the BAMF branch office processing the application. AfD \\% is the Alternative for Germany vote share in the 2017 federal election. L1M and L6M denote the number of arson attacks in the last 1 and 6 months, respectively. Statistics reported at the application level ($N$ = number of application-level observations). Source: AZR, parliamentary interpellations, federal election data.\n\\end{minipage}\n\\end{table}"
+    },
+    {
+      "index": 69,
+      "text": "\\section{Empirical Strategy} \\label{sec:emp}\n\n% Structure: (1) Identification Strategy leads, (2) Estimation Strategy, (3) Threats\n% Per Bellemare: Clearly separate what identifies the effect from how you estimate it"
+    },
+    {
+      "index": 70,
+      "text": "\\subsection{Identification Strategy}\\label{subsec:identification}\n\n% KEY INSIGHT: Geographic separation isolates decision-maker effects from applicant effects"
+    },
+    {
+      "index": 71,
+      "text": "The identification strategy exploits a key institutional feature of the German asylum system: the geographic separation between decision-makers and applicants. While applicants reside in assigned counties across Germany, their cases are processed by one of 48 BAMF branch offices. This separation allows me to distinguish effects on decision-makers from effects on applicants themselves."
+    },
+    {
+      "index": 72,
+      "text": "% Why geographic separation works:\n% - Attacks near BAMF offices affect officers but not distant applicants\n% - Attacks near applicant residences could affect both (confounder)\n% - We focus on office-proximate attacks to get clean decision-maker effect"
+    },
+    {
+      "index": 73,
+      "text": "The core identification assumption is that arson attacks occurring near BAMF offices affect asylum outcomes \\textit{only through their effect on decision-makers}. Because applicants reside elsewhere, attacks near processing centers are unlikely to directly affect applicant behavior, case preparation, or other factors that might independently influence outcomes. This geographic wedge provides the variation needed to estimate the effect of nearby political violence on bureaucratic decisions."
+    },
+    {
+      "index": 74,
+      "text": "\\paragraph{Treatment Definition.} A BAMF branch office is considered treated upon the first arson attack occurring within a 25km radius. I focus on first attacks to capture the initial institutional shock and avoid complications from cumulative exposure or dynamic treatment effects. This definition yields clear pre- and post-treatment periods for each office."
+    },
+    {
+      "index": 75,
+      "text": "\\subsection{Estimation Strategy}\\label{subsec:estimation}\n\n% Structure: (1) Panel structure, (2) Risk set definition, (3) Equation, (4) Fixed effects, (5) Clustering"
+    },
+    {
+      "index": 76,
+      "text": "\\paragraph{Panel Structure and Outcome Definition.} I construct a person $\\times$ month panel where each observation represents an applicant-month. The outcome $Y_{irdt}$ is a binary indicator equal to one if applicant $i$ receives a positive decision in calendar month $t$, at duration $\\tau$ months since application, and zero otherwise. Applications leave the sample upon receiving any decision."
+    },
+    {
+      "index": 77,
+      "text": "\\paragraph{Sample Restrictions and Identifying Assumption.} The administrative data record only final outcomes; interview dates and whether a given positive outcome results from an initial officer determination or a subsequent successful appeal are not observed. I address this by restricting the analysis to decisions made within the first 12 months of application, which predominantly captures first-instance rulings rather than appeal outcomes. The timing of the asylum process makes this window appropriate: interviews occur on average 4--6 months after application, and initial decisions follow shortly thereafter, placing most first-instance rulings within the 12-month window. Appeals, by contrast, take substantially longer---parliamentary inquiries report that administrative court proceedings averaged 7.4 months in 2016, rising to 12.4 months in 2018, measured from the date of filing; since appeals are filed only after an initial rejection, they are unlikely to resolve within 12 months of the original application. Figure \\ref{fig:asylum_cases} illustrates which outcomes are observed under this restriction."
+    },
+    {
+      "index": 78,
+      "text": "This approach requires a specific identifying assumption: that treatment shifts the \\textit{probability} of a positive initial decision, not the \\textit{timing} of when that decision is issued. If arson attacks caused officers to defer positive initial decisions past month 12 rather than to issue negative ones within it, the two mechanisms would be observationally equivalent---a deferred approval and a timely rejection both produce zero approvals within the window. The plausibility of this assumption rests on the distinction between changing the content of a decision and strategically holding a file: the latter would require officers to consciously defer cases, a behavior less consistent with the caseload targets and processing pressures BAMF operated under during 2016--2018. I return to this assumption in the robustness section."
+    },
+    {
+      "index": 79,
+      "text": "\\begin{figure}[htbp]\n\\centering\n\n\\noindent\n\\begin{minipage}{\\linewidth}\n\\raggedright\n\\textbf{(a) Case A: Observed Approval}\\\\[0.5em]\n\\includegraphics[width = \\linewidth]{Figures/diagrams/application_case_1.pdf}\n\\end{minipage}"
+    },
+    {
+      "index": 80,
+      "text": "\\vspace{2em}\n\n\\noindent\n\\begin{minipage}{\\linewidth}\n\\raggedright\n\\textbf{(b) Case B: Observed Rejection}\\\\[0.5em]\n\\includegraphics[width = \\linewidth]{Figures/diagrams/application_case_2.pdf}\n\\end{minipage}"
+    },
+    {
+      "index": 81,
+      "text": "\\vspace{2em}\n\n\\noindent\n\\begin{minipage}{\\linewidth}\n\\raggedright\n\\textbf{(c) Case C: Appeals Outcome}\\\\[0.5em]\n\\includegraphics[width = \\linewidth]{Figures/diagrams/application_case_3.pdf}\n\\end{minipage}"
+    },
+    {
+      "index": 82,
+      "text": "\\caption{Data Observability in Asylum Decision Processes}\n\\label{fig:asylum_cases}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Schematic illustration of three types of asylum application outcomes and their observability under the 12-month restriction. Case A: positive decision within 12 months (observed). Case B: negative decision within 12 months (observed as zero in outcome variable). Case C: appeal process extending beyond 12 months (applicant exits sample as censored). The 12-month window is designed to capture first-instance determinations while excluding most appeals.\n\\end{minipage}\n\\end{figure}"
+    },
+    {
+      "index": 83,
+      "text": "\\paragraph{Event Study Specification.} Following \\cite{miller2021medicaid}, I estimate an event-study specification comparing approval rates between treated and not-yet-treated offices. The comparison group consists of offices that have not yet experienced a first arson attack within 25\\,km during the sample period. Offices that never experience treatment within the sample are included in the comparison group for all periods."
+    },
+    {
+      "index": 84,
+      "text": "\\begin{align}\n    Y_{irdt} =  \\sum_{\\substack{k=-5 \\\\ k \\neq -1}}^{10} \\beta_k \\cdot \\mathbf{1}(t - T_{d} = k) + \\gamma_r + \\gamma_d + \\delta_{t, \\tau, n} + X_{i} \\Gamma + \\varepsilon_{irdt} \\label{eq:eventstudy}\n\\end{align}"
+    },
+    {
+      "index": 85,
+      "text": "where $T_d$ denotes the calendar month of the first arson attack within 25\\,km of branch office $d$, and $Y_{irdt}$ equals one if applicant $i$ from nation $n$, residing in county $r$ and processed by branch office $d$, receives a positive decision in month $t$, and zero otherwise. Here $t$ indexes calendar months and $\\tau$ denotes months since application. Specifically, $\\tau \\equiv t - t_0^i$, where $t_0^i$ is the calendar month of applicant $i$'s application. Since $\\tau$ is a deterministic function of $i$ and $t$, it is absorbed by the subscripts already present on $Y$. The coefficients $\\beta_k$ capture the change in approval probability at event-time $k$ relative to the period immediately before treatment ($k = -1$). The event window spans $k \\in \\{-5, \\ldots, -2, 0, \\ldots, 10\\}$, with $k = -1$ as the omitted reference period. The nationality dimension $n \\equiv n(i)$, denoting applicant $i$'s nationality, enters through the fixed effect $\\delta_{t, \\tau, n}$ rather than as a separate subscript on $Y$. The error term $\\varepsilon_{irdt}$ captures remaining unobserved determinants of approval."
+    },
+    {
+      "index": 86,
+      "text": "\\paragraph{Fixed Effects.} The model includes:\n\\begin{itemize}\n    \\item $\\gamma_r$: Residence county fixed effects (absorb local conditions affecting applicants)\n    \\item $\\gamma_d$: Branch office fixed effects (absorb time-invariant office characteristics)\n    \\item $\\delta_{t, \\tau, n}$: Calendar month $\\times$ duration $\\times$ nationality fixed effects (flexibly control for time-varying approval patterns by nationality and case duration)\n\\end{itemize}"
+    },
+    {
+      "index": 87,
+      "text": "\\paragraph{Controls.} $X_i$ includes individual characteristics: gender, family status, birth year, and minor status, with coefficient vector $\\Gamma$. Standard errors are clustered at the branch office level to account for correlation in decisions within offices. The 48 branch offices provide the identifying variation; the number of offices that experience a first arson attack within 25km during the sample period determines the effective treated cluster count."
+    },
+    {
+      "index": 88,
+      "text": "\\subsection{Threats to Identification}\n\n\\subsubsection{Allocation of Refugees}\n\nMy identification strategy leverages the quasi-random allocation of refugees across German counties. While certain counties specialize in processing applications from specific countries of origin, these specializations remain largely stable over time. The key identifying assumption is that the distribution of refugees across German regions does not systematically change in correlation with local anti-immigrant sentiment. Even if counties attempted to select applicants based on local attitudes, my specifications control for all refugee characteristics available for them to select on, including country of origin, gender, age, and family status."
+    },
+    {
+      "index": 89,
+      "text": "One data limitation is the absence of agent-level information, which prevents me from controlling for individual civil servant fixed effects or compositional changes within BAMF branch offices. Consequently, I report effects at the branch office level. BAMF underwent substantial hiring during 2015--2017, meaning that staff composition changed considerably over the sample period. Without officer-level identifiers, I cannot separate behavioral change among incumbent officers from compositional effects of new hires. The direction of bias from new hires is ambiguous: newly hired officers may be more susceptible to local sentiment due to limited institutional socialization, or less susceptible due to recent training emphasizing procedural standards."
+    },
+    {
+      "index": 90,
+      "text": "The final consideration involves data retention policies. Records are deleted after 10 years for deceased individuals or those who have left the country, as well as for naturalized citizens. My sample therefore suffers from survivorship bias: individuals who naturalized before 31 December 2023 are removed from the register and do not appear in the data. If treatment affects the probability of eventual naturalization---for example, by reducing protection rates and thereby delaying eligibility---this could introduce differential attrition. The magnitude of this concern is limited by the short window between treatment (2016--2018) and the data extraction date (2023), which leaves at most five to eight years for naturalization, but it cannot be fully excluded."
+    },
+    {
+      "index": 91,
+      "text": "\\paragraph{Balance Tests.} To examine whether applicant composition changes around treatment, I regress applicant characteristics on event-time dummies using the same specification as above. Figure~\\ref{fig:balance} and Table~\\ref{tab:balance} in the Appendix show that gender composition (single male) and Syrian nationality show no significant pre-trends. Regional composition (African, Middle Eastern, European shares) shows some significant coefficients in earlier pre-treatment periods, though these attenuate closer to the treatment date. Predicted approval rates---computed from pre-treatment or never-treated cell means---do not change around treatment (Table~\\ref{tab:balance_predicted}), suggesting that any compositional shifts are absorbed by the calendar month$\\times$duration$\\times$nationality fixed effects in the main specification."
+    },
+    {
+      "index": 92,
+      "text": "\\paragraph{Exogeneity of Attack Timing.} The identifying assumption requires that the timing of first arson attacks near BAMF offices is uncorrelated with unobserved determinants of approval rates, conditional on the fixed effects. Arson attacks are not randomly assigned: they cluster in areas with rising anti-immigrant sentiment. The concern is that this sentiment independently affects officers through channels other than the attack---colleague conversations, local media tone, or community attitudes---making the attack a symptom rather than the cause. Three features of the design mitigate this concern. First, the calendar month $\\times$ nationality $\\times$ duration fixed effects absorb nationwide sentiment shifts. Second, branch office fixed effects absorb time-invariant local attitudes. Third, the residence county fixed effects ensure that local sentiment near applicants' homes does not confound the estimate. What remains unabsorbed is time-varying sentiment \\textit{specific to the branch office's locality} that correlates with attack timing. I cannot fully rule out this threat. The event study's pre-treatment coefficients provide indirect evidence. In the baseline specification without residence county fixed effects, pre-treatment coefficients at months $-4$ and $-3$ are positive and borderline significant. Adding residence county fixed effects eliminates this pattern, suggesting that compositional differences across residence counties, rather than pre-existing trends in officer behavior, drive the baseline elevation. In the preferred specification, pre-treatment coefficients show no evidence against parallel trends, though the pre-treatment window is short and the test has limited power."
+    },
+    {
+      "index": 93,
+      "text": "\\paragraph{Spillover.} The event study design assumes that arson attacks near one BAMF branch office do not affect decisions at other offices. This assumption may be violated if officers learn about attacks through national media, internal BAMF communications, or professional networks. Such spillover would partially treat the comparison group and attenuate the estimated effects toward zero, making the estimates conservative. The mechanism results support this interpretation: effects are larger for attacks with greater news coverage, suggesting that information transmission matters. If national media coverage also reaches officers at distant offices, the true effect of localized violence exceeds the estimates reported here."
+    },
+    {
+      "index": 94,
+      "text": "\\paragraph{Institutional responses.} BAMF leadership may have responded to arson attacks with internal directives, changes in oversight intensity, or personnel reallocation---channels distinct from individual officer discretion. If such institutional responses systematically lowered approval rates at affected offices, the estimated effect would conflate individual behavioral change with top-down institutional reactions. Without access to internal BAMF communications or policy directives, I cannot separate these channels. The office-level analysis therefore captures the combined response of the institution and its officers to nearby violence."
+    },
+    {
+      "index": 95,
+      "text": "\\paragraph{Legal representation.} Arson attacks may trigger increased legal aid or NGO mobilization near affected areas, which could independently affect approval rates by improving case preparation. Since applicants reside in different counties from their processing offices, this channel would need to operate through the applicant's residence county rather than the office's locality. The residence county fixed effects in the preferred specification absorb time-invariant differences in legal support across applicant locations, but time-varying changes in legal mobilization triggered by nearby attacks remain a potential confound."
+    },
+    {
+      "index": 96,
+      "text": "\\section{Results} \\label{sec:res}\n\nFigure \\ref{fig:event_arson} presents the event-study estimates. Approval rates decline in months 6--9 following an arson attack near the BAMF branch office, returning to baseline by month 10. The peak effect occurs in month 6, with a decline of 2.0 percentage points (significant at the 1\\% level), followed by 1.5 percentage points in month 7 (significant at the 10\\% level; Table~\\ref{tab:event_study}, Column 2). Against a baseline monthly approval rate of 5.2\\%, these represent relative declines of 29--38\\%. Effects of similar magnitude persist in months 8--9 but are not individually statistically significant. The pattern for full refugee status is nearly identical (Figure~\\ref{fig:event_arson}b). Pre-treatment coefficients in the preferred specification show no evidence against parallel trends, though the pre-treatment window is short and the test has limited power."
+    },
+    {
+      "index": 97,
+      "text": "The onset of effects at months 6--9 is consistent with the interview-decision lag described in Section \\ref{subsec:estimation}. Officers exercise discretion at the interview, which occurs approximately 4--6 months after application; the decision notice follows. An arson attack must therefore precede the interview to affect the outcome, making substantial effects in the first few months after treatment unlikely. As \\cite{emeriau2023learning} notes, the interview is the moment at which officer discretion is highest. See the Appendix for further descriptives on timing between application, interview, and decision."
+    },
+    {
+      "index": 98,
+      "text": "\\begin{figure}[httb!]\n\\centering\n\n\\begin{minipage}{0.8\\textwidth}\n    \\centering\n    \\includegraphics[width=\\textwidth]{Figures/event_study/fig_event_study_acce_nevertreated.png}\n    \\vspace{0.8em}\n    \\textbf{(a) Any Protection}\n\\end{minipage}\n \\\\\n\\begin{minipage}{0.8\\textwidth}\n    \\centering\n    \\includegraphics[width=\\textwidth]{Figures/event_study/fig_event_study_full_nevertreated.png}\n    \\vspace{0.3em}\n    \\textbf{(b) Full Protection}"
+    },
+    {
+      "index": 99,
+      "text": "\\end{minipage}\n\n\\caption{Event study: Effect of arson attacks on asylum approval rates. Coefficients show change in probability of receiving protection relative to the month before treatment ($k=-1$). Vertical bars indicate 95\\% confidence intervals. Standard errors clustered at branch office level. Sample: approximately 130,000 applicants observed over 786,000 person-months, 2016--2018.}\n\\label{fig:event_arson}"
+    },
+    {
+      "index": 100,
+      "text": "\\end{figure}\n\nTable~\\ref{tab:event_study} reports the corresponding point estimates and standard errors for the preferred specification (Column 2). In addition to the preferred specification with residence county fixed effects, I estimate a baseline specification without them and a specification restricted to applicants whose residence county differs from their processing office county. The latter directly addresses the concern that results reflect applicant-side responses to local violence rather than changes in decision-maker behavior."
+    },
+    {
+      "index": 101,
+      "text": "\\begin{table}[httb!]\n    \\centering\n    \\caption{Event study: Effect of arson attacks on asylum approval rates}\n    \\label{tab:event_study}\n\\input{Tables/table1_main_results}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Dependent variable: binary indicator equal to one if the applicant receives any form of protection in a given month. Coefficients represent the change in approval probability relative to the month before treatment ($k=-1$). Column (1): baseline specification with BAMF branch office and calendar month $\\times$ duration $\\times$ nationality fixed effects. Column (2): preferred specification adding residence county fixed effects. Column (3): restricted to applicants whose residence county differs from the branch office county. All specifications include demographic controls (gender, family status, birth year, minor status). Standard errors clustered at the BAMF branch office level in parentheses. \\\\\n$^{*}$p$<$0.10, $^{**}$p$<$0.05, $^{***}$p$<$0.01\n\\end{minipage}\n\\end{table}"
+    },
+    {
+      "index": 102,
+      "text": "Table \\ref{tab:main_results} summarizes the treatment effects across subgroups using collapsed difference-in-differences estimates, replacing the 12 post-treatment event-study coefficients with a single post-treatment indicator. The overall effect is a reduction of 0.9 percentage points in approval probability (s.e.\\ $= 0.004$), relative to a baseline mean of 4.5\\% in the collapsed sample (lower than the 5.2\\% event-study mean due to the longer observation window and different sample composition)---equivalent to a 20\\% decline in the monthly approval rate. The effect is heterogeneous: it is concentrated among applicants from majority nationalities ($-0.022$, s.e.\\ $= 0.011$) and those with higher baseline approval probability ($-0.016$, s.e.\\ $= 0.006$). No effect is detected for applicants with very low baseline approval probability, consistent with a floor effect. Figure~\\ref{fig:split_samples} visualizes these patterns."
+    },
+    {
+      "index": 103,
+      "text": "\\begin{table}[httb!]\n    \\centering\n\\caption{Arson attacks and approval rates: Collapsed difference-in-differences estimates}\n\\label{tab:main_results}\n\\input{Tables/table_did_summary}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Dependent variable: binary indicator equal to one if the applicant receives any form of protection in a given month. Each row reports the coefficient on a post-treatment indicator from a separate regression estimated on the indicated subsample. All specifications include BAMF branch office, residence county, and calendar month $\\times$ duration $\\times$ nationality fixed effects, as well as demographic controls (gender, family status, birth year, minor status). Standard errors clustered at the BAMF branch office level in parentheses. Standard errors marked (.) indicate insufficient within-group variation for estimation. \\\\\n$^{*}$p$<$0.10, $^{**}$p$<$0.05, $^{***}$p$<$0.01\n\\end{minipage}\n\\end{table}"
+    },
+    {
+      "index": 104,
+      "text": "\\subsection{Robustness}\n\nI assess the sensitivity of my main findings across several dimensions. First, I examine the sensitivity of my results to different observation timeframes. Table \\ref{tab:robustness_timeframe} presents event study estimates when extending the sample to include 2015 decisions (the full 2015--2018 window) or restricting to earlier decision cutoffs (up to 2017 and 2016, respectively). The consistent patterns across these varying timeframes suggest that my findings are not driven by specific periods within my sample and are robust to including the 2015 decisions excluded from the baseline specification."
+    },
+    {
+      "index": 105,
+      "text": "Second, I test the robustness of my results to alternative definitions of the treatment variable based on different distance thresholds for arson attacks. Table \\ref{tab:robustness_distance} shows event study estimates using arson attacks defined within the same county as the BAMF office, within 10km, and within 25km. Effects are similar in size for the smaller thresholds but less precisely estimated."
+    },
+    {
+      "index": 106,
+      "text": "Third, I discuss a key data limitation and the identifying assumption it entails. The administrative records report only final asylum outcomes; it is not possible to observe whether a positive decision results from an initial officer determination at interview or from a subsequent successful appeal. The 12-month window is designed to address this: since interviews occur roughly 4--6 months after application and initial decisions follow shortly thereafter, the window predominantly captures initial determinations, while appeal processes typically extend well beyond this horizon. A higher approval rate within the window therefore proxies for a higher initial approval rate."
+    },
+    {
+      "index": 107,
+      "text": "This approach requires the assumption that treatment shifts the \\textit{content} of initial decisions---the probability an officer approves at interview---rather than their \\textit{timing}. If arson attacks caused officers to delay issuing initial decisions past month 12 rather than to issue negative ones within it, the two channels would be observationally equivalent: a delayed positive decision and a timely negative one both contribute zero approvals to the measured outcome. I cannot directly separate these using the available data."
+    },
+    {
+      "index": 108,
+      "text": "Two arguments support the plausibility of the content assumption over the timing alternative. First, strategic deferral of individual cases would require officers to consciously hold files rather than simply decide them differently, which is a distinct behavioral mechanism less consistent with institutional incentives: BAMF offices operated under explicit processing targets and acute caseload pressure during the 2016--2018 surge. Second, if the estimates reflected timing shifts rather than content changes, extending the observation window should partially recover the effect as deferred approvals re-enter the sample. Panel B of Table \\ref{tab:robustness_combined} reports estimates with observation windows of 18 and 24 months. The coefficients on months 6--9 are essentially unchanged across all three cutoffs. Timing shifts large enough to affect the 12-month estimate would largely resolve within 18 or 24 months; the stability of the estimates across windows is inconsistent with this mechanism."
+    },
+    {
+      "index": 109,
+      "text": "\\subsection{Heterogeneous Effects}\n\nI examine heterogeneous effects by splitting the sample along demographic and geographic dimensions. Tables \\ref{tab:split_demo} and \\ref{tab:split_geo} report results across these dimensions, including MENA and Syrian applicants, gender, East Germany, far-right vote share, and news coverage intensity."
+    },
+    {
+      "index": 110,
+      "text": "Figure \\ref{fig:split_mena} shows the comparison between MENA and non-MENA applicants. The estimated treatment effect is substantially larger for MENA applicants, with effects concentrated in months 6--9 after the arson attack."
+    },
+    {
+      "index": 111,
+      "text": "\\begin{figure}[httb!]\n\\centering\n\\includegraphics[width=0.9\\textwidth]{Figures/event_study/fig_interaction_s_mena_acce.png}\n\\caption{Heterogeneous effects: MENA vs Non-MENA applicants. Interaction coefficients from event study with MENA indicator. Dependent variable: any protection. Reference period: $k=-1$. All specifications include BAMF branch office, residence county, and calendar month $\\times$ duration $\\times$ nationality fixed effects. Standard errors clustered at branch office level. Vertical bars show 95\\% confidence intervals.}\n\\label{fig:split_mena}\n\\end{figure}"
+    },
+    {
+      "index": 112,
+      "text": "\\begin{figure}[htbp]\n\\centering\n\\includegraphics[width=0.85\\textwidth]{Figures/event_study/fig_did_split_samples.png}\n\\caption{Heterogeneous Effects: Post-Treatment Effect by Subgroup. Each point shows the coefficient on a post-treatment indicator from a collapsed difference-in-differences regression on the indicated subsample. Dependent variable: any protection. Horizontal bars show 95\\% confidence intervals. All specifications include BAMF branch office, residence county, and calendar month $\\times$ duration $\\times$ nationality fixed effects. Standard errors clustered at branch office level.}\n\\label{fig:split_samples}\n\\end{figure}"
+    },
+    {
+      "index": 113,
+      "text": "\\subsection{Mechanisms}\n\nI examine two potential mechanisms through which arson attacks may affect asylum decisions: news coverage salience and attack severity. The mechanism analysis uses the full estimation sample including all nationality groups, yielding a larger sample than the main specification reported in Table~\\ref{tab:main_results}."
+    },
+    {
+      "index": 114,
+      "text": "\\textbf{News coverage.} To measure the salience of arson attacks, I identify news articles covering each attack using the GDELT Global Knowledge Graph, filtering by arson and refugee-related themes within a one-day window of each incident. I then calculate total readership as the sum of circulation figures for all newspapers reporting on the attack, using pre-treatment data from IVW (\\textit{Informationsgemeinschaft zur Feststellung der Verbreitung von Werbetr\u00e4gern}) Q4 2014. This ensures my measure captures potential exposure rather than post-attack changes in media behavior. Figure \\ref{fig:news_event} presents interaction coefficients from an event study interacting event-time dummies with total readership. The negative interaction terms in the first three post-treatment bins (months 0--2, 3--5, and 6--8) suggest that the estimated effect is larger for attacks receiving substantial media coverage, consistent with---but not conclusively establishing---an information channel where media exposure amplifies the salience of anti-refugee sentiment. Appendix F provides details on the GDELT methodology."
+    },
+    {
+      "index": 115,
+      "text": "\\begin{figure}[httb!]\n\\centering\n\\begin{minipage}{0.48\\textwidth}\n    \\centering\n    \\includegraphics[width=\\textwidth]{Figures/event_study/fig_interaction_regul_s_acce.png}\n    \\textbf{(a) Any Protection}\n\\end{minipage}\n\\hfill\n\\begin{minipage}{0.48\\textwidth}\n    \\centering\n    \\includegraphics[width=\\textwidth]{Figures/event_study/fig_interaction_regul_s_fluc.png}\n    \\textbf{(b) Full Protection}\n\\end{minipage}\n\\caption{News coverage interaction. Interaction coefficients from event study with above-median newspaper readership indicator. Reference period: $k=-1$. Standard errors clustered at branch office level. 95\\% confidence intervals shown.}\n\\label{fig:news_event}\n\\end{figure}"
+    },
+    {
+      "index": 116,
+      "text": "\\textbf{Attack severity.} I also examine whether the severity of attacks moderates the treatment effect. Using the criminal code classification from the interpellation data, I distinguish between simple arson (\\S 306, \\S 306d) and aggravated arson (\\S 306a, \\S 306b, \\S 308), which involves greater risk to human life. Appendix Figure~\\ref{fig:severity_event} shows the interaction coefficients: the interaction with the aggravated arson indicator is positive in months 9--11, suggesting that more severe attacks may trigger a countervailing response that partially offsets the negative effect at longer horizons, though individual interaction coefficients are imprecisely estimated. This pattern is consistent with research showing that extreme tactics can backfire: \\cite{feinberg2020activist} and \\cite{wasow2020agenda} document that violent protest tactics shift public sympathy toward targets rather than perpetrators. One possible interpretation is that attacks clearly endangering human life cross a threshold triggering backlash against perpetrators and sympathy for refugees."
+    },
+    {
+      "index": 117,
+      "text": "\\subsection{Limitations}\n\n% Four main limitations to acknowledge\n\n\\paragraph{No officer-level data.} I observe decisions at the branch office level but cannot identify individual officers. As discussed in Section~\\ref{subsec:identification}, BAMF's large-scale hiring during 2015--2017 means I cannot distinguish behavioral change among incumbent officers from compositional effects of new hires."
+    },
+    {
+      "index": 118,
+      "text": "\\paragraph{Interview dates unobserved.} The registry records only application and decision dates, not interview dates. Since discretion is exercised primarily during interviews \\citep{emeriau2023learning}, I cannot precisely measure the treatment-relevant window. I address this by using duration since application as a proxy and restricting to 12-month decisions."
+    },
+    {
+      "index": 119,
+      "text": "\\paragraph{Appeals identification.} I observe only final outcomes, not whether decisions resulted from first-instance rulings or appeals. My 12-month restriction mitigates this concern, as appeals typically take longer, but some contamination may remain."
+    },
+    {
+      "index": 120,
+      "text": "\\paragraph{External validity.} My findings are specific to the German institutional context---centralized federal processing with geographic separation between officers and applicants. Countries with different asylum systems may exhibit different patterns of bureaucratic response to political violence."
+    },
+    {
+      "index": 121,
+      "text": "\\paragraph{Multiple testing.} The event-study specification tests approximately 15 event-time bins, and I examine multiple subsamples and interaction specifications. With this many comparisons, finding individually significant coefficients in some bins is expected by chance. I do not apply formal multiple testing corrections, as the economic interpretation relies on the joint pattern of coefficients---effects concentrated in months 6--9, consistent with the institutional lag between interviews and decisions---rather than on any individual coefficient's significance. Nonetheless, the possibility that the observed pattern reflects chance cannot be ruled out, particularly given the limited number of identifying clusters."
+    },
+    {
+      "index": 122,
+      "text": "\\newpage\n\\section{Conclusion}\\label{sec:conc}\n\nI provide evidence that popular sentiment---as signaled by far-right political violence---shapes bureaucratic discretion in the asylum process. The German asylum system assigns applicants to residences in one county but routes their cases to BAMF branch offices often located in a different county. This geographic separation makes it possible to distinguish the effect of localized violence on decision-makers from any direct effect on applicants. Arson attacks against refugee accommodations occurring within 25km of a branch office lead to a decline in approval rates of 1.5--2.0 percentage points in months 6--7 after the attack, with effects of similar magnitude persisting through month 9 and for both any protection and full refugee status. The delayed onset aligns with the institutional lag between asylum interviews---the stage at which officers exercise discretion---and the recording of decisions. The effect is concentrated among applicants from majority nationalities (Syrian and Afghan), the groups most visibly associated with the refugee crisis. Attacks receiving greater news coverage produce larger estimated effects, while severe attacks that endanger human life show a partial and imprecisely estimated offset at longer horizons."
+    },
+    {
+      "index": 123,
+      "text": "Several limitations warrant emphasis. The administrative data do not identify individual officers, so I cannot distinguish behavioral change among existing officers from compositional shifts in staffing---a distinction that matters given BAMF's large-scale hiring during 2015--2017. Interview dates are also unobserved; the timing interpretation rests on institutional knowledge of processing lags rather than direct measurement. The 12-month observation window, while designed to separate first-instance decisions from appeals, may differentially exclude marginal cases if treatment affects processing speed rather than decision content. I present evidence against this alternative, but it cannot be fully ruled out. Finally, these results are identified from a specific institutional context---centralized federal processing with geographic separation between officers and applicants---and may not generalize to asylum systems organized differently."
+    },
+    {
+      "index": 124,
+      "text": "These results demonstrate that popular sentiment can permeate bureaucratic discretion in asylum adjudication, even when institutional design separates decision-makers from the populations affected by their decisions. This raises questions for asylum system design: would greater centralization of case assignment, rotation of officers across regions, or algorithmic screening tools reduce susceptibility to local sentiment? The evidence I present documents the problem but cannot establish which institutional reforms would be effective. A back-of-the-envelope calculation illustrates the stakes, under the assumption that the effect applies uniformly across treated offices. The estimation sample contains approximately 130,000 applicants (a 20\\% random sample of the registry), implying roughly 650,000 applicants in the full population over the sample period. With a baseline monthly approval rate of 5.2\\% and an average decline of approximately 1.8 percentage points across the two individually significant months (months 6--7), the implied cumulative reduction in approval probability for a treated applicant would be on the order of 3.5 percentage points; including months 8--9, where effects of similar magnitude are estimated but not individually significant, the cumulative effect would be approximately 5.6 percentage points. This is an illustrative calculation subject to substantial uncertainty: the point estimates are imprecise, effects may be heterogeneous across offices, and the calculation rests on the causal interpretation of the estimates. Even if only a fraction of all applicants are processed at treated offices in a given year, the implied number of forgone positive decisions could be substantial."
+    },
+    {
+      "index": 125,
+      "text": "Officer-level administrative data, recently becoming available in some European countries, would allow decomposing the office-level effect into individual behavioral change and compositional turnover. Access to interview dates would sharpen the timing interpretation and distinguish the proposed mechanism from slow information diffusion or other confounds. Research on downstream outcomes---appeal success rates, labor market integration, and return migration---would reveal whether the initial decision effects documented here persist or are corrected through subsequent institutional channels. Comparative analysis across countries with different asylum institutional designs---decentralized systems, systems with binding precedent, or systems employing structured decision tools---would establish whether the permeability of bureaucratic discretion to local violence is a general phenomenon or a feature of particular organizational structures."
+    },
+    {
+      "index": 126,
+      "text": "\\newpage\n\\bibliography{library}\n\n\\newpage\n\\section*{Appendix}\n\\setcounter{table}{0}\n\\renewcommand{\\thetable}{A\\arabic{table}}\n\\setcounter{figure}{0}\n\\renewcommand{\\thefigure}{A\\arabic{figure}}"
+    },
+    {
+      "index": 127,
+      "text": "% \u2500\u2500 Appendix A: Institutional Details \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\\subsection*{A. Institutional Details}"
+    },
+    {
+      "index": 128,
+      "text": "\\begin{landscape}\n\\begin{table}[htbp]\n\\centering\n\\caption{Types of International Protection in Germany}\n\\label{tbl:protect_type}\n\\input{Tables/tbl_protect_type}\n\\end{table}\n\\end{landscape}"
+    },
+    {
+      "index": 129,
+      "text": "% \u2500\u2500 Appendix B: Additional Descriptives \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\\subsection*{B. Additional Descriptives}"
+    },
+    {
+      "index": 130,
+      "text": "\\begin{figure}[htbp]\n    \\centering\n    \\includegraphics[width=0.8\\textwidth]{Figures/_descriptives/durations/fig_antragstellung_bis_anhoerung.png}\n    \\caption{Duration from Application to Interview}\n    \\label{fig:dur_application_interview}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Distribution of months between asylum application filing and personal interview (\\textit{Anh\\\"orung}). Source: Federal parliamentary inquiry data on BAMF processing times, 2014 Q4--2018 Q3.\n\\end{minipage}\n\\end{figure}"
+    },
+    {
+      "index": 131,
+      "text": "\\begin{figure}[htbp]\n    \\centering\n    \\includegraphics[width=0.8\\textwidth]{Figures/_descriptives/durations/fig_total_duration.png}\n    \\caption{Total Processing Duration}\n    \\label{fig:dur_total}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Distribution of total months from asylum application filing to initial decision by the BAMF branch office. Source: Federal parliamentary inquiry data on BAMF processing times, 2014 Q4--2018 Q3.\n\\end{minipage}\n\\end{figure}"
+    },
+    {
+      "index": 132,
+      "text": "% \u2500\u2500 Appendix C: Identification and Balance \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\\subsection*{C. Identification and Balance}"
+    },
+    {
+      "index": 133,
+      "text": "\\begin{table}[htbp]\n\\centering\n\\caption{Balance Tests: Applicant Characteristics as Outcomes}\n\\label{tab:balance}\n\\input{Tables/table_balance_tests}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Each column reports event study coefficients from a separate regression where the dependent variable is an applicant characteristic indicator. Sample restricted to first observation per application. Fixed effects: BAMF branch office, residence county, calendar month. Standard errors clustered at the BAMF branch office level in parentheses. $^{*}$p$<$0.10, $^{**}$p$<$0.05, $^{***}$p$<$0.01.\n\\end{minipage}\n\\end{table}"
+    },
+    {
+      "index": 134,
+      "text": "\\begin{figure}[htbp]\n\\centering\n\\includegraphics[width=\\textwidth]{Figures/event_study/fig_balance_characteristics.png}\n\\caption{Balance Tests: Event Study Coefficients for Applicant Characteristics}\n\\label{fig:balance}\n\\end{figure}"
+    },
+    {
+      "index": 135,
+      "text": "\\begin{table}[htbp]\n\\centering\n\\caption{Balance Tests: Predicted Approval Rates as Outcomes}\n\\label{tab:balance_predicted}\n\\input{Tables/table_balance_predicted}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Each column uses a predicted approval rate as the dependent variable. Predictions computed from cell means (nationality $\\times$ calendar month $\\times$ gender $\\times$ minor status) using either pre-treatment periods or never-treated observations. Sample restricted to first observation per application. Fixed effects: BAMF branch office, residence county, calendar month. Standard errors clustered at the BAMF branch office level. $^{*}$p$<$0.10, $^{**}$p$<$0.05, $^{***}$p$<$0.01.\n\\end{minipage}\n\\end{table}"
+    },
+    {
+      "index": 136,
+      "text": "\\begin{figure}[htbp]\n\\centering\n\\includegraphics[width=\\textwidth]{Figures/event_study/fig_balance_predicted.png}\n\\caption{Balance Tests: Predicted Approval Rates around Treatment}\n\\label{fig:balance_predicted}\n\\end{figure}"
+    },
+    {
+      "index": 137,
+      "text": "% \u2500\u2500 Appendix D: Robustness \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\\subsection*{D. Robustness}\n\n\\begin{table}[httb!]\n    \\centering\n\\caption{Robustness: Alternative Distance Thresholds}\n\\input{Tables/table3_robustness_distance}\n\\label{tab:robustness_distance}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Standard errors are in parentheses. The mean of the dependent variable is also reported. Column (1) defines an arson attack within a 25km radius. Column (2) defines an arson attack within a 10km radius. Column (3) defines an arson attack within the same county as the BAMF branch office. All specifications include branch office and residence county fixed effects, calendar month $\\times$ duration $\\times$ nationality fixed effects, and demographic controls (gender, family status, birth year, minor status). Standard errors are clustered at the BAMF branch office level. \\\\\n$^{*}$p$<$0.10, $^{**}$p$<$0.05, $^{***}$p$<$0.01\n\\end{minipage}\n\\end{table}"
+    },
+    {
+      "index": 138,
+      "text": "\\begin{table}[httb!]\n    \\begin{center}\n\\caption{Robustness: Sample Timeframe Variations}\n    \\label{tab:robustness_timeframe}"
+    },
+    {
+      "index": 139,
+      "text": "\\input{Tables/table3_robustness_timeframe}\n\\end{center}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Standard errors are in parentheses. The mean of the dependent variable is also reported. Column (1) presents results for the full sample (2016--2018). Column (2) restricts the sample to applications decided up to 2017. Column (3) restricts the sample to applications decided up to 2016. The table reports results from a regression of an indicator for asylum approval on indicators for time to an arson attack. The event study model includes dummies for each month from 5 months before the attack to 11 months after. The reference period is the month before the attack. All specifications include branch and residence fixed effects, calendar month $\\times$ duration $\\times$ nationality fixed effects, and demographic controls. Standard errors are clustered at the BAMF branch office level. \\\\\n$^{*}$p$<$0.10, $^{**}$p$<$0.05, $^{***}$p$<$0.01\n\\end{minipage}\n\\end{table}"
+    },
+    {
+      "index": 140,
+      "text": "% Combined robustness table\n\\begin{table}[httb!]\n    \\centering\n    \\caption{Robustness: Sample timeframe and observation duration}\n    \\label{tab:robustness_combined}\n    \\input{Tables/table_robustness_combined}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Standard errors are in parentheses. Panel A varies the sample timeframe. Panel B varies the maximum observation duration after application. All specifications include branch office and residence county fixed effects, calendar month $\\times$ duration $\\times$ nationality fixed effects, and demographic controls (gender, family status, birth year, minor status). Standard errors are clustered at the branch office level. \\\\\n$^{*}$p$<$0.10, $^{**}$p$<$0.05, $^{***}$p$<$0.01\n\\end{minipage}\n\\end{table}"
+    },
+    {
+      "index": 141,
+      "text": "\\begin{figure}[htbp]\n\\centering\n\\includegraphics[width=\\textwidth]{Figures/event_study/fig_rob_timeframe_acce.png}\n\\caption{Robustness: Event study coefficients across sample timeframes (any protection)}\n\\label{fig:rob_timeframe}\n\\begin{minipage}{\\textwidth}\n\\footnotesize \\textit{Notes}: Event-study coefficients for any protection across different sample timeframes. Each series restricts the sample to decisions through the indicated year. Dependent variable: binary indicator for receiving any form of protection. All specifications include branch office and residence county fixed effects, calendar month $\\times$ duration $\\times$ nationality fixed effects, and demographic controls. Standard errors clustered at branch office level. Vertical bars show 95\\% confidence intervals.\n\\end{minipage}\n\\end{figure}"
+    },
+    {
+      "index": 142,
+      "text": "% \u2500\u2500 Appendix E: Heterogeneous Effects \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\\subsection*{E. Heterogeneous Effects}"
+    },
+    {
+      "index": 143,
+      "text": "% Demographic split samples table\n\\begin{landscape}\n\\begin{table}[httb!]\n    \\centering\n    \\caption{Heterogeneous effects: Demographic splits}\n    \\label{tab:split_demo}\n    \\input{Tables/table_split_samples_demo}\n\\begin{minipage}{\\linewidth}\n\\footnotesize \\textit{Notes}: Standard errors are in parentheses. The table reports event study coefficients for subsamples defined by demographic characteristics. MENA includes applicants from Middle East and North Africa. Syria identifies Syrian applicants. Single Female/Male identifies unmarried applicants by gender. Pre-treatment coefficients not shown. All specifications include branch office and residence county fixed effects, calendar month $\\times$ duration $\\times$ nationality fixed effects, and demographic controls (gender, family status, birth year, minor status). Standard errors are clustered at the branch office level. \\\\\n$^{*}$p$<$0.10, $^{**}$p$<$0.05, $^{***}$p$<$0.01\n\\end{minipage}\n\\end{table}\n\\end{landscape}"
+    },
+    {
+      "index": 144,
+      "text": "% Geographic split samples table\n\\begin{landscape}\n\\begin{table}[httb!]\n    \\centering\n    \\caption{Heterogeneous effects: Geographic and political splits}\n    \\label{tab:split_geo}\n    \\input{Tables/table_split_samples_geo}\n\\begin{minipage}{\\linewidth}\n\\footnotesize \\textit{Notes}: Standard errors are in parentheses. The table reports event study coefficients for subsamples defined by geographic and political characteristics. East Germany includes the former East German states. Far-Right '13/'17 splits by median AfD vote share in federal elections. Low Approval includes countries with below-median approval rates. Aggravated Arson indicates attacks classified under \\S 306a, \\S 306b, or \\S 308 StGB, representing offenses with higher potential risk to human life. News Coverage splits by median newspaper readership. All specifications include branch office and residence county fixed effects, calendar month $\\times$ duration $\\times$ nationality fixed effects, and demographic controls (gender, family status, birth year, minor status). Standard errors are clustered at the branch office level. \\\\\n$^{*}$p$<$0.10, $^{**}$p$<$0.05, $^{***}$p$<$0.01\n\\end{minipage}\n\\end{table}\n\\end{landscape}"
+    },
+    {
+      "index": 145,
+      "text": "% \u2500\u2500 Appendix F: Mechanism Details \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\\subsection*{F. Mechanism Details}"
+    },
+    {
+      "index": 146,
+      "text": "\\paragraph{News Coverage Data.} To measure the salience of arson attacks, I use the GDELT Global Knowledge Graph to identify German news articles covering each attack, filtering by arson and refugee-related themes within a one-day window of each incident. Readership is measured using circulation data from IVW (\\textit{Informationsgemeinschaft zur Feststellung der Verbreitung von Werbetr\u00e4gern}), Q4 2014, ensuring the measure captures pre-treatment potential exposure rather than post-attack changes in media behavior."
+    },
+    {
+      "index": 147,
+      "text": "% Severity interaction figure (monthly coefficients replace old binned table)\n\\begin{figure}[httb!]\n\\centering\n\\begin{minipage}{0.48\\textwidth}\n    \\centering\n    \\includegraphics[width=\\textwidth]{Figures/event_study/fig_interaction_regul_w_acce.png}\n    \\textbf{(a) Any Protection}\n\\end{minipage}\n\\hfill\n\\begin{minipage}{0.48\\textwidth}\n    \\centering\n    \\includegraphics[width=\\textwidth]{Figures/event_study/fig_interaction_regul_w_fluc.png}\n    \\textbf{(b) Full Protection}\n\\end{minipage}\n\\caption{Attack severity interaction. Interaction coefficients from event study with aggravated arson indicator (\\S 306a/b, \\S 308 StGB). Reference period: $k=-1$. Standard errors clustered at branch office level. 95\\% confidence intervals shown.}\n\\label{fig:severity_event}\n\\end{figure}\n\n\\end{document}"
+    }
+  ],
+  "methods": {
+    "openaireview__claude": {
+      "label": "OpenAIReview (claude)",
+      "model": "claude",
+      "overall_feedback": "The paper asks a substantively important question \u2014 whether ingroup political violence shapes bureaucratic discretion \u2014 and its German asylum setting with geographic separation between applicants and processing offices is a genuinely clever design for isolating decision-maker exposure. The core empirical pattern (approval declines at offices exposed to nearby arson attacks, timed to the interview-decision lag) is interesting enough that the paper is worth revising for submission. However, the draft is not in a reviewable state: nine descriptive-statistic placeholders render as literal [TBD] in the compiled PDF, one key descriptive table is a blank stub while its companion reports a stale N=173,126 inconsistent with the '~130,000 applicants' quoted elsewhere, and the preamble itself admits the FDZ data have not yet arrived. Beyond the production issues, three substantive concerns are paper-level: (1) the 'bureaucratic discretion' claim cannot be separated from institutional responses at the office level \u2014 an identification threat the paper concedes but doesn't resolve; (2) the event-study estimator is a TWFE regression without the now-standard staggered-DiD robustness (Callaway\u2013Sant'Anna, BJS, etc.) and inference rests on cluster-robust SEs with only 48 offices and ~20\u201330 treated; (3) the headline 29\u201338% framing pits a peak single-month coefficient against a sample-specific denominator when the collapsed DiD gives a much more modest \u22120.9 pp / ~20%, and the conclusion's back-of-the-envelope miscounts the 20% AZR sample's scale-up and improperly sums monthly hazards. These issues are fixable, but cumulative revision is needed \u2014 placeholders filled, inference modernized, and claims disciplined to match what the data support.",
+      "comments": [
+        {
+          "id": "openaireview__claude_0",
+          "title": "Paper renders with pervasive [TBD] placeholders and a stale descriptive table \u2014 the draft is not in a reviewable state",
+          "quote": "\\newcommand{\\descN}{[TBD]}              % Total descriptive sample N (was 173,126)",
+          "explanation": "Nine descriptive-statistic macros (\\descN, \\descApprovalRate, \\descRefugeeShare, \\descRefugeeAll, \\descSubsidiaryShare, \\descSubsidiaryAll, \\descAsylumShare, \\descYearSixteenSeventeen, \\descYearNineteen, \\descArsonCount) are all defined as the literal string [TBD] in the preamble, with commented-out 'was X' values preserved as fossils from a prior version. Every use of these macros in the data section renders as '[TBD]' in the compiled PDF \u2014 e.g., 'A majority of applications ([TBD]) received a positive outcome', 'The data capture [TBD] arson attacks' \u2014 making the Data section effectively unreviewable. Compounding this, Tables/tbl_desc_appl.tex is a literal [TBD] stub while its companion Tables/tbl_desc_county.tex still reports the old N=173,126 descriptive-sample size; the two descriptive tables are therefore internally inconsistent, and the author's own preamble comment ('update when FDZ data arrives') admits the FDZ data have not yet been obtained. Yet the abstract, introduction, results, and conclusion confidently quote '~130,000 applicants' and specific numerical findings \u2014 the paper cannot simultaneously claim results 'from' data the author admits he does not yet have. A referee will conclude the paper was submitted prematurely. At minimum, a 'PRELIMINARY \u2014 DO NOT CITE' banner should be re-enabled (it is commented out in the source) and the sample-size language made explicit about which sample is which.",
+          "comment_type": "missing_information",
+          "severity": "major",
+          "paragraph_index": 2
+        },
+        {
+          "id": "openaireview__claude_1",
+          "title": "The sample-size figure '130,000 applicants' is used in at least three different senses across the paper, and the conclusion's back-of-the-envelope calculation scales it incorrectly",
+          "quote": "The estimation sample contains approximately 130,000 applicants (a 20\\% random sample of the registry), implying roughly 650,000 applicants in the full population over the sample period.",
+          "explanation": "The figure '130,000' is used interchangeably to denote (a) the event-study *estimation* subsample (which excludes observations outside the event-study support and pre-2015 decisions), (b) an implicit descriptive sample in the abstract ('administrative data on approximately 130,000 applicants (2016\u20132018)'), and (c) 'a 20% random sample of the registry' in the BOTE. These are three different quantities: the preamble's commented-out historical value is \\descN=173,126, and BAMF reports ~745,000 applications in 2016, ~198,000 in 2017, ~162,000 in 2018 (>1.1 million), so a 20% random sample would yield ~220,000 observations. The BOTE divides 130,000 by 0.20 to arrive at '650,000 applicants in the full population', but since 130,000 is the *restricted estimation sample* rather than an unconditional 20% draw, this scaling is incorrect. It either understates the full population (if 130,000 is meant as a 20% of the actual eligible pool) or misidentifies what the registry-wide number represents. The BOTE chain \u2014 130,000 \u2192 650,000 \u2192 'forgone positive decisions could be substantial' \u2014 is built on this misidentification and cannot be evaluated until the sample-size nomenclature is standardized.",
+          "comment_type": "claim_accuracy",
+          "severity": "major",
+          "paragraph_index": 124
+        },
+        {
+          "id": "openaireview__claude_2",
+          "title": "The headline '1.5\u20132.0 pp / 29\u201338%' effect is a peak at month 6 and a marginal estimate at month 7, while the collapsed DiD shows only \u22120.9 pp / ~20% \u2014 the choice of 5.2% vs 4.5% baseline denominator is the source of the larger framing",
+          "quote": "Approval rates decline by 1.5--2.0 percentage points---a 29--38\\% decrease relative to baseline---in months 6--7 following an attack, timing consistent with the institutional lag between interviews and decisions.",
+          "explanation": "The abstract and introduction present the 1.5\u20132.0 pp / 29\u201338% range as if both endpoints were precisely estimated and the result were an 'average effect' in months 6\u20137. In \u00a76 the results show: month 6 is \u22122.0 pp (p<0.01), month 7 is only marginally significant (p<0.10 at \u22121.5 pp), and months 8\u20139 are 'effects of similar magnitude \u2026 but not individually statistically significant.' The collapsed difference-in-differences replacing the 12 post-treatment event-study coefficients with a single indicator gives \u22120.9 pp relative to 4.5% \u2014 a 20% decline, not 29\u201338%. The two baselines (5.2% event-study mean vs 4.5% collapsed mean) are reconciled only with a brief mechanical footnote ('longer observation window and different sample composition'), but the effect of choosing 5.2% over 4.5% is mechanical: (1.5\u20132.0)/5.2 = 29\u201338%; (1.5\u20132.0)/4.5 = 33\u201344%; (0.9)/4.5 = 20%. The presentation leaves the impression that the 29\u201338% framing is the 'true' magnitude when a referee-friendly summary would be 'a 0.9 pp average decline over the post-treatment horizon, peaking at a 2.0 pp one-month effect at month 6'. A third historical baseline \u2014 \\descApprovalRate (commented 'was 58%') \u2014 is a cumulative rate, not a monthly rate, but may confuse readers if they see the TBD macro.",
+          "comment_type": "claim_accuracy",
+          "severity": "major",
+          "paragraph_index": 7
+        },
+        {
+          "id": "openaireview__claude_3",
+          "title": "The event-study equation is specified as a two-way fixed-effects regression but does not address staggered-DiD negative-weight contamination",
+          "quote": "Following \\cite{miller2021medicaid}, I estimate an event-study specification comparing approval rates between treated and not-yet-treated offices.",
+          "explanation": "Equation (1) is a classic TWFE event-study regression with heterogeneous treatment timing across 48 offices. Under heterogeneous treatment effects \u2014 which are plausible here given the paper's own heterogeneity results (effects differ by nationality, news coverage, severity) \u2014 TWFE estimators are known to contain negative weights on some 2\u00d72 comparisons (Goodman-Bacon 2021, de Chaisemartin\u2013D'Haultfoeuille 2020, Borusyak\u2013Jaravel\u2013Spiess 2024), so the reported \u03b2_k need not be positively weighted averages of office-level causal effects. The paper claims to use 'not-yet-treated' comparisons but the TWFE specification with calendar-month \u00d7 duration \u00d7 nationality FE still mixes already-treated and not-yet-treated observations in comparison. The single 'Following Miller (2021)' citation is insufficient to establish that this estimator delivers a clean ATT. Standard fixes \u2014 Callaway\u2013Sant'Anna, Sun\u2013Abraham, or the BJS imputation estimator \u2014 are not reported as a robustness check. Given that the paper's entire identification argument hinges on the event-study coefficients, this is a first-order econometric concern that must be addressed in any revised draft.",
+          "comment_type": "methodology",
+          "severity": "major",
+          "paragraph_index": 83
+        },
+        {
+          "id": "openaireview__claude_4",
+          "title": "The paper cannot distinguish individual-officer discretion from institutional responses (BAMF directives, personnel reallocation, caseload management), undermining the titular 'bureaucratic discretion' claim",
+          "quote": "BAMF leadership may have responded to arson attacks with internal directives, changes in oversight intensity, or personnel reallocation---channels distinct from individual officer discretion. If such institutional responses systematically lowered approval rates at affected offices, the estimated effect would conflate individual behavioral change with top-down institutional reactions.",
+          "explanation": "This is the paper's own concession in the 'Threats to Identification' subsection, but it is not reflected in the title, abstract, introduction, or conclusion, which repeatedly frame the finding as identifying *officer-level* responses ('bureaucratic discretion', 'decision-maker behavior', 'compliance channel where officers respond'). The empirical design measures office-level outcomes and explicitly admits it cannot separate officer behavior from BAMF leadership responses. Compounding this, \u00a73 acknowledges BAMF underwent large-scale hiring during 2015\u20132017 so composition of the officer workforce is itself changing in treatment-relevant periods without officer-level identifiers to control. The paper therefore identifies the *combined* office-level response (officers + management + composition) to nearby violence \u2014 a meaningful but distinct estimand from 'bureaucratic discretion'. Any paper-level conclusion (title, abstract, conclusion's policy implications about 'officer rotation') should be rewritten to reflect the office-level estimand, or the paper should add a substantive argument for why the combined response can still be attributed primarily to individual officers.",
+          "comment_type": "claim_accuracy",
+          "severity": "major",
+          "paragraph_index": 94
+        },
+        {
+          "id": "openaireview__claude_5",
+          "title": "Inference with 48 branch offices (of which ~20\u201330 are treated) is below the thresholds where cluster-robust standard errors are reliable; wild cluster bootstrap or equivalent is not reported",
+          "quote": "Standard errors are clustered at the branch office level to account for correlation in decisions within offices. The 48 branch offices provide the identifying variation; the number of offices that experience a first arson attack within 25km during the sample period determines the effective treated cluster count.",
+          "explanation": "The asymptotic distribution for cluster-robust standard errors is a poor approximation with fewer than ~50 clusters (Cameron\u2013Gelbach\u2013Miller 2008; MacKinnon\u2013Webb 2017, 2018). The paper has 48 branch offices, and identification rests on the subset that experience a first attack within 25km \u2014 likely 20\u201330 treated. The collapsed DiD standard error of 0.004 on a \u22120.9 pp coefficient (t \u2248 2.25) pushes against the edge of cluster-robust reliability; the peak \u22122.0 pp (p<0.01) p-value is similarly sensitive. Wild cluster bootstrap (Roodman et al. 2019 boottest), randomization inference over attack timing, or alternative clustering schemes (e.g., two-way clustering at office \u00d7 calendar-year) are standard remedies in the applied literature but are not reported. The paper should either report these or discuss how few-cluster inference affects the significance stars on its headline coefficients.",
+          "comment_type": "methodology",
+          "severity": "major",
+          "paragraph_index": 87
+        },
+        {
+          "id": "openaireview__claude_6",
+          "title": "Pre-trend test is acknowledged to have low power, yet is the primary defense against the acknowledged time-varying local-sentiment threat to identification; no Rambachan\u2013Roth or honest-DiD sensitivity is reported",
+          "quote": "In the preferred specification, pre-treatment coefficients show no evidence against parallel trends, though the pre-treatment window is short and the test has limited power.",
+          "explanation": "The exogeneity-of-attack-timing paragraph concedes that the key threat (time-varying sentiment specific to the office's locality) 'cannot be fully ruled out', and then offers pre-treatment coefficients as 'indirect evidence'. But the same paragraph admits the pre-treatment window is short (k \u2208 {\u22125,\u22124,\u22123,\u22122}, four informative bins) and the test has limited power. Compounding this, in the baseline specification without residence-county FE the month \u22124 and \u22123 pre-trend coefficients are 'positive and borderline significant'; the author interprets the disappearance of this signal when residence-county FE are added as evidence that 'compositional differences across residence counties' drive the baseline elevation, but this interpretation is observationally equivalent to residence-county FE mechanically absorbing part of the treatment effect itself (since treatment and residence composition covary). The standard modern remedy \u2014 Rambachan\u2013Roth (2023) 'honest DiD' sensitivity analysis or Roth (2022) pre-test bias diagnostics \u2014 is not mentioned. Given the paper's acknowledged low power, a revised draft should either report these sensitivity bounds or temper the strength of the identification claim.",
+          "comment_type": "methodology",
+          "severity": "major",
+          "paragraph_index": 92
+        },
+        {
+          "id": "openaireview__claude_7",
+          "title": "Multiple testing: 15 event-time bins \u00d7 multiple subsamples \u00d7 multiple interactions generate many comparisons, yet no formal correction is applied and the defense is post-hoc",
+          "quote": "I do not apply formal multiple testing corrections, as the economic interpretation relies on the joint pattern of coefficients---effects concentrated in months 6--9, consistent with the institutional lag between interviews and decisions---rather than on any individual coefficient's significance.",
+          "explanation": "The event study tests ~15 event-time coefficients; the heterogeneity analysis tests 9+ subsamples (MENA, Syria, gender, East Germany, AfD median split, low approval, aggravated arson, news coverage); the mechanism analysis tests two separate interactions. At conventional 5% thresholds, several 'significant' coefficients are expected by chance. The author's defense \u2014 that the 'joint pattern' in months 6\u20139 is what matters \u2014 is itself post-hoc: the paper does not pre-register the months 6\u20139 window as the prediction from the institutional-lag argument. The institutional-lag argument (interview at 4\u20136 months, decision shortly after) is consistent with effects appearing at months 4\u201310, a much wider range. Standard remedies \u2014 Bonferroni, Holm, Benjamini\u2013Hochberg on the 15 event-time coefficients, or a pre-specified joint test against zero at months 6\u20139 \u2014 are straightforward to implement. At minimum, the paper should report a joint F-test of \u03b2_6 = \u03b2_7 = \u03b2_8 = \u03b2_9 = 0 as the principled test corresponding to its 'joint pattern' argument.",
+          "comment_type": "methodology",
+          "severity": "moderate",
+          "paragraph_index": 121
+        },
+        {
+          "id": "openaireview__claude_8",
+          "title": "Back-of-the-envelope sums monthly event-study coefficients as a 'cumulative' approval-probability decline, which conflates a hazard/flow rate with a stock",
+          "quote": "with a baseline monthly approval rate of 5.2\\% and an average decline of approximately 1.8 percentage points across the two individually significant months (months 6--7), the implied cumulative reduction in approval probability for a treated applicant would be on the order of 3.5 percentage points",
+          "explanation": "Y_{irdt} is a per-month indicator for receiving a decision in month t, and the event-study \u03b2_k measure the monthly decline in that hazard. Summing \u03b2_6 + \u03b2_7 \u2248 \u22123.5 pp (or summing through month 9 for \u22125.6 pp) treats monthly decision hazards as independent probabilities that add up. This is not a probability \u2014 it is an integrated hazard rate, which is an upper bound on the cumulative probability of non-approval in that window (and only equal to it if the events are near-independent and rare). More importantly, subtracting integrated hazards from a baseline that is itself a monthly rate does not yield a quantity that can be interpreted as 'approval probability for a treated applicant' over the full horizon. The correct BOTE would compute the cumulative survival probability \u220f_k (1 \u2212 p_k(treat)) / \u220f_k (1 \u2212 p_k(control)), or equivalently compare integrated post-treatment hazards to an integrated baseline hazard. The paper should either (a) re-derive the BOTE from the collapsed DiD coefficient (\u22120.9 pp against 4.5% monthly over the post-treatment horizon), (b) convert monthly hazards to cumulative approval probabilities over a fixed window, or (c) drop the cumulative interpretation and report only the peak monthly effect.",
+          "comment_type": "methodology",
+          "severity": "moderate",
+          "paragraph_index": 124
+        },
+        {
+          "id": "openaireview__claude_9",
+          "title": "The calendar-month \u00d7 duration \u00d7 nationality fixed effect is enormous and may absorb much of the identifying variation",
+          "quote": "$\\delta_{t, \\tau, n}$: Calendar month $\\times$ duration $\\times$ nationality fixed effects (flexibly control for time-varying approval patterns by nationality and case duration)",
+          "explanation": "With ~36 calendar months \u00d7 ~12 duration bins \u00d7 ~10 nationalities this fixed effect alone creates ~4,300 cells. The identifying variation for the event-study coefficients is the residual office-level variation in approval rates within these cells. Given that different nationalities are processed at different offices (the paper notes 'certain counties specialize in processing applications from specific countries of origin'), this triple-interacted FE may absorb most of the relevant variation, leading to estimates that are both noisier and harder to interpret. The paper does not report the cell-level coverage (how many cells are singleton, how many cells lack identifying variation) or an F-test for the joint significance of the FE. It also claims \u03c4 (duration since application) is 'deterministic function of i and t' and therefore 'absorbed' \u2014 this is imprecise: \u03c4 depends on t_0^i, which is an individual-level variable, so \u03b4_{t,\u03c4,n} is not simply a calendar-by-nationality FE but interacts with individual application timing. A robustness specification with a less-saturated FE (e.g., calendar month \u00d7 nationality and duration separately) would clarify how much identifying variation actually survives.",
+          "comment_type": "methodology",
+          "severity": "moderate",
+          "paragraph_index": 86
+        },
+        {
+          "id": "openaireview__claude_10",
+          "title": "The 12-month observation window's identifying assumption (treatment shifts *content*, not *timing*) cannot be tested by the 18/24-month window robustness check, because the claim is that caseload pressure makes deferral unlikely \u2014 yet caseload pressure during 2016\u20132018 was extreme and could equally rationalize the opposite (officers dispose of cases faster, not more leniently)",
+          "quote": "strategic deferral of individual cases would require officers to consciously hold files rather than simply decide them differently, which is a distinct behavioral mechanism less consistent with institutional incentives: BAMF offices operated under explicit processing targets and acute caseload pressure during the 2016--2018 surge.",
+          "explanation": "The 12-month restriction is imposed to exclude appeals, but any treatment effect on processing speed \u2014 not just on decision content \u2014 will mechanically show up as an effect on the 12-month binary. The author argues (a) caseload pressure made deferral unlikely, and (b) the result is stable at 18/24-month horizons so timing shifts cannot explain it. Both arguments are weak: (a) caseload pressure could equally produce the *opposite* \u2014 officers under pressure may rubber-stamp or systematically reject the fastest cases, creating selection bias that correlates with treatment if treated offices faced more pressure; (b) the 18/24-month windows do not include appeal decisions (which the 2018 parliamentary inquiry reports taking 7.4\u201312.4 months to resolve *after filing*), so a deferred initial decision + appeal chain could well extend beyond 24 months, making the test uninformative against the specific alternative (deferral) the author is trying to rule out. A substantive test would use variation in office-level caseload pressure or track interview-to-decision gaps directly; neither is reported.",
+          "comment_type": "methodology",
+          "severity": "moderate",
+          "paragraph_index": 108
+        },
+        {
+          "id": "openaireview__claude_11",
+          "title": "The spillover / news-coverage argument is used in two contradictory ways: once to argue that estimates are conservative, once as evidence that the compliance mechanism is active",
+          "quote": "Such spillover would partially treat the comparison group and attenuate the estimated effects toward zero, making the estimates conservative. The mechanism results support this interpretation: effects are larger for attacks with greater news coverage, suggesting that information transmission matters. If national media coverage also reaches officers at distant offices, the true effect of localized violence exceeds the estimates reported here.",
+          "explanation": "In the spillover threats paragraph, the news-coverage result is invoked as evidence *for* the identification (spillover attenuates estimates \u2192 the news-coverage heterogeneity shows information transmission matters \u2192 estimates are conservative). In the mechanisms section, the same news-coverage result is invoked as evidence *against* a null interpretation (effects are larger for high-coverage attacks \u2192 the compliance channel operates). These are logically independent findings, but their simultaneous use as both 'identification robustness' and 'mechanism evidence' creates a circularity: if spillover genuinely contaminates the comparison group, the news-coverage interaction is itself biased by the same mechanism. The 'estimates conservative' claim also redefines the estimand \u2014 if the comparison group is partially treated, the identifying variation is 'high-intensity vs low-intensity treatment' rather than 'treated vs never-treated'. Either interpretation is fine, but the paper should pick one.",
+          "comment_type": "claim_accuracy",
+          "severity": "moderate",
+          "paragraph_index": 93
+        },
+        {
+          "id": "openaireview__claude_12",
+          "title": "News-coverage mechanism: continuous 'total readership' is described in prose but the figure shows an 'above-median newspaper readership indicator' \u2014 inconsistency between stated measure and estimation",
+          "quote": "I then calculate total readership as the sum of circulation figures for all newspapers reporting on the attack, using pre-treatment data from IVW ... Figure \\ref{fig:news_event} presents interaction coefficients from an event study interacting event-time dummies with total readership.",
+          "explanation": "The prose describes 'total readership' as a continuous measure and says the event-study interacts event-time dummies with this continuous variable. The figure caption, however, reads 'Interaction coefficients from event study with above-median newspaper readership indicator' (fig:news_event). The paper appears to silently binarize the continuous measure for estimation, without justification (why median? why binary?). The cutoff choice affects statistical power and interpretation (a median split is a coarse proxy for 'high salience' that loses information), and the text description does not match the estimation. The mechanism subsection should either (a) reconcile the description with the estimation, or (b) report both continuous and binarized specifications and make the distinction clear.",
+          "comment_type": "presentation",
+          "severity": "moderate",
+          "paragraph_index": 114
+        },
+        {
+          "id": "openaireview__claude_13",
+          "title": "Severity mechanism is prominent in abstract and conclusion but the supporting figure is in Appendix F and the author describes the estimates as 'imprecisely estimated'",
+          "quote": "The effect is larger for attacks with greater news coverage, but severe attacks show a partial and imprecisely estimated offset, consistent with competing compliance and empathy responses.",
+          "explanation": "The abstract's mechanism sentence prominently features the severity-offset finding alongside news coverage. In \u00a76 the author describes the severity interaction as 'imprecisely estimated' and notes the relevant figure (fig:severity_event) is placed in Appendix F rather than the main body. Featuring a result in the abstract that the paper itself describes as imprecise \u2014 and that lives in the appendix \u2014 is overclaim. Either the result should be moved to the main body and defended, or the abstract should be weakened to reflect the imprecision (e.g., 'severe attacks show no statistically robust offset'). Compounding this, \u00a72's conceptual framework predicted that severity should activate the empathy channel \u2014 but the empirical offset appears only at long horizons (months 9\u201311) and is individually insignificant, which is also not the prediction the framework made.",
+          "comment_type": "claim_accuracy",
+          "severity": "moderate",
+          "paragraph_index": 7
+        },
+        {
+          "id": "openaireview__claude_14",
+          "title": "Heterogeneity by baseline approval probability may be a mechanical floor effect rather than a substantive mechanism",
+          "quote": "The effect is heterogeneous: it is concentrated among applicants from majority nationalities ($-0.022$, s.e.\\ $= 0.011$) and those with higher baseline approval probability ($-0.016$, s.e.\\ $= 0.006$). No effect is detected for applicants with very low baseline approval probability, consistent with a floor effect.",
+          "explanation": "The paper offers two interpretations of the same pattern: (a) 'concentrated among applicants from majority nationalities' (a mechanism story about which groups officers target when signaling), and (b) a 'floor effect' (mechanical: applicants whose baseline approval is near zero have no room to fall). The two are observationally equivalent under the linear probability model: majority nationalities have higher baseline approval rates, so the 'majority nationality' result could be *entirely* a restatement of the floor effect. This undermines the mechanism interpretation. To distinguish, the paper should either (a) use a nonlinear model that doesn't suffer from the floor effect, or (b) report the treatment effect as a percent decline relative to each subsample's baseline (if the percent decline is similar across high/low baseline groups, it's a floor effect; if the decline is concentrated among high-baseline groups even in percent terms, it's a mechanism). The current presentation treats the same coefficient as simultaneously 'mechanism' and 'mechanical artifact'.",
+          "comment_type": "methodology",
+          "severity": "moderate",
+          "paragraph_index": 102
+        },
+        {
+          "id": "openaireview__claude_15",
+          "title": "The 25km radius is a central design parameter but is never justified from an officer-exposure model; robustness tables show effects are less precisely estimated at smaller thresholds",
+          "quote": "A BAMF branch office is considered treated upon the first arson attack occurring within a 25km radius.",
+          "explanation": "The 25km radius is the treatment definition, yet the paper provides no justification for this specific value from any model of officer exposure \u2014 not commuting patterns, not local media catchment, not office-community overlap. Robustness tables show effects are 'similar in size for the smaller thresholds but less precisely estimated'. This pattern is consistent with two interpretations: (a) the true effect operates at smaller distances but the 25km radius is needed for statistical power, or (b) the 25km radius captures a non-local information channel (media, networks) rather than direct exposure. Interpretation (b) would undermine the 'geographic separation' identification argument (if the 'treatment' at 25km reflects media exposure, then applicants' residence-county media is a potential confound). The paper should justify 25km from a pre-specified measure (e.g., commuter zone boundaries, daily newspaper distribution catchments, or the median distance between branch offices and refugee accommodations in the attack data).",
+          "comment_type": "methodology",
+          "severity": "moderate",
+          "paragraph_index": 74
+        },
+        {
+          "id": "openaireview__claude_16",
+          "title": "K\u00f6nigsteiner Schl\u00fcssel / EASY allocation is described as 'quasi-random' without acknowledging known frictions (housing availability, family reunification preferences, nationality-specialized offices)",
+          "quote": "Germany administers refugee arrivals through a centralized allocation system. Upon arrival, asylum seekers register at reception centers and are allocated to federal states via the EASY system (\\textit{Erstverteilung der Asylbegehrenden}), which follows the K\u00f6nigsteiner Schl\u00fcssel---a formula weighted by each state's population and tax revenue. ... Allocation decisions are largely independent of individual refugee characteristics.",
+          "explanation": "The allocation description is incomplete in three ways. First, the K\u00f6nigsteiner Schl\u00fcssel is 2/3 tax revenue + 1/3 population, not simply 'weighted by each state's population and tax revenue' \u2014 the specific weights matter because they determine the federal-state allocation. Second, within-state allocation (states distributing to municipalities) is explicitly *not* random \u2014 it depends on housing availability, and states like Bavaria have pursued targeted placement policies. Third, BAMF branch offices specialize by nationality during the sample period (the paper itself acknowledges 'certain counties specialize in processing applications from specific countries of origin, these specializations remain largely stable over time'), which contradicts the implication that the office\u2013applicant linkage is orthogonal to applicant characteristics. 'Quasi-random' should be replaced with 'conditional on state of first registration, allocation within state is rule-based rather than self-selected', and the frictions listed should be tested (e.g., balance by treatment status of office-applicant language match).",
+          "comment_type": "presentation",
+          "severity": "moderate",
+          "paragraph_index": 45
+        },
+        {
+          "id": "openaireview__claude_17",
+          "title": "The conceptual framework's compliance/empathy channels are too narrow: institutional responses, managerial directives, caseload composition, and officer selection are discussed as limitations but absent from \u00a72",
+          "quote": "For asylum officers processing claims, these attacks may shift behavior through two opposing channels.",
+          "explanation": "\u00a72 presents only two channels \u2014 compliance (officers adjusting to perceived local opinion) and empathy (officers sympathizing with targets) \u2014 as the mechanisms underlying the treatment effect. But \u00a75.3 and the limitations section acknowledge several alternative channels through which arson attacks could lower approval rates at affected offices: (a) BAMF leadership issuing directives, (b) personnel reallocation, (c) changes in oversight or supervision, (d) changed caseload composition (perhaps more difficult cases routed to affected offices). Each of these would produce the same office-level pattern as the compliance channel but reflect institutional rather than individual decision-making. The framework should either be expanded to list these alternatives explicitly \u2014 so the heterogeneity tests can be linked to specific channel predictions \u2014 or the paper should restrict its claimed contribution to 'office-level response to local violence' rather than 'officer discretion'.",
+          "comment_type": "methodology",
+          "severity": "moderate",
+          "paragraph_index": 30
+        },
+        {
+          "id": "openaireview__claude_18",
+          "title": "Citations to Feinberg, Wasow, and Chenoweth as support for the empathy channel concern voter/mass-public responses to outgroup protest violence, not bureaucratic responses to ingroup violence against minorities",
+          "quote": "Research on social movements documents that extreme protest tactics frequently backfire: while violence may signal intensity of preferences, it also activates moral outrage and sympathy for targets \\citep{feinberg2020activist, simpson2018violent}. \\cite{wasow2020agenda} shows that violent versus nonviolent Black protests in the 1960s shifted public opinion and voting in opposite directions",
+          "explanation": "The empathy channel's theoretical foundation rests on three cited works \u2014 Feinberg, Wasow, and Chenoweth \u2014 but each concerns a substantively different case: (a) voter/public responses (not bureaucrat decisions) to (b) outgroup-protest violence (not ingroup violence against minorities), often (c) in the context of civil-rights-era movements. The paper's setting inverts the violence direction (majority attacking minority) and asks about bureaucratic rather than voter response. The 'backlash' mechanism these papers document \u2014 majority voters turning against a protest movement that becomes violent \u2014 is a different dynamic than 'bureaucrats sympathizing with attacked minorities'. The paper should either (a) cite literature closer to its setting (e.g., empathy gap research with bureaucrats as subjects, or ingroup-violence/victim-sympathy studies), or (b) defend the analogy explicitly.",
+          "comment_type": "claim_accuracy",
+          "severity": "moderate",
+          "paragraph_index": 36
+        },
+        {
+          "id": "openaireview__claude_19",
+          "title": "The balance test shows regional composition changes pre-treatment ('some significant coefficients in earlier pre-treatment periods'), acknowledged as 'attenuating' but never quantified",
+          "quote": "Regional composition (African, Middle Eastern, European shares) shows some significant coefficients in earlier pre-treatment periods, though these attenuate closer to the treatment date.",
+          "explanation": "The balance test reveals an actual failure (regional composition is not balanced pre-treatment) and the author defends it qualitatively ('attenuate closer to treatment') rather than quantitatively. Balance violations in the pre-period are especially concerning in an event study because (a) regional composition is plausibly correlated with approval probabilities (the paper itself uses nationality fixed effects for this reason), and (b) if composition drifts in the pre-period it is also likely to drift in the post-period, which would create a spurious effect. The paper claims the 'predicted approval rate' balance test (Table tab:balance_predicted) shows no composition-driven change, but this is computed from cell means using either pre-treatment periods or never-treated observations \u2014 if the cell means themselves are biased by the balance failure, this test is tautological. The appropriate response is (a) restrict to the subsample where balance holds, (b) explicitly control for regional composition \u00d7 time, or (c) quantify the magnitude of the composition-driven component of the treatment effect.",
+          "comment_type": "methodology",
+          "severity": "moderate",
+          "paragraph_index": 91
+        },
+        {
+          "id": "openaireview__claude_20",
+          "title": "The Syrian footnote's arithmetic (167/266,866 rejected; 165,754 full protection) implies 100,945 subsidiary or deportation-ban outcomes \u2014 so 62% received full protection and 37.8% subsidiary \u2014 a very different pattern than 'rarely rejected' implies",
+          "quote": "In 2016, only 167 of 266,866 Syrian applications were rejected, but only 165,754 received full protection status---the remainder received subsidiary protection, which restricts family reunification.",
+          "explanation": "The footnote is accurate but the emphasis misleads. The arithmetic: 266,866 \u2212 167 rejected \u2212 165,754 full protection = 100,945 subsidiary (37.8%). So in the binary 'any positive decision' outcome the paper uses, Syrian applicants in 2016 had an approval rate of 266,699/266,866 = 99.94% \u2014 yes, 'rarely rejected'. But the paper's heterogeneity results also distinguish 'full protection' from 'any protection', and the 62% full-protection rate for Syrians in 2016 is quite different from the 'rarely rejected' framing. The paper should either (a) present both figures together (99.94% any protection / 62% full protection), or (b) clarify that the 'discretion' over Syrians operates at the full-vs-subsidiary margin rather than the approval margin \u2014 which has implications for the subsample where the treatment effect should be expected to operate.",
+          "comment_type": "presentation",
+          "severity": "moderate",
+          "paragraph_index": 50
+        },
+        {
+          "id": "openaireview__claude_21",
+          "title": "External-validity caveat in the limitations is contradicted by broad generalizing claims in the introduction and conclusion",
+          "quote": "My findings are specific to the German institutional context---centralized federal processing with geographic separation between officers and applicants. Countries with different asylum systems may exhibit different patterns of bureaucratic response to political violence.",
+          "explanation": "The limitations section narrows the external validity appropriately, but the abstract, introduction, and conclusion make broad claims that are not actually established by a single-country, single-policy-domain study. Claims like 'popular sentiment shapes bureaucratic discretion' (intro), 'popular sentiment can permeate bureaucratic discretion in asylum adjudication' (conclusion), and the general 'bottom-up channel' framing imply broader validity than the setting supports. A well-calibrated revision would either (a) narrow the framing of the contribution ('evidence from German asylum decisions that, under geographic separation, office-level approval rates respond to nearby political violence'), or (b) explicitly identify the institutional features (centralization, low-salience bureaucratic role, caseload pressure) under which the finding should generalize, rather than implying universality.",
+          "comment_type": "claim_accuracy",
+          "severity": "moderate",
+          "paragraph_index": 120
+        },
+        {
+          "id": "openaireview__claude_22",
+          "title": "The 'quasi-random allocation' phrasing misdescribes the identification claim",
+          "quote": "asylum policy is federally determined, applicants are quasi-randomly allocated, and geographic separation between residences and the 48 Federal Office branch offices isolates decision-maker exposure.",
+          "explanation": "'Quasi-random allocation' implies that applicants are effectively drawn at random across offices conditional on arrival. But the K\u00f6nigsteiner Schl\u00fcssel allocates across states (weighted by tax and population), and within-state allocation depends on housing availability and, for certain nationalities, specialized branch offices. The identification claim the paper actually makes is weaker and more defensible: conditional on state-of-registration and nationality, the applicant's office-of-processing is plausibly exogenous to applicant characteristics that predict approval. The phrase 'quasi-randomly allocated' should be replaced with 'allocated by a rule-based formula at the state level, with within-state assignment depending on housing availability'.",
+          "comment_type": "presentation",
+          "severity": "minor",
+          "paragraph_index": 7
+        },
+        {
+          "id": "openaireview__claude_23",
+          "title": "Conclusion asserts effects 'persist through month 9' despite the paper's own admission that months 8\u20139 are not individually significant",
+          "quote": "Arson attacks against refugee accommodations occurring within 25km of a branch office lead to a decline in approval rates of 1.5--2.0 percentage points in months 6--7 after the attack, with effects of similar magnitude persisting through month 9",
+          "explanation": "The results section explicitly states 'Effects of similar magnitude persist in months 8\u20139 but are not individually statistically significant.' The conclusion drops the 'not individually significant' caveat and presents 'persisting through month 9' as an established finding. The conclusion should match the results section's phrasing \u2014 e.g., 'effects of similar magnitude in months 8\u20139 are estimated but not individually statistically significant'.",
+          "comment_type": "claim_accuracy",
+          "severity": "minor",
+          "paragraph_index": 122
+        },
+        {
+          "id": "openaireview__claude_24",
+          "title": "Interview-date channel is asserted but the AZR data do not contain interview dates",
+          "quote": "Events occurring close to this critical decision point are therefore most likely to influence officer judgments ... The interview is the moment at which officer discretion is highest.",
+          "explanation": "The paper repeatedly emphasizes the interview as the critical moment when officer discretion is exercised, and uses this to motivate the 6\u20137 month lag in the treatment effect (interview at 4\u20136 months, decision shortly after). But the AZR does not record interview dates \u2014 the paper acknowledges this as a limitation ('Interview dates unobserved'). The 'interview-decision lag' interpretation is therefore a conjecture aligning with aggregate duration statistics from the parliamentary-inquiry data (fig:dur_application_interview covers 2014 Q4\u20132018 Q3, which imperfectly overlaps the 2016\u20132018 estimation sample). A more honest framing would acknowledge that the paper observes decisions and infers (without verification) that the effect operates at the interview stage.",
+          "comment_type": "missing_information",
+          "severity": "minor",
+          "paragraph_index": 65
+        },
+        {
+          "id": "openaireview__claude_25",
+          "title": "'Permeate' overstates the reach of the evidence in the conclusion",
+          "quote": "These results demonstrate that popular sentiment can permeate bureaucratic discretion in asylum adjudication",
+          "explanation": "The conclusion uses 'permeate' and 'demonstrate' \u2014 stronger verbs than the abstract's 'shape' and the results section's estimates warrant. Given that the estimates are imprecise (peak p<0.01 at one month, marginal elsewhere), rest on a short pre-trend test, and conflate officer and institutional responses, 'permeate' connotes a certainty the evidence does not support. Conservative verbs like 'can affect' or 'are associated with changes in' would be better calibrated.",
+          "comment_type": "presentation",
+          "severity": "minor",
+          "paragraph_index": 124
+        },
+        {
+          "id": "openaireview__claude_26",
+          "title": "Aggravated arson indicator pools \u00a7306a/b (arson endangering life) with \u00a7308 (explosives), which are qualitatively distinct offenses",
+          "quote": "I construct an \\textit{aggravated arson} indicator for attacks classified under \\S 306a, \\S 306b, or \\S 308, representing offenses with higher potential risk to human life.",
+          "explanation": "\u00a7306a/b are arson offenses (setting fire to occupied buildings, causing serious bodily harm). \u00a7308 is explicitly about explosions (Herbeif\u00fchren einer Sprengstoffexplosion), which is a fundamentally different act and would likely carry different media framing and public reaction. Pooling these as 'aggravated arson' obscures the mechanism \u2014 an explosion near a refugee accommodation is likely to receive more coverage and generate stronger sympathy than a fire that officials can downplay. The paper should either report results for \u00a7306a/b and \u00a7308 separately or justify the pooling (e.g., all three involve 'risk to human life' and are rare enough to preclude disaggregation).",
+          "comment_type": "methodology",
+          "severity": "minor",
+          "paragraph_index": 62
+        },
+        {
+          "id": "openaireview__claude_27",
+          "title": "AfD 2017 vote share is a single-snapshot, time-invariant proxy for a supposedly time-varying sentiment",
+          "quote": "I use the county-level vote share for the Alternative for Germany (AfD) in the 2017 federal election as a proxy for anti-immigrant sentiment.",
+          "explanation": "The AfD 2017 vote share is used as a county-level proxy for anti-immigrant sentiment, but it is a single snapshot (the 2017 federal election falls inside the 2016\u20132018 estimation window). Using a time-invariant proxy to measure a supposedly time-varying concept (sentiment) creates two issues: (a) the 2017 measure endogenously reflects the 2015\u20132017 refugee-crisis experience, so it encodes a mixture of latent sentiment and policy-induced salience; (b) as a time-invariant variable it is absorbed by county fixed effects in the main specification, so it can only be used for the heterogeneity split. The paper should note these limitations and consider alternative time-varying proxies (e.g., protest counts, far-right incident rates) available from the same KPMD-PMK source.",
+          "comment_type": "presentation",
+          "severity": "minor",
+          "paragraph_index": 66
+        },
+        {
+          "id": "openaireview__claude_28",
+          "title": "Structural LaTeX comments (% [HOOK], % [QUESTION], % STRUCTURE per Bellemare) left in source are visible to referees reading the .tex file",
+          "quote": "% STRUCTURE (per Bellemare): Hook \u2192 Question \u2192 Context/Method \u2192 Finding \u2192 Mechanism",
+          "explanation": "The introduction and abstract contain visible writing-guide scaffolding comments (% [HOOK 1: Lipsky insight], % [EXPLICIT QUESTION], % [RESULTS PREVIEW (3-4 paragraphs, 25-30% of intro!)]). These are appropriate as drafting aids but reveal the construction of the paper to any referee with source access (e.g., Overleaf sharing) and will look unprofessional if the .tex is submitted as a working paper on SSRN or arXiv. Strip before any public release.",
+          "comment_type": "presentation",
+          "severity": "minor",
+          "paragraph_index": 6
+        },
+        {
+          "id": "openaireview__claude_29",
+          "title": "Appendix F is referenced as 'Appendix F provides details on the GDELT methodology' but is only a short paragraph plus the severity figure",
+          "quote": "Appendix F provides details on the GDELT methodology.",
+          "explanation": "The reference promises a substantive methodology appendix; the actual Appendix F contains one paragraph on GDELT data sources (about 3 sentences) and the severity-interaction figure. A 'details' appendix should describe: how GDELT themes were defined, which keywords were used, how articles were linked to specific attacks, how multiple-source articles were counted (duplicate detection), how IVW circulation data were matched to news outlets, and what the coverage rate of attacks with at least one article looks like. Either expand the appendix or remove the 'details' promise.",
+          "comment_type": "missing_information",
+          "severity": "minor",
+          "paragraph_index": 114
+        }
+      ],
+      "cost_usd": 0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  }
+}

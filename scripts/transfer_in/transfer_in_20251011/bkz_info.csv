@@ -1,0 +1,2064 @@
+Code,Description,Type,AGS,GEN,Latitude,Longitude
+116700,BPOLD FH Frankfurt/Main,Airport Police,6412.0,Frankfurt am Main,50.052646,8.5797542
+112112,BPOLI FH Berlin Brandenburg,Airport Police,12061.0,Dahme-Spreewald,52.3649043,13.5229388
+113700,BPOLI FH Duesseldorf,Airport Police,5111.0,Düsseldorf,51.2870392,6.7815176
+118200,BPOLI FH Hamburg,Airport Police,2000.0,Hamburg,53.6283374,10.0060746
+118600,BPOLI FH Hannover,Airport Police,3241.0,Region Hannover,52.4636969,9.7046284
+122000,BPOLI FH Koeln/Bonn,Airport Police,5315.0,Köln,50.87908609999999,7.1223117
+121903,BPOLI FH MUC II,Airport Police,9177.0,Erding,48.3532799,11.7883711
+121904,BPOLI FH MUC IV,Airport Police,9177.0,Erding,48.3532799,11.7883711
+130200,BPOLI FH Stuttgart,Airport Police,8116.0,Esslingen,48.6907618,9.1891903
+116701,BPOLI I FH Frankfurt am Main,Airport Police,6412.0,Frankfurt am Main,50.0525825,8.5797653
+116702,BPOLI II FH Frankfurt am Main,Airport Police,6412.0,Frankfurt am Main,50.0525825,8.5797653
+116703,BPOLI III FH Frankfurt am Main,Airport Police,6412.0,Frankfurt am Main,50.0525825,8.5797653
+116704,BPOLI IV FH Frankfurt am Main,Airport Police,6412.0,Frankfurt am Main,50.0525825,8.5797653
+116705,BPOLI V FH Frankfurt am Main,Airport Police,6412.0,Frankfurt am Main,50.0525825,8.5797653
+110200,GPI Nuernberg-Flughafen,Airport Police,9564.0,Nürnberg,49.494361,11.0768741
+89900,ANKER-Einrichtung Regensburg,Anker Facility,9362.0,Regensburg,48.9987424,12.1231883
+26702,ANKER-Einrichtung Unterfranken,Anker Facility,9678.0,Schweinfurt,50.0567858,10.165029
+15204,ANKER-Einrichtung Zirndorf,Anker Facility,9573.0,Fürth,49.4326184,10.9537801
+99067,BAMF - Aussenst. Moenchengladbach,BAMF Branch Office,5116.0,Mönchengladbach,51.180743,6.3181598
+90301,BAMF AS Berlin Ankunftszentrum,BAMF Branch Office,11000.0,Berlin,52.4863539,13.3306172
+90303,BAMF AS Berlin Dublinzentrum,BAMF Branch Office,11000.0,Berlin,52.4863539,13.3306172
+90302,BAMF AS Berlin Landesasylstelle,BAMF Branch Office,11000.0,Berlin,52.4863539,13.3306172
+99072,BAMF AS Bochum,BAMF Branch Office,5911.0,Bochum,51.476297,7.19307
+99172,BAMF AS Bochum Dublinzentrum,BAMF Branch Office,5911.0,Bochum,51.476297,7.19307
+90701,BAMF AS Braunschweig I,BAMF Branch Office,3101.0,Braunschweig,52.3083047,10.5497616
+90700,BAMF AS Braunschweig II,BAMF Branch Office,3101.0,Braunschweig,52.3083047,10.5497616
+90103,BAMF AS Schwerin,BAMF Branch Office,13004.0,Schwerin,53.5614484,11.4494359
+99078,BAMF AS Speyer,BAMF Branch Office,7318.0,Speyer,49.3592809,8.4247813
+99079,BAMF AS Stuttgart,BAMF Branch Office,11000.0,Berlin,52.4863539,13.3306172
+90501,BAMF AS: Hamburg,BAMF Branch Office,2000.0,Hamburg,53.54587110000001,10.0277914
+99039,BAMF AS: Mannheim,BAMF Branch Office,8222.0,Mannheim,49.49494989999999,8.504344099999999
+99069,BAMF AS: Sigmaringen,BAMF Branch Office,8437.0,Sigmaringen,48.0919947,9.2429578
+99038,BAMF AS: Unna,BAMF Branch Office,5978.0,Unna,51.5515696,7.6364266
+91302,BAMF Aussenst. Nostorf - Horst,BAMF Branch Office,13076.0,Ludwigslust-Parchim,53.3762049,10.6330386
+91001,BAMF Aussenstelle Lebach,BAMF Branch Office,10044.0,Saarlouis,49.40268649999999,6.898949399999999
+90105,"BAMF, inaktive AS",BAMF Branch Office,11000.0,Berlin,52.4863539,13.3306172
+99037,BAMF- Aussenst. Bamberg,BAMF Branch Office,9461.0,Bamberg,49.9071917,10.9321588
+99066,BAMF- Aussenst. Freiburg,BAMF Branch Office,8311.0,Freiburg im Breisgau,47.9856282,7.787817100000001
+99050,BAMF-Aussenst. Augsburg,BAMF Branch Office,9761.0,Augsburg,48.38606499999999,10.8651213
+99055,BAMF-Aussenst. Bad Fallingbostel,BAMF Branch Office,3358.0,Heidekreis,52.86619049999999,9.6994299
+99051,BAMF-Aussenst. Bayreuth,BAMF Branch Office,9462.0,Bayreuth,49.9594187,11.5948696
+90805,BAMF-Aussenst. Bielefeld,BAMF Branch Office,5711.0,Bielefeld,52.02798869999999,8.5543518
+99065,BAMF-Aussenst. Bonn,BAMF Branch Office,5314.0,Bonn,50.7228642,7.1016045
+90102,BAMF-Aussenst. Bramsche,BAMF Branch Office,3459.0,Osnabrück,52.4473886,7.9480877
+90401,BAMF-Aussenst. Bremen,BAMF Branch Office,4011.0,Bremen,53.177709,8.593558300000002
+99048,BAMF-Aussenst. Buedingen,BAMF Branch Office,6440.0,Wetteraukreis,50.2843972,9.099574
+91401,BAMF-Aussenst. Chemnitz,BAMF Branch Office,14511.0,Chemnitz,50.8685694,12.9434697
+90207,BAMF-Aussenst. Deggendorf,BAMF Branch Office,9271.0,Deggendorf,48.84022,12.951029
+90802,BAMF-Aussenst. Dortmund,BAMF Branch Office,5913.0,Dortmund,51.5056921,7.4707348
+99045,BAMF-Aussenst. Dresden,BAMF Branch Office,14612.0,Dresden,51.0368687,13.7150121
+90803,BAMF-Aussenst. Duesseldorf,BAMF Branch Office,5111.0,Düsseldorf,51.2119394,6.8250997
+91201,BAMF-Aussenst. Eisenhuettenst,BAMF Branch Office,12067.0,Oder-Spree,52.1339256,14.6304141
+90807,BAMF-Aussenst. Ellwangen,BAMF Branch Office,8136.0,Ostalbkreis,48.9503757,10.1293947
+99053,BAMF-Aussenst. Essen,BAMF Branch Office,5113.0,Essen,51.380554,7.0480958
+90606,BAMF-Aussenst. Flgh. Frankfurt,BAMF Branch Office,6412.0,Frankfurt am Main,50.0240271,8.5831691
+90702,BAMF-Aussenst. Friedland,BAMF Branch Office,3159.0,Göttingen,51.4226903,9.9111085
+90602,BAMF-Aussenst. Giessen,BAMF Branch Office,6531.0,Gießen,50.5916586,8.7257452
+91501,BAMF-Aussenst. Halberstadt,BAMF Branch Office,15085.0,Harz,51.85945460000001,11.0499062
+99046,BAMF-Aussenst. Heidelberg,BAMF Branch Office,8221.0,Heidelberg,49.3768652,8.630077199999999
+91602,BAMF-Aussenst. Jena-Hermsdorf,BAMF Branch Office,16074.0,Saale-Holzland-Kreis,50.8756936,11.8453735
+90101,BAMF-Aussenst. Karlsruhe,BAMF Branch Office,8212.0,Karlsruhe,49.0240904,8.4565279
+90804,BAMF-Aussenst. Koeln,BAMF Branch Office,5315.0,Köln,50.9167081,6.9860577
+99042,BAMF-Aussenst. Leipzig,BAMF Branch Office,14713.0,Leipzig,51.36459,12.4394382
+90905,BAMF-Aussenst. Manching,BAMF Branch Office,9186.0,Pfaffenhofen a.d.Ilm,48.7063054,11.4332274
+90202,BAMF-Aussenst. Muenchen,BAMF Branch Office,9162.0,München,48.1309767,11.6232268
+91103,BAMF-Aussenst. Neumunster,BAMF Branch Office,1004.0,Neumünster,54.062921,10.0009161
+99057,BAMF-Aussenst. Neustadt,BAMF Branch Office,6534.0,Marburg-Biedenkopf,50.8400825,9.1070579
+99043,BAMF-Aussenst. Oldenburg,BAMF Branch Office,3403.0,Oldenburg (Oldb),53.15014129999999,8.2843083
+99044,BAMF-Aussenst. Regensburg,BAMF Branch Office,9362.0,Regensburg,48.9981322,12.1205528
+99047,BAMF-Aussenst. Suhl,BAMF Branch Office,16054.0,Suhl,50.5901636,10.7069508
+90903,BAMF-Aussenst. Trier,BAMF Branch Office,7211.0,Trier,49.7697488,6.6726383
+90204,BAMF-Aussenst. Wuerzburg,BAMF Branch Office,9663.0,Würzburg,49.8077181,9.8862138
+90201,BAMF-Aussenst. Zirndorf,BAMF Branch Office,9573.0,Fürth,49.4324157,10.9528223
+90300,BAMF - 72E Passersatzbeschaffung,BAMF Central,11000.0,Berlin,52.4863539,13.3306172
+90106,BAMF DLZ 5,BAMF Central,11000.0,Berlin,52.4863539,13.3306172
+90005,BAMF Humanitaere Aufnahme,BAMF Central,11000.0,Berlin,52.4863539,13.3306172
+90010,BAMF Integration,BAMF Central,11000.0,Berlin,52.5202065,13.3691361
+90000,BAMF Nuernberg,BAMF Central,9564.0,Nürnberg,49.4304779,11.0975677
+90003,BAMF Nuernberg (INPOL),BAMF Central,9564.0,Nürnberg,49.4308884,11.0976775
+90004,BAMF Rueckkehrfoerderung,BAMF Central,11000.0,Berlin,52.4863539,13.3306172
+99032,BAMF im AnkER-Zentrum Schweinfurt,BAMF Central,9678.0,Schweinfurt,50.0566559,10.1639621
+99075,BAMF: Ankunftszentrum Koeln-Bonn,BAMF Central,5314.0,Bonn,50.7228642,7.1016045
+113014,HZA Frankfurt am Main - SG C,Customs,6412.0,Frankfurt am Main,50.0791666,8.6334916
+79400,Burgenlandkreis,District Administration,15084.0,Burgenlandkreis,51.1290647,11.8515581
+56100,KRV Ahrweiler,District Administration,7131.0,Ahrweiler,50.5462615,7.1034906
+56200,KRV Altenkirchen,District Administration,7132.0,Altenkirchen (Westerwald),50.6884497,7.6503259
+57400,KRV Alzey-Worms,District Administration,7331.0,Alzey-Worms,49.7429573,8.110421
+43800,KRV Ammerland,District Administration,3451.0,Ammerland,53.2552523,7.9347984
+41900,KRV Aurich,District Administration,3452.0,Aurich,53.46698,7.4830599
+54800,KRV Bad Duerkheim,District Administration,7332.0,Bad Dürkheim,49.4595924,8.1703218
+56600,KRV Bad Kreuznach,District Administration,7133.0,Bad Kreuznach,49.8394121,7.8591117
+58900,KRV Bernkastel-Wittlich,District Administration,7231.0,Bernkastel-Wittlich,49.9819569,6.8987326
+56300,KRV Birkenfeld,District Administration,7134.0,Birkenfeld,49.6482296,7.1646744
+53100,KRV Borken,District Administration,5554.0,Borken,51.8525906,6.8415638
+38700,KRV Celle,District Administration,3351.0,Celle,52.6224319,10.0726731
+43900,KRV Cloppenburg,District Administration,3453.0,Cloppenburg,52.84350389999999,8.0402278
+56400,KRV Cochem-Zell,District Administration,7135.0,Cochem-Zell,50.1483013,7.1668913
+53200,KRV Coesfeld,District Administration,5558.0,Coesfeld,51.8316104,7.2833319
+76000,KRV Dahme - Spreewald,District Administration,12061.0,Dahme-Spreewald,51.8520753,13.7231361
+35500,KRV Diepholz,District Administration,3251.0,Diepholz,52.6085535,8.375394
+60800,KRV Dithmarschen,District Administration,1051.0,Dithmarschen,54.1933706,9.1102411
+55100,KRV Donnersbergkreis,District Administration,7333.0,Donnersbergkreis,49.665559,8.0148209
+44600,KRV Dueren,District Administration,5358.0,Düren,50.8052794,6.487019
+65600,KRV Emsland,District Administration,3454.0,Emsland,52.6951371,7.3062836
+46800,KRV Ennepe-Ruhr-Kreis,District Administration,5954.0,Ennepe-Ruhr-Kreis,51.2849388,7.2984762
+51800,KRV Euskirchen,District Administration,5366.0,Euskirchen,50.6697975,6.783701
+44000,KRV Friesland,District Administration,3455.0,Friesland,53.5719328,7.8990637
+54900,KRV Germersheim,District Administration,7334.0,Germersheim,49.2179622,8.3736739
+38900,KRV Gifhorn,District Administration,3151.0,Gifhorn,52.48916999999999,10.54725
+37300,KRV Goettingen,District Administration,3159.0,Göttingen,51.724615,10.2568602
+43100,KRV Goslar,District Administration,3153.0,Goslar,51.9095378,10.4217968
+41000,KRV Grafschaft Bentheim,District Administration,3456.0,Grafschaft Bentheim,52.4331634,7.0614905
+49000,KRV Guetersloh,District Administration,5754.0,Gütersloh,51.8324324,8.3128077
+35800,KRV Hameln-Pyrmont,District Administration,3252.0,Hameln-Pyrmont,52.1042035,9.3616
+39000,KRV Harburg,District Administration,3353.0,Harburg,53.3605092,10.2032279
+73600,KRV Havelland,District Administration,12063.0,Havelland,52.6057437,12.8743135
+44800,KRV Heinsberg,District Administration,5370.0,Heinsberg,51.0605436,6.1074353
+43200,KRV Helmstedt,District Administration,3154.0,Helmstedt,52.2248832,11.0100557
+48300,KRV Herford,District Administration,5758.0,Herford,52.1162112,8.6615673
+60700,KRV Herzogtum Lauenburg,District Administration,1053.0,Herzogtum Lauenburg,53.6985682,10.7726762
+37400,KRV Hildesheim,District Administration,3254.0,Hildesheim,52.15640459999999,9.9502813
+47100,KRV Hochsauerlandkreis,District Administration,5958.0,Hochsauerlandkreis,51.3912102,8.0639436
+48400,KRV Hoexter,District Administration,5762.0,Höxter,51.7780915,9.3885231
+37500,KRV Holzminden,District Administration,3255.0,Holzminden,51.8288743,9.4506858
+55000,KRV Kaiserslautern,District Administration,7312.0,Kaiserslautern,49.4476881,7.7667011
+51000,KRV Kleve,District Administration,5154.0,Kleve,51.7814718,6.1383715
+42000,KRV Leer,District Administration,3457.0,Leer,53.2330063,7.4557462
+48100,KRV Lippe,District Administration,5766.0,Lippe,51.9368669,8.8487212
+39100,KRV Luechow-Dannenberg,District Administration,3354.0,Lüchow-Dannenberg,52.9708973,11.1539098
+46500,KRV Maerkischer Kreis,District Administration,5962.0,Märkischer Kreis,51.2251696,7.614391299999999
+57600,KRV Mainz-Bingen,District Administration,7339.0,Mainz-Bingen,49.9760027,8.0572186
+56500,KRV Mayen-Koblenz,District Administration,7111.0,Koblenz,50.3552892,7.592423
+50600,KRV Mettmann,District Administration,5158.0,Mettmann,51.2527875,6.9709658
+48700,KRV Minden-Luebbecke,District Administration,5770.0,Minden-Lübbecke,52.2815883,8.9112471
+56800,KRV Neuwied,District Administration,7138.0,Neuwied,50.4312046,7.4667306
+36100,KRV Nienburg/Weser,District Administration,3256.0,Nienburg (Weser),52.6402034,9.2038656
+60600,KRV Nordfriesland,District Administration,1054.0,Nordfriesland,54.4840068,9.0471008
+52000,KRV Oberbergischer Kreis,District Administration,5374.0,Oberbergischer Kreis,51.0299485,7.5700196
+74000,KRV Oder-Spree,District Administration,12067.0,Oder-Spree,52.1672987,14.241538
+47200,KRV Olpe,District Administration,5966.0,Olpe,51.0334432,7.8510702
+41400,KRV Osnabrueck,District Administration,3404.0,Osnabrück,52.2476686,8.0695958
+40000,KRV Osterholz,District Administration,3356.0,Osterholz,53.2265177,8.8054007
+60400,KRV Ostholstein,District Administration,1055.0,Ostholstein,54.1337015,10.618228
+73200,KRV Ostprignitz - Ruppin,District Administration,12068.0,Ostprignitz-Ruppin,52.9209794,12.7890273
+48800,KRV Paderborn,District Administration,5774.0,Paderborn,51.7151558,8.7393514
+37900,KRV Peine,District Administration,3157.0,Peine,52.32499319999999,10.2244841
+61000,KRV Pinneberg,District Administration,1056.0,Pinneberg,53.7449717,9.7000637
+61100,KRV Ploen,District Administration,1057.0,Plön,54.155703,10.4074871
+70700,KRV Prignitz,District Administration,12070.0,Prignitz,53.0737087,11.8685955
+53500,KRV Recklinghausen,District Administration,5562.0,Recklinghausen,51.611776,7.1973111
+61200,KRV Rendsburg-Eckernfoerde,District Administration,1058.0,Rendsburg-Eckernförde,54.2976177,9.6695625
+51600,KRV Rhein-Erft-Kreis,District Administration,5362.0,Rhein-Erft-Kreis,50.9515782,6.6315742
+58000,KRV Rhein-Lahn-Kreis,District Administration,7141.0,Rhein-Lahn-Kreis,50.332598,7.7076723
+55400,KRV Rhein-Pfalz-Kreis,District Administration,7314.0,Ludwigshafen am Rhein,49.4845567,8.4392669
+52200,KRV Rhein-Sieg-Kreis,District Administration,5382.0,Rhein-Sieg-Kreis,50.6272307,6.9506817
+52100,KRV Rheinisch-Bergischer Kreis,District Administration,5378.0,Rheinisch-Bergischer Kreis,50.9765663,7.1443571
+40100,KRV Rotenburg,District Administration,3357.0,Rotenburg (Wümme),53.11086,9.3969
+36300,KRV Schaumburg,District Administration,3257.0,Schaumburg,52.3134551,9.1922517
+61300,KRV Schleswig-Flensburg,District Administration,1059.0,Schleswig-Flensburg,54.5143681,9.5461379
+61400,KRV Segeberg,District Administration,1060.0,Segeberg,53.9358754,10.3027255
+47300,KRV Siegen-Wittgenstein,District Administration,5970.0,Siegen-Wittgenstein,50.8982403,8.0271417
+47400,KRV Soest,District Administration,5974.0,Soest,51.5725246,8.1146491
+40200,KRV Stade,District Administration,3359.0,Stade,53.59874,9.4775873
+61500,KRV Steinburg,District Administration,1061.0,Steinburg,53.9245879,9.5121829
+53600,KRV Steinfurt,District Administration,5566.0,Steinfurt,52.1494924,7.344764099999999
+61600,KRV Stormarn,District Administration,1062.0,Stormarn,53.8061331,10.3801905
+55300,KRV Suedliche Weinstrasse,District Administration,7313.0,Landau in der Pfalz,49.1974297,8.0913728
+55600,KRV Suedwestpfalz,District Administration,7317.0,Pirmasens,49.2122023,7.6180321
+73000,KRV Teltow-Flaeming,District Administration,12072.0,Teltow-Fläming,52.084797,13.1687568
+58800,KRV Trier-Saarburg,District Administration,7211.0,Trier,49.7536679,6.6450968
+39400,KRV Uelzen,District Administration,3360.0,Uelzen,52.96874589999999,10.5494121
+47500,KRV Unna,District Administration,5978.0,Unna,51.543993,7.6877021
+40300,KRV Verden,District Administration,3361.0,Verden,52.9258725,9.2508965
+50900,KRV Viersen,District Administration,5166.0,Viersen,51.2552086,6.3977137
+58500,KRV Vulkaneifel,District Administration,7233.0,Vulkaneifel,50.199151,6.8209302
+53800,KRV Warendorf,District Administration,5570.0,Warendorf,51.9415502,7.985495
+51200,KRV Wesel,District Administration,5170.0,Wesel,51.6642218,6.6295332
+57800,KRV Westerwaldkreis,District Administration,7143.0,Westerwaldkreis,50.4296723,7.8278828
+42200,KRV Wittmund,District Administration,3462.0,Wittmund,53.5746959,7.7842873
+43300,KRV Wolfenbuettel,District Administration,3158.0,Wolfenbüttel,52.1596949,10.534868
+44300,LK Wesermarsch,District Administration,3461.0,Wesermarsch,53.3588291,8.3452307
+77400,LKR Altmarkkreis Salzwedel,District Administration,15081.0,Altmarkkreis Salzwedel,52.6912307,11.2303736
+79200,LKR Anhalt - Bitterfeld,District Administration,15082.0,Anhalt-Bitterfeld,51.8167973,12.010507
+74200,LKR Barnim,District Administration,12060.0,Barnim,52.8019321,13.6771933
+76800,LKR Boerde,District Administration,15083.0,Börde,52.2005791,11.3349526
+65500,LKR Cuxhaven,District Administration,3352.0,Cuxhaven,53.587242,8.8840792
+75600,LKR Elbe-Elster,District Administration,12062.0,Elbe-Elster,51.6271759,13.4805453
+32600,LKR Fulda,District Administration,6631.0,Fulda,50.5827549,9.7645051
+84000,LKR Goerlitz,District Administration,14626.0,Görlitz,51.20888,14.8480564
+76700,LKR Harz,District Administration,15085.0,Harz,51.8125453,10.9159972
+76400,LKR Jerichower Land,District Administration,15086.0,Jerichower Land,52.288252,12.0099979
+70600,LKR Ludwigslust - Parchim,District Administration,13076.0,Ludwigslust-Parchim,53.454421,11.4828447
+74800,LKR Maerkisch-Oderland,District Administration,12064.0,Märkisch-Oderland,52.6387335,14.178299
+79900,LKR Mansfeld - Suedharz,District Administration,15087.0,Mansfeld-Südharz,51.5346225,11.3350129
+71400,LKR Mecklenburg Seenplatte Neubrandenburg,District Administration,13071.0,Mecklenburgische Seenplatte,53.5429608,13.3190737
+87200,LKR Mittelsachsen,District Administration,14522.0,Mittelsachsen,50.9348991,13.0428111
+86500,LKR Nordsachsen,District Administration,14730.0,Nordsachsen,51.4420848,13.0383672
+69200,LKR Nordwestmecklenburg,District Administration,13074.0,Nordwestmecklenburg,53.8002812,11.2879208
+37700,LKR Northeim,District Administration,3155.0,Northeim,51.7643824,9.8583289
+73300,LKR Oberhavel,District Administration,12065.0,Oberhavel,52.918881,13.2279803
+76100,LKR Oberspreewald-Lausitz,District Administration,12066.0,Oberspreewald-Lausitz,51.6309052,14.0339298
+44100,LKR Oldenburg,District Administration,3458.0,Oldenburg,52.9850129,8.3815946
+69000,LKR Rostock,District Administration,13072.0,Rostock,53.9210675,12.2937049
+79300,LKR Saalekreis,District Administration,15088.0,Saalekreis,51.38343159999999,11.9864642
+71700,LKR Uckermark,District Administration,12073.0,Uckermark,53.2452631,13.9151351
+44200,LKR Vechta,District Administration,3460.0,Vechta,52.657142,8.1722585
+69100,LKR Vorpommern-Greifswald,District Administration,13075.0,Vorpommern-Greifswald,53.7245862,13.8981847
+69600,LKR Vorpommern-Ruegen,District Administration,13073.0,Vorpommern-Rügen,54.2288755,12.8131533
+80400,LKR Wittenberg,District Administration,15091.0,Wittenberg,51.8275574,12.7316979
+34500,LR Hochtaunuskreis,District Administration,6434.0,Hochtaunuskreis,50.3288771,8.5418697
+31300,LR Kreis Bergstrasse,District Administration,6431.0,Bergstraße,49.6376267,8.6429426
+31500,LR Kreis Darmstadt-Dieburg,District Administration,6432.0,Darmstadt-Dieburg,49.8994284,8.8359813
+32000,LR Kreis Gross-Gerau,District Administration,6433.0,Groß-Gerau,49.975368,8.5186144
+32200,LR Kreis Offenbach,District Administration,6438.0,Offenbach,50.0177979,8.7850367
+34100,LR Main-Kinzig-Kreis,District Administration,6435.0,Main-Kinzig-Kreis,50.2009801,9.197519
+34300,LR Main-Taunus-Kreis,District Administration,6436.0,Main-Taunus-Kreis,50.079678,8.4498397
+31700,LR Odenwaldkreis,District Administration,6437.0,Odenwaldkreis,49.6713534,9.009699
+34800,LR Rheingau-Taunus-Kreis,District Administration,6439.0,Rheingau-Taunus-Kreis,50.1481147,8.0731588
+31800,LR Wetteraukreis,District Administration,6440.0,Wetteraukreis,50.3332359,8.7526739
+63200,LRA Aichach-Friedberg,District Administration,9771.0,Aichach-Friedberg,48.4547138,11.1296684
+3700,LRA Alb-Donau Kreis in Ulm,District Administration,8421.0,Ulm,48.3966122,9.9810667
+3701,LRA Alb-Donau-Kreis in Ehingen,District Administration,8425.0,Alb-Donau-Kreis,48.2841865,9.7287426
+11600,LRA Altoetting,District Administration,9171.0,Altötting,48.2227208,12.6752366
+17200,LRA Amberg-Sulzbach,District Administration,9361.0,Amberg,49.443042,11.8562907
+22500,LRA Ansbach,District Administration,9561.0,Ansbach,49.2962936,10.5616979
+24800,LRA Aschaffenburg,District Administration,9661.0,Aschaffenburg,49.9808741,9.1590201
+63300,LRA Augsburg,District Administration,9761.0,Augsburg,48.366994,10.8889424
+24900,LRA Bad Kissingen,District Administration,9672.0,Bad Kissingen,50.2009006,10.0774802
+11800,LRA Bad Toelz,District Administration,9173.0,Bad Tölz-Wolfratshausen,47.7587853,11.5813509
+20000,LRA Bamberg,District Administration,9461.0,Bamberg,49.8986179,10.89998
+83000,LRA Bautzen,District Administration,14625.0,Bautzen,51.1755346,14.4299061
+20100,LRA Bayreuth,District Administration,9462.0,Bayreuth,49.9512878,11.5830594
+62100,LRA Berchtesgadener Land,District Administration,9172.0,Berchtesgadener Land,47.7391966,12.897422
+9200,LRA Biberach,District Administration,8426.0,Biberach,48.095645,9.7930241
+63800,LRA Bodenseekreis,District Administration,8435.0,Bodenseekreis,47.6572521,9.4538079
+2400,LRA Boeblingen,District Administration,8115.0,Böblingen,48.6821561,9.0087201
+6800,LRA Breisgau/Hochschwarzwald,District Administration,8311.0,Freiburg im Breisgau,47.9995215,7.8584843
+9300,LRA Calw,District Administration,8235.0,Calw,48.7111312,8.7461753
+17500,LRA Cham,District Administration,9372.0,Cham,49.2253342,12.6716979
+20200,LRA Coburg,District Administration,9463.0,Coburg,50.283694,10.9799468
+12000,LRA Dachau,District Administration,9174.0,Dachau,48.2605416,11.426621
+14600,LRA Deggendorf,District Administration,9271.0,Deggendorf,48.8390813,12.9543235
+28000,LRA Dillingen,District Administration,9773.0,Dillingen a.d.Donau,48.5794763,10.4908525
+62700,LRA Dingolfing-Landau,District Administration,9279.0,Dingolfing-Landau,48.6281228,12.4960294
+63600,LRA Donau-Ries,District Administration,9779.0,Donau-Ries,48.7198693,10.7756203
+12100,LRA Ebersberg,District Administration,9175.0,Ebersberg,48.0759535,11.9699486
+81800,LRA Eichsfeld,District Administration,16061.0,Eichsfeld,51.3780899,10.1315483
+62200,LRA Eichstaett,District Administration,9176.0,Eichstätt,48.8916491,11.1826524
+6700,LRA Emmendingen,District Administration,8316.0,Emmendingen,48.1199471,7.8486905
+5300,LRA Enzkreis,District Administration,8231.0,Pforzheim,48.8947251,8.7029314
+12200,LRA Erding,District Administration,9177.0,Erding,48.3082096,11.9044476
+22800,LRA Erlangen-Hoechstadt,District Administration,9562.0,Erlangen,49.5919795,11.0037482
+86700,LRA Erzgebirgskreis,District Administration,14521.0,Erzgebirgskreis,50.5815781,12.6951602
+2600,LRA Esslingen,District Administration,8116.0,Esslingen,48.7338415,9.3109074
+20400,LRA Forchheim,District Administration,9474.0,Forchheim,49.7171192,11.0616381
+12300,LRA Freising,District Administration,9178.0,Freising,48.4063339,11.7577092
+9500,LRA Freudenstadt,District Administration,8237.0,Freudenstadt,48.4624499,8.4190678
+62400,LRA Freyung-Grafenau,District Administration,9272.0,Freyung-Grafenau,48.8127758,13.542818
+12400,LRA Fuerstenfeldbruck,District Administration,9179.0,Fürstenfeldbruck,48.1761429,11.2605104
+23000,LRA Fuerth,District Administration,9573.0,Fürth,49.4399962,10.9494506
+12500,LRA Garmisch-Partenkirchen,District Administration,9180.0,Garmisch-Partenkirchen,47.4934353,11.0926496
+31900,LRA Giessen,District Administration,6531.0,Gießen,50.5950778,8.8191603
+2700,LRA Goeppingen,District Administration,8117.0,Göppingen,48.7060231,9.6482477
+81000,LRA Gotha,District Administration,16067.0,Gotha,50.9477717,10.6931541
+82100,LRA Greiz,District Administration,16076.0,Greiz,50.6557867,12.2015122
+63400,LRA Guenzburg,District Administration,9774.0,Günzburg,48.4523032,10.2796602
+63000,LRA Hassberge,District Administration,9674.0,Haßberge,50.0307309,10.5097196
+2800,LRA Heidenheim,District Administration,8135.0,Heidenheim,48.6819783,10.1480131
+2900,LRA Heilbronn,District Administration,8121.0,Heilbronn,49.137243,9.2280822
+32700,LRA Hersfeld-Rotenburg,District Administration,6632.0,Hersfeld-Rotenburg,50.9977851,9.730401
+84700,LRA Hildburghausen,District Administration,16069.0,Hildburghausen,50.4223091,10.7260541
+20600,LRA Hof,District Administration,9464.0,Hof,50.2848946,11.9214511
+3000,LRA Hohenlohekreis,District Administration,8126.0,Hohenlohekreis,49.2773382,9.6871904
+84800,LRA Ilm-Kreis,District Administration,16070.0,Ilm-Kreis,50.8357537,10.9502361
+5000,LRA Karlsruhe,District Administration,8215.0,Karlsruhe,49.1278257,8.5902592
+15100,LRA Kelheim,District Administration,9273.0,Kelheim,48.9144151,11.864959
+25900,LRA Kitzingen,District Administration,9675.0,Kitzingen,49.7396272,10.160553
+7000,LRA Konstanz,District Administration,8335.0,Konstanz,47.6694495,9.1767399
+20700,LRA Kronach,District Administration,9476.0,Kronach,50.2428397,11.3216826
+20800,LRA Kulmbach,District Administration,9477.0,Kulmbach,50.1028228,11.4415056
+81600,LRA Kyffhaeuserkreis,District Administration,16065.0,Kyffhäuserkreis,51.3719791,10.872255
+35000,LRA Lahn-Dill-Kreis,District Administration,6532.0,Lahn-Dill-Kreis,50.56026,8.50014
+12700,LRA Landsberg,District Administration,9181.0,Landsberg am Lech,48.048706,10.8709205
+15400,LRA Landshut,District Administration,9261.0,Landshut,48.5228218,12.1470357
+20900,LRA Lichtenfels,District Administration,9478.0,Lichtenfels,50.1479607,11.0728529
+34200,LRA Limburg-Weilburg,District Administration,6533.0,Limburg-Weilburg,50.3999442,8.081812
+28900,LRA Lindau / Bodensee,District Administration,9776.0,Lindau (Bodensee),47.5530478,9.6985859
+7200,LRA Loerrach,District Administration,8336.0,Lörrach,47.6154381,7.6675417
+3200,LRA Ludwigsburg,District Administration,8118.0,Ludwigsburg,48.889589,9.2007003
+63100,LRA Main-Spessart-Kreis,District Administration,9677.0,Main-Spessart,49.9902258,9.6833263
+5500,LRA Main-Tauber-Kreis,District Administration,8128.0,Main-Tauber-Kreis,49.6231389,9.6607442
+83900,LRA Meissen,District Administration,14627.0,Meißen,51.1559949,13.4833649
+12900,LRA Miesbach,District Administration,9182.0,Miesbach,47.7895156,11.8362531
+26400,LRA Miltenberg,District Administration,9676.0,Miltenberg,49.7040298,9.2525754
+13000,LRA Muehldorf a. Inn,District Administration,9183.0,Mühldorf a.Inn,48.2447601,12.5261198
+13100,LRA Muenchen,District Administration,9162.0,München,48.1242585,11.5824732
+5200,LRA Neckar-Odenw. Kreis,District Administration,8225.0,Neckar-Odenwald-Kreis,49.3491907,9.1397994
+63500,LRA Neu-Ulm,District Administration,9775.0,Neu-Ulm,48.3998908,10.0110389
+62300,LRA Neuburg-Schrobenhausen,District Administration,9185.0,Neuburg-Schrobenhausen,48.7330812,11.1755145
+17900,LRA Neumarkt i. d. Opf,District Administration,9373.0,Neumarkt i.d.OPf.,49.2823036,11.4554302
+23500,LRA Neustadt / Bad Windsheim,District Administration,9575.0,Neustadt a.d.Aisch-Bad Windsheim,49.5721858,10.6098374
+18100,LRA Neustadt/Waldnaab,District Administration,9374.0,Neustadt a.d.Waldnaab,49.7307441,12.1727524
+81400,LRA Nordhausen,District Administration,16062.0,Nordhausen,51.5066846,10.7867205
+23400,LRA Nuernberger Land,District Administration,9574.0,Nürnberger Land,49.5018479,11.2854248
+63700,LRA Oberallgaeu,District Administration,9780.0,Oberallgäu,47.514145,10.2818678
+7500,LRA Ortenaukreis,District Administration,8317.0,Ortenaukreis,48.4645938,7.9404632
+2100,LRA Ostalbkreis,District Administration,8136.0,Ostalbkreis,48.8347172,10.093576
+29000,LRA Ostallgaeu,District Administration,9777.0,Ostallgäu,47.7819595,10.616477
+15700,LRA Passau,District Administration,9262.0,Passau,48.5747619,13.4644645
+13200,LRA Pfaffenhofen,District Administration,9186.0,Pfaffenhofen a.d.Ilm,48.5301989,11.5064182
+3400,LRA Potsdam - Mittelmark,District Administration,12069.0,Potsdam-Mittelmark,52.4009505,13.2412695
+7600,LRA Rastatt,District Administration,8216.0,Rastatt,48.8607293,8.2115915
+9900,LRA Ravensburg,District Administration,8436.0,Ravensburg,47.7875712,9.6171128
+15900,LRA Regen,District Administration,9276.0,Regen,48.9666804,13.1392603
+18400,LRA Regensburg,District Administration,9362.0,Regensburg,49.0305175,12.1159647
+3900,LRA Rems-Murr-Kreis,District Administration,8119.0,Rems-Murr-Kreis,48.8295576,9.3160491
+10000,LRA Reutlingen,District Administration,8415.0,Reutlingen,48.5027551,9.2191486
+4900,LRA Rhein-Neckar-Kreis,District Administration,8221.0,Heidelberg,49.4060387,8.6838419
+25000,LRA Rhoen-Grabfeld,District Administration,9673.0,Rhön-Grabfeld,50.3225547,10.2185146
+13300,LRA Rosenheim,District Administration,9163.0,Rosenheim,47.8541544,12.1126401
+62900,LRA Roth,District Administration,9576.0,Roth,49.2355875,11.0760096
+62500,LRA Rottal-Inn,District Administration,9277.0,Rottal-Inn,48.4333767,12.9403426
+10100,LRA Rottweil,District Administration,8325.0,Rottweil,48.1623076,8.6314179
+81900,LRA Saale-Holzland-Kreis,District Administration,16074.0,Saale-Holzland-Kreis,50.9658149,11.9049671
+82700,LRA Saale-Orla-Kreis,District Administration,16075.0,Saale-Orla-Kreis,50.5770991,11.8047152
+82600,LRA Saalfeld-Rudolstadt,District Administration,16073.0,Saalfeld-Rudolstadt,50.7176648,11.3293184
+84100,LRA Saechs. Schweiz-Osterzgeb,District Administration,14628.0,Sächsische Schweiz-Osterzgebirge,50.9574182,13.9310499
+84900,LRA Schmalkalden-Meiningen,District Administration,16066.0,Schmalkalden-Meiningen,50.5938006,10.4165786
+3600,LRA Schwaebisch Hall,District Administration,8127.0,Schwäbisch Hall,49.1157251,9.7368496
+32500,LRA Schwalm-Eder-Kreis,District Administration,6634.0,Schwalm-Eder-Kreis,51.0352493,9.4012808
+62800,LRA Schwandorf,District Administration,9376.0,Schwandorf,49.3210677,12.1274586
+8000,LRA Schwarzwald-Baar-Kreis,District Administration,8326.0,Schwarzwald-Baar-Kreis,47.9558259,8.5091216
+26700,LRA Schweinfurt,District Administration,9662.0,Schweinfurt,50.0414174,10.2276921
+10300,LRA Sigmaringen,District Administration,8437.0,Sigmaringen,48.0908558,9.2152205
+81500,LRA Soemmerda,District Administration,16068.0,Sömmerda,51.1643763,11.1242924
+85300,LRA Sonneberg,District Administration,16072.0,Sonneberg,50.3571445,11.1703387
+13600,LRA Starnberg,District Administration,9188.0,Starnberg,47.9994843,11.3512911
+77700,LRA Stendal,District Administration,15090.0,Stendal,52.5999173,11.8628634
+62600,LRA Straubing-Bogen,District Administration,9263.0,Straubing,48.8740079,12.5888437
+18800,LRA Tirschenreuth,District Administration,9377.0,Tirschenreuth,49.8809921,12.342298
+13700,LRA Traunstein,District Administration,9189.0,Traunstein,47.8664397,12.6439516
+10500,LRA Tuebingen/STV Moessingen,District Administration,8416.0,Tübingen,48.5107971,9.0470625
+10600,LRA Tuttlingen,District Administration,8327.0,Tuttlingen,47.9819289,8.8064802
+81300,LRA Unstrut-Hainich-Kreis,District Administration,16064.0,Unstrut-Hainich-Kreis,51.2008444,10.4763492
+29200,LRA Unterallgaeu,District Administration,9764.0,Memmingen,47.9857646,10.1796567
+32100,LRA Vogelsbergkreis,District Administration,6535.0,Vogelsbergkreis,50.6406947,9.3991735
+88100,LRA Vogtlandkreis,District Administration,14523.0,Vogtlandkreis,50.4976734,12.1370366
+33400,LRA Waldeck-Frankenberg,District Administration,6635.0,Waldeck-Frankenberg,51.2688558,8.8569081
+8100,LRA Waldshut,District Administration,8337.0,Waldshut,47.622686,8.2045827
+13900,LRA Weilheim-Schongau,District Administration,9190.0,Weilheim-Schongau,47.8137289,10.8945655
+13901,LRA Weilheim-Schongau 1,District Administration,9190.0,Weilheim-Schongau,47.8137289,10.8945655
+80600,LRA Weimarer Land,District Administration,16071.0,Weimarer Land,51.0252127,11.5191848
+24100,LRA Weissenburg-Gunzenhausen,District Administration,9577.0,Weißenburg-Gunzenhausen,49.02924,10.969158
+32300,LRA Werra-Meissner-Kreis,District Administration,6636.0,Werra-Meißner-Kreis,51.1883519,10.0530227
+26800,LRA Wuerzburg,District Administration,9663.0,Würzburg,49.785614,9.9478135
+21600,LRA Wunsiedel i. F,District Administration,9479.0,Wunsiedel i.Fichtelgebirge,50.0377944,12.006247
+9100,LRA Zollernalbkreis,District Administration,8417.0,Zollernalbkreis,48.2738894,8.8576211
+38800,Landkreis Heidekreis,District Administration,3358.0,Heidekreis,52.8217435,9.6601426
+87300,Landratsamt Zwickau,District Administration,14524.0,Zwickau,50.8272223,12.5482158
+50800,Rhein-Kreis Neuss,District Administration,5162.0,Rhein-Kreis Neuss,51.175917,6.6599996
+78400,Salzlandkreis,District Administration,15089.0,Salzlandkreis,51.8509799,11.6004622
+44500,StaedteRegion Aachen,District Administration,5334.0,Städteregion Aachen,50.7611222,6.2055544
+550225,AfA Aachen,Employment Agency,5334.0,Städteregion Aachen,50.7843912,6.0725028
+550546,AfA Aalen,Employment Agency,8136.0,Ostalbkreis,48.8339012,10.0926768
+550025,AfA Achern,Employment Agency,8317.0,Ortenaukreis,48.6286508,8.0738647
+550026,AfA Adenau,Employment Agency,7131.0,Ahrweiler,50.3810308,6.9376681
+550027,AfA Ahaus,Employment Agency,5554.0,Borken,52.0726329,7.0085057
+550561,AfA Ahlen,Employment Agency,5570.0,Warendorf,51.7645906,7.8964647
+550003,AfA Ahlen-Muenster,Employment Agency,5515.0,Münster,51.9346549,7.6530029
+550028,AfA Ahrensburg,Employment Agency,1062.0,Stormarn,53.6671257,10.2328104
+550029,AfA Aichach,Employment Agency,9771.0,Aichach-Friedberg,48.4646888,11.1244476
+550030,AfA Albstadt,Employment Agency,8417.0,Zollernalbkreis,48.20813140000001,9.0378682
+550031,AfA Alfeld,Employment Agency,3254.0,Hildesheim,51.9912118,9.8241544
+550032,AfA Alsdorf,Employment Agency,5334.0,Städteregion Aachen,50.8739094,6.1640446
+550618,AfA Altenburg,Employment Agency,16077.0,Altenburger Land,50.9967053,12.4405998
+550034,AfA Altenburg-Gera,Employment Agency,16077.0,Altenburger Land,50.9968414,12.4410562
+550035,AfA Altenkirchen,Employment Agency,7132.0,Altenkirchen (Westerwald),50.7911744,7.8731269
+550036,AfA Altentreptow,Employment Agency,13071.0,Mecklenburgische Seenplatte,53.6859846,13.2447723
+550038,AfA Altoetting,Employment Agency,9171.0,Altötting,48.2223232,12.6745789
+550037,AfA Altona,Employment Agency,2000.0,Hamburg,53.5659052,9.9434904
+550039,AfA Alzenau,Employment Agency,9671.0,Aschaffenburg,50.0837167,9.0657718
+550040,AfA Alzey,Employment Agency,7331.0,Alzey-Worms,49.7535388,8.1226256
+550041,AfA Amberg,Employment Agency,9361.0,Amberg,49.4462065,11.8681373
+550042,AfA Andernach,Employment Agency,7137.0,Mayen-Koblenz,50.4189369,7.4064365
+550044,AfA Anklam,Employment Agency,13075.0,Vorpommern-Greifswald,53.8563316,13.6865216
+550653,AfA Annaberg-Buchholz,Employment Agency,14521.0,Erzgebirgskreis,50.58785,13.0099898
+550648,AfA Ansbach-Weissenburg,Employment Agency,9561.0,Ansbach,49.3010199,10.5653984
+550045,AfA Apolda,Employment Agency,16071.0,Weimarer Land,51.0265933,11.5240965
+550046,AfA Arnsberg,Employment Agency,5958.0,Hochsauerlandkreis,51.4468763,7.9628647
+550047,AfA Arnstadt,Employment Agency,16070.0,Ilm-Kreis,50.8457592,10.9608431
+550048,AfA Aschaffenburg,Employment Agency,9661.0,Aschaffenburg,49.9786473,9.1578775
+550049,AfA Aschersleben,Employment Agency,15089.0,Salzlandkreis,51.7532734,11.4584453
+550050,AfA Aue,Employment Agency,15084.0,Burgenlandkreis,51.0642475,12.1275477
+550051,AfA Auerbach,Employment Agency,14523.0,Vogtlandkreis,50.5002445,12.396434
+550625,AfA Augsburg,Employment Agency,9761.0,Augsburg,48.3771173,10.8869304
+550052,AfA Aurich,Employment Agency,3452.0,Aurich,53.4743338,7.4897093
+550053,AfA Backnang,Employment Agency,8119.0,Rems-Murr-Kreis,48.955506,9.4310792
+550056,AfA Bad Belzig,Employment Agency,12069.0,Potsdam-Mittelmark,52.141742,12.5951284
+550057,AfA Bad Berleburg,Employment Agency,5970.0,Siegen-Wittgenstein,51.0520675,8.3919309
+550011,AfA Bad Doberan,Employment Agency,13072.0,Rostock,54.105516,11.900391
+550058,AfA Bad Duerkheim,Employment Agency,7332.0,Bad Dürkheim,49.4602029,8.1619661
+550060,AfA Bad Freienwalde,Employment Agency,12064.0,Märkisch-Oderland,52.7884811,14.0294365
+550503,AfA Bad Hersfeld,Employment Agency,6632.0,Hersfeld-Rotenburg,50.8692453,9.7018505
+550061,AfA Bad Hersfeld-Fulda,Employment Agency,6632.0,Hersfeld-Rotenburg,50.8694234,9.7019762
+550658,AfA Bad Homburg,Employment Agency,6434.0,Hochtaunuskreis,50.2127245,8.6544661
+550062,AfA Bad Kissingen,Employment Agency,9672.0,Bad Kissingen,50.2086678,10.0814975
+550063,AfA Bad Koetzting,Employment Agency,9372.0,Cham,49.1757624,12.8566091
+550544,AfA Bad Kreuznach,Employment Agency,7133.0,Bad Kreuznach,49.8411122,7.8669547
+550064,AfA Bad Langensalza,Employment Agency,16064.0,Unstrut-Hainich-Kreis,51.1005038,10.6374213
+550065,AfA Bad Liebenwerda,Employment Agency,12062.0,Elbe-Elster,51.5219678,13.3976823
+550067,AfA Bad Mergentheim,Employment Agency,8128.0,Main-Tauber-Kreis,49.4879838,9.7713221
+550068,AfA Bad Neuenahr-Ahrweiler,Employment Agency,7131.0,Ahrweiler,50.548843,7.1324387
+550069,AfA Bad Neustadt/S,Employment Agency,9673.0,Rhön-Grabfeld,50.3220954,10.2183989
+550070,AfA Bad Oeynhausen,Employment Agency,5770.0,Minden-Lübbecke,52.2043176,8.7964024
+550071,AfA Bad Oldesloe,Employment Agency,1062.0,Stormarn,53.8087845,10.3828726
+550072,AfA Bad Pyrmont,Employment Agency,3252.0,Hameln-Pyrmont,51.9745815,9.2846411
+550074,AfA Bad Salzuflen,Employment Agency,5766.0,Lippe,52.0802861,8.7484916
+550075,AfA Bad Salzungen,Employment Agency,16063.0,Wartburgkreis,50.80799589999999,10.2315902
+550076,AfA Bad Segeberg,Employment Agency,1060.0,Segeberg,53.9239748,10.3027784
+550077,AfA Bad Toelz,Employment Agency,9173.0,Bad Tölz-Wolfratshausen,47.7579704,11.5837448
+550078,AfA Bad Urach,Employment Agency,8415.0,Reutlingen,48.4938467,9.3986403
+550079,AfA Bad Vilbel,Employment Agency,6440.0,Wetteraukreis,50.1971321,8.7446889
+550080,AfA Bad Wildbad,Employment Agency,8235.0,Calw,48.7634099,8.553637499999999
+550081,AfA Bad Windsheim,Employment Agency,9575.0,Neustadt a.d.Aisch-Bad Windsheim,49.5063495,10.4202454
+550082,AfA Bad Zwischenahn,Employment Agency,3451.0,Ammerland,53.1834449,8.0006623
+550083,AfA Baden-Baden,Employment Agency,8111.0,Stuttgart,48.7937979,9.1902748
+550550,AfA Balingen,Employment Agency,8417.0,Zollernalbkreis,48.272335,8.854539899999999
+550613,AfA Bamberg,Employment Agency,9461.0,Bamberg,49.8973472,10.9086723
+550655,AfA Bamberg-Coburg,Employment Agency,9463.0,Coburg,50.2666552,10.9599629
+550084,AfA Barsinghausen,Employment Agency,3241.0,Region Hannover,52.3052368,9.4654083
+550612,AfA Bautzen,Employment Agency,14625.0,Bautzen,51.1757221,14.4233455
+550626,AfA Bayreuth,Employment Agency,9462.0,Bayreuth,49.9490799,11.571045
+550666,AfA Bayreuth-Hof,Employment Agency,9464.0,Hof,50.3091739,11.9104322
+550086,AfA Beckum,Employment Agency,5570.0,Warendorf,51.7606261,8.0310897
+550087,AfA Bensheim,Employment Agency,6431.0,Bergstraße,49.6877862,8.6187025
+550088,AfA Berchtesgadener Land,Employment Agency,9172.0,Berchtesgadener Land,47.7298938,12.8825694
+550089,AfA Bergedorf,Employment Agency,2000.0,Hamburg,53.4905778,10.2063575
+550090,AfA Bergen (Ruegen),Employment Agency,13073.0,Vorpommern-Rügen,54.4230189,13.416119
+550091,AfA Bergheim,Employment Agency,5362.0,Rhein-Erft-Kreis,50.9526057,6.6461137
+550522,AfA Bergisch Gladbach,Employment Agency,5378.0,Rheinisch-Bergischer Kreis,50.9860851,7.1346508
+550092,AfA Berlin Mitte,Employment Agency,11000.0,Berlin,52.51003,13.4019697
+550093,AfA Berlin Nord,Employment Agency,11000.0,Berlin,52.5159438,13.2799488
+550005,AfA Berlin Sued,Employment Agency,11000.0,Berlin,52.4698685,13.4647753
+550094,AfA Bernau,Employment Agency,12060.0,Barnim,52.6746663,13.5749386
+550095,AfA Bernburg,Employment Agency,15089.0,Salzlandkreis,51.7776893,11.7387316
+550096,AfA Bernkastel-Kues,Employment Agency,7231.0,Bernkastel-Wittlich,49.9124867,7.0664847
+550097,AfA Bersenbrueck,Employment Agency,3459.0,Osnabrück,52.550184,7.9437321
+550098,AfA Betzdorf,Employment Agency,7132.0,Altenkirchen (Westerwald),50.7911744,7.8731269
+550099,AfA Beuthstrasse,Employment Agency,11000.0,Berlin,52.51003,13.4019697
+550124,AfA Biberach,Employment Agency,8426.0,Biberach,48.0927677,9.7906283
+550125,AfA Biedenkopf,Employment Agency,6534.0,Marburg-Biedenkopf,50.9109679,8.5288071
+550520,AfA Bielefeld,Employment Agency,5711.0,Bielefeld,52.024588,8.5421613
+550126,AfA Bietigheim-Bissingen,Employment Agency,8118.0,Ludwigsburg,48.9485501,9.1475067
+550127,AfA Bingen,Employment Agency,7339.0,Mainz-Bingen,49.969184,7.9061178
+550128,AfA Birkenfeld,Employment Agency,7134.0,Birkenfeld,49.6477031,7.1662422
+550130,AfA Bitburg,Employment Agency,7232.0,Eifelkreis Bitburg-Prüm,49.9644871,6.5338434
+550131,AfA Bitterfeld,Employment Agency,15082.0,Anhalt-Bitterfeld,51.6212571,12.323594
+550132,AfA Blomberg,Employment Agency,5766.0,Lippe,51.9403054,9.0974064
+550134,AfA Bocholt,Employment Agency,5554.0,Borken,51.8336351,6.618847
+550133,AfA Boeblingen,Employment Agency,8115.0,Böblingen,48.6842413,9.0025566
+550600,AfA Bogen,Employment Agency,1062.0,Stormarn,53.6671257,10.2328104
+550523,AfA Bonn,Employment Agency,5314.0,Bonn,50.7121307,7.0604945
+550136,AfA Boppard,Employment Agency,7140.0,Rhein-Hunsrück-Kreis,50.23199469999999,7.586884299999999
+550137,AfA Borken,Employment Agency,5554.0,Borken,51.8476646,6.8665344
+550139,AfA Borna,Employment Agency,14729.0,Leipzig,51.1197375,12.4834313
+550632,AfA Bottrop,Employment Agency,5512.0,Bottrop,51.5193323,6.9306701
+550140,AfA Brake,Employment Agency,3461.0,Wesermarsch,53.3362247,8.4853624
+550141,AfA Brandenburg,Employment Agency,12054.0,Potsdam,52.3780909,13.0844828
+550142,AfA Braunschweig-Goslar,Employment Agency,3101.0,Braunschweig,52.2540677,10.5054138
+550143,AfA Bremen-Bremerhaven,Employment Agency,4011.0,Bremen,53.0850151,8.7985018
+550144,AfA Bremen-Vegesack,Employment Agency,4011.0,Bremen,53.177762,8.6026583
+550537,AfA Bremerhaven,Employment Agency,4012.0,Bremerhaven,53.5488922,8.5811875
+550145,AfA Bremervoerde,Employment Agency,3357.0,Rotenburg (Wümme),53.4838819,9.1592169
+550146,AfA Bretten,Employment Agency,8215.0,Karlsruhe,49.0349963,8.713834799999999
+550147,AfA Bruchsal,Employment Agency,8215.0,Karlsruhe,49.1236,8.59945
+550667,AfA Bruehl,Employment Agency,5362.0,Rhein-Erft-Kreis,50.8284773,6.8952978
+550149,AfA Brunsbuettel,Employment Agency,1051.0,Dithmarschen,53.8963533,9.1206099
+550150,AfA Buchen,Employment Agency,8225.0,Neckar-Odenwald-Kreis,49.5221328,9.3256167
+550151,AfA Buchholz,Employment Agency,3353.0,Harburg,53.3271356,9.8770117
+550152,AfA Buedingen,Employment Agency,6440.0,Wetteraukreis,50.2923587,9.1085645
+550153,AfA Buehl,Employment Agency,8216.0,Rastatt,48.6995792,8.1386569
+550154,AfA Buende,Employment Agency,5758.0,Herford,52.2029111,8.5699462
+550156,AfA Burg,Employment Agency,15086.0,Jerichower Land,52.2724943,11.8473648
+550157,AfA Burgdorf,Employment Agency,3241.0,Region Hannover,52.4499575,10.0019442
+550158,AfA Burgwedel,Employment Agency,3241.0,Region Hannover,52.4893535,9.8423011
+550159,AfA Buxtehude,Employment Agency,3359.0,Stade,53.4744756,9.6968728
+550160,AfA Calw,Employment Agency,8235.0,Calw,48.5534244,8.7258556
+550161,AfA Castrop-Rauxel,Employment Agency,5562.0,Recklinghausen,51.5471175,7.3079809
+550553,AfA Celle,Employment Agency,3351.0,Celle,52.6346059,10.0818775
+550162,AfA Cham,Employment Agency,9372.0,Cham,49.2228272,12.6654104
+550009,AfA Chemnitz,Employment Agency,14511.0,Chemnitz,50.8142241,12.9116166
+550163,AfA Clausthal-Zellerfeld,Employment Agency,3153.0,Goslar,51.8068848,10.3402462
+550249,AfA Cloppenburg,Employment Agency,3453.0,Cloppenburg,52.8460533,8.0469
+550164,AfA Cochem,Employment Agency,7135.0,Cochem-Zell,50.14809,7.165130899999999
+550514,AfA Coesfeld,Employment Agency,5558.0,Coesfeld,51.9487054,7.1678618
+550165,AfA Cottbus,Employment Agency,12052.0,Cottbus,51.7591851,14.3291857
+550166,AfA Crailsheim,Employment Agency,8127.0,Schwäbisch Hall,49.1424424,10.0720795
+550167,AfA Cuxhaven,Employment Agency,3352.0,Cuxhaven,53.8611254,8.697815
+550168,AfA Dachau,Employment Agency,9174.0,Dachau,48.249355,11.4435152
+550169,AfA Dahn,Employment Agency,7340.0,Südwestpfalz,49.1561781,7.7704252
+550587,AfA Darmstadt,Employment Agency,6411.0,Darmstadt,49.8623021,8.6390973
+550170,AfA Datteln,Employment Agency,5562.0,Recklinghausen,51.6532074,7.3309223
+550532,AfA Deggendorf,Employment Agency,9271.0,Deggendorf,48.8369537,12.9604346
+550024,AfA Deggendorf Gst. Regen,Employment Agency,9271.0,Deggendorf,48.8369277,12.96044
+550172,AfA Delitzsch,Employment Agency,14730.0,Nordsachsen,51.5281946,12.3368647
+550173,AfA Delmenhorst,Employment Agency,3401.0,Delmenhorst,53.0485163,8.6365388
+550012,AfA Demmin,Employment Agency,13071.0,Mecklenburgische Seenplatte,53.9078124,13.0526132
+550174,AfA Dessau-Rosslau-Wittenberg,Employment Agency,15001.0,Dessau-Roßlau,51.8409852,12.2319606
+550586,AfA Detmold,Employment Agency,5766.0,Lippe,51.9420935,8.8614114
+550175,AfA Dieburg,Employment Agency,6432.0,Darmstadt-Dieburg,49.9028008,8.8388377
+550176,AfA Diepholz,Employment Agency,3251.0,Diepholz,52.9152672,8.8176321
+550177,AfA Diez,Employment Agency,7141.0,Rhein-Lahn-Kreis,50.3754216,8.0056658
+550178,AfA Dillenburg,Employment Agency,6532.0,Lahn-Dill-Kreis,50.7407252,8.2836301
+550244,AfA Dillingen,Employment Agency,9773.0,Dillingen a.d.Donau,48.5793462,10.4932102
+550179,AfA Dingolfing,Employment Agency,9279.0,Dingolfing-Landau,48.638075,12.4848485
+550180,AfA Dinkelsbuehl,Employment Agency,9571.0,Ansbach,49.0701522,10.3238247
+550181,AfA Dinslaken,Employment Agency,5170.0,Wesel,51.5649968,6.7347113
+550182,AfA Dippoldiswalde,Employment Agency,14628.0,Sächsische Schweiz-Osterzgebirge,50.8994924,13.6641198
+550184,AfA Doebeln,Employment Agency,14522.0,Mittelsachsen,51.1233555,13.1073042
+550185,AfA Donaueschingen,Employment Agency,8326.0,Schwarzwald-Baar-Kreis,47.9565816,8.499962499999999
+550186,AfA Donauwoerth,Employment Agency,9779.0,Donau-Ries,48.7153327,10.7892239
+550187,AfA Dormagen,Employment Agency,5162.0,Rhein-Kreis Neuss,51.0931267,6.8392205
+550188,AfA Dorsten,Employment Agency,5562.0,Recklinghausen,51.6624357,6.9663648
+550635,AfA Dortmund,Employment Agency,5913.0,Dortmund,51.5205322,7.4583462
+550644,AfA Dresden,Employment Agency,14612.0,Dresden,51.0406297,13.7197489
+550189,AfA Duderstadt,Employment Agency,3159.0,Göttingen,51.5180594,10.2613118
+550190,AfA Duelmen,Employment Agency,5558.0,Coesfeld,51.8287049,7.2908259
+550500,AfA Dueren,Employment Agency,5358.0,Düren,50.8076961,6.4864477
+550501,AfA Duesseldorf,Employment Agency,5111.0,Düsseldorf,51.2364419,6.8200929
+550557,AfA Duisburg,Employment Agency,5112.0,Duisburg,51.4401412,6.7844718
+550191,AfA Eberbach,Employment Agency,8226.0,Rhein-Neckar-Kreis,49.4634828,8.9832434
+550192,AfA Ebersberg,Employment Agency,9175.0,Ebersberg,48.0741432,11.9655836
+550193,AfA Eberswalde,Employment Agency,12060.0,Barnim,52.836082,13.8068942
+550194,AfA Eckernfoerde,Employment Agency,1058.0,Rendsburg-Eckernförde,54.4806981,9.8500641
+550195,AfA Ehingen,Employment Agency,8425.0,Alb-Donau-Kreis,48.2712942,9.7305684
+550196,AfA Eichstaett,Employment Agency,9176.0,Eichstätt,48.8943482,11.1777729
+550197,AfA Eilenburg,Employment Agency,14730.0,Nordsachsen,51.4649622,12.6675121
+550198,AfA Eimsbuettel,Employment Agency,2000.0,Hamburg,53.5695004,9.9574954
+550199,AfA Einbeck,Employment Agency,3155.0,Northeim,51.8202623,9.8732722
+550260,AfA Eisenach,Employment Agency,16063.0,Wartburgkreis,50.9914907,10.3022675
+550261,AfA Eisenberg,Employment Agency,16074.0,Saale-Holzland-Kreis,50.9711079,11.9006985
+550262,AfA Eisenhuettenstadt,Employment Agency,12067.0,Oder-Spree,52.146184,14.6368727
+550263,AfA Eisleben,Employment Agency,15087.0,Mansfeld-Südharz,51.53211770000001,11.5513479
+550264,AfA Eitorf,Employment Agency,5382.0,Rhein-Sieg-Kreis,50.7707853,7.4505066
+550265,AfA Ellwangen,Employment Agency,8136.0,Ostalbkreis,48.9613368,10.1358533
+550509,AfA Elmshorn,Employment Agency,1056.0,Pinneberg,53.7568368,9.6621503
+550266,AfA Emden,Employment Agency,3402.0,Emden,53.3644949,7.1910988
+550267,AfA Emden-Leer,Employment Agency,3457.0,Leer,53.2318935,7.457794799999999
+550241,AfA Emmendingen,Employment Agency,8316.0,Emmendingen,48.0928384,7.9636686
+550268,AfA Emmerich,Employment Agency,5154.0,Kleve,51.8434114,6.2510896
+550269,AfA Emsdetten,Employment Agency,5566.0,Steinfurt,52.1770137,7.5308915
+550270,AfA Erbach,Employment Agency,6437.0,Odenwaldkreis,49.689476,9.0037632
+550271,AfA Erding,Employment Agency,9177.0,Erding,48.2745184,11.8963352
+550272,AfA Erfurt,Employment Agency,16051.0,Erfurt,50.9600299,11.0441302
+550273,AfA Erkelenz,Employment Agency,5370.0,Heinsberg,51.0755097,6.3147974
+550274,AfA Erlangen,Employment Agency,9562.0,Erlangen,49.5825621,11.009369
+550275,AfA Eschenbach,Employment Agency,9374.0,Neustadt a.d.Waldnaab,49.7514121,11.8221219
+550276,AfA Eschwege,Employment Agency,6636.0,Werra-Meißner-Kreis,51.1880901,10.0569957
+550277,AfA Eschweiler,Employment Agency,5334.0,Städteregion Aachen,50.8200744,6.2613004
+550259,AfA Essen,Employment Agency,5113.0,Essen,51.4601345,7.0036861
+550278,AfA Esslingen,Employment Agency,8116.0,Esslingen,48.6290048,9.3356043
+550279,AfA Ettlingen,Employment Agency,8215.0,Karlsruhe,48.9378383,8.4062402
+550280,AfA Euskirchen,Employment Agency,5366.0,Euskirchen,50.6664914,6.7884833
+550281,AfA Eutin,Employment Agency,1055.0,Ostholstein,54.1299358,10.619418
+550282,AfA Finsterwalde,Employment Agency,12062.0,Elbe-Elster,51.6362891,13.7139969
+550577,AfA Flensburg,Employment Agency,1001.0,Flensburg,54.7933455,9.4236686
+550284,AfA Forchheim,Employment Agency,9474.0,Forchheim,49.7138368,11.061599
+550285,AfA Forst,Employment Agency,12071.0,Spree-Neiße,51.7401846,14.6415596
+550286,AfA Frankenberg,Employment Agency,6635.0,Waldeck-Frankenberg,51.2731622,8.8631703
+550287,AfA Frankenthal,Employment Agency,7311.0,Frankenthal (Pfalz),49.535811,8.352458900000002
+550288,AfA Frankfurt (Oder),Employment Agency,12064.0,Märkisch-Oderland,52.5900954,13.9074808
+550289,AfA Frankfurt a. M,Employment Agency,6412.0,Frankfurt am Main,50.1108699,8.6910895
+550290,AfA Frechen,Employment Agency,5362.0,Rhein-Erft-Kreis,50.9078241,6.8199076
+550291,AfA Freiberg,Employment Agency,14522.0,Mittelsachsen,50.9105414,13.3395555
+550292,AfA Freiburg,Employment Agency,8316.0,Emmendingen,48.0928384,7.9636686
+550651,AfA Freising,Employment Agency,9178.0,Freising,48.399408,11.7518467
+550293,AfA Freital,Employment Agency,14628.0,Sächsische Schweiz-Osterzgebirge,51.0085094,13.6594801
+550294,AfA Freudenstadt,Employment Agency,8237.0,Freudenstadt,48.46526189999999,8.4090355
+550295,AfA Friedberg,Employment Agency,6440.0,Wetteraukreis,50.3303715,8.7521815
+550296,AfA Friedrichshafen,Employment Agency,8435.0,Bodenseekreis,47.6547098,9.4714594
+550297,AfA Friesoythe,Employment Agency,3453.0,Cloppenburg,53.0182039,7.8579266
+550298,AfA Fritzlar-Homberg,Employment Agency,6634.0,Schwalm-Eder-Kreis,51.0320258,9.4048993
+550299,AfA Fuerstenfeldbruck,Employment Agency,9179.0,Fürstenfeldbruck,48.1731101,11.2599034
+550300,AfA Fuerstenwalde/Spree,Employment Agency,12067.0,Oder-Spree,52.3564445,14.0619751
+550301,AfA Fuerth,Employment Agency,9564.0,Nürnberg,49.4679306,11.014097
+550302,AfA Fuessen,Employment Agency,9777.0,Ostallgäu,47.5828558,10.7018922
+550304,AfA Gaggenau,Employment Agency,8216.0,Rastatt,48.80875750000001,8.3188921
+550305,AfA Garbsen,Employment Agency,3241.0,Region Hannover,52.4270415,9.592698
+550306,AfA Gardelegen,Employment Agency,15081.0,Altmarkkreis Salzwedel,52.5307616,11.3892791
+550307,AfA Garmisch-Partenkirchen,Employment Agency,9180.0,Garmisch-Partenkirchen,47.49479789999999,11.0937706
+550308,AfA Geesthacht,Employment Agency,1053.0,Herzogtum Lauenburg,53.4318849,10.3746547
+550309,AfA Geilenkirchen,Employment Agency,5370.0,Heinsberg,50.9619266,6.1185318
+550310,AfA Geislingen,Employment Agency,8117.0,Göppingen,48.6289606,9.8205991
+550311,AfA Geldern,Employment Agency,5154.0,Kleve,51.5197065,6.3289603
+550517,AfA Gelsenkirchen,Employment Agency,5513.0,Gelsenkirchen,51.5744497,7.0573006
+550313,AfA Gelsenkirchen-Buer,Employment Agency,5513.0,Gelsenkirchen,51.5744497,7.0573006
+550314,AfA Genthin,Employment Agency,15086.0,Jerichower Land,52.4051011,12.1630786
+550315,AfA Georgsmarienhuette,Employment Agency,3459.0,Osnabrück,52.2029609,8.0487761
+550316,AfA Germersheim,Employment Agency,7334.0,Germersheim,49.2167984,8.3656958
+550317,AfA Gerolstein,Employment Agency,7233.0,Vulkaneifel,50.2226806,6.6723987
+550318,AfA Giessen,Employment Agency,6531.0,Gießen,50.590226,8.6781284
+550250,AfA Gifhorn,Employment Agency,3151.0,Gifhorn,52.4800689,10.5387959
+550319,AfA Gladbeck,Employment Agency,5562.0,Recklinghausen,51.5706438,6.991982399999999
+550321,AfA Goch,Employment Agency,5154.0,Kleve,51.6797,6.15642
+550504,AfA Goeppingen,Employment Agency,8117.0,Göppingen,48.7029627,9.6596395
+550322,AfA Goerlitz,Employment Agency,14626.0,Görlitz,51.1070317,14.6851632
+550555,AfA Goettingen,Employment Agency,3159.0,Göttingen,51.5377516,9.924415
+550323,AfA Goslar,Employment Agency,3153.0,Goslar,51.9226776,10.4400398
+550324,AfA Gotha,Employment Agency,16067.0,Gotha,50.9418136,10.6801349
+550325,AfA Grafenau,Employment Agency,9272.0,Freyung-Grafenau,48.860366,13.3966995
+550326,AfA Gransee,Employment Agency,12065.0,Oberhavel,53.0056355,13.1687277
+550327,AfA Greifswald,Employment Agency,13075.0,Vorpommern-Greifswald,54.075169,13.393954
+550328,AfA Greiz,Employment Agency,16076.0,Greiz,50.6562018,12.1927897
+550329,AfA Greven,Employment Agency,5566.0,Steinfurt,52.0934614,7.6078428
+550330,AfA Grevenbroich,Employment Agency,5162.0,Rhein-Kreis Neuss,51.0869607,6.5993313
+550013,AfA Grevesmuehlen,Employment Agency,13074.0,Nordwestmecklenburg,53.8612171,11.1852435
+550331,AfA Grimma,Employment Agency,14729.0,Leipzig,51.2367641,12.7267816
+550014,AfA Grimmen,Employment Agency,13073.0,Vorpommern-Rügen,54.1132882,13.0455015
+550332,AfA Gronau,Employment Agency,5378.0,Rheinisch-Bergischer Kreis,50.9860851,7.1346508
+550334,AfA Gross-Gerau,Employment Agency,6433.0,Groß-Gerau,49.9218437,8.4756868
+550333,AfA Grossenhain,Employment Agency,14627.0,Meißen,51.2915291,13.5241079
+550335,AfA Guben,Employment Agency,12071.0,Spree-Neiße,51.9538411,14.7109657
+550337,AfA Guenzburg,Employment Agency,9774.0,Günzburg,48.45142,10.27577
+550339,AfA Guestrow,Employment Agency,13072.0,Rostock,53.799858,12.1712311
+550340,AfA Guetersloh,Employment Agency,5754.0,Gütersloh,51.9065785,8.3862391
+550336,AfA Gummersbach,Employment Agency,5374.0,Oberbergischer Kreis,51.0253338,7.5752164
+550338,AfA Gunzenhausen,Employment Agency,9577.0,Weißenburg-Gunzenhausen,49.1204656,10.7582421
+550341,AfA Hachenburg,Employment Agency,7143.0,Westerwaldkreis,50.6605685,7.820464699999999
+550526,AfA Hagen,Employment Agency,5914.0,Hagen,51.3507661,7.439127000000001
+550015,AfA Hagenow,Employment Agency,13076.0,Ludwigslust-Parchim,53.4323455,11.1955213
+550342,AfA Hainichen,Employment Agency,14522.0,Mittelsachsen,50.9675867,13.1133686
+550343,AfA Halberstadt,Employment Agency,15085.0,Harz,51.8949708,11.0592637
+550344,AfA Haldensleben,Employment Agency,15083.0,Börde,52.2876188,11.4072606
+550508,AfA Hamburg,Employment Agency,2000.0,Hamburg,53.6414317,10.0130226
+550345,AfA Hamburg-Nord,Employment Agency,2000.0,Hamburg,53.6414317,10.0130226
+550346,AfA Hamburg-Wandsbek,Employment Agency,2000.0,Hamburg,53.5677271,10.0603717
+550660,AfA Hameln,Employment Agency,3252.0,Hameln-Pyrmont,52.109979,9.3588899
+550585,AfA Hamm,Employment Agency,5915.0,Hamm,51.6776055,7.8202487
+550605,AfA Hanau,Employment Agency,6435.0,Main-Kinzig-Kreis,50.1221259,8.931579
+550347,AfA Hannover,Employment Agency,3241.0,Region Hannover,52.3753768,9.7284697
+550348,AfA Hannoversch Muenden,Employment Agency,3159.0,Göttingen,51.41986370000001,9.6558573
+550349,AfA Harburg,Employment Agency,2000.0,Hamburg,53.460516,9.9796463
+550350,AfA Hassfurt,Employment Agency,9674.0,Haßberge,50.0330015,10.5071876
+550352,AfA Hausach,Employment Agency,8317.0,Ortenaukreis,48.2848969,8.173749299999999
+550354,AfA Heide,Employment Agency,3358.0,Heidekreis,52.9837531,9.8346815
+550567,AfA Heidelberg,Employment Agency,8221.0,Heidelberg,49.4034466,8.6808653
+550355,AfA Heidenheim,Employment Agency,8135.0,Heidenheim,48.6747412,10.15535
+550547,AfA Heilbronn,Employment Agency,8121.0,Heilbronn,49.1345661,9.2130659
+550356,AfA Heinsberg,Employment Agency,5370.0,Heinsberg,51.0755097,6.3147974
+550554,AfA Helmstedt,Employment Agency,3154.0,Helmstedt,52.2229946,11.0186403
+550008,AfA Herford,Employment Agency,5758.0,Herford,52.1223473,8.6753952
+550357,AfA Hermannsburg,Employment Agency,3351.0,Celle,52.8229663,10.0786089
+550359,AfA Herne,Employment Agency,5916.0,Herne,51.5359905,7.2106965
+550360,AfA Herrenberg,Employment Agency,8115.0,Böblingen,48.599313,8.872343599999999
+550361,AfA Herten,Employment Agency,5562.0,Recklinghausen,51.5941065,7.1408133
+550362,AfA Herzberg,Employment Agency,12062.0,Elbe-Elster,51.6920023,13.2297336
+550363,AfA Hettstedt,Employment Agency,15087.0,Mansfeld-Südharz,51.64805250000001,11.5151747
+550365,AfA Hildburghausen,Employment Agency,16069.0,Hildburghausen,50.4268266,10.7258936
+550366,AfA Hilden,Employment Agency,5158.0,Mettmann,51.17031650000001,6.940564999999999
+550580,AfA Hildesheim,Employment Agency,3254.0,Hildesheim,51.9912118,9.8241544
+550375,AfA Hoexter,Employment Agency,5762.0,Höxter,51.7737374,9.3819765
+550367,AfA Hofgeismar,Employment Agency,6633.0,Kassel,51.4937939,9.3892493
+550368,AfA Hofheim,Employment Agency,6436.0,Main-Taunus-Kreis,50.0907812,8.4484668
+550369,AfA Hohenstein-Ernstthal,Employment Agency,14524.0,Zwickau,50.7993434,12.7032
+550371,AfA Holzkirchen,Employment Agency,9182.0,Miesbach,47.8776984,11.7030838
+550372,AfA Holzminden,Employment Agency,3255.0,Holzminden,51.8328874,9.4472495
+550373,AfA Homburg,Employment Agency,6434.0,Hochtaunuskreis,50.2127245,8.6544661
+550374,AfA Horb,Employment Agency,8237.0,Freudenstadt,48.4425949,8.6889082
+550376,AfA Hoya,Employment Agency,3256.0,Nienburg (Weser),52.8089853,9.1435754
+550377,AfA Hoyerswerda,Employment Agency,14625.0,Bautzen,51.4388113,14.2582715
+550378,AfA Husum,Employment Agency,1054.0,Nordfriesland,54.4817687,9.0397071
+550379,AfA Ibbenbueren,Employment Agency,5566.0,Steinfurt,52.2713319,7.7162188
+550380,AfA Idar-Oberstein,Employment Agency,7134.0,Birkenfeld,49.7029587,7.3183992
+550381,AfA Idstein,Employment Agency,6439.0,Rheingau-Taunus-Kreis,50.2197015,8.2667204
+550382,AfA Illertissen,Employment Agency,9775.0,Neu-Ulm,48.2221749,10.0994534
+550383,AfA Ilmenau,Employment Agency,16070.0,Ilm-Kreis,50.68010839999999,10.9129163
+550597,AfA Ingolstadt,Employment Agency,9161.0,Ingolstadt,48.7678658,11.4317862
+550647,AfA Iserlohn,Employment Agency,5962.0,Märkischer Kreis,51.3727711,7.710492
+550384,AfA Itzehoe,Employment Agency,1061.0,Steinburg,53.9245025,9.5287912
+550606,AfA Jena,Employment Agency,16053.0,Jena,50.9241736,11.5913631
+550385,AfA Jever,Employment Agency,3455.0,Friesland,53.5718361,7.9058981
+550386,AfA Juelich,Employment Agency,5358.0,Düren,50.9197863,6.358359399999999
+550633,AfA Kaiserslautern-Pirmasens,Employment Agency,7312.0,Kaiserslautern,49.4387537,7.774393299999999
+550387,AfA Kall,Employment Agency,5366.0,Euskirchen,50.5393955,6.5509195
+550388,AfA Kaltenkirchen,Employment Agency,1060.0,Segeberg,53.830806,9.9762645
+550389,AfA Kamen,Employment Agency,5978.0,Unna,51.5967651,7.6675213
+550390,AfA Kamenz,Employment Agency,14625.0,Bautzen,51.2817362,14.0988135
+550391,AfA Kamp-Lintfort,Employment Agency,5170.0,Wesel,51.4879186,6.5443627
+550392,AfA Kandel,Employment Agency,7334.0,Germersheim,49.077238,8.1798759
+550393,AfA Kappeln,Employment Agency,1059.0,Schleswig-Flensburg,54.6630464,9.9248956
+550394,AfA Karlsruhe-Rastatt,Employment Agency,8212.0,Karlsruhe,49.0031843,8.3855902
+550582,AfA Kassel,Employment Agency,6611.0,Kassel,51.3205495,9.4885852
+550395,AfA Kaufbeuren,Employment Agency,9762.0,Kaufbeuren,47.8796694,10.6289604
+550396,AfA Kehl,Employment Agency,8317.0,Ortenaukreis,48.576057,7.8056306
+550397,AfA Kelheim,Employment Agency,9273.0,Kelheim,48.9129851,11.8659018
+550398,AfA Kempen,Employment Agency,5166.0,Viersen,51.368773,6.4272879
+550399,AfA Kempten-Memmingen,Employment Agency,9763.0,Kempten (Allgäu),47.73212940000001,10.3153198
+550400,AfA Kiel,Employment Agency,1002.0,Kiel,54.3091369,10.1325527
+550401,AfA Kieler Umland,Employment Agency,1002.0,Kiel,54.3091135,10.1327102
+550403,AfA Kirchheim,Employment Agency,8116.0,Esslingen,48.648528,9.4427099
+550404,AfA Kirchheimbolanden,Employment Agency,7333.0,Donnersbergkreis,49.6574133,8.0167718
+550405,AfA Kirn,Employment Agency,7133.0,Bad Kreuznach,49.787399,7.4613341
+550406,AfA Kitzingen,Employment Agency,9675.0,Kitzingen,49.7343649,10.1565875
+550407,AfA Kleve,Employment Agency,5154.0,Kleve,51.781452,6.1302499
+550408,AfA Klingenthal,Employment Agency,14523.0,Vogtlandkreis,50.3578084,12.469044
+550656,AfA Koblenz-Mayen,Employment Agency,7137.0,Mayen-Koblenz,50.3252434,7.2402888
+550521,AfA Koeln,Employment Agency,5315.0,Köln,50.984361,6.8915373
+550411,AfA Koenigs-Wusterhausen,Employment Agency,12061.0,Dahme-Spreewald,52.3004204,13.6275561
+550410,AfA Koenigswinter,Employment Agency,5382.0,Rhein-Sieg-Kreis,50.7029741,7.1767546
+550414,AfA Koethen,Employment Agency,15082.0,Anhalt-Bitterfeld,51.750003,11.9721644
+550412,AfA Konstanz-Ravensburg,Employment Agency,8335.0,Konstanz,47.67264,9.15827
+550413,AfA Korbach,Employment Agency,6635.0,Waldeck-Frankenberg,51.2731622,8.8631703
+550558,AfA Krefeld,Employment Agency,5114.0,Krefeld,51.3285737,6.5737456
+550415,AfA Kronach,Employment Agency,9476.0,Kronach,50.2364557,11.3272736
+550417,AfA Kuenzelsau,Employment Agency,8126.0,Hohenlohekreis,49.2806389,9.6868742
+550416,AfA Kulmbach,Employment Agency,9477.0,Kulmbach,50.1078953,11.4509099
+550418,AfA Kusel,Employment Agency,7336.0,Kusel,49.5409816,7.3972472
+550420,AfA Laatzen,Employment Agency,3241.0,Region Hannover,52.3066514,9.8046066
+550421,AfA Lahnstein,Employment Agency,7141.0,Rhein-Lahn-Kreis,50.3156037,7.5933382
+550422,AfA Lahr,Employment Agency,8317.0,Ortenaukreis,48.3387616,7.8495961
+550423,AfA Lampertheim,Employment Agency,6431.0,Bergstraße,49.5965027,8.4890189
+550017,AfA Landau,Employment Agency,9279.0,Dingolfing-Landau,48.638075,12.4848485
+550592,AfA Landau i. d. Pf,Employment Agency,7313.0,Landau in der Pfalz,49.1947282,8.1307697
+550424,AfA Landsberg,Employment Agency,9181.0,Landsberg am Lech,48.043579,10.8613032
+550001,AfA Landshut-Pfarrkirchen,Employment Agency,9261.0,Landshut,48.5434073,12.1434818
+550425,AfA Landstuhl,Employment Agency,7335.0,Kaiserslautern,49.4142015,7.5898176
+550426,AfA Langen,Employment Agency,6438.0,Offenbach,49.98759889999999,8.666876799999999
+550427,AfA Langenfeld,Employment Agency,5158.0,Mettmann,51.1183657,6.9199206
+550428,AfA Langenhagen,Employment Agency,3241.0,Region Hannover,52.440407,9.7247791
+550429,AfA Lauf,Employment Agency,9574.0,Nürnberger Land,49.5150359,11.2872729
+550430,AfA Lauterbach,Employment Agency,6535.0,Vogelsbergkreis,50.6364128,9.4011118
+550431,AfA Lebach,Employment Agency,10044.0,Saarlouis,49.4115451,6.9118789
+550432,AfA Lehrte,Employment Agency,3241.0,Region Hannover,52.37691,9.9766401
+550433,AfA Leinefelde-Worbis,Employment Agency,16061.0,Eichsfeld,51.3825497,10.3323161
+550434,AfA Leinfelden-Echterdingen,Employment Agency,8116.0,Esslingen,48.6927756,9.16825
+550622,AfA Leipzig,Employment Agency,14713.0,Leipzig,51.3670885,12.3510202
+550435,AfA Lemgo,Employment Agency,5766.0,Lippe,52.0272216,8.8916495
+550436,AfA Lengerich,Employment Agency,5566.0,Steinfurt,52.1930743,7.8431431
+550437,AfA Leonberg,Employment Agency,8115.0,Böblingen,48.7967743,9.0120933
+550438,AfA Leverkusen,Employment Agency,5316.0,Leverkusen,51.0288645,6.9916038
+550439,AfA Lichtenberg,Employment Agency,11000.0,Berlin,52.5182641,13.4870949
+550440,AfA Lichtenfels,Employment Agency,9478.0,Lichtenfels,50.1484929,11.069833
+550617,AfA Limburg-Wetzlar,Employment Agency,6533.0,Limburg-Weilburg,50.39036,8.053469999999999
+550441,AfA Lindau,Employment Agency,9776.0,Lindau (Bodensee),47.5529112,9.6932541
+550442,AfA Lingen,Employment Agency,3454.0,Emsland,52.5183744,7.3169596
+550443,AfA Linz,Employment Agency,7138.0,Neuwied,50.5670487,7.285111
+550444,AfA Lippstadt,Employment Agency,5974.0,Soest,51.6750778,8.3490022
+550445,AfA Loebau,Employment Agency,14626.0,Görlitz,51.1070317,14.6851632
+550596,AfA Loerrach,Employment Agency,8336.0,Lörrach,47.614803,7.6668045
+550446,AfA Lohr,Employment Agency,9677.0,Main-Spessart,50.000168,9.5787835
+550452,AfA Luckau,Employment Agency,12061.0,Dahme-Spreewald,51.85631979999999,13.7147846
+550453,AfA Luckenwalde,Employment Agency,12072.0,Teltow-Fläming,52.0853559,13.1678203
+550569,AfA Ludwigsburg,Employment Agency,8118.0,Ludwigsburg,48.890317,9.1951015
+550652,AfA Ludwigshafen,Employment Agency,7314.0,Ludwigshafen am Rhein,49.4808058,8.4427733
+550019,AfA Ludwigslust,Employment Agency,13076.0,Ludwigslust-Parchim,53.3178474,11.4972193
+550447,AfA Luebbecke,Employment Agency,5770.0,Minden-Lübbecke,52.3060508,8.620103
+550448,AfA Luebben,Employment Agency,12061.0,Dahme-Spreewald,51.9336444,13.8852668
+550449,AfA Luebbenau,Employment Agency,12066.0,Oberspreewald-Lausitz,51.86281959999999,13.9526968
+550579,AfA Luebeck,Employment Agency,1003.0,Lübeck,53.8512954,10.68056
+550451,AfA Luechow,Employment Agency,3354.0,Lüchow-Dannenberg,52.9743951,11.1645679
+550454,AfA Luedenscheid,Employment Agency,5962.0,Märkischer Kreis,51.2182342,7.6345476
+550455,AfA Luedinghausen,Employment Agency,5558.0,Coesfeld,51.7630235,7.4312416
+550456,AfA Lueneburg-Uelzen,Employment Agency,3355.0,Lüneburg,53.2447036,10.4077707
+550457,AfA Luenen,Employment Agency,5978.0,Unna,51.61786799999999,7.5269543
+550458,AfA Mainburg,Employment Agency,9273.0,Kelheim,48.64109999999999,11.78501
+550459,AfA Malchin,Employment Agency,13071.0,Mecklenburgische Seenplatte,53.7339057,12.7855708
+550529,AfA Mannheim,Employment Agency,8222.0,Mannheim,49.4845958,8.4658873
+550556,AfA Marburg,Employment Agency,6534.0,Marburg-Biedenkopf,50.8245366,8.7692453
+550460,AfA Marienberg,Employment Agency,14521.0,Erzgebirgskreis,50.6547744,13.1686651
+550461,AfA Marktoberdorf,Employment Agency,9777.0,Ostallgäu,47.7828656,10.6176545
+550462,AfA Marktredwitz,Employment Agency,9479.0,Wunsiedel i.Fichtelgebirge,50.0052865,12.0889129
+550463,AfA Marl,Employment Agency,5562.0,Recklinghausen,51.6537617,7.1005162
+550464,AfA Marsberg,Employment Agency,5958.0,Hochsauerlandkreis,51.46068589999999,8.854765
+550465,AfA Marzahn-Hellersdorf,Employment Agency,11000.0,Berlin,52.5385318,13.6061208
+550564,AfA Mayen,Employment Agency,7137.0,Mayen-Koblenz,50.3252434,7.2402888
+550466,AfA Meiningen,Employment Agency,16066.0,Schmalkalden-Meiningen,50.5707442,10.4232364
+550467,AfA Meissen,Employment Agency,14627.0,Meißen,51.1568357,13.4845138
+550468,AfA Meldorf,Employment Agency,1051.0,Dithmarschen,54.0919956,9.0721978
+550469,AfA Melle,Employment Agency,3459.0,Osnabrück,52.1997402,8.3398869
+550470,AfA Melsungen,Employment Agency,6634.0,Schwalm-Eder-Kreis,51.1321362,9.5453996
+550548,AfA Memmingen,Employment Agency,9764.0,Memmingen,47.9896323,10.1715726
+550471,AfA Menden,Employment Agency,5962.0,Märkischer Kreis,51.435998,7.793635799999999
+550472,AfA Meppen,Employment Agency,3454.0,Emsland,52.6956548,7.2975382
+550473,AfA Merseburg,Employment Agency,15088.0,Saalekreis,51.3451065,11.9720769
+550474,AfA Merzig,Employment Agency,10042.0,Merzig-Wadern,49.4352641,6.6348641
+550565,AfA Meschede,Employment Agency,5958.0,Hochsauerlandkreis,51.3482777,8.2784705
+550518,AfA Meschede-Soest,Employment Agency,5974.0,Soest,51.5729959,8.0988115
+550659,AfA Mettmann,Employment Agency,5158.0,Mettmann,51.2524581,6.9527369
+550476,AfA Mindelheim,Employment Agency,9778.0,Unterallgäu,48.0454184,10.4994656
+550477,AfA Minden,Employment Agency,5770.0,Minden-Lübbecke,52.2918292,8.9221323
+550479,AfA Moelln,Employment Agency,1053.0,Herzogtum Lauenburg,53.6232635,10.6882035
+550511,AfA Moenchengladbach,Employment Agency,5116.0,Mönchengladbach,51.1950019,6.448364799999999
+550482,AfA Moerlenbach,Employment Agency,6431.0,Bergstraße,49.5966909,8.7357924
+550478,AfA Moers,Employment Agency,5170.0,Wesel,51.449346,6.626622
+550480,AfA Monschau,Employment Agency,5334.0,Städteregion Aachen,50.5793008,6.259598599999999
+550007,AfA Montabaur,Employment Agency,7143.0,Westerwaldkreis,50.4377586,7.835013
+550483,AfA Mosbach,Employment Agency,8225.0,Neckar-Odenwald-Kreis,49.35113579999999,9.1372383
+550484,AfA Muehlacker,Employment Agency,8236.0,Enzkreis,48.9520685,8.8475014
+550485,AfA Muehldorf,Employment Agency,9183.0,Mühldorf a.Inn,48.2436606,12.528533
+550486,AfA Muehlhausen,Employment Agency,16064.0,Unstrut-Hainich-Kreis,51.20618169999999,10.4710701
+550487,AfA Muelheim a. d. Ruhr,Employment Agency,5117.0,Mülheim an der Ruhr,51.4236519,6.8913855
+550488,AfA Muellheim,Employment Agency,8315.0,Breisgau-Hochschwarzwald,47.8052751,7.626283
+550574,AfA Muenchen,Employment Agency,9162.0,München,48.1252494,11.5593269
+550490,AfA Muensingen,Employment Agency,8415.0,Reutlingen,48.411898,9.4959778
+550594,AfA Nagold,Employment Agency,8235.0,Calw,48.5534244,8.7258556
+550493,AfA Nauen,Employment Agency,12063.0,Havelland,52.6049082,12.8789548
+550494,AfA Naumburg,Employment Agency,15084.0,Burgenlandkreis,51.1625149,11.7978136
+550495,AfA Nettetal,Employment Agency,5166.0,Viersen,51.3084798,6.2794342
+550674,AfA Neu-Ulm,Employment Agency,9775.0,Neu-Ulm,48.2221749,10.0994534
+550496,AfA Neubrandenburg,Employment Agency,13071.0,Mecklenburgische Seenplatte,53.5685893,13.2674178
+550497,AfA Neuburg,Employment Agency,9185.0,Neuburg-Schrobenhausen,48.7256531,11.1948285
+550499,AfA Neumarkt,Employment Agency,5124.0,Wuppertal,51.2577955,7.1427415
+550552,AfA Neumuenster,Employment Agency,1004.0,Neumünster,54.0680095,9.9859239
+550591,AfA Neunkirchen,Employment Agency,10043.0,Neunkirchen,49.3504991,7.184742
+550668,AfA Neuruppin,Employment Agency,12068.0,Ostprignitz-Ruppin,52.9166005,12.8031621
+550669,AfA Neuss,Employment Agency,5162.0,Rhein-Kreis Neuss,51.0869607,6.5993313
+550671,AfA Neustadt / Aisch,Employment Agency,9575.0,Neustadt a.d.Aisch-Bad Windsheim,49.5063495,10.4202454
+550672,AfA Neustadt am Ruebenberge,Employment Agency,3241.0,Region Hannover,52.5080154,9.4726894
+550673,AfA Neustadt/Weinstrasse,Employment Agency,7316.0,Neustadt an der Weinstraße,49.3507071,8.1466996
+550021,AfA Neustrelitz,Employment Agency,13071.0,Mecklenburgische Seenplatte,53.3494045,13.1069969
+550258,AfA Neuwied/Rheinland-Pfalz,Employment Agency,7138.0,Neuwied,50.4278594,7.4662271
+550675,AfA Niebuell,Employment Agency,1054.0,Nordfriesland,54.7860121,8.8337263
+550539,AfA Nienburg,Employment Agency,3256.0,Nienburg (Weser),52.8089853,9.1435754
+550676,AfA Nienburg-Verden,Employment Agency,3361.0,Verden,52.92374359999999,9.2393484
+550677,AfA Niesky,Employment Agency,14626.0,Görlitz,51.3006391,14.8255228
+550683,AfA Noerdlingen,Employment Agency,9779.0,Donau-Ries,48.8515055,10.4961779
+550678,AfA Norden,Employment Agency,3452.0,Aurich,53.590018,7.2131012
+550679,AfA Nordenham,Employment Agency,3461.0,Wesermarsch,53.4850344,8.4827183
+550680,AfA Norderstedt,Employment Agency,1060.0,Segeberg,53.7077065,9.9892467
+550681,AfA Nordhausen,Employment Agency,16062.0,Nordhausen,51.4965893,10.7880703
+550682,AfA Nordhorn,Employment Agency,3456.0,Grafschaft Bentheim,52.4327382,7.0602273
+550684,AfA Northeim,Employment Agency,3155.0,Northeim,51.8202623,9.8732722
+550533,AfA Nuernberg,Employment Agency,9564.0,Nürnberg,49.4454875,11.076639
+550685,AfA Nuertingen,Employment Agency,8116.0,Esslingen,48.6290048,9.3356043
+550661,AfA Oberhausen,Employment Agency,5119.0,Oberhausen,51.480203,6.8644353
+550686,AfA Oberkirch,Employment Agency,8317.0,Ortenaukreis,48.5294475,8.078495799999999
+550687,AfA Obernburg,Employment Agency,9676.0,Miltenberg,49.8444808,9.1489775
+550689,AfA Oelsnitz,Employment Agency,14523.0,Vogtlandkreis,50.4165925,12.1787348
+550690,AfA Offenbach,Employment Agency,6413.0,Offenbach am Main,50.1065535,8.7537633
+550530,AfA Offenburg,Employment Agency,8317.0,Ortenaukreis,48.4685431,7.9503486
+550538,AfA Oldenburg,Employment Agency,3403.0,Oldenburg (Oldb),53.1414709,8.2237802
+550649,AfA Oldenburg-Wilhelmshaven,Employment Agency,3403.0,Oldenburg (Oldb),53.1407509,8.2243242
+550691,AfA Olpe,Employment Agency,5966.0,Olpe,51.0315993,7.8498794
+550692,AfA Olsberg,Employment Agency,5958.0,Hochsauerlandkreis,51.3565816,8.4788303
+550693,AfA Oranienburg,Employment Agency,12065.0,Oberhavel,52.7501739,13.2509655
+550694,AfA Oschatz,Employment Agency,14730.0,Nordsachsen,51.2987926,13.1192398
+550695,AfA Oschersleben,Employment Agency,15083.0,Börde,52.0334541,11.2263893
+550515,AfA Osnabrueck,Employment Agency,3404.0,Osnabrück,52.2675199,8.046026
+550696,AfA Osterburg,Employment Agency,15090.0,Stendal,52.7865945,11.7545459
+550697,AfA Osterholz-Scharmbeck,Employment Agency,3356.0,Osterholz,53.2215251,8.7830423
+550698,AfA Osterode,Employment Agency,3159.0,Göttingen,51.7320763,10.2409424
+550699,AfA Otterndorf,Employment Agency,3352.0,Cuxhaven,53.8611333,8.6977083
+550519,AfA Paderborn,Employment Agency,5774.0,Paderborn,51.7142095,8.7413386
+550700,AfA Pankow,Employment Agency,11000.0,Berlin,52.5348346,13.451064
+550701,AfA Papenburg,Employment Agency,3454.0,Emsland,53.0784467,7.3902254
+550022,AfA Parchim,Employment Agency,13076.0,Ludwigslust-Parchim,53.3178474,11.4972193
+550004,AfA Passau,Employment Agency,9262.0,Passau,48.5711687,13.4587357
+550703,AfA Pegnitz,Employment Agency,9472.0,Bayreuth,49.76519949999999,11.553956
+550704,AfA Peine,Employment Agency,3157.0,Peine,52.321025,10.2389154
+550705,AfA Perleberg,Employment Agency,12070.0,Prignitz,53.068557,11.8741636
+550706,AfA Pfaffenhofen,Employment Agency,9186.0,Pfaffenhofen a.d.Ilm,48.5296205,11.5058261
+550598,AfA Pfarrkirchen,Employment Agency,9277.0,Rottal-Inn,48.4295092,12.9296545
+550707,AfA Pforzheim,Employment Agency,8231.0,Pforzheim,48.8940722,8.6951248
+550708,AfA Pinneberg,Employment Agency,1056.0,Pinneberg,53.6816775,9.6648885
+550709,AfA Pirmasens,Employment Agency,7317.0,Pirmasens,49.2047654,7.59348
+550710,AfA Pirna,Employment Agency,14628.0,Sächsische Schweiz-Osterzgebirge,50.9544359,13.9424513
+550711,AfA Plauen,Employment Agency,14612.0,Dresden,51.0413351,13.7183962
+550713,AfA Ploen,Employment Agency,1057.0,Plön,54.1591965,10.4201493
+550714,AfA Pocking,Employment Agency,9275.0,Passau,48.4009088,13.3105123
+550715,AfA Poessneck,Employment Agency,16075.0,Saale-Orla-Kreis,50.6954029,11.5958555
+550716,AfA Potsdam,Employment Agency,12054.0,Potsdam,52.3780909,13.0844828
+550717,AfA Prenzlau,Employment Agency,12073.0,Uckermark,53.3111957,13.8601861
+550719,AfA Pruem,Employment Agency,7232.0,Eifelkreis Bitburg-Prüm,49.9644871,6.5338434
+550720,AfA Quedlinburg,Employment Agency,15085.0,Harz,51.7918413,11.171052
+550722,AfA Radebeul,Employment Agency,14627.0,Meißen,51.0926675,13.6880428
+550608,AfA Rastatt,Employment Agency,8216.0,Rastatt,48.8537883,8.210098
+550723,AfA Rathenow,Employment Agency,12063.0,Havelland,52.6025039,12.3538809
+550724,AfA Ratingen,Employment Agency,5158.0,Mettmann,51.2969345,6.8516476
+550531,AfA Ravensburg,Employment Agency,8436.0,Ravensburg,47.7926507,9.6196278
+550584,AfA Recklinghausen,Employment Agency,5562.0,Recklinghausen,51.6185614,7.2035747
+550599,AfA Regensburg,Employment Agency,9362.0,Regensburg,49.0045611,12.0983751
+550726,AfA Reinbek,Employment Agency,1062.0,Stormarn,53.5087044,10.2528383
+550727,AfA Reinickendorf,Employment Agency,11000.0,Berlin,52.5784523,13.3087179
+550728,AfA Remscheid,Employment Agency,5120.0,Remscheid,51.1784088,7.1985796
+550729,AfA Rendsburg,Employment Agency,1058.0,Rendsburg-Eckernförde,54.3094462,9.6583654
+550654,AfA Reutlingen,Employment Agency,8415.0,Reutlingen,48.4867991,9.2225481
+550665,AfA Rheine,Employment Agency,5566.0,Steinfurt,52.2754115,7.4318754
+550730,AfA Ribnitz-Damgarten,Employment Agency,13073.0,Vorpommern-Rügen,54.24375560000001,12.4390143
+550731,AfA Riesa,Employment Agency,14627.0,Meißen,51.3058546,13.2898693
+550732,AfA Rinteln,Employment Agency,3257.0,Schaumburg,52.1821817,9.0779402
+550736,AfA Rodgau,Employment Agency,6438.0,Offenbach,50.027103,8.8842577
+550733,AfA Roebel,Employment Agency,13071.0,Mecklenburgische Seenplatte,53.3722191,12.5901384
+550607,AfA Rosenheim,Employment Agency,9163.0,Rosenheim,47.8544413,12.1110448
+550628,AfA Rostock,Employment Agency,13003.0,Rostock,54.0875327,12.0853133
+550737,AfA Rotenburg,Employment Agency,3357.0,Rotenburg (Wümme),53.1143965,9.4081386
+550738,AfA Roth,Employment Agency,9576.0,Roth,49.2400973,11.0810832
+550739,AfA Rothenburg o. d. T,Employment Agency,9571.0,Ansbach,49.3797381,10.1872656
+550740,AfA Rottenburg,Employment Agency,9274.0,Landshut,48.7047086,12.0259166
+550593,AfA Rottweil,Employment Agency,8325.0,Rottweil,48.1644418,8.625390699999999
+550741,AfA Rottweil - Villingen-Schwenningen,Employment Agency,8326.0,Schwarzwald-Baar-Kreis,48.05472040000001,8.464368
+550742,AfA Ruedesheim,Employment Agency,6439.0,Rheingau-Taunus-Kreis,49.9829727,7.9371245
+550743,AfA Ruesselsheim,Employment Agency,6433.0,Groß-Gerau,49.99040489999999,8.4142443
+550744,AfA Saalfeld,Employment Agency,16073.0,Saalfeld-Rudolstadt,50.6964337,11.3298399
+550745,AfA Saarburg,Employment Agency,7235.0,Trier-Saarburg,49.6056032,6.5554997
+550664,AfA Saarland,Employment Agency,10041.0,Regionalverband Saarbrücken,49.2391393,6.9857985
+550590,AfA Saarlouis,Employment Agency,10044.0,Saarlouis,49.3101596,6.7490775
+550643,AfA Sachsen-Anhalt Nord,Employment Agency,15003.0,Magdeburg,52.1373602,11.6487224
+550746,AfA Salzgitter,Employment Agency,3102.0,Salzgitter,52.1605351,10.3308602
+550747,AfA Salzwedel,Employment Agency,15081.0,Altmarkkreis Salzwedel,52.8512541,11.1589709
+550748,AfA Sangerhausen,Employment Agency,15087.0,Mansfeld-Südharz,51.4699,11.2824808
+550749,AfA Schleiz,Employment Agency,16075.0,Saale-Orla-Kreis,50.5769611,11.8136125
+550750,AfA Schleswig,Employment Agency,1059.0,Schleswig-Flensburg,54.5187697,9.557507
+550751,AfA Schluechtern,Employment Agency,6435.0,Main-Kinzig-Kreis,50.3497441,9.5216338
+550752,AfA Schmalkalden,Employment Agency,16066.0,Schmalkalden-Meiningen,50.721206,10.4429704
+550753,AfA Schmallenberg,Employment Agency,5958.0,Hochsauerlandkreis,51.1583413,8.292930199999999
+550754,AfA Schoenebeck,Employment Agency,15089.0,Salzlandkreis,52.0185132,11.7402359
+550755,AfA Schongau,Employment Agency,9190.0,Weilheim-Schongau,47.8343675,11.1469066
+550756,AfA Schorndorf,Employment Agency,8119.0,Rems-Murr-Kreis,48.8070385,9.5308471
+550757,AfA Schwabach,Employment Agency,9565.0,Schwabach,49.3242252,11.0171804
+550759,AfA Schwabmuenchen,Employment Agency,9772.0,Augsburg,48.1799844,10.7579013
+550505,AfA Schwaebisch Gmuend,Employment Agency,8136.0,Ostalbkreis,48.7949433,9.7902177
+550758,AfA Schwaebisch Hall-Tauberbischofsheim,Employment Agency,8127.0,Schwäbisch Hall,49.1091256,9.7339375
+550760,AfA Schwalmstadt,Employment Agency,6634.0,Schwalm-Eder-Kreis,50.913001,9.1879082
+550662,AfA Schwandorf,Employment Agency,9376.0,Schwandorf,49.3265051,12.1096712
+550761,AfA Schwarzenberg,Employment Agency,14521.0,Erzgebirgskreis,50.5481667,12.7870157
+550762,AfA Schwedt,Employment Agency,12073.0,Uckermark,53.057928,14.2845099
+550603,AfA Schweinfurt,Employment Agency,9662.0,Schweinfurt,50.0433308,10.219984
+550763,AfA Schwelm,Employment Agency,5954.0,Ennepe-Ruhr-Kreis,51.292267,7.299280800000001
+550764,AfA Schwerin,Employment Agency,13004.0,Schwerin,53.6595865,11.3619242
+550765,AfA Schwerte,Employment Agency,5978.0,Unna,51.4415791,7.568566599999999
+550766,AfA Schwetzingen,Employment Agency,8226.0,Rhein-Neckar-Kreis,49.3774083,8.586207
+550768,AfA Seelow (Mark),Employment Agency,12064.0,Märkisch-Oderland,52.5363974,14.3858535
+550769,AfA Seesen,Employment Agency,3153.0,Goslar,51.8915529,10.1754222
+550770,AfA Selb,Employment Agency,9479.0,Wunsiedel i.Fichtelgebirge,50.1710834,12.1298537
+550771,AfA Seligenstadt,Employment Agency,6438.0,Offenbach,50.0502228,8.9719905
+550772,AfA Senftenberg,Employment Agency,12066.0,Oberspreewald-Lausitz,51.52641879999999,14.0062027
+550773,AfA Siegburg,Employment Agency,5382.0,Rhein-Sieg-Kreis,50.7896804,7.2094702
+550566,AfA Siegen,Employment Agency,5970.0,Siegen-Wittgenstein,50.8779629,8.0278591
+550774,AfA Sigmaringen,Employment Agency,8437.0,Sigmaringen,48.0836017,9.2207399
+550775,AfA Simmern,Employment Agency,7140.0,Rhein-Hunsrück-Kreis,49.9842518,7.5329608
+550776,AfA Singen,Employment Agency,8335.0,Konstanz,47.7592351,8.8385724
+550777,AfA Sinsheim,Employment Agency,8226.0,Rhein-Neckar-Kreis,49.2537562,8.8755062
+550778,AfA Soegel,Employment Agency,3454.0,Emsland,52.8376636,7.517446100000001
+550780,AfA Soemmerda,Employment Agency,16068.0,Sömmerda,51.1660605,11.1183172
+550525,AfA Solingen,Employment Agency,5122.0,Solingen,51.1594357,7.0080913
+550663,AfA Solingen-Wuppertal,Employment Agency,5124.0,Wuppertal,51.2628554,7.1708206
+550779,AfA Soltau,Employment Agency,3358.0,Heidekreis,52.9837531,9.8346815
+550781,AfA Sondershausen,Employment Agency,16065.0,Kyffhäuserkreis,51.3710328,10.8826726
+550782,AfA Sonneberg,Employment Agency,16072.0,Sonneberg,50.3598918,11.17292
+550783,AfA Sonthofen,Employment Agency,9780.0,Oberallgäu,47.510785,10.2783706
+550784,AfA Spandau,Employment Agency,11000.0,Berlin,52.5342639,13.268849
+550785,AfA Speyer,Employment Agency,7318.0,Speyer,49.3210846,8.4298146
+550787,AfA Springe,Employment Agency,3241.0,Region Hannover,52.2108229,9.5543411
+550629,AfA Stade,Employment Agency,3359.0,Stade,53.602216,9.4825435
+550789,AfA Stadtallendorf,Employment Agency,6534.0,Marburg-Biedenkopf,50.8271625,9.019337
+550790,AfA Stadthagen,Employment Agency,3257.0,Schaumburg,52.3228357,9.195028100000002
+550791,AfA Starnberg,Employment Agency,9188.0,Starnberg,48.0028508,11.3399602
+550792,AfA Stassfurt,Employment Agency,15089.0,Salzlandkreis,51.8523706,11.5842904
+550793,AfA Steglitz-Zehlendorf,Employment Agency,11000.0,Berlin,52.45023,13.3166523
+550794,AfA Steinfurt,Employment Agency,5566.0,Steinfurt,52.1507969,7.3353311
+550795,AfA Stendal,Employment Agency,15090.0,Stendal,52.5990635,11.8369833
+550796,AfA Stockach,Employment Agency,8335.0,Konstanz,47.8565785,9.0124377
+550797,AfA Stolberg,Employment Agency,5334.0,Städteregion Aachen,50.7721417,6.2271735
+550798,AfA Stollberg,Employment Agency,14521.0,Erzgebirgskreis,50.712202,12.7808631
+550799,AfA Stolzenau,Employment Agency,3256.0,Nienburg (Weser),52.5246148,9.0752145
+550800,AfA Stralsund,Employment Agency,13073.0,Vorpommern-Rügen,54.3073922,13.0705874
+550801,AfA Straubing,Employment Agency,9263.0,Straubing,48.8882591,12.6056833
+550802,AfA Strausberg,Employment Agency,12064.0,Märkisch-Oderland,52.5900954,13.9074808
+550568,AfA Stuttgart,Employment Agency,8111.0,Stuttgart,48.7937979,9.1902748
+550803,AfA Sulingen,Employment Agency,3251.0,Diepholz,52.6841343,8.812911
+550805,AfA Sulzbach-Rosenberg,Employment Agency,9371.0,Amberg-Sulzbach,49.5050834,11.7437273
+550806,AfA Sundern,Employment Agency,5754.0,Gütersloh,51.9065785,8.3862391
+550807,AfA Syke,Employment Agency,3251.0,Diepholz,52.9152672,8.8176321
+550808,AfA Tauberbischofsheim,Employment Agency,8128.0,Main-Tauber-Kreis,49.6279012,9.6609365
+550809,AfA Tempelhof-Schoeneberg,Employment Agency,11000.0,Berlin,52.4532534,13.3798804
+550810,AfA Templin,Employment Agency,12073.0,Uckermark,53.1169604,13.5058698
+550813,AfA Tirschenreuth,Employment Agency,9377.0,Tirschenreuth,49.8841395,12.3124248
+550814,AfA Titisee-Neustadt,Employment Agency,8315.0,Breisgau-Hochschwarzwald,47.9125372,8.2146932
+550815,AfA Toenning,Employment Agency,1054.0,Nordfriesland,54.31690709999999,8.9408054
+550816,AfA Torgau,Employment Agency,14730.0,Nordsachsen,51.5621361,12.982044
+550002,AfA Traunstein,Employment Agency,9189.0,Traunstein,47.8670026,12.6229521
+550817,AfA Treptow-Koepenick,Employment Agency,11000.0,Berlin,52.4352113,13.5336554
+550611,AfA Trier,Employment Agency,7211.0,Trier,49.7711187,6.6705878
+550818,AfA Tuebingen,Employment Agency,8416.0,Tübingen,48.5124303,9.0500224
+550819,AfA Tuttlingen,Employment Agency,8327.0,Tuttlingen,47.9804303,8.8076
+550820,AfA Ueberlingen,Employment Agency,8435.0,Bodenseekreis,47.7705685,9.1614953
+550821,AfA Ueckermuende,Employment Agency,13075.0,Vorpommern-Greifswald,53.7355347,14.0684784
+550822,AfA Uelzen,Employment Agency,3360.0,Uelzen,52.9709906,10.5607803
+550823,AfA Uetersen,Employment Agency,1056.0,Pinneberg,53.6816775,9.6648885
+550573,AfA Ulm,Employment Agency,8421.0,Ulm,48.4015775,10.0032094
+550824,AfA Unna,Employment Agency,5978.0,Unna,51.5967651,7.6675213
+550825,AfA Uslar,Employment Agency,3155.0,Northeim,51.6574914,9.6397687
+550826,AfA Varel,Employment Agency,3455.0,Friesland,53.3926757,8.1327588
+550536,AfA Vechta,Employment Agency,3460.0,Vechta,52.7206092,8.276352
+550827,AfA Velbert,Employment Agency,5158.0,Mettmann,51.3398821,7.0524111
+550829,AfA Viersen,Employment Agency,5166.0,Viersen,51.2674367,6.5298774
+550830,AfA Vilsbiburg,Employment Agency,9274.0,Landshut,48.4478788,12.3601571
+550833,AfA Voelklingen,Employment Agency,10041.0,Regionalverband Saarbrücken,49.2505762,6.8517026
+550832,AfA Vohenstrauss,Employment Agency,9374.0,Neustadt a.d.Waldnaab,49.6287418,12.3368507
+550835,AfA Waghaeusel,Employment Agency,8215.0,Karlsruhe,49.2255253,8.5180301
+550545,AfA Waiblingen,Employment Agency,8119.0,Rems-Murr-Kreis,48.8257743,9.3101372
+550836,AfA Waldbroel,Employment Agency,5374.0,Oberbergischer Kreis,50.8765472,7.6130857
+550838,AfA Waldkirchen,Employment Agency,9272.0,Freyung-Grafenau,48.7313246,13.6000393
+550839,AfA Waldshut-Tiengen,Employment Agency,8337.0,Waldshut,47.6239738,8.2124079
+550840,AfA Walsrode,Employment Agency,3358.0,Heidekreis,52.8517589,9.5934231
+550841,AfA Wangen,Employment Agency,8436.0,Ravensburg,47.6858236,9.8335132
+550842,AfA Wanzleben,Employment Agency,15083.0,Börde,52.058774,11.4435262
+550843,AfA Warburg,Employment Agency,5762.0,Höxter,51.4890965,9.1427786
+550844,AfA Waren,Employment Agency,13071.0,Mecklenburgische Seenplatte,53.5204597,12.6496143
+550845,AfA Warendorf,Employment Agency,5570.0,Warendorf,51.9519434,7.9770841
+550846,AfA Warstein,Employment Agency,5974.0,Soest,51.4866047,8.336348
+550601,AfA Weiden,Employment Agency,9363.0,Weiden i.d.OPf.,49.6717749,12.1631265
+550006,AfA Weilheim,Employment Agency,9190.0,Weilheim-Schongau,47.8343675,11.1469066
+550847,AfA Weimar,Employment Agency,16055.0,Weimar,50.9881954,11.3369679
+550848,AfA Weinheim,Employment Agency,8226.0,Rhein-Neckar-Kreis,49.5482162,8.6656242
+550849,AfA Weissenburg i. Bay,Employment Agency,9577.0,Weißenburg-Gunzenhausen,49.03439179999999,10.9689283
+550010,AfA Weissenfels,Employment Agency,15084.0,Burgenlandkreis,51.2086036,11.9537521
+550851,AfA Weisswasser,Employment Agency,14626.0,Görlitz,51.5044486,14.6483256
+550852,AfA Wendel,Employment Agency,10046.0,St. Wendel,49.4672702,7.1713513
+550853,AfA Werdau,Employment Agency,14524.0,Zwickau,50.7366147,12.3758947
+550854,AfA Werdohl,Employment Agency,5962.0,Märkischer Kreis,51.2580713,7.763097999999998
+550855,AfA Werl,Employment Agency,5974.0,Soest,51.55263000000001,7.914969999999999
+550856,AfA Wermelskirchen,Employment Agency,5378.0,Rheinisch-Bergischer Kreis,51.1353671,7.2129702
+550857,AfA Wernigerode,Employment Agency,15085.0,Harz,51.8388996,10.7912131
+550858,AfA Wertheim,Employment Agency,8128.0,Main-Tauber-Kreis,49.7568201,9.5149532
+550583,AfA Wesel,Employment Agency,5170.0,Wesel,51.672238,6.6081044
+550859,AfA Wesermuende,Employment Agency,4012.0,Bremerhaven,53.5490128,8.5817521
+550860,AfA Westerburg,Employment Agency,7143.0,Westerwaldkreis,50.56469389999999,7.969593000000001
+550861,AfA Westerland,Employment Agency,1054.0,Nordfriesland,54.9080056,8.3093648
+550588,AfA Wetzlar,Employment Agency,6532.0,Lahn-Dill-Kreis,50.5612909,8.4958956
+550657,AfA Wiesbaden,Employment Agency,6414.0,Wiesbaden,50.0809874,8.219403
+550862,AfA Wiesloch,Employment Agency,8226.0,Rhein-Neckar-Kreis,49.2885445,8.6888786
+550863,AfA Wildeshausen,Employment Agency,3458.0,Oldenburg,52.8984831,8.4320194
+550864,AfA Wilhelmshaven,Employment Agency,3405.0,Wilhelmshaven,53.5238583,8.1058835
+550865,AfA Winsen,Employment Agency,3353.0,Harburg,53.3562735,10.2083189
+550866,AfA Wipperfuerth,Employment Agency,5374.0,Oberbergischer Kreis,51.111246,7.3872463
+550023,AfA Wismar,Employment Agency,13074.0,Nordwestmecklenburg,53.8889494,11.470573
+550867,AfA Witten,Employment Agency,5954.0,Ennepe-Ruhr-Kreis,51.4440599,7.3419573
+550868,AfA Wittenberg,Employment Agency,15091.0,Wittenberg,51.8715335,12.6381938
+550869,AfA Wittlich,Employment Agency,7231.0,Bernkastel-Wittlich,49.9854958,6.8922043
+550870,AfA Wittmund,Employment Agency,3462.0,Wittmund,53.5795172,7.774289
+550872,AfA Witzenhausen,Employment Agency,6636.0,Werra-Meißner-Kreis,51.3396997,9.8593878
+550873,AfA Wolfenbuettel,Employment Agency,3158.0,Wolfenbüttel,52.1648377,10.525943
+550874,AfA Wolfhagen,Employment Agency,6633.0,Kassel,51.3328041,9.1828947
+550875,AfA Wolfratshausen,Employment Agency,9173.0,Bad Tölz-Wolfratshausen,47.7579704,11.5837448
+550876,AfA Wolfsburg,Employment Agency,3103.0,Wolfsburg,52.4277162,10.7898539
+550877,AfA Wolgast,Employment Agency,13075.0,Vorpommern-Greifswald,54.0532994,13.7600647
+550878,AfA Wolmirstedt,Employment Agency,15083.0,Börde,52.2487732,11.6314187
+550879,AfA Worms,Employment Agency,7319.0,Worms,49.6340379,8.3537268
+550650,AfA Wuerzburg,Employment Agency,9663.0,Würzburg,49.7841099,9.9285735
+550880,AfA Wunstorf,Employment Agency,3241.0,Region Hannover,52.4311015,9.4307215
+550881,AfA Wurzen,Employment Agency,14729.0,Leipzig,51.3850311,12.7281158
+550882,AfA Zeitz,Employment Agency,15084.0,Burgenlandkreis,51.0642475,12.1275477
+550884,AfA Zeven,Employment Agency,3357.0,Rotenburg (Wümme),53.2928184,9.2820421
+550885,AfA Zittau,Employment Agency,14626.0,Görlitz,50.8852396,14.8049413
+550886,AfA Zossen,Employment Agency,12072.0,Teltow-Fläming,52.21761069999999,13.4410914
+550887,AfA Zschopau,Employment Agency,14521.0,Erzgebirgskreis,50.7473726,13.0692508
+550888,AfA Zweibruecken,Employment Agency,7320.0,Zweibrücken,49.2480897,7.359646199999998
+550889,AfA Zwickau,Employment Agency,14524.0,Zwickau,50.7206112,12.4849198
+550619,Afa Suhl,Employment Agency,16054.0,Suhl,50.6115518,10.6841338
+550221,Agentur fuer Arbeit Bochum,Employment Agency,5911.0,Bochum,51.4727206,7.2251334
+550256,Agentur fuer Arbeit Halle,Employment Agency,15002.0,Halle (Saale),51.4980481,11.9667492
+550634,Agentur fuer Arbeit Mainz,Employment Agency,7315.0,Mainz,49.9968995,8.2540823
+550000,"BfA Massendatenverarbeitung - Bundesagentur fuer Arbeit
+(IT43)",Employment Agency,9564.0,Nürnberg,49.4411349,11.1063804
+551219,Hanse-Jobcenter Rostock,Employment Agency,13003.0,Rostock,54.0748121,12.1251941
+551223,Jobcenter AM-AS,Employment Agency,11000.0,Berlin,52.53592339999999,13.3580843
+551061,Jobcenter ARUSO Erding,Employment Agency,9177.0,Erding,48.286953,11.8981037
+551220,Jobcenter Alb-Donau,Employment Agency,8421.0,Ulm,48.4054617,9.9884134
+551221,Jobcenter Altenburger Land,Employment Agency,16077.0,Altenburger Land,50.9967745,12.4407566
+551222,Jobcenter Altoetting,Employment Agency,9171.0,Altötting,48.2220331,12.6742635
+551224,Jobcenter Arbeit Hellweg Aktiv Soest,Employment Agency,5974.0,Soest,51.57261,8.09633
+551181,Jobcenter Arbeit fuer Bottrop,Employment Agency,5512.0,Bottrop,51.52267699999999,6.9301382
+551225,"Jobcenter Arbeit und Grundsicherung Leverkusen (Jobcenter
+AGL)",Employment Agency,5316.0,Leverkusen,51.0309641,6.9905102
+551095,Jobcenter Arbeitplus Bielefeld,Employment Agency,5711.0,Bielefeld,51.990738,8.5064475
+551226,Jobcenter Augsburg Land,Employment Agency,9761.0,Augsburg,48.3637579,10.8932681
+551102,Jobcenter Augsburg-Stadt,Employment Agency,9761.0,Augsburg,48.3861749,10.8635066
+551228,Jobcenter Bad Doberan,Employment Agency,13072.0,Rostock,54.10988829999999,11.9066326
+551229,Jobcenter Bad Kreuznach,Employment Agency,7133.0,Bad Kreuznach,49.8460344,7.8643736
+551075,Jobcenter Bad Toelz-Wolfratshausen,Employment Agency,9173.0,Bad Tölz-Wolfratshausen,47.7587088,11.5834807
+551230,Jobcenter Baden - Baden,Employment Agency,8111.0,Stuttgart,48.8064272,9.2109738
+551231,Jobcenter Barnim,Employment Agency,12060.0,Barnim,52.8360156,13.8076706
+551232,Jobcenter Bayreuth Land,Employment Agency,9462.0,Bayreuth,49.9489321,11.5712681
+551195,Jobcenter Bayreuth Stadt,Employment Agency,9462.0,Bayreuth,49.9515353,11.5699884
+551014,Jobcenter Berchtesgadener Land,Employment Agency,9172.0,Berchtesgadener Land,47.7299577,12.8820614
+551178,Jobcenter Berlin Charlottenburg-Wilmersdorf,Employment Agency,11000.0,Berlin,52.526722,13.3141009
+551233,Jobcenter Berlin Friedrichshain-Kreuzberg,Employment Agency,11000.0,Berlin,52.5243637,13.4427938
+875098,Jobcenter Berlin Lichtenberg,Employment Agency,11000.0,Berlin,52.5178094,13.487092
+551234,Jobcenter Berlin Marzahn-Hellersdorf,Employment Agency,11000.0,Berlin,52.5277396,13.5204702
+551168,Jobcenter Berlin Mitte,Employment Agency,11000.0,Berlin,52.5438378,13.3650705
+551235,Jobcenter Berlin Neukoelln,Employment Agency,11000.0,Berlin,52.4789752,13.4278868
+551182,Jobcenter Berlin Pankow,Employment Agency,11000.0,Berlin,52.5347696,13.4554579
+551211,Jobcenter Berlin Reinickendorf,Employment Agency,11000.0,Berlin,52.5854227,13.3098425
+551198,Jobcenter Berlin Spandau,Employment Agency,11000.0,Berlin,52.5327777,13.1864283
+551129,Jobcenter Berlin Steglitz-Zehlendorf,Employment Agency,11000.0,Berlin,52.4515453,13.3207428
+551111,Jobcenter Berlin Tempelhof-Schoeneberg,Employment Agency,11000.0,Berlin,52.4537551,13.3791199
+551103,Jobcenter Berlin Treptow-Koepenick,Employment Agency,11000.0,Berlin,52.4458855,13.5159618
+551236,Jobcenter Bernkastel-Wittlich,Employment Agency,7231.0,Bernkastel-Wittlich,49.98539599999999,6.8919359
+551156,Jobcenter Bitburg-Pruem,Employment Agency,7232.0,Eifelkreis Bitburg-Prüm,49.9645288,6.5339968
+551053,Jobcenter Bochum,Employment Agency,5911.0,Bochum,51.42894,7.1657902
+551238,Jobcenter Boerde,Employment Agency,15083.0,Börde,52.2486695,11.6315933
+551237,Jobcenter Bonn,Employment Agency,5314.0,Bonn,50.7213484,7.0610398
+551240,Jobcenter Brandenburg a. d. H,Employment Agency,12051.0,Brandenburg an der Havel,52.4052549,12.5666041
+551241,Jobcenter Braunschweig,Employment Agency,3101.0,Braunschweig,52.254514,10.5403254
+551242,Jobcenter Breisgau-Hochschwarzwald,Employment Agency,8315.0,Breisgau-Hochschwarzwald,47.8082956,7.6266827
+551243,Jobcenter Bremen,Employment Agency,4011.0,Bremen,53.0829509,8.8685699
+551244,Jobcenter Bremerhaven,Employment Agency,4012.0,Bremerhaven,53.5484926,8.5808354
+551097,Jobcenter Chemnitz,Employment Agency,14511.0,Chemnitz,50.8150673,12.910976
+551245,Jobcenter Cloppenburg,Employment Agency,3453.0,Cloppenburg,52.8400755,8.0654687
+551246,Jobcenter Coburg Land,Employment Agency,9463.0,Coburg,50.2828176,10.9800359
+551247,Jobcenter Coburg Stadt,Employment Agency,9463.0,Coburg,50.2714879,10.9740704
+551248,Jobcenter Cottbus,Employment Agency,12052.0,Cottbus,51.7590106,14.3280303
+551249,Jobcenter Cuxhaven,Employment Agency,3352.0,Cuxhaven,53.8635312,8.7027768
+551006,Jobcenter Dachau,Employment Agency,9174.0,Dachau,48.26154,11.4269517
+551250,Jobcenter Dahme-Spreewald,Employment Agency,12061.0,Dahme-Spreewald,52.3001314,13.6275131
+551121,Jobcenter Darmstadt,Employment Agency,6411.0,Darmstadt,49.8612826,8.621144
+551251,Jobcenter Delmenhorst,Employment Agency,3401.0,Delmenhorst,53.0538439,8.638868
+551252,Jobcenter Dessau-Rosslau,Employment Agency,15001.0,Dessau-Roßlau,51.8411653,12.2320193
+551154,Jobcenter Deutsche Weinstrasse,Employment Agency,7316.0,Neustadt an der Weinstraße,49.35169390000001,8.1480746
+551253,Jobcenter Dillingen a. d. Donau,Employment Agency,9773.0,Dillingen a.d.Donau,48.57950820000001,10.4932246
+551254,Jobcenter Dingolfing-Landau,Employment Agency,9279.0,Dingolfing-Landau,48.6377021,12.4846235
+551158,Jobcenter Dithmarschen,Employment Agency,1051.0,Dithmarschen,54.2021438,9.099483
+551255,Jobcenter Donau-Ries,Employment Agency,9779.0,Donau-Ries,48.71546739999999,10.7888024
+551256,Jobcenter Donnersbergkreis,Employment Agency,7333.0,Donnersbergkreis,49.6314395,7.8215856
+551028,Jobcenter Dortmund,Employment Agency,5913.0,Dortmund,51.4987193,7.4753777
+551046,Jobcenter Dresden,Employment Agency,14612.0,Dresden,51.0410112,13.7193827
+551052,Jobcenter Duesseldorf,Employment Agency,5111.0,Düsseldorf,51.2168624,6.7876866
+551119,Jobcenter Duisburg,Employment Agency,5112.0,Duisburg,51.4306945,6.7713383
+551263,Jobcenter EU-aktiv (Euskirchen),Employment Agency,5366.0,Euskirchen,50.6706356,6.7839044
+551089,Jobcenter Ebersberg,Employment Agency,9175.0,Ebersberg,48.0741831,11.9656462
+551257,Jobcenter Eichstaett,Employment Agency,9176.0,Eichstätt,48.8936081,11.1798958
+551259,Jobcenter Elbe-Elster,Employment Agency,12062.0,Elbe-Elster,51.6920991,13.2296729
+551260,Jobcenter Emden,Employment Agency,3402.0,Emden,53.3643881,7.1908107
+551261,Jobcenter Emmendingen,Employment Agency,8316.0,Emmendingen,48.1132774,7.8520768
+551262,Jobcenter Erfurt,Employment Agency,16051.0,Erfurt,50.9594292,11.044145
+551264,Jobcenter Fichtelgebirge,Employment Agency,9479.0,Wunsiedel i.Fichtelgebirge,49.9987068,12.0870222
+551265,Jobcenter Flensburg,Employment Agency,1059.0,Schleswig-Flensburg,54.5148122,9.5599915
+551012,Jobcenter Forchheim,Employment Agency,9474.0,Forchheim,49.713846,11.0616837
+551266,Jobcenter Frankfurt (Oder),Employment Agency,12053.0,Frankfurt (Oder),52.3403057,14.5537817
+551267,Jobcenter Frankfurt a. M,Employment Agency,6412.0,Frankfurt am Main,50.1025663,8.5558412
+551174,Jobcenter Freiburg,Employment Agency,8311.0,Freiburg im Breisgau,48.00288459999999,7.8314401
+551268,Jobcenter Freising,Employment Agency,9178.0,Freising,48.3995185,11.752065
+551011,Jobcenter Freyung-Grafenau,Employment Agency,9272.0,Freyung-Grafenau,48.7312871,13.5998927
+551271,Jobcenter Fuerstenfeldbruck,Employment Agency,9179.0,Fürstenfeldbruck,48.1730869,11.2594474
+551085,Jobcenter Fuerth Land,Employment Agency,9563.0,Fürth,49.4651307,10.9959832
+551078,Jobcenter Fuerth Stadt,Employment Agency,9563.0,Fürth,49.4679053,11.0120999
+551170,Jobcenter Garmisch-Partenkirchen,Employment Agency,9180.0,Garmisch-Partenkirchen,47.4932592,11.096466
+551058,Jobcenter Gelsenkirchen,Employment Agency,5513.0,Gelsenkirchen,51.5113849,7.090825199999999
+551272,Jobcenter Gera,Employment Agency,16052.0,Gera,50.8703604,12.0837869
+551117,Jobcenter Giessen,Employment Agency,6531.0,Gießen,50.5805138,8.6618933
+551273,Jobcenter Gifhorn,Employment Agency,3151.0,Gifhorn,52.478136,10.5399921
+551274,Jobcenter Goslar,Employment Agency,3153.0,Goslar,51.8837684,10.55975
+551275,Jobcenter Guestrow,Employment Agency,13072.0,Rostock,53.7992337,12.1722458
+551276,Jobcenter Hagen,Employment Agency,5914.0,Hagen,51.3625686,7.4623686
+551277,Jobcenter Halle,Employment Agency,15002.0,Halle (Saale),51.4812141,11.9253005
+551278,Jobcenter Hameln-Pyrmont,Employment Agency,3252.0,Hameln-Pyrmont,52.1104738,9.3577891
+551279,Jobcenter Hassberge,Employment Agency,9674.0,Haßberge,50.0329952,10.5075409
+551280,Jobcenter Heidelberg,Employment Agency,8221.0,Heidelberg,49.4008853,8.6755413
+551073,Jobcenter Heidenheim,Employment Agency,8135.0,Heidenheim,48.6785813,10.1557663
+551281,Jobcenter Helmstedt,Employment Agency,3154.0,Helmstedt,52.2228864,11.0189606
+551183,Jobcenter Herford,Employment Agency,5758.0,Herford,52.1672193,8.8634418
+551282,Jobcenter Herne,Employment Agency,5916.0,Herne,51.5268617,7.1993955
+551283,Jobcenter Herzogtum-Lauenburg,Employment Agency,1053.0,Herzogtum Lauenburg,53.4307197,10.3762863
+551284,Jobcenter Hildesheim,Employment Agency,3254.0,Hildesheim,52.1580452,9.9582041
+551206,Jobcenter Hof Land,Employment Agency,9464.0,Hof,50.30933,11.91063
+551159,Jobcenter Hof Stadt,Employment Agency,9464.0,Hof,50.30933,11.91063
+551146,Jobcenter Hohenlohekreis,Employment Agency,8126.0,Hohenlohekreis,49.281,9.6871274
+551285,Jobcenter Holzminden,Employment Agency,3255.0,Holzminden,51.8335161,9.4413791
+551286,Jobcenter Ilm-Kreis,Employment Agency,16070.0,Ilm-Kreis,50.8458328,10.9611339
+551296,Jobcenter Jerichower Land,Employment Agency,15086.0,Jerichower Land,52.2715206,11.8412451
+551109,Jobcenter Kempten,Employment Agency,9763.0,Kempten (Allgäu),47.71810019999999,10.3220117
+551297,Jobcenter Kiel,Employment Agency,1002.0,Kiel,54.3134951,10.1290875
+551091,Jobcenter Kitzingen,Employment Agency,9675.0,Kitzingen,49.7456751,10.197105
+551045,Jobcenter Koeln,Employment Agency,5315.0,Köln,50.9170381,6.9407974
+551120,Jobcenter Krefeld,Employment Agency,5114.0,Krefeld,51.3216762,6.5778115
+551298,Jobcenter Kreis Altenkirchen,Employment Agency,7132.0,Altenkirchen (Westerwald),50.684946,7.6362211
+551143,Jobcenter Kreis Heinsberg,Employment Agency,5370.0,Heinsberg,51.0584681,6.1084138
+551299,Jobcenter Kreis Hoexter,Employment Agency,5762.0,Höxter,51.7706292,9.379156
+551300,Jobcenter Kreis Olpe,Employment Agency,5966.0,Olpe,51.0227408,7.8438673
+551301,Jobcenter Kreis Paderborn,Employment Agency,5774.0,Paderborn,51.667079,8.7201612
+551302,Jobcenter Kreis Pinneberg,Employment Agency,1056.0,Pinneberg,53.666549,9.7952824
+551303,Jobcenter Kreis Ploen,Employment Agency,1057.0,Plön,54.1735963,10.4408894
+551304,Jobcenter Kreis Rendsburg-Eckernfoerde,Employment Agency,1058.0,Rendsburg-Eckernförde,54.4778364,9.8350032
+551305,Jobcenter Kreis Siegen-Wittgenstein,Employment Agency,5970.0,Siegen-Wittgenstein,50.8752628,8.0225103
+551180,Jobcenter Kreis Unna,Employment Agency,5978.0,Unna,51.6167646,7.5275494
+551076,Jobcenter Kreis Viersen,Employment Agency,5166.0,Viersen,51.2621315,6.3889736
+551101,Jobcenter Kreis Wesel,Employment Agency,5170.0,Wesel,51.6723515,6.6081331
+551306,Jobcenter Kulmbach,Employment Agency,9477.0,Kulmbach,50.10847889999999,11.4516287
+551307,Jobcenter Kyffhaeuserkreis,Employment Agency,16065.0,Kyffhäuserkreis,51.3642743,11.2875987
+551309,Jobcenter LHS Magdeburg,Employment Agency,15003.0,Magdeburg,52.1308999,11.631462
+551187,Jobcenter LHS Potsdam,Employment Agency,12054.0,Potsdam,52.3781343,13.0839907
+551113,Jobcenter LK Ahrweiler,Employment Agency,7131.0,Ahrweiler,50.5487299,7.1324086
+551197,Jobcenter LK Ammerland,Employment Agency,3451.0,Ammerland,53.2435502,8.1986738
+551192,Jobcenter LK Aschaffenburg,Employment Agency,9661.0,Aschaffenburg,49.9820756,9.1426939
+551287,Jobcenter LK Bad Kissingen,Employment Agency,9672.0,Bad Kissingen,50.2086306,10.0814778
+551313,Jobcenter LK Bamberg,Employment Agency,9461.0,Bamberg,49.8970328,10.9077668
+551314,Jobcenter LK Boeblingen,Employment Agency,8115.0,Böblingen,48.6977392,9.0070386
+551100,Jobcenter LK Calw,Employment Agency,8235.0,Calw,48.5535885,8.7257126
+551288,Jobcenter LK Celle,Employment Agency,3351.0,Celle,52.8229663,10.0786089
+551047,Jobcenter LK Cham,Employment Agency,9372.0,Cham,49.2226023,12.6647236
+551316,Jobcenter LK Cochem-Zell,Employment Agency,7135.0,Cochem-Zell,50.1479272,7.1648198
+551317,Jobcenter LK Deggendorf,Employment Agency,9271.0,Deggendorf,48.8371089,12.9593864
+551290,Jobcenter LK Diepholz,Employment Agency,3251.0,Diepholz,52.6841666,8.8129263
+551215,Jobcenter LK Esslingen,Employment Agency,8116.0,Esslingen,48.6971826,9.1626545
+551319,Jobcenter LK Freudenstadt,Employment Agency,8237.0,Freudenstadt,48.442617,8.6888948
+551157,Jobcenter LK Germersheim,Employment Agency,7334.0,Germersheim,49.2196324,8.3598476
+551124,Jobcenter LK Goeppingen,Employment Agency,8117.0,Göppingen,48.7029375,9.659128100000002
+551291,Jobcenter LK Gotha,Employment Agency,16067.0,Gotha,50.9415391,10.6784829
+551322,Jobcenter LK Harburg,Employment Agency,3353.0,Harburg,53.3595064,10.2054574
+551139,Jobcenter LK Heilbronn,Employment Agency,8121.0,Heilbronn,49.1344078,9.2139558
+551324,Jobcenter LK Hildburghausen,Employment Agency,16069.0,Hildburghausen,50.4267037,10.7259689
+551325,Jobcenter LK Kaiserslautern,Employment Agency,7312.0,Kaiserslautern,49.4390141,7.7744398
+551326,Jobcenter LK Karlsruhe,Employment Agency,8215.0,Karlsruhe,49.0338069,8.7021334
+551327,Jobcenter LK Kassel,Employment Agency,6611.0,Kassel,51.3138425,9.4885991
+551025,Jobcenter LK Konstanz,Employment Agency,8335.0,Konstanz,47.6632532,9.1770549
+551329,Jobcenter LK Kronach,Employment Agency,9476.0,Kronach,50.2351777,11.3256955
+551330,Jobcenter LK Landshut,Employment Agency,9261.0,Landshut,48.5472401,12.1528869
+551150,Jobcenter LK Lichtenfels,Employment Agency,9478.0,Lichtenfels,50.14526,11.0592829
+551332,Jobcenter LK Lindau,Employment Agency,9776.0,Lindau (Bodensee),47.5531162,9.6987178
+551333,Jobcenter LK Loerrach,Employment Agency,8336.0,Lörrach,47.614803,7.6668045
+551334,Jobcenter LK Lueneburg,Employment Agency,3355.0,Lüneburg,53.249603,10.3825191
+551186,Jobcenter LK Miltenberg,Employment Agency,9676.0,Miltenberg,49.7058879,9.242461
+551350,Jobcenter LK Neuburg-Schrobenhausen,Employment Agency,9185.0,Neuburg-Schrobenhausen,48.7256628,11.1954379
+551161,Jobcenter LK Neumarkt i. d. Opf,Employment Agency,9373.0,Neumarkt i.d.OPf.,49.28239809999999,11.4544426
+551032,Jobcenter LK Neustadt a. D. Aisch,Employment Agency,9575.0,Neustadt a.d.Aisch-Bad Windsheim,49.5716012,10.6107491
+551080,Jobcenter LK Neuwied,Employment Agency,7138.0,Neuwied,50.4266723,7.4719935
+551208,Jobcenter LK Nienburg,Employment Agency,3256.0,Nienburg (Weser),52.6463652,9.211087
+551339,Jobcenter LK Northeim,Employment Agency,3155.0,Northeim,51.8694512,10.0213223
+551351,Jobcenter LK Pfaffenhofen a. d. Ilm,Employment Agency,9186.0,Pfaffenhofen a.d.Ilm,48.5297028,11.5058423
+551340,Jobcenter LK Regen,Employment Agency,9276.0,Regen,49.0144529,13.233514
+551128,Jobcenter LK Regensburg,Employment Agency,9362.0,Regensburg,49.0312081,12.1148957
+551084,Jobcenter LK Reutlingen,Employment Agency,8415.0,Reutlingen,48.4118917,9.4960572
+551293,Jobcenter LK Rhoen Grabfeld,Employment Agency,9673.0,Rhön-Grabfeld,50.322124,10.218635
+551153,Jobcenter LK Rosenheim,Employment Agency,9163.0,Rosenheim,47.8792647,12.1108416
+551004,Jobcenter LK Rottal-Inn,Employment Agency,9277.0,Rottal-Inn,48.4312914,12.9362863
+551344,Jobcenter LK Rottweil,Employment Agency,8325.0,Rottweil,48.1585237,8.6324813
+551294,Jobcenter LK Schwaebisch Hall,Employment Agency,8127.0,Schwäbisch Hall,49.1091256,9.7339375
+551203,Jobcenter LK Schwandorf,Employment Agency,9376.0,Schwandorf,49.32644,12.11001
+551214,Jobcenter LK Schweinfurt,Employment Agency,9662.0,Schweinfurt,50.0433,10.2195694
+551346,Jobcenter LK Sonneberg,Employment Agency,16072.0,Sonneberg,50.3592713,11.1723237
+551352,Jobcenter LK Starnberg,Employment Agency,9188.0,Starnberg,48.0022945,11.3509219
+551347,Jobcenter LK Tuebingen,Employment Agency,8416.0,Tübingen,48.5206245,9.0381444
+551348,Jobcenter LK Uelzen,Employment Agency,3360.0,Uelzen,52.97094,10.56105
+551353,Jobcenter LK Unterallgaeu,Employment Agency,9778.0,Unterallgäu,48.0453938,10.4993985
+551429,Jobcenter LK Vorpommern-Ruegen,Employment Agency,13073.0,Vorpommern-Rügen,54.2441088,12.4407388
+551160,Jobcenter Landau-Suedl. Weinstrasse,Employment Agency,7313.0,Landau in der Pfalz,49.1946119,8.1307662
+551112,Jobcenter Landkreis Birkenfeld,Employment Agency,7134.0,Birkenfeld,49.7196738,7.3022182
+551167,Jobcenter Landkreis Erlangen-Hoechstadt,Employment Agency,9562.0,Erlangen,49.5826313,11.005144
+551063,Jobcenter Landkreis Kelheim,Employment Agency,9273.0,Kelheim,48.8135234,11.8431805
+551184,Jobcenter Landsberg a. Lech,Employment Agency,9181.0,Landsberg am Lech,48.0444446,10.8713469
+551349,Jobcenter Landshut-Stadt,Employment Agency,9261.0,Landshut,48.5433559,12.1435945
+551092,Jobcenter Leipzig,Employment Agency,14713.0,Leipzig,51.3498244,12.379565
+551189,Jobcenter Limburg-Weilburg,Employment Agency,6533.0,Limburg-Weilburg,50.3841028,8.0668108
+551356,Jobcenter Ludwigslust-Parchim,Employment Agency,13076.0,Ludwigslust-Parchim,53.4645977,12.0359261
+551354,Jobcenter Luebeck,Employment Agency,1003.0,Lübeck,53.8659093,10.6841046
+551355,Jobcenter Luechow-Dannenberg,Employment Agency,3354.0,Lüchow-Dannenberg,52.9745395,11.1643644
+551122,Jobcenter ME-aktiv,Employment Agency,5158.0,Mettmann,51.3334347,7.027182
+551360,Jobcenter Maerkisch-Oderland,Employment Agency,12064.0,Märkisch-Oderland,52.589656,13.9068727
+551059,Jobcenter Maerkischer Kreis,Employment Agency,5962.0,Märkischer Kreis,51.1067853,7.6432483
+551105,Jobcenter Main-Spessart,Employment Agency,9677.0,Main-Spessart,49.9546232,9.7740663
+551357,Jobcenter Main-Tauber,Employment Agency,8128.0,Main-Tauber-Kreis,49.6278535,9.6609373
+551145,Jobcenter Mainz,Employment Agency,7315.0,Mainz,49.9820853,8.2886186
+551358,Jobcenter Mannheim,Employment Agency,8222.0,Mannheim,49.4892198,8.476636
+551359,Jobcenter Mansfeld-Suedharz,Employment Agency,15087.0,Mansfeld-Südharz,51.5288179,11.5408391
+551361,Jobcenter Mecklenburgische Seenplatte-Nord,Employment Agency,13071.0,Mecklenburgische Seenplatte,53.5180454,12.6811184
+551362,Jobcenter Mecklenburgische Seenplatte-Sued,Employment Agency,13071.0,Mecklenburgische Seenplatte,53.5686227,13.2674178
+551363,Jobcenter Memmingen,Employment Agency,9764.0,Memmingen,47.9834182,10.1849411
+551364,Jobcenter Merzig-Wadern,Employment Agency,10042.0,Merzig-Wadern,49.4443136,6.6472925
+551169,Jobcenter Mittelsachsen,Employment Agency,14522.0,Mittelsachsen,50.9135214,13.3343635
+551115,Jobcenter Moenchengladbach,Employment Agency,5116.0,Mönchengladbach,51.1908168,6.4374589
+551016,Jobcenter Muehldorf am Inn,Employment Agency,9183.0,Mühldorf a.Inn,48.24351,12.5282
+551041,Jobcenter Muenchen,Employment Agency,9162.0,München,48.1845862,11.5298545
+551144,Jobcenter Neckar-Odenwaldkreis,Employment Agency,8225.0,Neckar-Odenwald-Kreis,49.3485964,9.1399226
+551368,Jobcenter Neu-Ulm,Employment Agency,9775.0,Neu-Ulm,48.3856115,10.023208
+551366,Jobcenter Neumuenster,Employment Agency,1004.0,Neumünster,54.0757635,9.9784015
+551367,Jobcenter Neunkirchen,Employment Agency,10043.0,Neunkirchen,49.3792203,7.0488982
+551369,Jobcenter Nordhausen,Employment Agency,16062.0,Nordhausen,51.4965975,10.7877378
+551164,Jobcenter Nordsachsen,Employment Agency,14730.0,Nordsachsen,51.3000783,13.095043
+551370,Jobcenter Nordwestmecklenburg,Employment Agency,13074.0,Nordwestmecklenburg,53.8949433,11.4693605
+551067,Jobcenter Nuernberg Stadt,Employment Agency,9564.0,Nürnberg,49.4455043,11.0767564
+551202,Jobcenter Nuernberger Land,Employment Agency,9574.0,Nürnberger Land,49.5150359,11.2872729
+551165,Jobcenter Oberberg,Employment Agency,5374.0,Oberbergischer Kreis,51.1112408,7.3872465
+551099,Jobcenter Oberhausen,Employment Agency,5119.0,Oberhausen,51.4690942,6.8492475
+551372,Jobcenter Oberspreewald-Lausitz,Employment Agency,12066.0,Oberspreewald-Lausitz,51.4775916,13.7441878
+551373,Jobcenter Oldenburg,Employment Agency,3403.0,Oldenburg (Oldb),53.1408219,8.2242979
+551374,Jobcenter Osnabrueck,Employment Agency,3404.0,Osnabrück,52.2656984,7.9774044
+551375,Jobcenter Ostallgaeu,Employment Agency,9777.0,Ostallgäu,47.7739407,10.6067342
+551213,Jobcenter Ostholstein,Employment Agency,1055.0,Ostholstein,54.1085397,10.8137706
+551010,Jobcenter Passau Land,Employment Agency,9262.0,Passau,48.57279140000001,13.4546737
+551072,Jobcenter Passau-Stadt,Employment Agency,9262.0,Passau,48.5710408,13.4589516
+551043,Jobcenter Pirmasens,Employment Agency,7317.0,Pirmasens,49.2045657,7.5932875
+551179,Jobcenter Prignitz,Employment Agency,12070.0,Prignitz,53.0681991,11.8735431
+551377,Jobcenter Rastatt,Employment Agency,8216.0,Rastatt,48.85407679999999,8.210333
+551172,Jobcenter Region Hannover,Employment Agency,3241.0,Region Hannover,52.3668945,9.7726534
+551378,Jobcenter Regionalverband Saarbruecken,Employment Agency,10041.0,Regionalverband Saarbrücken,49.2395324,6.9853869
+551379,Jobcenter Rems-Murr,Employment Agency,8119.0,Rems-Murr-Kreis,48.9476433,9.4485559
+551194,Jobcenter Remscheid,Employment Agency,5120.0,Remscheid,51.1784552,7.198298
+551116,Jobcenter Rhein-Berg,Employment Agency,5378.0,Rheinisch-Bergischer Kreis,50.9335538,7.2891841
+551209,Jobcenter Rhein-Erft,Employment Agency,5362.0,Rhein-Erft-Kreis,50.9131883,6.8268576
+551175,Jobcenter Rhein-Hunsrueck,Employment Agency,7140.0,Rhein-Hunsrück-Kreis,49.9776008,7.5195529
+551380,Jobcenter Rhein-Kreis Neuss,Employment Agency,5162.0,Rhein-Kreis Neuss,51.2055664,6.6834027
+551147,Jobcenter Rhein-Lahn,Employment Agency,7141.0,Rhein-Lahn-Kreis,50.3299104,7.7243291
+551381,Jobcenter Rhein-Neckar-Kreis,Employment Agency,8221.0,Heidelberg,49.4008853,8.6755413
+551054,Jobcenter Rhein-Sieg,Employment Agency,5382.0,Rhein-Sieg-Kreis,50.7902268,7.214459
+551382,Jobcenter Rosenheim,Employment Agency,9163.0,Rosenheim,47.8792647,12.1108416
+551383,Jobcenter Roth,Employment Agency,9576.0,Roth,49.2445416,11.0958888
+551394,Jobcenter SGB II Weissenburg - Gunzenhausen,Employment Agency,9577.0,Weißenburg-Gunzenhausen,49.0342387,10.969006
+551384,Jobcenter Saale-Holzland-Kreis,Employment Agency,16074.0,Saale-Holzland-Kreis,50.97102959999999,11.900321
+551385,Jobcenter Saale-Orla-Kreis,Employment Agency,16075.0,Saale-Orla-Kreis,50.576824,11.8133675
+551386,Jobcenter Saalfeld-Rudolstadt,Employment Agency,16073.0,Saalfeld-Rudolstadt,50.6502443,11.3688708
+551387,Jobcenter Saechsische Schweiz - Osterzgebirge,Employment Agency,14628.0,Sächsische Schweiz-Osterzgebirge,51.0059883,13.6476863
+551388,Jobcenter Salzgitter,Employment Agency,3102.0,Salzgitter,52.1605137,10.3308531
+551389,Jobcenter Schwabach,Employment Agency,9565.0,Schwabach,49.3241665,11.0171551
+551390,Jobcenter Schwalm-Eder,Employment Agency,6634.0,Schwalm-Eder-Kreis,50.913057,9.2380214
+551391,Jobcenter Schwarzwald-Baar-Kreis,Employment Agency,8326.0,Schwarzwald-Baar-Kreis,48.0543085,8.4647095
+551392,Jobcenter Schwerin,Employment Agency,13004.0,Schwerin,53.6595001,11.3620756
+551393,Jobcenter Segeberg,Employment Agency,1060.0,Segeberg,53.9389217,10.2865828
+551395,Jobcenter Sigmaringen,Employment Agency,8437.0,Sigmaringen,48.0882879,9.2253145
+551396,Jobcenter Soemmerda,Employment Agency,16068.0,Sömmerda,51.1656509,11.1164656
+551397,Jobcenter Stade,Employment Agency,3359.0,Stade,53.5958815,9.4832392
+551064,Jobcenter Stadt Ansbach,Employment Agency,9561.0,Ansbach,49.3010473,10.5655097
+551190,Jobcenter Stadt Aschaffenburg,Employment Agency,9661.0,Aschaffenburg,49.9819029,9.1500958
+551398,Jobcenter Stadt Bamberg,Employment Agency,9461.0,Bamberg,49.8970328,10.9077668
+551399,Jobcenter Stadt Heilbronn,Employment Agency,8121.0,Heilbronn,49.1339966,9.2137937
+551400,Jobcenter Stadt Kaiserslautern,Employment Agency,7312.0,Kaiserslautern,49.4369085,7.7665907
+551401,Jobcenter Stadt Karlsruhe,Employment Agency,8212.0,Karlsruhe,49.0029397,8.385524799999999
+551402,Jobcenter Stadt Kassel,Employment Agency,6611.0,Kassel,51.3240464,9.4944112
+551152,Jobcenter Stadt Koblenz,Employment Agency,7111.0,Koblenz,50.378881,7.5610387
+551104,Jobcenter Stadt Regensburg,Employment Agency,9362.0,Regensburg,49.0316338,12.1284576
+551424,Jobcenter Stadt Wuerzburg,Employment Agency,9663.0,Würzburg,49.798861,9.9352947
+551086,Jobcenter Staedteregion Aachen,Employment Agency,5334.0,Städteregion Aachen,50.7955772,6.1041904
+551403,Jobcenter Steinburg,Employment Agency,1061.0,Steinburg,53.9135745,9.5121416
+551049,Jobcenter Stendal,Employment Agency,15090.0,Stendal,52.5988492,11.8371393
+551404,Jobcenter Stormarn,Employment Agency,1062.0,Stormarn,53.6701225,10.2401067
+551405,Jobcenter Straubing-Bogen,Employment Agency,9263.0,Straubing,48.8883471,12.6059824
+551406,Jobcenter Suhl,Employment Agency,16054.0,Suhl,50.6112571,10.684187
+551196,Jobcenter Team. Arbeit. Hamburg,Employment Agency,2000.0,Hamburg,53.6349239,10.1829871
+551407,Jobcenter Teltow-Flaeming,Employment Agency,12072.0,Teltow-Fläming,52.0855145,13.1681297
+551044,Jobcenter Tirschenreuth,Employment Agency,9377.0,Tirschenreuth,49.8841961,12.3123334
+551013,Jobcenter Traunstein,Employment Agency,9189.0,Traunstein,47.867256,12.6229242
+551408,Jobcenter Trier Stadt,Employment Agency,7211.0,Trier,49.7517092,6.6180396
+551108,Jobcenter Trier-Saarburg,Employment Agency,7235.0,Trier-Saarburg,49.7110304,6.5916323
+551409,Jobcenter Ulm,Employment Agency,8421.0,Ulm,48.4029443,9.9997882
+551410,Jobcenter Unstrut-Hainich-Kreis,Employment Agency,16064.0,Unstrut-Hainich-Kreis,51.19857,10.4809066
+551411,Jobcenter Vechta,Employment Agency,3460.0,Vechta,52.7207307,8.2763434
+551412,Jobcenter Vogtland,Employment Agency,14523.0,Vogtlandkreis,50.4959988,12.1257173
+875023,Jobcenter Vorderpfalz,Employment Agency,7311.0,Frankenthal (Pfalz),49.534529,8.3564061
+551414,Jobcenter Vorpommern - Greifswald Nord,Employment Agency,13075.0,Vorpommern-Greifswald,54.0520583,13.7611574
+551126,Jobcenter Waldeck-Frankenberg,Employment Agency,6635.0,Waldeck-Frankenberg,51.3771192,9.0130448
+551416,Jobcenter Wartburgkreis,Employment Agency,16063.0,Wartburgkreis,50.8080029,10.2318772
+551077,Jobcenter Weiden-Neustadt,Employment Agency,9363.0,Weiden i.d.OPf.,49.67199,12.16275
+551191,Jobcenter Weilheim-Schongau,Employment Agency,9190.0,Weilheim-Schongau,47.8072677,10.8812901
+551218,Jobcenter Weimar,Employment Agency,16055.0,Weimar,50.9882079,11.3370399
+551418,Jobcenter Weimarer Land,Employment Agency,16055.0,Weimar,50.9882207,11.3371131
+551138,Jobcenter Werra-Meissner,Employment Agency,6636.0,Werra-Meißner-Kreis,51.17668279999999,10.0259209
+551001,Jobcenter Wesermarsch,Employment Agency,3461.0,Wesermarsch,53.3346885,8.4850426
+551081,Jobcenter Westerwald,Employment Agency,7143.0,Westerwaldkreis,50.44415859999999,7.8229673
+551419,Jobcenter Wetterau,Employment Agency,6440.0,Wetteraukreis,50.3250853,8.7395494
+551420,Jobcenter Wilhelmshaven,Employment Agency,3405.0,Wilhelmshaven,53.52402679999999,8.1058284
+551062,Jobcenter Wittelsbacher Land,Employment Agency,9771.0,Aichach-Friedberg,48.464905,11.1245929
+551421,Jobcenter Wittenberg,Employment Agency,15091.0,Wittenberg,51.87124859999999,12.6384361
+551422,Jobcenter Wolfenbuettel,Employment Agency,3158.0,Wolfenbüttel,52.1599898,10.5268319
+551423,Jobcenter Wolfsburg,Employment Agency,3103.0,Wolfsburg,52.4275832,10.7896861
+551425,Jobcenter Zollernalbkreis,Employment Agency,8417.0,Zollernalbkreis,48.272335,8.854539899999999
+551426,Jobcenter Zweibruecken,Employment Agency,7320.0,Zweibrücken,49.2502924,7.3727757
+551173,Jobcenter Zwickau,Employment Agency,14524.0,Zwickau,50.7361636,12.4808841
+551269,Jobcenter fuer Arbeitsmarktintegration Alzey-Worms,Employment Agency,7331.0,Alzey-Worms,49.7438526,8.1142257
+551270,Jobcenter fuer Arbeitsmarktintegration Worms,Employment Agency,7319.0,Worms,49.6269419,8.3587645
+58801,LK Trier-Saarburg AfA,Employment Agency,7235.0,Trier-Saarburg,49.6055923,6.555460699999999
+550100,ZAV Bonn,Employment Agency,5314.0,Bonn,50.7120246,7.05564
+200000,BKA Wiesbaden,Federal Criminal Police,6414.0,Wiesbaden,50.0971078,8.245092
+211649,autom. AZR-Meldung nach INPOL-Speicherung (BKA),Federal Criminal Police,11000.0,Berlin,52.4922173,13.4562215
+121900,BPOL MUC,Federal Police,9177.0,Erding,48.3532799,11.7883711
+178401,BPOLD 11,Federal Police,11000.0,Berlin,52.501546,13.3750577
+110101,BPOLD Berlin,Federal Police,11000.0,Berlin,52.4628874,13.502103
+118700,BPOLD Hannover,Federal Police,3241.0,Region Hannover,52.4021087,9.7436769
+129700,BPOLD Koblenz,Federal Police,7111.0,Koblenz,50.3537878,7.5968628
+125000,BPOLD Muenchen,Federal Police,9162.0,München,48.1583393,11.5584234
+170200,BPOLD Pirna,Federal Police,14628.0,Sächsische Schweiz-Osterzgebirge,50.9501572,13.9394557
+112200,BPOLD Sankt Augustin,Federal Police,5382.0,Rhein-Sieg-Kreis,50.7940486,7.2031554
+116200,BPOLD Stuttgart,Federal Police,8115.0,Böblingen,48.6906167,9.0058474
+110700,BPOLI Aachen,Federal Police,5334.0,Städteregion Aachen,50.7682513,6.0900883
+177000,BPOLI Angermuende,Federal Police,12073.0,Uckermark,53.000123,14.0006077
+110900,BPOLI Bad Bentheim,Federal Police,3456.0,Grafschaft Bentheim,52.3133417,7.0437563
+172600,BPOLI Berggiesshuebel,Federal Police,14628.0,Sächsische Schweiz-Osterzgebirge,50.8804736,13.9732006
+175400,BPOLI Berlin Hauptbahnhof,Federal Police,11000.0,Berlin,52.5254777,13.3687544
+180000,BPOLI Berlin-Bundeskanzleramt,Federal Police,11000.0,Berlin,52.5254777,13.3687544
+175200,BPOLI Berlin-Ostbahnhof,Federal Police,11000.0,Berlin,52.5093615,13.4353415
+137900,BPOLI Bremen,Federal Police,4011.0,Bremen,53.0847989,8.814704
+170050,BPOLI Chemnitz,Federal Police,14511.0,Chemnitz,50.8681562,12.9081986
+136500,BPOLI Dortmund,Federal Police,5913.0,Dortmund,51.5098526,7.5040349
+172200,BPOLI Dresden,Federal Police,14612.0,Dresden,51.0414532,13.723193
+136800,BPOLI Duesseldorf,Federal Police,5111.0,Düsseldorf,51.21975010000001,6.7922669
+173300,BPOLI Ebersbach,Federal Police,14626.0,Görlitz,51.0050689,14.5840061
+173800,BPOLI Erfurt,Federal Police,16051.0,Erfurt,50.9724425,11.0361816
+114200,BPOLI Flensburg,Federal Police,1001.0,Flensburg,54.7692452,9.4435061
+171200,BPOLI Forst,Federal Police,12071.0,Spree-Neiße,51.7438737,14.6401539
+170600,BPOLI Frankfurt (Oder),Federal Police,12053.0,Frankfurt (Oder),52.3317816,14.5071332
+175000,BPOLI Frankfurt am Main,Federal Police,6412.0,Frankfurt am Main,50.107462,8.6612607
+178402,BPOLI Freilassing,Federal Police,9172.0,Berchtesgadener Land,47.8379892,12.9639166
+174300,BPOLI Hamburg,Federal Police,2000.0,Hamburg,53.5830093,10.136973
+174400,BPOLI Hannover,Federal Police,3241.0,Region Hannover,52.376905,9.7400936
+170030,BPOLI KB Halle,Federal Police,14612.0,Dresden,51.0416306,13.7229524
+170170,BPOLI KB Hamburg,Federal Police,2000.0,Hamburg,53.5835623,10.1362717
+129800,BPOLI Kaiserslautern,Federal Police,7312.0,Kaiserslautern,49.4368444,7.7699615
+175800,BPOLI Karlsruhe,Federal Police,8212.0,Karlsruhe,49.0230917,8.4228468
+177700,BPOLI Kassel,Federal Police,6611.0,Kassel,51.3148837,9.4473171
+178403,BPOLI Kempten,Federal Police,9763.0,Kempten (Allgäu),47.7362166,10.3245311
+121200,BPOLI Kiel,Federal Police,1002.0,Kiel,54.3287829,10.1282245
+170150,BPOLI Kleve,Federal Police,5154.0,Kleve,51.8004569,6.162721299999999
+173500,BPOLI Klingenthal,Federal Police,14523.0,Vogtlandkreis,50.3603076,12.4608904
+174600,BPOLI Koeln,Federal Police,5315.0,Köln,50.9421195,6.955747199999999
+122300,BPOLI Konstanz,Federal Police,8335.0,Konstanz,47.6767643,9.1631051
+178100,BPOLI Leipzig,Federal Police,14713.0,Leipzig,51.3457465,12.3797847
+127600,BPOLI Ludwigsdorf,Federal Police,14626.0,Görlitz,51.1870906,14.9895462
+178000,BPOLI Magdeburg,Federal Police,15003.0,Magdeburg,52.1308123,11.6297612
+137600,BPOLI Muenchen,Federal Police,9162.0,München,48.141072,11.5584638
+136600,BPOLI Muenster,Federal Police,5515.0,Münster,51.9590344,7.6353573
+175600,BPOLI Nuernberg,Federal Police,9564.0,Nürnberg,49.4459246,11.0803974
+120400,BPOLI Offenburg,Federal Police,8317.0,Ortenaukreis,48.4868457,7.9494635
+176000,BPOLI Pasewalk,Federal Police,13075.0,Vorpommern-Greifswald,53.4967635,13.9910938
+118100,BPOLI Passau,Federal Police,9262.0,Passau,48.5635713,13.4251903
+178300,BPOLI Rosenheim,Federal Police,9163.0,Rosenheim,47.8671491,12.1128288
+171900,BPOLI Rostock,Federal Police,13003.0,Rostock,54.0872824,12.081462
+128900,BPOLI Saarbruecken,Federal Police,10045.0,Saarpfalz-Kreis,49.358022,7.2722579
+131400,BPOLI Selb,Federal Police,9479.0,Wunsiedel i.Fichtelgebirge,50.1707139,12.1199375
+171800,BPOLI Stralsund,Federal Police,13073.0,Vorpommern-Rügen,54.3081525,13.1247648
+175700,BPOLI Stuttgart,Federal Police,8111.0,Stuttgart,48.8097618,9.2332335
+124600,BPOLI Trier,Federal Police,7211.0,Trier,49.7505209,6.6402869
+129500,BPOLI Waidhaus,Federal Police,9374.0,Neustadt a.d.Waldnaab,49.6404198,12.4911225
+131800,BPOLI Waldmuenchen,Federal Police,9372.0,Cham,49.3760225,12.6949823
+123500,BPOLI Weil am Rhein,Federal Police,8336.0,Lörrach,47.6621454,7.5656737
+130900,BPOLI Wuerzburg,Federal Police,9663.0,Würzburg,49.8016175,9.9337492
+100000,BPOLP,Federal Police,12054.0,Potsdam,52.3806125,13.0833581
+128100,GPI Lindau,Federal Police,9776.0,Lindau (Bodensee),47.5373235,9.7354141
+119700,GPI Passau,Federal Police,9262.0,Passau,48.5702566,13.4230168
+502300,Amman (Botschaft),Foreign Mission,,,31.95537299999999,35.890237
+524000,Baku (Botschaft),Foreign Mission,,,40.3724107,49.837528
+505500,Bangkok (Botschaft),Foreign Mission,,,13.7251461,100.5420343
+509200,Belgrad (Botschaft),Foreign Mission,,,44.8018799,20.4547417
+523600,Bischkek (Botschaft),Foreign Mission,,,42.8691803,74.60691
+500500,Bukarest (Botschaft),Foreign Mission,,,44.45950200000001,26.0872194
+515800,Chisinau (Botschaft),Foreign Mission,,,47.0225946,28.8190403
+505000,Colombo (Botschaft),Foreign Mission,,,6.8980958,79.85707819999999
+511000,Daressalam (Botschaft),Foreign Mission,,,-6.812204700000001,39.2913419
+504700,Dhaka (Botschaft),Foreign Mission,11000.0,Berlin,52.5254515,13.3220945
+523800,Eriwan (Botschaft),Foreign Mission,,,40.179835,44.5279608
+512400,Hanoi (Botschaft),Foreign Mission,,,21.0307148,105.8402438
+506400,Hongkong (Generalkonsulat),Foreign Mission,11000.0,Berlin,52.5142225,13.39687
+503100,Istanbul (Generalkonsulat),Foreign Mission,,,41.0353845,28.98911619999999
+503200,Izmir (Generalkonsulat),Foreign Mission,,,38.3895422,27.0373827
+500900,Kairo (Botschaft),Foreign Mission,,,30.0550077,31.2191749
+506800,Kiew (Botschaft),Foreign Mission,,,50.44602399999999,30.5110382
+505400,Manila (Botschaft),Foreign Mission,,,14.5607186,121.0164964
+501200,Peking (Botschaft),Foreign Mission,,,39.942111,116.451353
+524800,Sarajewo (Botschaft),Foreign Mission,,,43.8553024,18.4159513
+521800,Tallinn (Botschaft),Foreign Mission,,,59.42926769999999,24.7372979
+522500,Taschkent (Botschaft),Foreign Mission,,,41.325526,69.27255780000002
+502900,Teheran (Botschaft),Foreign Mission,,,35.6930868,51.4203632
+58401,ABH Bitburg-Pruem (AfA),Foreigners Office,7232.0,Eifelkreis Bitburg-Prüm,49.9444235,6.5463062
+58400,ABH Bitburg-Pruem (Trierer Str),Foreigners Office,7232.0,Eifelkreis Bitburg-Prüm,49.9444235,6.5463062
+55201,ABH Kusel (Standort AfA Kusel),Foreigners Office,7336.0,Kusel,49.5409278,7.397145699999999
+55200,ABH Kusel (Standort KRV Kusel),Foreigners Office,7336.0,Kusel,49.5400931,7.3981129
+85400,ABH LRA Altenburger Land,Foreigners Office,16077.0,Altenburger Land,50.9877085,12.4315926
+84600,ABH LRA Wartburgkreis,Foreigners Office,16063.0,Wartburgkreis,50.8075666,10.2325417
+86100,ABH Landkreis Leipzig,Foreigners Office,14729.0,Leipzig,51.22759130000001,12.7162268
+33100,ABH Marburg-Biedenkopf (HS Marburg),Foreigners Office,6534.0,Marburg-Biedenkopf,50.7914918,8.7664251
+15500,ABH Remseck a. N,Foreigners Office,8118.0,Ludwigsburg,48.8725847,9.2730586
+56900,ABH Rhein-Hunsrueck-Kreis,Foreigners Office,7140.0,Rhein-Hunsrück-Kreis,49.98525249999999,7.525512699999998
+30500,ABH STV und KRV Kassel,Foreigners Office,6611.0,Kassel,51.3121889,9.4927772
+49300,ABH Stadt Essen,Foreigners Office,5113.0,Essen,51.4494067,6.9970398
+86200,ABH Stadt Leipzig,Foreigners Office,14713.0,Leipzig,51.3257382,12.4002319
+40700,ABH Stadt Rheinfelden,Foreigners Office,8336.0,Lörrach,47.5604855,7.786017800000001
+54501,ABH Stadt Speyer Aussenstelle LEA,Foreigners Office,7318.0,Speyer,49.31782159999999,8.4385091
+11200,Auslaenderbehoerde Muenchen,Foreigners Office,9162.0,München,48.1468733,11.5581597
+35900,Auslaenderbehoerde Region Hannover,Foreigners Office,3241.0,Region Hannover,52.3664371,9.7434195
+89803,Auslaenderbehoerde Stadt Laupheim,Foreigners Office,8426.0,Biberach,48.2303289,9.883357316569768
+29801,LAF Berlin (ABH),Foreigners Office,11000.0,Berlin,52.5382956,13.3558382
+69500,LAiV Nostorf (ABH),Foreigners Office,13076.0,Ludwigslust-Parchim,53.3761714,10.6330336
+69501,LAiV Schwerin-Stern Buchholz (ABH),Foreigners Office,13004.0,Schwerin,53.646506,11.3797973
+29900,LEA Berlin,Foreigners Office,11000.0,Berlin,52.5499039,13.5618835
+13800,LRA ZAB Deggendorf,Foreigners Office,9271.0,Deggendorf,48.8390282,12.9543346
+7400,RP Freiburg (Hoehere Auslaenderbehoerde),Foreigners Office,8311.0,Freiburg im Breisgau,48.00388,7.821440000000001
+7300,RP Tuebingen (15.1 ABH),Foreigners Office,8416.0,Tübingen,48.5217432,9.0526831
+3315,RP Tuebingen (15.2 ABH),Foreigners Office,8416.0,Tübingen,48.5217432,9.0526831
+58202,STV Trier (ABH Aussenstelle),Foreigners Office,7211.0,Trier,49.7658451,6.656185499999999
+58200,STV Trier (ABH Thyrsusstrasse),Foreigners Office,7211.0,Trier,49.7658451,6.656185499999999
+30200,Stadt Hamburg - BIS (Auslaenderbehoerde),Foreigners Office,2000.0,Hamburg,53.54910899999999,10.004755
+87601,ZAB Chemnitz,Foreigners Office,14511.0,Chemnitz,50.8686466,12.941803
+53201,ZAB Coesfeld,Foreigners Office,5558.0,Coesfeld,51.9450335,7.1742474
+49302,ZAB Essen,Foreigners Office,5113.0,Essen,51.4494601,6.995473199999999
+88600,ZAB Giessen beim RP,Foreigners Office,6531.0,Gießen,50.5838489,8.6798735
+51510,ZAB Koeln,Foreigners Office,5315.0,Köln,50.9348377,7.0032761
+47502,ZAB Kreis Unna,Foreigners Office,5978.0,Unna,51.5639897,7.677786299999999
+68100,ZAB Lebach,Foreigners Office,10044.0,Saarlouis,49.4025477,6.8990148
+15207,ZAB Mittelfranken AST Ansbach,Foreigners Office,9561.0,Ansbach,49.2934542,10.5804992
+15201,ZAB Mittelfranken AST Nuernberg,Foreigners Office,9564.0,Nürnberg,49.4570167,11.0854828
+15200,ZAB Mittelfranken AST Zirndorf,Foreigners Office,9561.0,Ansbach,49.2934542,10.5804992
+15600,ZAB Niederbayern,Foreigners Office,9362.0,Regensburg,48.9989099,12.1230158
+15301,ZAB Oberbayern AS: Ingolstadt,Foreigners Office,9186.0,Pfaffenhofen a.d.Ilm,48.7054583,11.4311276
+15300,ZAB Oberbayern Muenchen,Foreigners Office,9162.0,München,48.0969365,11.5297416
+15203,ZAB Oberfranken,Foreigners Office,9462.0,Bayreuth,49.943148,11.5704003
+15206,ZAB Oberfranken 2,Foreigners Office,9462.0,Bayreuth,49.943148,11.5704003
+89801,ZAB Oberpfalz,Foreigners Office,9362.0,Regensburg,48.9989099,12.1230158
+101,ZAB Regierungspraesidium Kassel,Foreigners Office,6611.0,Kassel,51.3121889,9.4927772
+89600,ZAB Schwaben Augsburg,Foreigners Office,9761.0,Augsburg,48.3865715,10.8455256
+47503,ZAB Unna - DiAs NRW,Foreigners Office,5978.0,Unna,51.5639897,7.677786299999999
+26701,ZAB Unterfranken,Foreigners Office,9678.0,Schweinfurt,50.0567965,10.1650599
+11900,ZAB Wuerzburg,Foreigners Office,9663.0,Würzburg,49.8077084,9.8860519
+12600,ZAB und EAE Bielefeld,Foreigners Office,5711.0,Bielefeld,52.02798300000001,8.5545223
+12601,ZAB und EAE Bielefeld - DiAs NRW,Foreigners Office,5711.0,Bielefeld,52.02798300000001,8.5545223
+54111,ZABH fuer Fachkraefteeinwanderung Rheinland-Pfalz,Foreigners Office,7312.0,Kaiserslautern,49.4482989,7.767516399999999
+74301,ZABH und EAE Brandenburg,Foreigners Office,12067.0,Oder-Spree,52.1340523,14.6302663
+401100,GenStA Braunschweig OLG,General Prosecutor,3101.0,Braunschweig,52.2634084,10.5240183
+401400,GenStA Duesseldorf,General Prosecutor,5111.0,Düsseldorf,51.2057712,6.762029699999999
+401000,GenStA Frankfurt am Main OLG,General Prosecutor,6412.0,Frankfurt am Main,50.1149765,8.6903332
+400900,GenStA Hamburg,General Prosecutor,2000.0,Hamburg,53.5491667,9.9764982
+400200,GenStA Karlsruhe OLG,General Prosecutor,8212.0,Karlsruhe,49.0050813,8.414251199999999
+401600,GenStA Koeln,General Prosecutor,5315.0,Köln,50.9218723,6.937761999999999
+400400,GenStA Muenchen,General Prosecutor,9162.0,München,48.1463402,11.5572819
+400100,GenStA Stuttgart OLG,General Prosecutor,8111.0,Stuttgart,48.779678,9.1895283
+402401,GenStA des Landes Brandenburg,General Prosecutor,12051.0,Brandenburg an der Havel,52.4076912,12.5615761
+410501,GenStAnw Berlin,General Prosecutor,11000.0,Berlin,52.4920561,13.3571712
+880046,AsylbLG Gemeinde Juechen,Municipal Administration,5162.0,Rhein-Kreis Neuss,51.100123,6.5011429
+880482,AsylbLG KV d. Eifelkreises Bitburg-Pruem,Municipal Administration,7232.0,Eifelkreis Bitburg-Prüm,49.968354,6.523238999999999
+39700,BGM Bretten,Municipal Administration,8215.0,Karlsruhe,49.03632,8.70502
+38400,BGM Ellwangen,Municipal Administration,8136.0,Ostalbkreis,49.0308926,10.0975241
+64600,BGM Emmendingen,Municipal Administration,8316.0,Emmendingen,48.1000911,8.0567551
+17300,BGM Eppingen,Municipal Administration,8125.0,Heilbronn,49.1370693,8.908980600000001
+68200,BGM Freudenstadt,Municipal Administration,8237.0,Freudenstadt,48.5971803,8.421599
+61700,BGM Gaggenau,Municipal Administration,8216.0,Rastatt,48.8030566,8.3207033
+600,BGM Geislingen,Municipal Administration,8117.0,Göppingen,48.6152204,9.8428288
+67600,BGM Horb a. N,Municipal Administration,8237.0,Freudenstadt,48.44492,8.6892
+1000,BGM Kirchheim unter Teck,Municipal Administration,8116.0,Esslingen,48.64873619999999,9.4512984
+6100,BGM Offenburg,Municipal Administration,8317.0,Ortenaukreis,48.4693694,7.943394199999999
+40600,BGM Radolfzell,Municipal Administration,8335.0,Konstanz,47.77518999999999,9.0283587
+61900,BGM Schorndorf,Municipal Administration,8119.0,Rems-Murr-Kreis,48.8051092,9.5286187
+64400,BGM Sinsheim,Municipal Administration,8226.0,Rhein-Neckar-Kreis,49.2537445,8.8797614
+2300,BGM Stutensee,Municipal Administration,8215.0,Karlsruhe,49.0666824,8.469947099999999
+35400,BGM Weil am Rhein,Municipal Administration,8336.0,Lörrach,47.5935773,7.6116497
+30001,Freie Hansestadt Bremen,Municipal Administration,4011.0,Bremen,53.0758196,8.8071646
+60100,Hansestadt Luebeck,Municipal Administration,1003.0,Lübeck,53.866444,10.684738
+38300,Hansestadt Lueneburg,Municipal Administration,3355.0,Lüneburg,53.248706,10.407855
+35200,LHH Hannover,Municipal Administration,3352.0,Cuxhaven,53.8301139,8.8385478
+59900,LHS Kiel,Municipal Administration,1002.0,Kiel,54.3115053,10.1271923
+77100,LHS Magdeburg,Municipal Administration,15003.0,Magdeburg,52.138762,11.6235847
+1900,LHS Stuttgart,Municipal Administration,8111.0,Stuttgart,48.7161814,9.1961201
+66100,OB Bad Homburg v. d. Hoehe,Municipal Administration,6434.0,Hochtaunuskreis,50.22187,8.62222
+30300,OB Darmstadt,Municipal Administration,6411.0,Darmstadt,49.8724284,8.6521887
+30400,OB Frankfurt am Main,Municipal Administration,6413.0,Offenbach am Main,50.1058245,8.7609227
+66000,OB Hanau,Municipal Administration,6435.0,Main-Kinzig-Kreis,50.1269565,8.8935342
+30600,OB Offenbach am Main,Municipal Administration,6413.0,Offenbach am Main,50.1058245,8.7609227
+66300,OB Ruesselsheim am Main,Municipal Administration,6433.0,Groß-Gerau,49.9950284,8.4137041
+30700,OB Wiesbaden,Municipal Administration,6414.0,Wiesbaden,50.0820281,8.24075
+842935,STADTVERWALTUNG RHEINFELDEN (BADEN),Municipal Administration,8336.0,Lörrach,47.5596418,7.7891556
+840878,STADTVERWALTUNG WEIL AM RHEIN,Municipal Administration,8336.0,Lörrach,47.5935773,7.6116497
+100,STV Aalen,Municipal Administration,8136.0,Ostalbkreis,48.8360854,10.0933766
+5400,STV Achern,Municipal Administration,8317.0,Ortenaukreis,48.6245284,8.0839531
+8400,STV Albstadt,Municipal Administration,8417.0,Zollernalbkreis,48.2554641,9.014118
+16700,STV Amberg,Municipal Administration,9361.0,Amberg,49.4403198,11.8633445
+21700,STV Ansbach,Municipal Administration,9571.0,Ansbach,49.3775203,10.1780983
+65000,STV Arnsberg,Municipal Administration,5958.0,Hochsauerlandkreis,51.4259314,7.9913266
+24200,STV Aschaffenburg,Municipal Administration,9661.0,Aschaffenburg,49.9806625,9.1355554
+26900,STV Augsburg,Municipal Administration,9761.0,Augsburg,48.3705449,10.89779
+200,STV Backnang,Municipal Administration,8119.0,Rems-Murr-Kreis,48.9451631,9.4328472
+41700,STV Bad Mergentheim,Municipal Administration,8128.0,Main-Tauber-Kreis,49.488537,9.7704158
+15000,STV Bad Rappenau,Municipal Administration,8125.0,Heilbronn,49.24016899999999,9.1020153
+5600,STV Baden-Baden,Municipal Administration,8435.0,Bodenseekreis,47.6508958,9.4794838
+9600,STV Balingen,Municipal Administration,8417.0,Zollernalbkreis,48.2733503,8.8512503
+19100,STV Bamberg,Municipal Administration,9461.0,Bamberg,49.8988135,10.9027636
+19200,STV Bayreuth,Municipal Administration,9462.0,Bayreuth,49.9456399,11.5713346
+14800,STV Bergheim,Municipal Administration,5362.0,Rhein-Erft-Kreis,50.9451945,6.6555022
+8300,STV Biberach a. d. Riss,Municipal Administration,8426.0,Biberach,48.0951473,9.7901525
+47700,STV Bielefeld,Municipal Administration,5711.0,Bielefeld,52.02209240000001,8.5278764
+52300,STV Bocholt,Municipal Administration,5554.0,Borken,51.8289125,6.6152632
+45200,STV Bochum,Municipal Administration,5911.0,Bochum,51.4818445,7.216236299999999
+300,STV Boeblingen,Municipal Administration,8115.0,Böblingen,48.7503282,8.8758354
+51400,STV Bonn,Municipal Administration,5314.0,Bonn,50.73743,7.0982068
+52400,STV Bottrop,Municipal Administration,5512.0,Bottrop,51.529086,6.944688699999999
+72500,STV Brandenburg,Municipal Administration,12064.0,Märkisch-Oderland,52.5596555,13.7223121
+42300,STV Braunschweig,Municipal Administration,3101.0,Braunschweig,52.2677907,10.5245656
+30000,STV Bremen,Municipal Administration,4012.0,Bremerhaven,53.5575842,8.5927536
+30100,STV Bremerhaven,Municipal Administration,4012.0,Bremerhaven,53.5575842,8.5927536
+4000,STV Bruchsal,Municipal Administration,8215.0,Karlsruhe,49.1232721,8.600243
+64300,STV Buehl,Municipal Administration,8216.0,Rastatt,48.7185322,8.0661831
+9800,STV Calw,Municipal Administration,8235.0,Calw,48.7138295,8.7383324
+45300,STV Castrop-Rauxel,Municipal Administration,5562.0,Recklinghausen,51.5654339,7.3104369
+38100,STV Celle,Municipal Administration,3351.0,Celle,52.6263797,10.080865
+87600,STV Chemnitz,Municipal Administration,14511.0,Chemnitz,50.8282222,12.9208547
+19300,STV Coburg,Municipal Administration,9473.0,Coburg,50.2962347,11.0429388
+36600,STV Crailsheim,Municipal Administration,8127.0,Schwäbisch Hall,49.1367888,10.0712395
+39500,STV Cuxhaven,Municipal Administration,3352.0,Cuxhaven,53.609232,8.5945433
+43400,STV Delmenhorst,Municipal Administration,3401.0,Delmenhorst,53.0478353,8.6254572
+78600,STV Dessau-Rosslau,Municipal Administration,15001.0,Dessau-Roßlau,51.8986732,12.2703088
+65300,STV Detmold,Municipal Administration,5766.0,Lippe,51.9384783,8.8686381
+67900,STV Dinslaken,Municipal Administration,5170.0,Wesel,51.5674264,6.747534
+64900,STV Ditzingen,Municipal Administration,8118.0,Ludwigsburg,48.8261623,9.0671698
+12800,STV Donaueschingen,Municipal Administration,8326.0,Schwarzwald-Baar-Kreis,47.9251888,8.4889719
+2500,STV Dormagen,Municipal Administration,5162.0,Rhein-Kreis Neuss,51.09368509999999,6.828911199999999
+67200,STV Dorsten,Municipal Administration,5562.0,Recklinghausen,51.6700807,6.9690101
+45400,STV Dortmund,Municipal Administration,5913.0,Dortmund,51.5135872,7.465298100000001
+83300,STV Dresden,Municipal Administration,14612.0,Dresden,51.0504088,13.7372621
+49100,STV Duesseldorf,Municipal Administration,5111.0,Düsseldorf,51.2032621,6.786821
+49200,STV Duisburg,Municipal Administration,5112.0,Duisburg,51.4344079,6.762329299999999
+9700,STV Ehingen,Municipal Administration,8425.0,Alb-Donau-Kreis,48.2824231,9.7266349
+41600,STV Emden,Municipal Administration,3402.0,Emden,53.3650532,7.2011309
+80900,STV Erfurt,Municipal Administration,16051.0,Erfurt,50.9749518,11.0297168
+21900,STV Erlangen,Municipal Administration,9562.0,Erlangen,49.5965669,11.0195897
+400,STV Esslingen,Municipal Administration,8116.0,Esslingen,48.6774512,9.2167117
+4100,STV Ettlingen,Municipal Administration,8215.0,Karlsruhe,48.943208,8.3980172
+500,STV Fellbach,Municipal Administration,8119.0,Rems-Murr-Kreis,48.8215653,9.2702944
+42700,STV Filderstadt,Municipal Administration,8116.0,Esslingen,48.6544972,9.196629
+59800,STV Flensburg,Municipal Administration,1001.0,Flensburg,54.7937431,9.4469964
+54000,STV Frankenthal,Municipal Administration,7311.0,Frankenthal (Pfalz),49.5349331,8.3547484
+74600,STV Frankfurt/Oder,Municipal Administration,12053.0,Frankfurt (Oder),52.3472237,14.5505672
+5700,STV Freiburg,Municipal Administration,8311.0,Freiburg im Breisgau,48.0006452,7.8323262
+8500,STV Friedrichshafen,Municipal Administration,8435.0,Bodenseekreis,47.6508958,9.4794838
+22000,STV Fuerth,Municipal Administration,9563.0,Fürth,49.4771169,10.988667
+52500,STV Gelsenkirchen,Municipal Administration,5513.0,Gelsenkirchen,51.5187651,7.0838411
+82000,STV Gera,Municipal Administration,16052.0,Gera,50.8850706,12.0807203
+19600,STV Giengen,Municipal Administration,8135.0,Heidenheim,48.6223985,10.2391536
+30900,STV Giessen,Municipal Administration,6531.0,Gießen,50.5517089,8.6181732
+52600,STV Gladbeck,Municipal Administration,5562.0,Recklinghausen,51.5706624,6.985392099999999
+700,STV Goeppingen,Municipal Administration,8117.0,Göppingen,48.5623337,9.625617
+36400,STV Goettingen,Municipal Administration,3159.0,Göttingen,51.5285861,9.9401534
+66400,STV Guetersloh,Municipal Administration,5754.0,Gütersloh,51.9032375,8.385753500000002
+45500,STV Hagen,Municipal Administration,5122.0,Solingen,51.1946989,7.0770197
+78900,STV Halle,Municipal Administration,15002.0,Halle (Saale),51.480713,11.9212535
+35100,STV Hameln,Municipal Administration,3252.0,Hameln-Pyrmont,52.1042035,9.3616
+4200,STV Heidelberg,Municipal Administration,8221.0,Heidelberg,49.3987524,8.6724335
+800,STV Heidenheim,Municipal Administration,8135.0,Heidenheim,48.5409285,10.2340236
+900,STV Heilbronn,Municipal Administration,8125.0,Heilbronn,49.1417418,9.0581438
+47800,STV Herford,Municipal Administration,5758.0,Herford,52.1180196,8.677477200000002
+45700,STV Herne,Municipal Administration,5916.0,Herne,51.5368948,7.200914699999999
+2200,STV Herrenberg,Municipal Administration,8115.0,Böblingen,48.5950369,8.8671577
+67300,STV Herten,Municipal Administration,5562.0,Recklinghausen,51.6020534,7.1389575
+36500,STV Hildesheim,Municipal Administration,3254.0,Hildesheim,52.1532136,9.9520916
+28100,STV Hockenheim,Municipal Administration,8226.0,Rhein-Neckar-Kreis,49.31794559999999,8.5487413
+19500,STV Hof,Municipal Administration,7141.0,Rhein-Lahn-Kreis,50.313384,7.7976606
+11000,STV Ingolstadt,Municipal Administration,9161.0,Ingolstadt,48.7629962,11.4255271
+45800,STV Iserlohn,Municipal Administration,5962.0,Märkischer Kreis,51.3765096,7.6960842
+82200,STV Jena,Municipal Administration,16053.0,Jena,50.930815,11.591613
+54100,STV Kaiserslautern,Municipal Administration,7312.0,Kaiserslautern,49.4465019,7.7672522
+4300,STV Karlsruhe,Municipal Administration,8215.0,Karlsruhe,49.1168675,8.5913029
+27200,STV Kaufbeuren,Municipal Administration,9762.0,Kaufbeuren,47.8830175,10.625966
+35300,STV Kehl,Municipal Administration,8317.0,Ortenaukreis,48.5788725,7.8160821
+27300,STV Kempten,Municipal Administration,9763.0,Kempten (Allgäu),47.7266438,10.3168488
+14700,STV Kerpen,Municipal Administration,5362.0,Rhein-Erft-Kreis,50.8747592,6.6883728
+56000,STV Koblenz,Municipal Administration,7111.0,Koblenz,50.367866,7.5205146
+51500,STV Koeln,Municipal Administration,5315.0,Köln,50.8685096,6.9945528
+5800,STV Konstanz,Municipal Administration,8335.0,Konstanz,47.6779808,9.1736741
+1100,STV Kornwestheim,Municipal Administration,8118.0,Ludwigsburg,48.8557066,9.161398
+49400,STV Krefeld,Municipal Administration,5114.0,Krefeld,51.3337945,6.5624927
+5900,STV Lahr,Municipal Administration,8317.0,Ortenaukreis,48.3379776,7.8716921
+54200,STV Landau,Municipal Administration,7313.0,Landau in der Pfalz,49.19888599999999,8.1185622
+14200,STV Landshut,Municipal Administration,9261.0,Landshut,48.5441917,12.1468532
+7100,STV Leimen,Municipal Administration,8226.0,Rhein-Neckar-Kreis,49.3483805,8.692236099999999
+42500,STV Leinfelden-Echterdingen,Municipal Administration,8116.0,Esslingen,48.697142,9.14055
+1200,STV Leonberg,Municipal Administration,8115.0,Böblingen,48.7960447,9.0095706
+49500,STV Leverkusen,Municipal Administration,5316.0,Leverkusen,51.04592479999999,7.0192196
+41100,STV Lingen,Municipal Administration,3454.0,Emsland,52.52109919999999,7.315533800000001
+65100,STV Lippstadt,Municipal Administration,5974.0,Soest,51.6801241,8.3509718
+6000,STV Loerrach,Municipal Administration,8336.0,Lörrach,47.5596418,7.7891556
+1300,STV Ludwigsburg,Municipal Administration,8118.0,Ludwigsburg,48.8322825,9.1235752
+53900,STV Ludwigshafen,Municipal Administration,7314.0,Ludwigshafen am Rhein,49.4784382,8.4383144
+46000,STV Luenen,Municipal Administration,5978.0,Unna,51.6104829,7.5285074
+57200,STV Mainz,Municipal Administration,7315.0,Mainz,49.9132581,8.2440247
+66200,STV Marburg,Municipal Administration,6534.0,Marburg-Biedenkopf,50.7697722,8.5780723
+67400,STV Marl,Municipal Administration,5562.0,Recklinghausen,51.65912340000001,7.1060218
+27500,STV Memmingen,Municipal Administration,9764.0,Memmingen,47.9846886,10.1844832
+68300,STV Metzingen,Municipal Administration,8415.0,Reutlingen,48.5398997,9.2864061
+66500,STV Minden,Municipal Administration,5770.0,Minden-Lübbecke,52.3684599,9.0054151
+49600,STV Moenchengladbach,Municipal Administration,5116.0,Mönchengladbach,51.1960988,6.4319973
+66700,STV Moers,Municipal Administration,5170.0,Wesel,51.4533239,6.6262467
+46100,STV Mosbach,Municipal Administration,8225.0,Neckar-Odenwald-Kreis,49.34891529999999,9.1293829
+64000,STV Muehlacker,Municipal Administration,8236.0,Enzkreis,48.948938,8.8524245
+49700,STV Muelheim/Ruhr,Municipal Administration,5117.0,Mülheim an der Ruhr,51.4284118,6.8786938
+52700,STV Muenster,Municipal Administration,5562.0,Recklinghausen,51.6230756,7.3898996
+63900,STV Neckarsulm,Municipal Administration,8125.0,Heilbronn,49.1922581,9.2287089
+60000,STV Neumuenster,Municipal Administration,1004.0,Neumünster,54.0729431,9.9840158
+54300,STV Neustadt/Weinstrasse,Municipal Administration,7316.0,Neustadt an der Weinstraße,49.3501864,8.1486886
+22100,STV Nuernberg,Municipal Administration,9564.0,Nürnberg,49.45428810000001,11.0745641
+1400,STV Nuertingen,Municipal Administration,8116.0,Esslingen,48.6259569,9.3370142
+49900,STV Oberhausen,Municipal Administration,5119.0,Oberhausen,51.4878429,6.863308
+16000,STV Oberkirch,Municipal Administration,8317.0,Ortenaukreis,48.5290591,8.078344
+9400,STV Oehringen,Municipal Administration,8126.0,Hohenlohekreis,49.1999107,9.5030858
+43600,STV Oldenburg,Municipal Administration,3403.0,Oldenburg (Oldb),53.1434501,8.214552099999999
+40500,STV Osnabrueck,Municipal Administration,3459.0,Osnabrück,52.1154191,8.2039339
+43500,STV Ostfildern,Municipal Administration,8116.0,Esslingen,48.7106669,9.298093
+66600,STV Paderborn,Municipal Administration,5774.0,Paderborn,51.7318341,8.7237033
+14300,STV Passau,Municipal Administration,9262.0,Passau,48.5667364,13.4319466
+4500,STV Pforzheim,Municipal Administration,8231.0,Pforzheim,48.8908481,8.7027663
+54400,STV Pirmasens,Municipal Administration,7317.0,Pirmasens,49.20155500000001,7.600216100000001
+73400,STV Potsdam,Municipal Administration,12054.0,Potsdam,52.406484,13.0558534
+6200,STV Rastatt,Municipal Administration,8216.0,Rastatt,48.7185322,8.0661831
+8600,STV Ravensburg,Municipal Administration,8436.0,Ravensburg,47.78543579999999,9.6103864
+52800,STV Recklinghausen,Municipal Administration,5562.0,Recklinghausen,51.6082249,7.2010984
+50000,STV Remscheid,Municipal Administration,5120.0,Remscheid,51.1755241,7.2160803
+8700,STV Reutlingen,Municipal Administration,8415.0,Reutlingen,48.49437,9.2028031
+67500,STV Rheine,Municipal Administration,5566.0,Steinfurt,52.2815691,7.443409099999999
+7900,STV Rheinstetten,Municipal Administration,8215.0,Karlsruhe,48.9617712,8.2927533
+11300,STV Rosenheim,Municipal Administration,9163.0,Rosenheim,47.8537812,12.129933
+39600,STV Rottenburg,Municipal Administration,8416.0,Tübingen,48.4770856,8.9334641
+61800,STV Rottweil,Municipal Administration,8325.0,Rottweil,48.1652577,8.628453
+42600,STV Salzgitter,Municipal Administration,3102.0,Salzgitter,52.13786589999999,10.3899127
+38200,STV Schramberg,Municipal Administration,8325.0,Rottweil,48.228146,8.3844681
+22300,STV Schwabach,Municipal Administration,9565.0,Schwabach,49.3287074,11.025165
+1500,STV Schwaebisch Gmuend,Municipal Administration,8136.0,Ostalbkreis,48.7994538,9.798285
+1600,STV Schwaebisch Hall,Municipal Administration,8127.0,Schwäbisch Hall,49.1129803,9.7386393
+74900,STV Schwedt,Municipal Administration,12073.0,Uckermark,53.0575486,14.2826906
+24500,STV Schweinfurt,Municipal Administration,9662.0,Schweinfurt,50.0494345,10.2200758
+70800,STV Schwerin,Municipal Administration,13004.0,Schwerin,53.6328565,11.4084482
+11700,STV Schwetzingen,Municipal Administration,8226.0,Rhein-Neckar-Kreis,49.3852973,8.5708152
+65200,STV Siegen,Municipal Administration,5970.0,Siegen-Wittgenstein,51.0542109,8.3927341
+1700,STV Sindelfingen,Municipal Administration,8115.0,Böblingen,48.70906790000001,9.0049662
+6300,STV Singen,Municipal Administration,8335.0,Konstanz,47.76115619999999,8.8342986
+50200,STV Solingen,Municipal Administration,5122.0,Solingen,51.1946989,7.0770197
+54500,STV Speyer,Municipal Administration,7318.0,Speyer,49.3192794,8.4365388
+14400,STV Straubing,Municipal Administration,9263.0,Straubing,48.8828037,12.5686454
+84500,STV Suhl / Thueringen,Municipal Administration,16063.0,Wartburgkreis,50.8813286,10.2319631
+44700,STV Troisdorf,Municipal Administration,5382.0,Rhein-Sieg-Kreis,50.8177471,7.1430246
+8900,STV Tuebingen,Municipal Administration,8416.0,Tübingen,48.4770856,8.9334641
+9000,STV Tuttlingen,Municipal Administration,8327.0,Tuttlingen,48.0246708,8.8897991
+10200,STV Ueberlingen,Municipal Administration,8435.0,Bodenseekreis,47.7684691,9.1550726
+1800,STV Ulm,Municipal Administration,8421.0,Ulm,48.4010822,9.9876076
+6600,STV Unna,Municipal Administration,5978.0,Unna,51.5410778,7.687836
+64100,STV Vaihingen,Municipal Administration,8118.0,Ludwigsburg,48.9334357,8.961208000000001
+50300,STV Viersen,Municipal Administration,5166.0,Viersen,51.3060984,6.2776677
+6400,STV Villingen-Schwenningen,Municipal Administration,8326.0,Schwarzwald-Baar-Kreis,48.0594021,8.4640869
+2000,STV Waiblingen,Municipal Administration,8119.0,Rems-Murr-Kreis,48.8293519,9.3185739
+4700,STV Waldkirch,Municipal Administration,8316.0,Emmendingen,48.0914682,7.958646799999999
+64800,STV Waldshut-Tiengen,Municipal Administration,8337.0,Waldshut,47.6327253,8.2719155
+64700,STV Wangen,Municipal Administration,8436.0,Ravensburg,47.6874999,9.8318005
+17100,STV Weiden,Municipal Administration,9363.0,Weiden i.d.OPf.,49.6743636,12.1489337
+81700,STV Weimar,Municipal Administration,16055.0,Weimar,50.9814488,11.3297527
+10700,STV Weingarten,Municipal Administration,8436.0,Ravensburg,47.8102603,9.6531167
+4600,STV Weinheim,Municipal Administration,8226.0,Rhein-Neckar-Kreis,49.544964,8.6602704
+65700,STV Weinstadt,Municipal Administration,8119.0,Rems-Murr-Kreis,48.8108645,9.3644475
+41800,STV Wertheim,Municipal Administration,8128.0,Main-Tauber-Kreis,49.7528906,9.4979206
+11500,STV Wesel,Municipal Administration,7140.0,Rhein-Hunsrück-Kreis,50.1080214,7.7257325
+65400,STV Wetzlar,Municipal Administration,6532.0,Lahn-Dill-Kreis,50.5525548,8.4972816
+64500,STV Wiesloch,Municipal Administration,8226.0,Rhein-Neckar-Kreis,49.2953714,8.6962064
+43700,STV Wilhelmshaven,Municipal Administration,3405.0,Wilhelmshaven,53.53234029999999,8.1068722
+64200,STV Winnenden,Municipal Administration,8119.0,Rems-Murr-Kreis,48.8753424,9.3985047
+46400,STV Witten,Municipal Administration,5954.0,Ennepe-Ruhr-Kreis,51.4438926,7.353197000000001
+38500,STV Wolfsburg,Municipal Administration,3103.0,Wolfsburg,52.4203747,10.786922
+57300,STV Worms,Municipal Administration,7319.0,Worms,49.6311374,8.363728
+24600,STV Wuerzburg,Municipal Administration,9663.0,Würzburg,49.7940405,9.9277836
+50400,STV Wuppertal,Municipal Administration,5124.0,Wuppertal,51.2562128,7.150763599999999
+54600,STV Zweibruecken,Municipal Administration,7320.0,Zweibrücken,49.2507514,7.3603443
+75400,StV Cottbus,Municipal Administration,12052.0,Cottbus,51.7560658,14.328789
+841764,Stadt Ansbach,Municipal Administration,9561.0,Ansbach,49.3028611,10.5722288
+45600,Stadt Hamm Auslaender- und Fluechtlingsamt,Municipal Administration,5915.0,Hamm,51.6720602,7.846204699999999
+8200,Stadt Leutkirch im Allgaeu,Municipal Administration,8436.0,Ravensburg,47.8300188,10.0524209
+4400,Stadt Mannheim,Municipal Administration,8222.0,Mannheim,49.4823657,8.5061279
+16900,Stadt Regensburg,Municipal Administration,9362.0,Regensburg,49.029324,12.1133903
+68800,Stadtamt Hansestadt Rostock,Municipal Administration,13003.0,Rostock,54.0889064,12.1394936
+67700,Stadtverwaltung Nagold,Municipal Administration,8235.0,Calw,48.5513856,8.722303199999999
+89400,Stadtverwaltung Waghaeusel,Municipal Administration,8215.0,Karlsruhe,49.2476367,8.5198003
+646800,EinbB KRV Ennepe-Ruhr-Kreis,Naturalization Office,5954.0,Ennepe-Ruhr-Kreis,51.29607439999999,7.2914856
+643200,EinbB KRV Helmstedt,Naturalization Office,3154.0,Helmstedt,52.22466799999999,11.0108033
+661600,EinbB KRV Stormarn,Naturalization Office,1062.0,Stormarn,53.8055505,10.381363
+645300,EinbB STV Castrop-Rauxel,Naturalization Office,5562.0,Recklinghausen,51.5653117,7.3104336
+622100,EinbB STV Nuernberg,Naturalization Office,9564.0,Nürnberg,49.4570167,11.0854828
+1013,Altfall - Aufenthaltstitel zurueckgenommen,Not an Authority,,,,
+1012,Antrag auf einen Aufenthaltstitel gestellt (Altfall bis 30.06.2014),Not an Authority,,,,
+1009,Aufenthaltsbefugnis (alt - AuslaenderG),Not an Authority,,,,
+1003,Aufenthaltsberechtigung (alt - AuslaenderG),Not an Authority,,,,
+1008,Aufenthaltsbewilligung (alt - AuslaenderG),Not an Authority,,,,
+1006,Aufenthaltstitel widerrufen/erloschen (Altfall),Not an Authority,,,,
+1,Behoerdenname unbekannt,Not an Authority,,,,
+100010,Behoerdenname unbekannt,Not an Authority,,,,
+2,Behoerdenname unbekannt,Not an Authority,,,,
+222200,Behoerdenname unbekannt,Not an Authority,,,,
+225700,Behoerdenname unbekannt,Not an Authority,,,,
+3,Behoerdenname unbekannt,Not an Authority,,,,
+35501,Behoerdenname unbekannt,Not an Authority,,,,
+507000,Behoerdenname unbekannt,Not an Authority,,,,
+507600,Behoerdenname unbekannt,Not an Authority,,,,
+550320,Behoerdenname unbekannt,Not an Authority,,,,
+550712,Behoerdenname unbekannt,Not an Authority,,,,
+550837,Behoerdenname unbekannt,Not an Authority,,,,
+551413,Behoerdenname unbekannt,Not an Authority,,,,
+551415,Behoerdenname unbekannt,Not an Authority,,,,
+66800,Behoerdenname unbekannt,Not an Authority,,,,
+78100,Behoerdenname unbekannt,Not an Authority,,,,
+80105,Behoerdenname unbekannt,Not an Authority,,,,
+810501,Behoerdenname unbekannt,Not an Authority,,,,
+811432,Behoerdenname unbekannt,Not an Authority,,,,
+813024,Behoerdenname unbekannt,Not an Authority,,,,
+813277,Behoerdenname unbekannt,Not an Authority,,,,
+999614,Behoerdenname unbekannt,Not an Authority,,,,
+1005,Erteilung/Verlaengerung des Aufenthaltstitels abgelehnt (Altfall),Not an Authority,,,,
+1004,Vom Erfordernis eines Aufenthaltstitels befreit,Not an Authority,,,,
+1001,befristete Aufenthaltserlaubnis (alt - AuslaenderG),Not an Authority,,,,
+1010,befristete Aufenthaltserlaubnis-EG (alt),Not an Authority,,,,
+-98,fehlend aus unbekanntem Grund,Not an Authority,,,,
+-99,trifft nicht zu,Not an Authority,,,,
+1002,unbefristete Aufenthaltserlaubnis (alt - AuslaenderG),Not an Authority,,,,
+1011,unbefristete Aufenthaltserlaubnis-EG (alt),Not an Authority,,,,
+412400,StAnw Hildesheim,Prosecutor,3254.0,Hildesheim,52.1567668,9.9577059
+3707,EAE Bamberg,Reception Center,9461.0,Bamberg,49.9040259,10.9309738
+51512,EAE Bonn,Reception Center,5314.0,Bonn,50.7533822,7.061726
+51517,EAE Bonn - DiAs NRW,Reception Center,5314.0,Bonn,50.7233315,7.1010269
+74302,EAE Brandenburg (Erstaufnahmeeinrichtung),Reception Center,12072.0,Teltow-Fläming,52.1660139,13.4829911
+87604,EAE Chemnitz,Reception Center,14511.0,Chemnitz,50.86964690000001,12.9415003
+89500,EAE Deggendorf,Reception Center,9271.0,Deggendorf,48.84022,12.951029
+58001,EAE Diez,Reception Center,6531.0,Gießen,50.5924785,8.729284999999999
+87603,EAE Dresden,Reception Center,14612.0,Dresden,51.0723435,13.7733209
+49301,EAE Essen,Reception Center,5113.0,Essen,51.3798679,7.046844
+3303,EAE Heidelberg,Reception Center,8221.0,Heidelberg,49.3811381,8.6339457
+14900,EAE Hessen,Reception Center,6531.0,Gießen,50.5948865,8.7326106
+47501,EAE KRV Unna,Reception Center,5978.0,Unna,51.5639897,7.677786299999999
+7801,EAE Karlsruhe,Reception Center,8212.0,Karlsruhe,49.00427999999999,8.4380078
+51511,EAE Koeln,Reception Center,5315.0,Köln,50.9133651,6.9693751
+68101,EAE Lebach,Reception Center,10044.0,Saarlouis,49.4024868,6.899043499999999
+87605,EAE Leipzig,Reception Center,14730.0,Nordsachsen,51.3484494,12.1940303
+3304,EAE Mannheim,Reception Center,8222.0,Mannheim,49.5078575,8.4634152
+49601,EAE Moenchengladbach,Reception Center,5116.0,Mönchengladbach,51.1785839,6.3128386
+15302,EAE Muenchen,Reception Center,9162.0,München,48.1618203,11.5447839
+47510,EAE Unna - DiAs NRW,Reception Center,5978.0,Unna,51.5515696,7.6364266
+6501,LAB NI EAE Bramsche,Reception Center,3459.0,Osnabrück,52.4467075,7.9493693
+36700,LAB NI EAE Braunschweig,Reception Center,3101.0,Braunschweig,52.3082839,10.5495761
+6502,LAB NI EAE Oldenburg,Reception Center,3403.0,Oldenburg (Oldb),53.149354,8.283825
+6503,LAB NI EAE Osnabrueck,Reception Center,3459.0,Osnabrück,52.4467075,7.9493693
+37600,LAB NI GDL Friedland,Reception Center,3159.0,Göttingen,51.4229369,9.9116814
+6504,LAB Ni EAE Bad Fallingbostel-Oerbke,Reception Center,3358.0,Heidekreis,52.8440628,9.7027502
+68902,LAE Klietz,Reception Center,5911.0,Bochum,51.4878688,7.234978000000001
+68903,LAE Magdeburg,Reception Center,15003.0,Magdeburg,52.1422696,11.683582
+29800,LAF Berlin (EAE),Reception Center,11000.0,Berlin,52.52269399999999,13.3155762
+69502,LAiV Nostorf (EAE),Reception Center,13076.0,Ludwigslust-Parchim,53.3761714,10.6330336
+69503,LAiV Schwerin-Stern Buchholz (EAE),Reception Center,13004.0,Schwerin,53.646506,11.3797973
+3301,LEA Ellwangen,Reception Center,8136.0,Ostalbkreis,48.9506952,10.1292134
+58305,LEA Hermeskeil,Reception Center,7235.0,Trier-Saarburg,49.6521309,6.9368066
+58302,LEA Ingelheim,Reception Center,7339.0,Mainz-Bingen,49.9793297,8.0518299
+45201,LEA NRW,Reception Center,5911.0,Bochum,51.4875722,7.2360009
+58304,LEA Speyer,Reception Center,7318.0,Speyer,49.3592809,8.4247813
+11401,LEA Thueringer LVA,Reception Center,16055.0,Weimar,50.9857826,11.3274359
+58300,LEA Trier,Reception Center,7211.0,Trier,49.7589657,6.6471988
+68500,LKR Harz-Aussenstelle ZASt,Reception Center,15085.0,Harz,51.8601189,11.0496639
+7405,LaZuF - LUK Bad Segeberg,Reception Center,1060.0,Segeberg,53.9366645,10.2718928
+7403,LaZuF - LUK Boostedt,Reception Center,1060.0,Segeberg,54.01996510000001,10.0286551
+7407,LaZuF - LUK Gluecksstadt,Reception Center,1004.0,Neumünster,54.0626312,10.0016667
+7408,LaZuF - LUK Kiel,Reception Center,1004.0,Neumünster,54.0626312,10.0016667
+7404,LaZuF - LUK Rendsburg,Reception Center,1058.0,Rendsburg-Eckernförde,54.319227,9.636907
+7406,LaZuF - LUK Seeth,Reception Center,1004.0,Neumünster,54.0626312,10.0016667
+45202,Landeserstaufnahmeeinrichtung NRW - DiAs NRW,Reception Center,5911.0,Bochum,51.4878688,7.234978000000001
+7401,RP Freiburg (LEA Erstaufnahme),Reception Center,8311.0,Freiburg im Breisgau,47.9830051,7.8244263
+3305,RP Tuebingen (15.2 LEA),Reception Center,8416.0,Tübingen,48.5109535,9.0490327
+11402,TLVwA - EAE Suhl,Reception Center,16054.0,Suhl,50.6036158,10.6861368
+13400,ZAST Bremen,Reception Center,4011.0,Bremen,53.0484198,8.8500177
+68900,ZAST Sachsen-Anhalt,Reception Center,15003.0,Magdeburg,52.1431897,11.682198
+89700,AE Reg. v. Schwaben Augsburg,State Administration,9761.0,Augsburg,48.3716111,10.8940828
+62000,BGM Bietigheim-Bissingen,State Administration,8118.0,Ludwigsburg,48.9614044,9.1262431
+900600,BVA Ref. SI5,State Administration,11000.0,Berlin,52.5587953,13.4408226
+49603,BezReg Muenster RRK,State Administration,5515.0,Münster,51.9618153,7.626728499999999
+87602,Buergeramt Chemnitz,State Administration,14511.0,Chemnitz,50.8342257,12.9195233
+49800,Integrationsamt Neuss,State Administration,5162.0,Rhein-Kreis Neuss,51.198041,6.6924129
+235807,LPA Schleswig- Holstein,State Administration,1002.0,Kiel,54.330493,10.1077693
+31000,RP Darmstadt,State Administration,6411.0,Darmstadt,49.8735935,8.6511865
+223700,RP Giessen,State Administration,6531.0,Gießen,50.5882318,8.6774646
+7800,RP Karlsruhe,State Administration,8212.0,Karlsruhe,49.0109067,8.4070417
+3300,RP Stuttgart,State Administration,8111.0,Stuttgart,48.7271069,9.1191553
+30201,Stadt Hamburg - BIS (Erstaufnahmeeinrichtung),State Administration,2000.0,Hamburg,53.54910899999999,10.004755
+11400,TLVwA - Clearingstelle,State Administration,16055.0,Weimar,50.9857826,11.3274359
+200008,LKA Baden-Wuerttemberg,State Criminal Police,8111.0,Stuttgart,48.7672836,9.2517713
+200009,LKA Bayern,State Criminal Police,9162.0,München,48.1473771,11.5445438
+200012,LKA Brandenburg,State Criminal Police,12060.0,Barnim,52.8226646,13.8275324
+200004,LKA Bremen,State Criminal Police,4011.0,Bremen,53.0802162,8.8781707
+200002,LKA Hamburg,State Criminal Police,2000.0,Hamburg,53.6050966,10.0110126
+200006,LKA Hessen,State Criminal Police,6438.0,Offenbach,49.9916972,8.9114876
+200013,LKA Mecklenburg-Vorpommern,State Criminal Police,13076.0,Ludwigslust-Parchim,53.7100335,11.4951103
+200003,LKA Niedersachsen,State Criminal Police,3241.0,Region Hannover,52.3717204,9.7280129
+200005,LKA Nordrhein-Westfalen,State Criminal Police,5111.0,Düsseldorf,51.2471515,6.7762526
+200007,LKA Rheinland-Pfalz,State Criminal Police,7315.0,Mainz,50.0120683,8.2527692
+200010,LKA Saarland,State Criminal Police,10041.0,Regionalverband Saarbrücken,49.2280466,7.0109072
+200014,LKA Sachsen,State Criminal Police,14612.0,Dresden,51.0989326,13.7092661
+200015,LKA Sachsen-Anhalt,State Criminal Police,15003.0,Magdeburg,52.1641031,11.6333028
+200001,LKA Schleswig-Holstein,State Criminal Police,1002.0,Kiel,54.32911009999999,10.1089628
+200016,LKA Thueringen,State Criminal Police,16051.0,Erfurt,50.9597682,11.0528151
+10900,LAB NI Auslaenderrecht,State Migration Office,3101.0,Braunschweig,52.3082839,10.5495761
+11100,LAB NI Rueckfuehrung,State Migration Office,3101.0,Braunschweig,52.3082839,10.5495761
+68403,LaZuF - Neumuenster,State Migration Office,1004.0,Neumünster,54.0626312,10.0016667
+68404,LaZuF - ZSFE,State Migration Office,11000.0,Berlin,52.54558369999999,13.3161054
+87000,LfAR Bayern,State Migration Office,9186.0,Pfaffenhofen a.d.Ilm,48.7040025,11.4314902
+215300,AsylKon KPI Augsburg,State/Local Police,9761.0,Augsburg,48.3552279,10.8859127
+243400,AsylKon KPI Ingolstadt,State/Local Police,9186.0,Pfaffenhofen a.d.Ilm,48.7040025,11.4314902
+269600,AsylKon KPI Memmingen,State/Local Police,9778.0,Unterallgäu,47.9899835,10.2256097
+249300,AsylKon KPI Niederbayern - Zentralaufgaben -,State/Local Police,9271.0,Deggendorf,48.84022,12.951029
+285700,AsylKon KPI Oberbayern Nord - Zentralaufgaben -,State/Local Police,9161.0,Ingolstadt,48.769054,11.4230888
+246000,AsylKon KPI Oberbayern Sued - Zentralaufgaben -,State/Local Police,9162.0,München,48.1473771,11.5445438
+285900,AsylKon KPI Oberfranken - Zentralaufgaben -,State/Local Police,9461.0,Bamberg,49.9040259,10.9309738
+239000,AsylKon KPI Oberpfalz - Zentralaufgaben -,State/Local Police,9362.0,Regensburg,49.0010655,12.1259397
+286300,AsylKon KPI Schwaben Nord - Zentralaufgaben -,State/Local Police,9761.0,Augsburg,48.3552279,10.8859127
+286400,AsylKon KPI Schwaben Sued/West - Zentralaufgaben -,State/Local Police,10041.0,Regionalverband Saarbrücken,49.2074366,7.032064099999999
+277205,Asylkon PP Koblenz K18 Koblenz,State/Local Police,7111.0,Koblenz,50.36001715,7.588961845993122
+277202,Asylkon PP Mainz EG Migration Ingelheim,State/Local Police,7339.0,Mainz-Bingen,49.9798872,8.0556748
+286000,Asylkon PP Nuernberg KFD 1-3,State/Local Police,9564.0,Nürnberg,49.4498295,11.0688584
+277204,Asylkon PP Rheinpfalz EG Migration Rheinpfalz,State/Local Police,7318.0,Speyer,49.3592809,8.4247813
+277201,Asylkon PP Trier EG Migration,State/Local Police,7211.0,Trier,49.77081,6.67404
+277203,Asylkon PP Westpfalz EG Migration Kusel,State/Local Police,7336.0,Kusel,49.546345,7.408530499999999
+300000,BT Polizei Berlin,State/Local Police,11000.0,Berlin,52.6180791,13.2464573
+239500,Bayer. PPP,State/Local Police,9162.0,München,48.13885560000001,11.5717414
+139100,Direktion der Bayerischen Grenzpolizei,State/Local Police,9262.0,Passau,48.5702566,13.4230168
+284100,KP SB Oder-Spree/Frankfurt (O),State/Local Police,12053.0,Frankfurt (Oder),52.3430398,14.5461184
+229800,KPB Borken,State/Local Police,5554.0,Borken,51.8509923,6.8434091
+229900,KPB Coesfeld,State/Local Police,5558.0,Coesfeld,51.9422771,7.1749547
+230100,KPB Dueren,State/Local Police,5358.0,Düren,50.7988694,6.4783901
+231500,KPB Ennepe-Ruhr-Kreis,State/Local Police,5954.0,Ennepe-Ruhr-Kreis,51.3016198,7.3134474
+230200,KPB Euskirchen,State/Local Police,5366.0,Euskirchen,50.6602766,6.7989639
+230400,KPB Guetersloh,State/Local Police,5754.0,Gütersloh,51.9042634,8.3476507
+230500,KPB Heinsberg,State/Local Police,5370.0,Heinsberg,51.0603256,6.1066359
+231000,KPB Hochsauerlandkreis,State/Local Police,5958.0,Hochsauerlandkreis,51.3409954,8.2828658
+230700,KPB Hoexter,State/Local Police,5762.0,Höxter,51.7795941,9.3886742
+230800,KPB Kleve,State/Local Police,5154.0,Kleve,51.7951898,6.1404267
+230001,KPB Lippe,State/Local Police,5766.0,Lippe,51.9381437,8.8476742
+231100,KPB Mettmann,State/Local Police,5158.0,Mettmann,51.2556748,6.951274
+234900,KPB Minden-Luebbecke,State/Local Police,5770.0,Minden-Lübbecke,52.3006911,8.9166555
+230300,KPB Oberbergischer Kreis,State/Local Police,5374.0,Oberbergischer Kreis,51.0207375,7.5625292
+231400,KPB Paderborn,State/Local Police,5774.0,Paderborn,51.7163183,8.7387615
+229600,KPB Rhein-Erft-Kreis,State/Local Police,5362.0,Rhein-Erft-Kreis,50.9443,6.631196999999999
+212200,KPB Rhein-Kreis Neuss,State/Local Police,5162.0,Rhein-Kreis Neuss,51.1848332,6.6782187
+231600,KPB Rhein-Sieg-Kreis,State/Local Police,5382.0,Rhein-Sieg-Kreis,50.79146799999999,7.2086094
+229700,KPB Rheinisch-Bergischer Kreis,State/Local Police,5378.0,Rheinisch-Bergischer Kreis,50.9846166,7.119243500000001
+231700,KPB Siegen-Wittgenstein,State/Local Police,5970.0,Siegen-Wittgenstein,50.8919842,8.0290261
+231800,KPB Soest,State/Local Police,5974.0,Soest,51.5744429,8.1157104
+232000,KPB Unna,State/Local Police,5978.0,Unna,51.5387533,7.685096000000001
+232100,KPB Viersen,State/Local Police,5166.0,Viersen,51.2581199,6.3942331
+232200,KPB Warendorf,State/Local Police,5570.0,Warendorf,51.941103,7.9857271
+232300,KPB Wesel,State/Local Police,5170.0,Wesel,51.6619527,6.6089274
+271300,KPI Gera,State/Local Police,16052.0,Gera,50.8801471,12.0812391
+286200,KPI Unterfranken - Zentralaufgaben -,State/Local Police,6413.0,Offenbach am Main,50.0904743,8.7773369
+216300,LPI Erfurt,State/Local Police,16051.0,Erfurt,50.9587927,11.04748
+217100,LPI Gotha,State/Local Police,16067.0,Gotha,50.9397618,10.6771834
+217200,LPI Jena,State/Local Police,16053.0,Jena,50.9201957,11.5796378
+217500,LPI Nordhausen,State/Local Police,16062.0,Nordhausen,51.4879641,10.7883382
+217700,LPI Saalfeld,State/Local Police,16073.0,Saalfeld-Rudolstadt,50.64917459999999,11.3530104
+218900,LPI Suhl,State/Local Police,16054.0,Suhl,50.6004633,10.7151935
+212400,OPB Bremerhaven,State/Local Police,4012.0,Bremerhaven,53.5592105,8.5909451
+235804,PD Bad Segeberg,State/Local Police,1060.0,Segeberg,53.9481751,10.3048807
+212000,PD Braunschweig,State/Local Police,3101.0,Braunschweig,52.282157,10.5677322
+226200,PD Chemnitz,State/Local Police,14511.0,Chemnitz,50.8385761,12.9136048
+226800,PD Dresden,State/Local Police,14612.0,Dresden,51.0507343,13.7439669
+213800,PD Erlangen,State/Local Police,9562.0,Erlangen,49.5796205,11.0011832
+235801,PD Flensburg,State/Local Police,1001.0,Flensburg,54.7870915,9.4362807
+226700,PD Goerlitz,State/Local Police,14626.0,Görlitz,51.1556707,14.9814015
+226901,PD Goettingen,State/Local Police,3159.0,Göttingen,51.5349887,9.9175981
+216100,PD Hannover,State/Local Police,3241.0,Region Hannover,52.3658346,9.7329309
+235800,PD Itzehoe,State/Local Police,1061.0,Steinburg,53.9202756,9.5236646
+235803,PD Kiel,State/Local Police,1002.0,Kiel,54.3261801,10.1288293
+227400,PD Leipzig,State/Local Police,14713.0,Leipzig,51.333553,12.373155
+235805,PD Luebeck,State/Local Police,1003.0,Lübeck,53.852744,10.6805726
+389019,PD Muenchen-Sued,State/Local Police,9162.0,München,48.13885560000001,11.5717414
+235802,PD Neumuenster,State/Local Police,1004.0,Neumünster,54.0606029,9.9865018
+214001,PD Oldenburg,State/Local Police,3403.0,Oldenburg (Oldb),53.1389432,8.2028313
+226904,PD Osnabrueck,State/Local Police,3404.0,Osnabrück,52.2734211,8.0396711
+235806,PD Ratzeburg,State/Local Police,1053.0,Herzogtum Lauenburg,53.69799,10.7767758
+253400,PD Weiden i. d. Oberpfalz,State/Local Police,9363.0,Weiden i.d.OPf.,49.6581488,12.1458003
+226400,PD Zwickau,State/Local Police,14524.0,Zwickau,50.7259071,12.4898839
+265700,PI Aichach,State/Local Police,9771.0,Aichach-Friedberg,48.4579809,11.1306664
+257600,PI Ansbach,State/Local Police,9561.0,Ansbach,49.2996277,10.5746478
+224300,PI Aurich,State/Local Police,3452.0,Aurich,53.4673623,7.4856037
+224500,PI Celle,State/Local Police,3351.0,Celle,52.617493,10.0748918
+234600,PI Diepholz,State/Local Police,3251.0,Diepholz,52.6091538,8.3667944
+247700,PI Dingolfing,State/Local Police,9279.0,Dingolfing-Landau,48.6310657,12.5024825
+240500,PI Ebersberg,State/Local Police,9175.0,Ebersberg,48.0746122,11.9638382
+258700,PI Erlangen-Land,State/Local Police,9572.0,Erlangen-Höchstadt,49.5965942,11.08142
+240700,PI Freising,State/Local Police,9178.0,Freising,48.4031554,11.7387021
+389012,PI Fuerstenfeldbruck,State/Local Police,9179.0,Fürstenfeldbruck,48.1823336,11.2458914
+236000,PI Gifhorn,State/Local Police,3151.0,Gifhorn,52.4854286,10.5456663
+239200,PI Goettingen,State/Local Police,3159.0,Göttingen,51.5614932,9.9472538
+212900,PI Hameln,State/Local Police,3252.0,Hameln-Pyrmont,52.1014398,9.3671478
+132900,PI Hassfurt,State/Local Police,9674.0,Haßberge,50.031957,10.5134739
+213200,PI Hildesheim,State/Local Police,3254.0,Hildesheim,52.1513492,9.9345932
+287000,PI KK Ludwigslust,State/Local Police,13076.0,Ludwigslust-Parchim,53.3207073,11.4980633
+287200,PI KK Rostock,State/Local Police,13003.0,Rostock,54.1438337,12.0603834
+236400,PI Leer,State/Local Police,3457.0,Leer,53.2280133,7.4625341
+256200,PI Ludwigsstadt,State/Local Police,9476.0,Kronach,50.4883741,11.385679
+218500,PI Lueneburg,State/Local Police,3355.0,Lüneburg,53.2540638,10.4108471
+267800,PI Marktoberdorf,State/Local Police,9777.0,Ostallgäu,47.77339569999999,10.6161956
+269100,PI Memmingen-GPG,State/Local Police,9764.0,Memmingen,47.9791699,10.1805556
+246700,PI Murnau,State/Local Police,9180.0,Garmisch-Partenkirchen,47.6851101,11.2012014
+214000,PI Oldenburg-Stadt,State/Local Police,3403.0,Oldenburg (Oldb),53.1527406,8.199326
+225000,PI Osnabrueck,State/Local Police,3404.0,Osnabrück,52.2729621,8.05258
+239300,PI Salzgitter/Peine/Wolfenb,State/Local Police,3102.0,Salzgitter,52.1547564,10.3221431
+246900,PI Schongau,State/Local Police,9190.0,Weilheim-Schongau,47.8392599,11.1493881
+224600,PI Stade,State/Local Police,3359.0,Stade,53.5943106,9.4711913
+224700,PI Verden,State/Local Police,3361.0,Verden,52.9138864,9.2397249
+238001,PI WHV-FRI,State/Local Police,3405.0,Wilhelmshaven,53.5239324,8.1153502
+247000,PI Weilheim 2,State/Local Police,9190.0,Weilheim-Schongau,47.83925319999999,11.1492447
+224400,PI Wolfsburg / Helmstedt,State/Local Police,3103.0,Wolfsburg,52.4282828,10.797451
+259400,PI Zirndorf,State/Local Police,9573.0,Fürth,49.4336035,10.9536614
+210100,PP Aachen,State/Local Police,5334.0,Städteregion Aachen,50.7567976,6.1491343
+210300,PP Aalen,State/Local Police,8136.0,Ostalbkreis,48.8306948,10.0920721
+211000,PP Berlin,State/Local Police,11000.0,Berlin,52.482947,13.3870044
+284600,PP Berlin - Direktion 1,State/Local Police,11000.0,Berlin,52.5482009,13.3753893
+284800,PP Berlin -Direktion 3,State/Local Police,11000.0,Berlin,52.4830123,13.3871007
+211200,PP Bielefeld,State/Local Police,5711.0,Bielefeld,52.0308283,8.5101612
+211400,PP Bochum,State/Local Police,5911.0,Bochum,51.4882292,7.2182735
+211700,"PP Bonn, K-Fuest",State/Local Police,5314.0,Bonn,50.72003369999999,7.156086699999999
+212800,PP Dortmund,State/Local Police,5913.0,Dortmund,51.5000003,7.4607357
+213000,PP Duesseldorf,State/Local Police,5111.0,Düsseldorf,51.2159804,6.766885
+213400,PP Duisburg,State/Local Police,5112.0,Duisburg,51.423914,6.7673435
+213900,PP Essen,State/Local Police,5113.0,Essen,51.4359098,6.9970626
+214400,PP Frankfurt am Main,State/Local Police,6412.0,Frankfurt am Main,50.1328431,8.6742346
+214700,PP Freiburg,State/Local Police,8311.0,Freiburg im Breisgau,48.0021605,7.8215952
+215200,PP Gelsenkirchen,State/Local Police,5513.0,Gelsenkirchen,51.5759855,7.0570125
+215600,PP Hagen,State/Local Police,5914.0,Hagen,51.3807631,7.4864146
+216000,PP Hamm,State/Local Police,5915.0,Hamm,51.6758051,7.8206659
+216600,PP Heilbronn,State/Local Police,8121.0,Heilbronn,49.1414911,9.2364907
+216800,PP Karlsruhe,State/Local Police,8212.0,Karlsruhe,49.0082713,8.4263944
+217300,PP Koblenz,State/Local Police,7111.0,Koblenz,50.3600171,7.5889618
+217400,PP Koeln,State/Local Police,5315.0,Köln,50.9378921,6.9949136
+217600,PP Konstanz,State/Local Police,8335.0,Konstanz,47.6688778,9.1798119
+217800,PP Krefeld,State/Local Police,5114.0,Krefeld,51.3375281,6.5635843
+218300,PP Ludwigsburg,State/Local Police,8118.0,Ludwigsburg,48.8930719,9.1991888
+229100,PP Mainz,State/Local Police,7315.0,Mainz,50.0112772,8.2532742
+218600,PP Mannheim,State/Local Police,8222.0,Mannheim,49.4832797,8.4668095
+218700,PP Mittelfranken,State/Local Police,9564.0,Nürnberg,49.4498295,11.0688584
+223800,PP Mittelhessen,State/Local Police,6531.0,Gießen,50.5700485,8.685981
+218800,PP Moenchengladbach,State/Local Police,5116.0,Mönchengladbach,51.2220029,6.4797457
+269700,PP Muenchen,State/Local Police,9162.0,München,48.1389653,11.5725777
+285400,PP Muenchen - KFD 9,State/Local Police,9162.0,München,48.1332142,11.5272198
+219200,PP Muenster,State/Local Police,5515.0,Münster,51.9751511,7.6172531
+233500,PP Neubrandenburg,State/Local Police,13071.0,Mecklenburgische Seenplatte,53.5590807,13.2608621
+270600,PP Niederbayern,State/Local Police,9263.0,Straubing,48.8740035,12.5636746
+210400,PP Nordhessen,State/Local Police,6611.0,Kassel,51.3194489,9.4897215
+270400,PP Oberbayern-Nord,State/Local Police,9161.0,Ingolstadt,48.7692046,11.4227433
+270300,PP Oberbayern-Sued,State/Local Police,9163.0,Rosenheim,47.8592323,12.1286438
+219700,PP Oberhausen,State/Local Police,5119.0,Oberhausen,51.5420403,6.8196498
+270500,PP Oberpfalz,State/Local Police,9362.0,Regensburg,49.0022606,12.1247284
+219900,PP Offenburg,State/Local Police,8317.0,Ortenaukreis,48.4798554,7.9536251
+228200,PP Osthessen,State/Local Police,6631.0,Fulda,50.5536874,9.6493271
+389025,PP Pforzheim,State/Local Police,8231.0,Pforzheim,48.8930167,8.7008381
+220500,PP Recklinghausen,State/Local Police,5562.0,Recklinghausen,51.6136892,7.1909988
+220700,PP Reutlingen,State/Local Police,8415.0,Reutlingen,48.4918149,9.2209743
+229200,PP Rheinpfalz,State/Local Police,7314.0,Ludwigshafen am Rhein,49.4710647,8.4521108
+270100,PP Schwaben Nord,State/Local Police,9761.0,Augsburg,48.3556317,10.8869184
+270200,PP Schwaben Sued / West,State/Local Police,9763.0,Kempten (Allgäu),47.7383079,10.3116836
+221800,PP Stuttgart,State/Local Police,8111.0,Stuttgart,48.8104381,9.1861276
+223900,PP Suedhessen,State/Local Police,6411.0,Darmstadt,49.8506913,8.6602343
+219800,PP Suedosthessen,State/Local Police,6413.0,Offenbach am Main,50.0900479,8.7764233
+229400,PP Trier,State/Local Police,7211.0,Trier,49.7570315,6.6347015
+222300,PP Ulm,State/Local Police,8421.0,Ulm,48.3973702,9.9907235
+262000,PP Unterfranken,State/Local Police,9663.0,Würzburg,49.7940294,9.8979342
+222700,PP Westhessen,State/Local Police,6414.0,Wiesbaden,50.0653895,8.2317349
+229300,PP Westpfalz,State/Local Police,7312.0,Kaiserslautern,49.4373724,7.7710676
+223000,PP Wuppertal,State/Local Police,5124.0,Wuppertal,51.2622935,7.177018
+119900,PSt Fahndung Simbach a. Inn,State/Local Police,9277.0,Rottal-Inn,48.26253,13.0328797
+225901,Polizeidirektion Nord,State/Local Police,12068.0,Ostprignitz-Ruppin,52.8894003,12.8098067
+225900,Polizeidirektion Ost,State/Local Police,12053.0,Frankfurt (Oder),52.3419349,14.5028125
+225902,Polizeidirektion Sued,State/Local Police,15002.0,Halle (Saale),51.4738739,11.9832182
+225903,Polizeidirektion West,State/Local Police,12054.0,Potsdam,52.3732838,13.0129221
+232900,Polizeiinspektion Dessau-Rosslau,State/Local Police,15001.0,Dessau-Roßlau,51.8348165,12.2130512
+232700,Polizeiinspektion Halle,State/Local Police,15002.0,Halle (Saale),51.4736333,11.9828236
+232500,Polizeiinspektion Magdeburg,State/Local Police,15003.0,Magdeburg,52.1181318,11.6264153
+225500,Polizeipraesidium des Landes Brandenburg,State/Local Police,12054.0,Potsdam,52.4062742,13.003924
+251800,VPI Amberg,State/Local Police,9361.0,Amberg,49.4442849,11.8357401
+255600,VPI Bayreuth,State/Local Police,9462.0,Bayreuth,49.9220816,11.6014962
+256500,VPI Coburg,State/Local Police,9463.0,Coburg,50.27003999999999,10.9653599
+269500,VPI Neu-Ulm,State/Local Police,9775.0,Neu-Ulm,48.4052598,10.0358376
+253100,VPI Regensburg,State/Local Police,9362.0,Regensburg,49.0054295,12.1179304

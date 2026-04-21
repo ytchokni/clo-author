@@ -1,0 +1,9 @@
+To-Dos
+
+1. In fdz_treatment_panel, remove filter
+
+2. Update service area for residence counties
+
+3. Event window specification is ok
+
+4. Country Groups: Use 5 Continents + Top-10 countries

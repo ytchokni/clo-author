@@ -1,0 +1,37 @@
+// Dieses Dokument wurde durch das BAMF-FDZ hinsichtlich stat. Geheimhaltung geprüft. Es wurden keine Änderungen vorgenommen \
+
+To-Dos:
+
+4. Wie werden Familiennachzug behanl 2043. nach § 28 Abs. 1 Satz 1 Nr. 3 AufenthG (Familiennachzug zu Deutschen: sorgeberechtigter Elterntei
+
+
+10. Arson 25km seems to leave very few untreated units check number of never treated bamf for each 
+
+
+15. Try other treatments than arson and try 10km 25km cty
+
+
+16. Descriptives of special procedures
+
+
+17. What happens to multiple treated units
+
+
+19 Use haversine distance from k_app to b_app
+
+
+Justifying the Specification:
+
+a. show different thresholds
+
+b. add csdid
+
+Sample Attrition:
+
+a. Drop same county
+
+b. Control for residence FE to help with attrition
+
+c. Add more controls to control for attrition
+
+Reduce number of countries into groups with high medium low prob

@@ -1,0 +1,142 @@
+\documentclass[12pt, a4paper]{article}
+%------------------------------------------------------------------------------------------------------------------------------------ PACKAGES
+\usepackage{amsmath, amsfonts, amsthm, amssymb, array, bm, bbm, booktabs, color, enumerate, mathrsfs, mdframed, mathtools, graphicx, longtable, lscape, mathabx, multirow, natbib, parskip, setspace, statmath, subfigure, tabularx, tikz, multirow, array, makecell, tcolorbox,soul}
+
+%\usepackage[syssmbol]{footmisc}
+%\renewcommand{\thefootnote}{\fnsymbol{footnote}}
+
+\usepackage[backref, colorlinks=true, linkcolor=HSG, urlcolor=HSG, citecolor=HSG]{hyperref}
+\usepackage[left=2.5cm, right=2.5cm, top=2.3cm, bottom=2.3cm]{geometry}
+\usepackage[english]{babel}
+\usepackage[ddmmyyyy]{datetime}
+%\usepackage[tocflat]{tocstyle} % TOC Styles
+\usepackage[mathscr]{euscript}
+\usepackage{bbm} %indicatord
+\usepackage{pgfplots}
+\usepackage{lscape}
+\usepackage{textcomp}
+\usepackage{eurosym}
+\usepackage{chngcntr}
+\usepackage{amsmath}
+\tcbuselibrary{breakable}
+\bibliographystyle{chicago}
+% \setlength{\parindent}{20pt} % No spacing after breaks
+\setlength{\parskip}{6pt}
+\definecolor{HSG}{rgb}{0.18, 0.45, 0.28} % Customize color
+\tcbset{colback=green!2.5!white}
+\tcbsetforeverylayer{colframe=HSG!85!white}
+\newcommand{\ssq}{\sigma^2}
+\newcommand{\Cov}{\mathrm{Cov}}
+%\newcommand{}{}
+\newcommand{\nn}{\nonumber}
+\newcommand{\mtxb}{\begin{bmatrix}}
+\newcommand{\mtxe}{\end{bmatrix}}
+\renewcommand{\E}{\mathbb{E}}
+\newenvironment{myproof}[1][\proofname]{%
+  \begin{proof}[#1]$ $\par\nobreak\ignorespaces
+}{%
+  \end{proof}
+}
+\newcommand{\var}{\mathbb{V}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\b}{\beta}
+\renewcommand{\t}{\theta}
+\newcommand{\e}{\epsilon}
+\newcommand{\bhat}{\hat{\beta}}
+\newcommand{\that}{\hat{\theta}}
+\newcommand{\xxinv}{(X'X)^{-1}}
+\addtolength{\jot}{10pt}
+\pgfplotsset{compat=1.18} 
+\newtheorem{proposition}{Proposition}
+\newcommand{\sym}[1]{\ifmmode^{#1}\else\(^{#1}\)\fi}
+
+
+%------------------------------------------------------------------------------------------------------------------------------------ TITLE
+\title{\vspace{-1cm}\textbf{
+\Large{Levels and Drivers of Lifetime Earnings\footnote{Acknowledgements: We thank Timm Bönke, Martina Kaplanov\'{a}, Johannes König, Chiara Livraga, Holger Lüthen, Hannah Penz, and colleagues at the SOEP Research Data Center and the Federal Pension Insurance for much preliminary work in constructing the data infrastructure on which this paper is based. Carsten Schr\"oder gratefully acknowledges financial support by ANR-DFG (ANR-19-FRAL-0006-01). }}
+}
+
+\author {
+        \href{mailto:ytchokni@diw.de}{Yogam Tchokni\footnote{DIW Berlin, \href{mailto:ytchokni@diw.de}{ytchokni@diw.de}}}}}
+\date{\today}
+
+%------------------------------------------------------------------------------------------------------------------------------------ MAIN TEXT BODY
+
+
+%------------------------------------------------------------------------------------------------------------------------------------ TITLE
+\title{\vspace{-1cm}\textbf{
+\Large{Exposure to hostility and bias in asylum application decisions}
+}
+
+\author { \href{mailto:ytchokni@diw.de}{Yogam Tchokni\footnote{DIW Berlin and Free Universiy Berlin, \href{mailto:ytchokni@diw.de}{ytchokni@diw.de}}}}}
+\date{\today}
+
+%------------------------------------------------------------------------------------------------------------------------------------ MAIN TEXT BODY
+\begin{document}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Since 2015, asylum policy has been at the forefront of political discourse and policymaking across the EU. Rising anti-immigration sentiment and far-right movements have pushed governments to adopt an increasing number of policies aimed at addressing public demands. Beyond policymakers, rising hostility may also influence discretionary decisions by administrative staff without changes in directives.
+
+In this paper, I examine how hostility towards out-groups influence uses of personal discretion within institutions. I investigate this question in the context of asylum applications in Germany from 2015 to 2019. I employ two key indicators to measure the salience of hostility towards refugees: (1) localized arson attacks targeting refugee accommodations and (2) state-election cycles and county level results of far-right parties.
+
+In my preliminary results, I find that arson attacks in the county processing the applications lead to lower acceptance rates and reduce the likelihood of receiving favorable legal status (conditional on acceptance). By contrast, attacks in the applicants’ county of residence result in higher forms of protective status, suggesting strategic decision-making when hostility is abstract but greater empathy when the threat to individuals is immediate and visible.
+
+I contribute to the literature on how external events influence institutional decision-making, even within legal frameworks designed to ensure impartiality. Prior research has shown that events increasing perceived threats lead to greater discrimination \citep{shayo2011judicial,brodeur2019terrorism}, that tragic events can evoke empathy in decision-making, and that even seemingly unrelated negative shocks—such as the emotional impact of a football team’s loss—can heighten bias and lead to harsher judgments \citep{emeriau2022victim,eren2018emotional}. Studies have also demonstrated that inflammatory rhetoric can reinforce discriminatory behavior \citep{grosjean2023inflammatory}. Finally \cite{gundacker2024regional} have shown that regional variation in asylum application decisions in Germany complies with local preferences for immigration using survey data. I contribute to this literature by examining how events that expose hostility and threats toward minorities shape decision-making—either by eliciting empathy or promoting bias.
+
+
+
+\section{Data and Measurement} \label{sec:data}
+
+My main data source is the Central Register of Foreign Nationals (\textit{Ausländerzentralregister}), a nationwide database.  It contains personal data, nationality, residency status, and other legal interactions such as asylum applications, for all non-German citizens residing in or having resided in the country. The Ministry for Migration and Refugees (BAMF) provides a 20\% random sample for research purposes \citep{gleiser2024azr}. The sample of observation consists of the period between 2015-2019 and contains 168,134 applications.
+
+I use several data sources to measure local hostility: (1) data on hate crimes compiled by the Amadeu Antonio Stiftung, based on newspaper articles, police press releases, and other sources.  (2) administrative data on hate crimes using yearly parliamentary interpellations, and (3) Far-right voting in state and federal elections.
+
+I vary the salience of hostility using local events by using (1) high-profile hate crimes such as arson attacks and (2) comparing periods before and after state elections, using county-level electoral outcomes.
+
+\section{Methodology} \label{sec:emp}
+
+The key feature of the asylum application process that enables identification is the geographic separation between decision-makers and applicants. The Federal Ministry for Migration and Refugees operates 48 offices across Germany, responsible for processing applications from 394 counties. Because immigration officers do not reside in the same location as applicants, we can disentangle the effects of external events on decision-makers from their effects on applicants.
+
+Events occurring in the county where the application is processed are unlikely to affect the applicant directly, and only affect the decision-making of the immigration office. In contrast, events in the applicant’s county of residence may influence the outcome through multiple causal paths, affecting both the individual and the decision-making process at the immigration office.
+
+To examine whether administrative staff respond to arson attacks, I estimate the following model:
+
+\begin{align}
+\label{eq:st_1} Y_{idrst} =  \alpha_i  + \beta_1 \: arson_{d,t-1} +  \beta_2 \:  arson_{r,t-1} +  X_{it} \Gamma     + \gamma_r + \gamma_d + \gamma_t  + \epsilon_{irdt} 
+ \end{align}
+
+where $Y$ is the application outcome of refugee $i$, residing in county d and applying in county $r$ in state $s$ at time $t$. $X_{irt}$ includes personal characteristics such as gender, age, and country of origin, as well as institution-level controls like the number of employees in a given year. $\gamma_r$, $\gamma_d$, and $\gamma_t$, and $\gamma_{st}$ are regional and time-fixed effects. Note that $t$ refers to the time of decision.  $arson_{t-1}$ corresponds to the number of arson attacks against refugee accommodations in the last 6 months.
+
+\section{Preliminary Results} \label{sec:res}
+
+Table \ref{tbl:arson} presents the results on the impact of arson attacks in the six months preceding asylum application outcomes. Columns (1)–(3) in Panel A show the effect on acceptance rates, indicating that arson attacks in the county where the application is processed (the branch) significantly reduce the probability of acceptance by 0.7 percentage points. In contrast, arson attacks in the applicant’s district of residence have a smaller, statistically insignificant effect.
+
+Columns (4)–(6) in Panel B focus on accepted applications, with the outcome being a dummy for subsidiary protection, the lowest form of protection. A positive coefficient indicates worse protection levels. The results show that an increase in arson attacks in the district of the immigration office leads to a 1.6 percentage point increase in the likelihood of receiving subsidiary protection. The effect of arson attacks in the applicant’s district of residence points in the opposite direction.
+
+\renewcommand{\arraystretch}{1.25} % Increases row height by 1.5
+
+\begin{table}[htbp]
+\centering
+
+\input{Tables/tbl_arson_ext_abstract}
+\begin{minipage}{\textwidth}
+    \scriptsize \textbf{Note}: Standard errors in parentheses. Controls include socio-demographics and monthly acceptance rates by country of origin. Panel A reports results for asylum acceptance. Panel B focuses on accepted applicants, with the outcome being subsidiary protection, the lowest form of protection. 
+    \sym{*} \(p<0.1\), \sym{**} \(p<0.05\), \sym{***} \(p<0.01\).
+\end{minipage}
+
+ \caption{Arson attacks} \label{tbl:arson}
+\end{table}
+
+\section{Conclusion}
+
+These findings suggest that the proximity of hostility to the applicant or the administrative staff differentially affects decision-making. Subsequent analysis explores the mechanisms driving these effects using an event-study approach and different subsamples. To further pin down the mechanism, I explore an additional source of variation in salience by analyzing changes in decision-making around election dates and differential impacts depending on far-right vote share.
+
+\newpage
+\bibliography{library}
+
+
+
+\end{document}

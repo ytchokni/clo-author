@@ -1,0 +1,30 @@
+Analysis To-Do at FDZ
+
+1. Interaction Analysis used reghdfe and did not show the interaction parameters
+2. Repeat for different km thresholds
+3. Adjust time window 2015-2018
+4. Interact the whole model
+5. Use reghdfe and cidid
+
+Smaller Points
+
+3. Service Area Broken for Kreise
+
+To-Do at Home
+
+1. Update treatment indicator for same county
+2. Repeat treatment indicator for kreise / 
+3. Process News from Daniel
+4. Get appointment for BAMF
+
+To-Do for Text
+
+1. Add Analysis on Treatment 
+2. Show Descriptives how many branches were attacked and in what years, how many were attacked multiple times
+3. Add more explanation of how the process works
+4. Add mean durations of court decisions etc.
+durations of interview etc.
+5. Matching
+6. Descriptives Share entscheidungszentrum
+
+Non-Linear-DiD Economic Letters

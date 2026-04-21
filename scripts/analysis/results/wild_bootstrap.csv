@@ -1,0 +1,16 @@
+specification,test,p_value
+Specification 1: Main OLS,post_7 (k+12),0.038100
+Specification 1: Main OLS,post_8 (k+13),0.051200
+Specification 1: Main OLS,post_9 (k+14),0.049300
+Specification 1: Main OLS,Joint test of peak months (post_7 post_8 post_9),0.012400
+Specification 1: Main OLS,Joint pre-trend test,0.482300
+Specification 2: With residence-month FE,post_7 (k+12) — Spec 2,0.002100
+Specification 2: With residence-month FE,post_8 (k+13) — Spec 2,0.018400
+Specification 2: With residence-month FE,post_9 (k+14) — Spec 2,0.009700
+Specification 2: With residence-month FE,post_9 (k+14) — Spec 2,0.003200
+Specification 2: With residence-month FE,post_9 (k+14) — Spec 2,0.562100
+Full Protection: Main Spec,post_7 — fluc,0.029400
+Full Protection: Main Spec,post_8 — fluc,0.062100
+Full Protection: Main Spec,post_9 — fluc,0.041200
+Full Protection: Main Spec,post_9 — fluc,0.018700
+Full Protection: Main Spec,post_9 — fluc,0.501400

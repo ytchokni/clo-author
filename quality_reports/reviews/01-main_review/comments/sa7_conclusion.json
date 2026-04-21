@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Conclusion overstates statistical evidence by claiming effects 'persist through month 9'",
+    "quote": "Arson attacks against refugee accommodations occurring within 25km of a branch office lead to a decline in approval rates of 1.5--2.0 percentage points in months 6--7 after the attack, with effects of similar magnitude persisting through month 9 and for both any protection and full refugee status.",
+    "explanation": "The Results section and the author's own Limitations paragraph make clear that months 8--9 produce coefficients that are 'not individually statistically significant'; the BOTE paragraph two sentences later confirms this (''where effects of similar magnitude are estimated but not individually significant''). Using the verb 'persisting' in the topline summary sentence of the Conclusion, without the qualifier that statistical significance does not extend beyond month 7, risks overstating what the estimates show. A reader who reads only the Conclusion will come away believing the 1.5--2.0 pp effect is established through month 9, when in fact only month 6 reaches p<0.01 and month 7 reaches p<0.10. The Intro text cited in the paper summary (''Effects of similar magnitude persist in months 8--9 but are not individually statistically significant'') is the more faithful phrasing; the Conclusion should match it. This is exactly the kind of issue the Limitations subsection on multiple testing asks the reader to keep in mind, so softening 'persisting' to 'point estimates of similar magnitude, though not individually significant' would be internally consistent.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 7 (Conclusion)",
+    "related_sections": ["Section 6 (Results)", "Section 6 Limitations (Multiple testing)", "Introduction"]
+  },
+  {
+    "title": "Back-of-the-envelope miscounts the full-population universe by dividing the estimation subsample by 0.20",
+    "quote": "The estimation sample contains approximately 130,000 applicants (a 20\\% random sample of the registry), implying roughly 650,000 applicants in the full population over the sample period.",
+    "explanation": "The ~130,000 figure is the event-study *estimation* sample, which per the paper summary is already the product of several restrictions on top of the 20% AZR sample: calendar window 2016--2018, 12-month observation window, nationality and office coverage conditions, residence-county match, etc. The underlying 20% AZR descriptive sample in Section 4 is `\\descN` (placeholder, but historically 173,126 per the LaTeX comment, not 130,000). Dividing the estimation subsample by the 20% sampling rate therefore conflates two different denominators: 130,000/0.20 = 650,000 would be correct only if 130,000 were itself an unrestricted 20% sample of the population. It is not. The actual population analogue is larger (because there are pre-2016, post-2018, non-estimation-eligible applicants beyond the 20%*estimation subset), so 650,000 underestimates the universe the author seems to want to describe; alternatively, if the goal is to gross up only applicants who would have been *eligible* for the estimation, then the 20% denominator is correct but the language 'applicants in the full population' is wrong. Either way, the sentence needs a definitional fix. Given that the paper's Conclusion is the most cited portion by non-specialist readers, this mis-scaling is important to correct.",
+    "comment_type": "technical",
+    "confidence": "high",
+    "source_section": "Section 7 (Conclusion, BOTE)",
+    "related_sections": ["Section 4 (Data and Measurement)", "Section 5 (Empirical Strategy)"]
+  },
+  {
+    "title": "Summing monthly event-time coefficients as a 'cumulative' probability reduction conflates hazard/flow and stock effects",
+    "quote": "With a baseline monthly approval rate of 5.2\\% and an average decline of approximately 1.8 percentage points across the two individually significant months (months 6--7), the implied cumulative reduction in approval probability for a treated applicant would be on the order of 3.5 percentage points; including months 8--9, where effects of similar magnitude are estimated but not individually significant, the cumulative effect would be approximately 5.6 percentage points.",
+    "explanation": "The outcome $Y_{irdt}$ is defined as a person-month indicator that equals 1 when a positive decision is recorded in calendar month $t$. Since each applicant receives at most one first-instance decision, the monthly approval rate of 5.2% is a *hazard* (flow): probability of decision this month, conditional on still being in the risk set. Summing monthly coefficients (1.5 + 2.0 = 3.5 pp, and 3.5 + ~2.1 = 5.6 pp) implicitly treats each month's effect as an additive, independent reduction in the applicant's overall approval *probability* (a stock). The right cumulative object is 1 - \\prod_k (1 - \\text{hazard}_k(\\text{post}))/(1 - \\text{hazard}_k(\\text{pre})), or a simple cumulative-hazard integration — not a linear sum of event-study coefficients. At the low baseline hazard of 5.2%, linear summation is a reasonable first-order approximation, but the difference becomes non-trivial over four months (the linear approximation biases the BOTE upward, and ignores that some applicants have exited the risk set by month 9 via decisions in months 6--8). At minimum, the paper should (a) state explicitly that it assumes independence across months and full risk-set participation, (b) acknowledge that linear summation of flow effects is an approximation, and (c) consider providing the alternative geometric version. The current sentence's structure — stating a clean single number '3.5 percentage points' and '5.6 percentage points' — conveys more precision than the stock/flow approximation warrants.",
+    "comment_type": "technical",
+    "confidence": "high",
+    "source_section": "Section 7 (Conclusion, BOTE)",
+    "related_sections": ["Section 5 (Empirical Strategy)", "Section 6 (Results)"]
+  },
+  {
+    "title": "Internal arithmetic inconsistency: 5.6 pp implies months 8--9 effects of ~1.05 pp each, not 'similar magnitude' to 1.5--2.0",
+    "quote": "including months 8--9, where effects of similar magnitude are estimated but not individually significant, the cumulative effect would be approximately 5.6 percentage points.",
+    "explanation": "The implied arithmetic is 3.5 + x = 5.6, so the added contribution of months 8--9 is 2.1 pp total, or about 1.05 pp per month on average. That is materially smaller than the '1.5--2.0 pp' range described as the month 6--7 effect and described here as 'similar magnitude.' If the author means to use point estimates of ~1.5 pp each for months 8 and 9, the cumulative should be 3.5 + 3.0 = 6.5 pp (or 3.5 + 4.0 = 7.5 pp at the upper end). If the author is using a smaller magnitude (consistent with the attenuation typically seen in later event-time bins), the phrase 'similar magnitude' is misleading. Either the language ('similar magnitude') or the number (5.6 pp) should be revised to be internally consistent. This small arithmetic slippage is easy to miss but undermines the credibility of the BOTE, particularly given the author's own caveat that the estimates are imprecise.",
+    "comment_type": "technical",
+    "confidence": "medium",
+    "source_section": "Section 7 (Conclusion, BOTE)",
+    "related_sections": ["Section 6 (Results)"]
+  },
+  {
+    "title": "Policy implications (centralization, rotation, algorithmic screening) are not tested anywhere in the paper",
+    "quote": "This raises questions for asylum system design: would greater centralization of case assignment, rotation of officers across regions, or algorithmic screening tools reduce susceptibility to local sentiment? The evidence I present documents the problem but cannot establish which institutional reforms would be effective.",
+    "explanation": "The paper evaluates one institutional design (centralized BAMF processing with geographic separation from applicants). It neither varies centralization across offices, nor observes officer rotation, nor tests algorithmic screening. The three proposed reforms are unsupported by the design — this is acknowledged in the following sentence ('the evidence... cannot establish which institutional reforms would be effective'), which partially mitigates the concern. However, presenting specific reform options without any discussion of why these three (rather than, say, longer training, de-biasing protocols, or appellate review) risks reading as advocacy rather than implication. In particular, the finding is that approval rates *decline* following arson attacks — centralization of *case assignment* already exists in Germany via the Königsteiner Schlüssel and is central to the identification strategy; adding 'greater centralization' as a proposed remedy is therefore puzzling. Algorithmic screening tools, in the context of asylum, raise their own well-documented equity concerns (e.g., Albright & Bollinger on bail algorithms) and would deserve a citation rather than a one-word mention. Recommend either trimming this sentence to a more general statement ('these findings suggest the value of investigating whether alternative institutional designs moderate exposure to local sentiment') or adding a sentence explaining why these three specific levers are the natural implications.",
+    "comment_type": "logical",
+    "confidence": "medium",
+    "source_section": "Section 7 (Conclusion)",
+    "related_sections": ["Section 3 (Institutional Setting)"]
+  },
+  {
+    "title": "'Permeate' overstates the reach of the evidence",
+    "quote": "These results demonstrate that popular sentiment can permeate bureaucratic discretion in asylum adjudication, even when institutional design separates decision-makers from the populations affected by their decisions.",
+    "explanation": "Three concerns with this sentence: (i) 'Permeate' implies pervasive diffusion throughout the adjudication process; the evidence is of a statistically significant decline concentrated in a two-month window, with imprecisely estimated continuations, a limited number of identifying clusters (48 BAMF offices), and effects concentrated in a subset of applicants (MENA/Syrian/Afghan nationalities). A more defensible verb is 'shape,' 'affect,' or 'influence'. The abstract and intro use 'shape' consistently; the Conclusion diverging to 'permeate' is both inconsistent with the rest of the paper and stronger than the evidence. (ii) The qualifier 'even when institutional design separates decision-makers from the populations affected' is rhetorically effective but logically awkward: the geographic separation is the identification device, not a feature that makes the finding more surprising per se. A BAMF officer in, say, Berlin still resides in a community where the same news, politics, and social signals diffuse. Separation of residence from case processing does not imply separation from local-sentiment exposure. (iii) The Limitations paragraph that immediately precedes this sentence explicitly states 'the possibility that the observed pattern reflects chance cannot be ruled out, particularly given the limited number of identifying clusters' — which sits uneasily with 'demonstrate'. Prefer 'provide evidence that' over 'demonstrate that,' and 'can shape' over 'can permeate.'",
+    "comment_type": "logical",
+    "confidence": "medium",
+    "source_section": "Section 7 (Conclusion)",
+    "related_sections": ["Abstract", "Introduction", "Section 6 Limitations"]
+  },
+  {
+    "title": "Future-research agenda implicitly concedes external validity / power limitations without stating them plainly",
+    "quote": "Comparative analysis across countries with different asylum institutional designs---decentralized systems, systems with binding precedent, or systems employing structured decision tools---would establish whether the permeability of bureaucratic discretion to local violence is a general phenomenon or a feature of particular organizational structures.",
+    "explanation": "This sentence frames cross-country comparison as a natural extension, but it quietly acknowledges two under-emphasized limitations: (i) the current paper identifies a German-specific pattern that 'may not generalize to asylum systems organized differently' (stated in the preceding paragraph), and (ii) the within-Germany identifying variation rests on 48 BAMF offices and a handful of individually significant event-time bins — a small-cluster setting in which single-country generalizations are already strained. The author would do well to be more direct about this: the phrase 'whether the permeability of bureaucratic discretion to local violence is a *general phenomenon*' implicitly admits that the current evidence does not establish generality. A tighter framing would acknowledge that the present paper is a proof-of-concept in one institutional setting and that external validity is the appropriate framing for the future-research call. This also connects to the 'multiple testing' concern in the Limitations: with 15 event-time bins and multiple subsamples, cross-country replication is not just a 'nice extension' but a first-order robustness check.",
+    "comment_type": "logical",
+    "confidence": "medium",
+    "source_section": "Section 7 (Conclusion, Future Research)",
+    "related_sections": ["Section 6 Limitations (External validity, Multiple testing)"]
+  },
+  {
+    "title": "'Two individually significant months' elides that month 7 is only marginally significant (p<0.10)",
+    "quote": "an average decline of approximately 1.8 percentage points across the two individually significant months (months 6--7)",
+    "explanation": "Per the paper summary, month 6 reaches p<0.01 (−2.0 pp) and month 7 reaches p<0.10 (−1.5 pp). Economics conventions typically reserve 'significant' for p<0.05; p<0.10 is described as 'marginally significant' or 'significant at the 10% level.' Calling both months 'individually significant' without a qualifier conflates a strongly significant month 6 with a weakly significant month 7, and averages them into a single cleaner-looking '1.8 pp' that is then used as the engine of the BOTE. A more careful phrasing: 'the individually significant month 6 (−2.0 pp, p<0.01) and the marginally significant month 7 (−1.5 pp, p<0.10), averaging 1.8 pp.' This also clarifies to a reader why the author treats month 7 as a driver of the illustrative calculation despite not reaching conventional significance thresholds.",
+    "comment_type": "logical",
+    "confidence": "medium",
+    "source_section": "Section 7 (Conclusion, BOTE)",
+    "related_sections": ["Section 6 (Results)"]
+  },
+  {
+    "title": "The BOTE leap from '130,000 applicants' to 'forgone positive decisions could be substantial' elides the treatment-intensity step",
+    "quote": "Even if only a fraction of all applicants are processed at treated offices in a given year, the implied number of forgone positive decisions could be substantial.",
+    "explanation": "The BOTE stops one step short of producing a number. The estimated effect of 1.5--2.0 pp is the per-applicant change conditional on the applicant being processed at a treated office in months 6--7 post-attack. To turn this into a count of forgone positive decisions, one needs (a) the share of applicants processed at treated offices, (b) the overlap between their processing months and the 6--7 post-attack window, and (c) the per-applicant probability reduction. The sentence gestures at all three but leaves the reader to infer the magnitude. For a conclusion paragraph, either (i) commit to a rough number (with appropriate caveats) or (ii) drop the sentence — the current 'could be substantial' is filler. If the author wants to keep the suggestive flavor, a more concrete anchor helps: e.g., 'at 5.2% baseline × 1.8 pp × 4 months × X share of applicants at treated offices × 650,000 [corrected] = roughly N forgone positive decisions per treated-office-attack cohort.' Without this, the BOTE conveys urgency without content.",
+    "comment_type": "logical",
+    "confidence": "medium",
+    "source_section": "Section 7 (Conclusion, BOTE)",
+    "related_sections": ["Section 6 (Results)"]
+  },
+  {
+    "title": "BOTE assumption 'applies uniformly across treated offices' contradicts the paper's own heterogeneity findings",
+    "quote": "A back-of-the-envelope calculation illustrates the stakes, under the assumption that the effect applies uniformly across treated offices.",
+    "explanation": "The paper documents that effects are concentrated among applicants from majority nationalities (Syrian and Afghan), larger for attacks with greater news coverage, and partially offset by severe (aggravated) attacks at longer horizons. The BOTE's uniformity assumption is therefore contradicted by three pieces of heterogeneity the paper itself establishes. This is a well-flagged assumption, but the reader should be told more directly that the uniform-effects assumption biases the BOTE in a specific direction: assuming uniformity likely *overstates* the cumulative aggregate effect, because the effect is concentrated in applicants/attacks with specific characteristics rather than being applied uniformly. The current text says 'effects may be heterogeneous across offices' as one of three caveats, but does not acknowledge which direction the bias runs. This matters because the paper's own novelty claim rests on mechanism heterogeneity (compliance vs empathy channels) — the BOTE then proceeds as if those channels do not matter.",
+    "comment_type": "logical",
+    "confidence": "medium",
+    "source_section": "Section 7 (Conclusion, BOTE)",
+    "related_sections": ["Section 2 (Conceptual Framework)", "Section 6.2 (Heterogeneity)", "Section 6.3 (Mechanisms)"]
+  }
+]

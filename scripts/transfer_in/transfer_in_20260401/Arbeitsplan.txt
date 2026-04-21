@@ -1,0 +1,79 @@
+FDZ VISIT GUIDE
+===============================================================================
+Paper:    Political Violence and Bureaucratic Discretion
+Project:  GWAP_9633_2_2024_07
+Last visit: 2026-03-10
+Programs prepared: 2026-03-31
+
+
+TRANSFER-IN
+===============================================================================
+
+Programs (11 new/modified .do files):
+
+  Program                       Change
+  ----------------------------  ------------------------------------------------
+  00_master.do                  Added programs 15-19, updated log path
+  utils.do                      save_summary_stats accepts event_var()
+  11_rob_max_duration.do        Added dec_fluc estimation block
+  13_did_model.do               5 bug fixes + full-sample DiD row + nationality esttab
+  14_balancing.do               Added N + mean dep var, fixed sample reference
+  15_stacking.do                areg -> reghdfe, ${data}/ save path, Sun/Abraham option
+  17_wild_bootstrap.do          NEW: Wild bootstrap via Frisch-Waugh residualization
+  18_placebo_residence.do       NEW: Residence-attack placebo
+  19_descriptive_treatment.do   NEW: Descriptive stats (6 sections)
+  00_attrition_2023.do          NEW: Selective attrition test (2023 snapshot, fixes BKZ→AGS mapping)
+
+
+
+AT THE FDZ
+===============================================================================
+
+Step 1: Setup
+  1. Copy prog/ and data/ from transfer to project directory
+  2. Open 00_master.do -> update line 63: replace YYYYMMDD with today's date
+  3. Check packages:
+       which reghdfe
+       which boottest
+       which unique
+       which eventstudyinteract
+
+Step 2: Run
+  1. Set global test = 1 -> do prog/00_master.do -> scan for r( errors
+  2. If clean: set global test = 0 -> do prog/00_master.do (full run, ~30-60 min)
+  3. After master: do prog/00_attrition_2023.do (separate, not in master)
+
+Step 3: Check logs
+  [ ] 13 log:  "Baseline DiD Results" block present?
+               p_smale/p_sfem distinct?
+               "Nationality-Specific Results" block present?
+  [ ] 15 log:  reghdfe ran without errors?
+               Stacking coefficient ~ main TWFE (-0.009)?
+  [ ] 17 log:  FWL coefficients match full model?
+               Peak bootstrap p < 0.10?
+  [ ] 18 log:  NO significant post-treatment effects?
+               k_event_time diagnostic ok?
+  [ ] 19 log:  Section 0 duplicates == 0?
+               Sample sizes match paper?
+               T-test p > 0.10?
+               All cells >= 3 persons?
+  [ ] 00_attrition_2023 log:
+               Table produced?
+               No extreme outliers?
+
+
+
+TRANSFER-OUT CHECKLIST
+===============================================================================
+
+Must-transfer:
+  15_stacking.log
+  17_wild_bootstrap.log
+  18_placebo_residence.log
+  19_descriptive_treatment.log
+  13_did_model.log
+  00_attrition_2023.log
+  00_attrition_2021.log          
+  06_ppml_specification.log
+
+Tables/figures generated locally from logs -- no .tex/.png transfer needed.

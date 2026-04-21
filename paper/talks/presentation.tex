@@ -1,0 +1,929 @@
+  %% DIW-GC LaTeX Beamer presentation template (requires beamer package)
+%% This Template is still evolving - it might differ in future releases!
+
+\documentclass[aspectratio=169]{beamer}
+\setbeamertemplate{footline}[frame number]
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\usetheme{diwsoep}   
+%\usetheme{Boadilla} 
+% Options:
+%no option = no footline
+%[showfootline=true] = show footline with [shortname], [shorttitle] and GC-Logo
+%[showframenumbers=true] = show footline with [shortname], [shorttitle], framenumbers and GC-Logo
+%[showlogo=true] = show empty footline but with GC-Logo
+%[showlogoonly=true] = show the GC-Logo only
+
+%% These are the outer themes. Try them and choose the one you like.
+%% NOTE: The option "[subsection=false]" is only available in the "smoothbars" outer theme.
+
+%\useoutertheme[subsection=false]{smoothbars}
+%\useoutertheme[subsection=true]{smoothbars}
+%\useoutertheme{shadowdiwgc}
+%\useoutertheme{splitdiwgc}
+%\useoutertheme{shadow}
+
+
+\setbeamerfont{frametitle}{size=\normalsize}
+\setbeamertemplate{frametitle}[default][center]
+\setbeamertemplate{navigation symbols}{}
+
+
+%% Add packages here
+\usepackage{graphicx}
+\usepackage{eurosym}
+\usepackage{booktabs} 
+% Bold Greek symbols in equation
+\usepackage{bm}
+\usepackage{supertabular}
+\usepackage{longtable}
+\usepackage{threeparttable}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{subcaption}
+\usepackage{graphicx}
+%\usepackage{caption} 
+%\usepackage[font=footntesize,labelfont=bf]{caption} 
+\usepackage[font=scriptsize,labelfont=bf]{caption}
+\usepackage{tabularx}
+\usepackage{comment}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows, positioning}
+\usepackage{natbib}
+\newcommand{\sym}[1]{\rlap{#1}} % Define \sym for statistical significance
+\usepackage{hyperref}
+
+\title[SOEP-RV]{Political Violence and Decision-making in Asylum Applications}
+%\subtitle{This is the subtitle of your presentation}
+\author[Tchokni]{Yogam Tchokni}
+\institute[DIW]{SOEP at DIW Berlin}
+\date{\today} 
+
+% Define block and arrow styles
+
+
+\begin{document}
+
+\begin{frame}
+ \centering \titlepage
+\end{frame}
+
+
+\begin{frame}{Motivation}
+
+    % This text appears on both slides
+    The traditional channel for sentiment in the population to affect policy is through politicians that respond to electoral pressure and adjust policy.
+
+    \vspace{0.8em}
+    \hspace{12em}
+    \begin{tikzpicture}
+        \tikzset{
+            > = stealth,
+            solid link/.style = {->, thick}
+        }
+
+        % 1. Place Nodes
+        % Standard nodes (Visible on slide 1 and 2)
+        \node (S) at (0,  1.5) {Sentiment};
+        \node (P) at (-1.5, 0) {Politicians}; % Fixed typo "Policians"
+        \node (L) at (0, -1.5) {Policy};
+
+        % "Bureaucrats" node (Visible ONLY on slide 2 onwards)
+        % <2-> means "Slide 2 until the end"
+        \node<2-> (B) at (1.5, 0) {Bureaucrats};
+
+        % 2. Draw Edges
+        % Standard edges (Visible on slide 1 and 2)
+        \path[solid link] (S) edge (P);
+        \path[solid link] (P) edge (L);
+
+        % Edges for Bureaucrats (Visible ONLY on slide 2 onwards)
+        \path<2->[solid link] (S) edge (B);
+        \path<2->[solid link] (B) edge (L);
+
+    \end{tikzpicture}
+    \vspace{0.5em}
+
+    % This text appears ONLY on slide 2
+    \only<2>{However, "policy implementation in the end comes down to the people that implement them" \citep{lipsky2010street}.}
+    \vfill
+\end{frame}
+
+
+\begin{frame}{Policy responses after right-wing violence}
+    % --- TEXT SECTION ---
+    \textcolor<1>{black}{%
+    \textbf{Applying these concepts to effects of far-right political violence}, evidence shows voting and political rhetoric comply with anti-immigrant pressure following attacks. \citep{sabet2025terrorism,jomni2024terrorist}
+        }
+        
+    \vspace{1em}
+    
+    % --- GRAPH SECTION WITH SIDE LABELS ---
+    \begin{center}
+    \begin{tikzpicture}[
+        > = stealth,
+        thick,
+        alt/.code args={<#1>#2#3}{\alt<#1>{\pgfkeysalso{#2}}{\pgfkeysalso{#3}}},
+        active/.style = {draw=black, text=black, opacity=1, line width=1.2pt},
+        passive/.style = {draw=gray!50, text=gray!58, opacity=0.5, line width=1pt}
+    ]
+        % 1. NODES
+        \node (V) at (0,1.5) {Political Violence};
+        
+        % Politicians (Active on Slide 1 only)
+        \node[alt=<1>{active}{passive}] (P) at (-2, 0) {Politicians};
+        
+        % Bureaucrats (Active on Slide 2 only)
+        \node[alt=<2>{active}{passive}] (B) at (2, 0) {Bureaucrats};
+        
+        % Policy (Always visible label, but connections fade)
+        \node (L) at (0, -1.5) {Outcomes};
+        
+        % 2. EDGES
+        % Top-Down Channel (Left) -> Active on Slide 1
+        \draw[->, alt=<1>{active}{passive}] (V) -- (P);
+        \draw[->, alt=<1>{active}{passive}] (P) -- (L);
+        
+        % Bottom-Up Channel (Right) -> Active on Slide 2
+        \draw[->, alt=<2>{active}{passive}] (V) -- (B);
+        \draw[->, alt=<2>{active}{passive}] (B) -- (L);
+        
+        % 3. SIDE CHANNEL LABELS (vertically centered with graph)
+\node[alt=<1>{text=black, opacity=1}{text=gray!30, opacity=0}, 
+              anchor=east, align=center] 
+              at (-4, 0) {\textbf{Top-Down}\\ \textbf{Channel}};\node[alt=<2>{text=black, opacity=1}{text=gray!30, opacity=0}, 
+              anchor=west, align=center] 
+              at (4, 0) {\textbf{Bottom-Up} \\ \textbf{Channel}};
+        
+    \end{tikzpicture}
+    \end{center}
+    
+    \vspace{1em}
+    
+    \onslide<2>{%
+            {\color{blue} This Paper:} \textbf{Do bureaucrats react to political violence when in possession of discretionary power?}%
+        }
+        \vfill
+\end{frame}
+
+\begin{frame}{Setting}
+
+\textbf{Decision-making in German asylum setting isolates bottom-up channel:}
+\begin{itemize}
+    \item Policy organized at the federal level
+    \item $\Rightarrow$ Local variation in decisions must reflect bureaucratic discretion.
+\end{itemize}
+
+\pause
+\vspace{0.8em}
+
+\textbf{Identification strategy:}
+\begin{itemize}
+    \item Exploit localized shocks: arson attacks against refugee accommodations
+\end{itemize}
+
+\pause
+\vspace{0.8em}
+
+\textbf{Preview of results:}
+\begin{itemize}
+    \item Using data on 250k asylum applications, we find bureaucrats comply with anti-immigrant pressure and reduce approval rates by up to 5 pp.
+\end{itemize}
+
+\end{frame}
+
+
+\begin{frame}{Contribution}
+\vspace{0.5em}
+
+\textbf{1. Decision-makers use discretion despite formal rules}
+\begin{itemize}
+    \item Judges: in-group bias after terrorism, harsher sentences after football losses
+    \item[\scriptsize] {\color{gray}\citep{shayo2011judicial, eren2018emotional}}
+    \item Police: inflammatory campaigns increase targeting of minorities
+    \item[\scriptsize] {\color{gray}\citep{grosjean2023inflammatory}}
+    \item Asylum officers: shipwrecks increase approvals, 9/11 reduced Muslim acceptance
+    \item[\scriptsize] {\color{gray}\citep{emeriau2024victim, brodeur2019terrorism}}
+\end{itemize}
+
+\pause
+\textbf{2. Asylum decisions have lasting consequences}
+\begin{itemize}
+    \item Employment, earnings, crime, well-being outcomes tied to legal status
+    \item[\scriptsize] {\color{gray}\citep{pinotti2017clicking, fasani2021lift}}
+\end{itemize}
+
+\pause
+\textbf{3. Far-right political violence }
+\begin{itemize}
+    \item Far-right political violence induces far-right voting, and polarization.
+    \item[\scriptsize] {\color{gray}\citep{sabet2025terrorism, jomni2024terrorist}}
+\end{itemize}
+
+\end{frame}
+
+
+
+\begin{frame}{Theory}
+
+Arson attacks as treatment that increases the salience of anti-immigrant sentiment and dissatisfaction within parts of society.\\
+\medskip
+I propose two channels through which they influence decision-makers:
+
+\begin{itemize}
+    \item  \textbf{Compliance}  ($\downarrow$ Acceptance Rate):  Attacks could alter officers' perceptions of public opinion, leading to lower approval rates to appease perceived tensions.
+
+    \pause
+    \item  \textbf{Empathy}  ($\uparrow$ Acceptance Rate): As arson attacks represent direct threats to physical well-being of refugees, they can evoke responses of empathy among decision-makers.
+
+\end{itemize}
+
+
+
+    
+\end{frame}
+
+
+
+   
+\begin{frame}{Arson Attacks}
+
+\begin{columns}[T]
+
+    \begin{column}{0.42\textwidth}
+     \vspace{1em}
+        \textbf{Data Source:} Parliamentary interpellations to the German federal government. 
+        
+        
+        $\Rightarrow$  Based on official police reports (BKA), not media coverage.
+
+        \vspace{2em}
+
+        \textbf{Sample:} 245 arson attacks across 129 counties from 2015-2018; 45 of 64 BAMF offices experienced attacks within 25km
+
+        \vspace{0.5em}
+    \end{column}
+        \begin{column}{0.55\textwidth}
+        \begin{figure}
+            \centering
+            \includegraphics[width=\linewidth]{Figures/arson_map.png}
+            \caption{Arson attacks against refugee accommodations}
+            \label{fig:arson_map}
+        \end{figure}
+    \end{column}
+\end{columns}
+
+\end{frame}
+
+
+\begin{frame}{Identification}
+\label{threats}
+\begin{itemize}
+    \item \textbf{Treatment definition:} Arson attack within 25km of BAMF branch office.
+    \vspace{1.5em}
+    \pause
+    \item \textbf{Focus on first attack:} Isolates initial institutional shock and avoids complexities of cumulative exposure.
+    \vspace{1.5em}
+    \pause
+    \item \textbf{Non\,random assignment:} Arson attacks are not randomly distributed. However, within the set of branch\,office counties, balancing tests show no significant differences between treated and untreated units.
+\end{itemize}
+
+\vspace{0.5em}
+\hyperlink{balance}{\beamerbutton{Balance}} \hspace{0.5em}
+\hyperlink{treated_bamf}{\beamerbutton{Treated Counties}}
+
+\end{frame}
+
+\begin{frame}{Data}
+\hypertarget{data_frame}{}
+
+{\color{blue}{Sample}}
+
+\bigskip
+
+Use of Ausländerzentralregister (AZR) which contains universe of foreigners in Germany in 2023. Research data contains a random 20\% sample (which contains 400k refugees).
+
+\medskip
+
+Dataset contains historical records of asylum applications and residence permits.
+
+\medskip
+
+It also contains personal characteristics such as country of origin, gender, age, and schooling.
+
+\hyperlink{sample_desc}{\beamerbutton{Descriptives}}
+
+\end{frame}
+
+
+
+\begin{frame}{Branch Offices and Allocation}
+
+\begin{columns}[T]
+    \begin{column}{0.38\textwidth}
+        \begin{figure}
+            \centering
+            \includegraphics[width=\linewidth]{Presentation/Pictures/bamf_office_locations_simple.png}
+        \end{figure}
+    \end{column}
+    \begin{column}{0.6\textwidth}
+        \vspace{1em}
+        \textbf{Quasi-random allocation:}
+        \vspace{1em}
+        \begin{itemize}
+            \item Refugees randomly allocated to states via EASY system using Königsteiner Schlüssel (population + tax revenue weights)
+            \item Then assigned to municipalities based on housing availability and legally barred to move 
+            \item \cite{jaschke2022scared,aksoy2023first} show no selection on observables.
+            \item Directed to local 64 BAMF branch offices for processing
+        \end{itemize}
+    \end{column}
+\end{columns}
+
+\end{frame}
+
+
+\begin{frame}[t]{Identification using Geographic Separation}
+\hypertarget{syria_policy}{}
+
+\vspace{1em}
+
+64 BAMF branch offices process asylum claims for all 400 German counties. The branch deciding the application is often in a different county from the applicant's residence.
+
+\vspace{1em}
+
+This allows us to disentangle how local hostility affects different actors:
+\begin{itemize}
+    \item \textbf{Shock at branch county}: These shocks presumably influence only the decision-makers, not the applicants
+    \item \textbf{Shock at residence county}: The causal mechanism here is more ambiguous, as hate crimes could affect both decision-makers' judgments and refugees' presentation of their cases
+\end{itemize}
+
+\vspace{1em}
+
+\textbf{Key advantage}: Data contains info on residence of applicants allowing us to control for differential behaviour by place of residence
+
+\end{frame}
+
+
+\begin{frame}{Protection outcomes}
+
+Applicants can be awarded the following protections: \\
+        \vspace{0.5em}
+        \textbf{Full protective status} (3-yr, family reunification)
+        \begin{itemize}
+            \item \textit{Asylum (Art.\ 16a GG)}: Political persecution by state actors {\color{gray} Rare: less than 3\%}
+            \item \textit{Refugee status (Geneva)}: Persecution due to race, religion, nationality, political opinion, social group. {\color{gray} Commonly: Syria, Eritrea, Iraq}
+        \end{itemize}
+        \vspace{0.5em}
+        \textbf{Partial protection} (1-yr renewable)
+        \begin{itemize} 
+            \item \textit{Subsidiary}: Serious harm but no individual persecution (2-yr wait for reunification)
+            \item \textit{Deportation ban}: Risk of inhumane treatment (restricted rights)
+        \end{itemize}
+
+        \vspace{1em}
+
+{\color{blue}\textbf{Decision-making}} is made by immigration officer based on a personal 1:1 interview with applicants and documentary evidence. 
+\end{frame}
+
+
+\begin{frame}{Background on Asylum Application Process}
+\begin{figure}
+    \centering
+    \includegraphics[width=0.7\linewidth]{Presentation/Pictures/bamf_process_1.pdf}
+    \label{fig:enter-label}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Background on Asylum Application Process}
+\begin{figure}
+    \centering
+    \includegraphics[width=0.7\linewidth]{Presentation/Pictures/bamf_process_2.pdf}
+    \label{fig:enter-label}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Application Process Cases}
+\begin{figure}[htbp]
+\centering
+
+\noindent
+\begin{minipage}{\linewidth}
+\raggedright
+\text{(a) Case A: Observed Acceptance}\\[0.5em]
+\includegraphics[width = 0.9\linewidth]{Figures/diagrams/application_case_1.pdf}
+\end{minipage}
+
+\vspace{1em}
+
+\noindent
+\begin{minipage}{\linewidth}
+\raggedright
+\text{(b) Case B: Observed Rejection}\\[0.5em]
+\includegraphics[width = 0.9  \linewidth]{Figures/diagrams/application_case_2.pdf}
+\end{minipage}
+
+\vspace{1em}
+
+\noindent
+\begin{minipage}{\linewidth}
+\raggedright
+\text{(c) Case C: Appeals Outcome}\\[0.5em]
+\includegraphics[width =  0.9 \linewidth]{Figures/diagrams/application_case_3.pdf}
+\end{minipage}
+
+\caption{Data Observability in Asylum Decision Processes}
+\label{fig:asylum_cases}
+\end{figure}
+
+\end{frame}
+
+
+
+
+
+
+
+
+
+\begin{frame}{Identification Strategy}
+
+\begin{itemize}
+    \item \textbf{Person $\times$ period panel}: Expand each application into monthly observations from submission until decision (up to 12 months).
+
+    \vspace{0.3em}
+
+    \item \textbf{Risk set}: Each month, estimation uses only pending applications (not yet decided). Analogous to discrete-time hazard model.
+
+    \vspace{0.3em}
+
+    \item \textbf{Outcome}: $Y_{irdt} = 1$ if applicant $i$ is approved in month $t$, 0 if still pending.
+\end{itemize}
+
+\pause
+\small
+$$Y_{irdt} = \sum_{k \neq -1} \beta_k \cdot \mathbf{1}(t - T_{d} = k) + \gamma_r + \gamma_d + \delta_{t, \tau, n} + X_{i} \Gamma$$
+\normalsize
+
+\vspace{0.3em}
+\footnotesize
+\begin{itemize}
+    \item $\beta_k$: Effect at event time $k$ (months relative to first attack $T_d$); $k=-1$ is reference
+    \item $\gamma_r, \gamma_d$: Residence county and branch office FE
+    \item $\delta_{t, \tau, n}$: Calendar month $\times$ months since application $\times$ nationality FE
+    \item $X_i$: Individual controls (gender, family status, birth year, minor status)
+\end{itemize}
+
+\hyperlink{treated_bamf}{\beamerbutton{Treated Counties}}
+
+\end{frame}
+
+\begin{frame}{Application Process Cases}
+\begin{figure}[htbp]
+\includegraphics[width =  0.85 \linewidth]{Figures/diagrams/Identification.png}
+
+\end{figure}
+\begin{itemize}
+
+   \item \cite{emeriau2024victim} indicates that the interview date is the moment where discretionary power of immigration officers is highest.
+   \item Treatment effects at interview date are delayed by processing time.
+\end{itemize}
+
+\end{frame}
+
+
+
+\begin{frame}{Event study results with never-treated as controls}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.65\linewidth]{Figures/event_study/fig_event_study_acce_nevertreated.png}
+    \caption{Full Protection}
+    \label{fig:evt_full}
+\end{figure}
+
+
+
+\footnotesize
+\begin{itemize}
+    \item Decrease in approval probability 6--9 months after arson attack near immigration office
+    \item Delay before effects appear consistent with timing between interview and decision
+\end{itemize}
+
+\vspace{0.3em}
+\hyperlink{time_to_decision}{\beamerbutton{Interview-Decision Timing}}
+
+\end{frame}
+
+
+\begin{frame}{Event study results with not-yet-treated as controls}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.65\linewidth]{Figures/event_study/fig_event_study_acce_notyet.png}
+    \caption{Any Protection}
+    \label{fig:evt_acce}
+\end{figure}
+
+
+\footnotesize
+\begin{itemize}
+    \item Decrease in approval probability 6--9 months after arson attack near immigration office
+    \item Effects return to baseline by 12 months post-attack
+\end{itemize}
+
+\end{frame}
+
+
+
+
+
+
+
+
+
+
+\begin{frame}{Robustness Checks}
+
+\begin{itemize}
+    \item \textbf{Alternative distance thresholds}
+    \begin{itemize}
+        \item Same county as BAMF office
+        \item Within 10km radius
+        \item Within 25km radius (baseline)
+    \end{itemize}
+    \vspace{0.5em}
+    Effects similar in magnitude for smaller thresholds but less precisely estimated.
+
+    \pause
+    \vspace{1em}
+
+    \item \textbf{Alternative timeframes}
+    \begin{itemize}
+        \item Restrict sample to decisions up to 2016, 2017, 2018
+        \item Consistent patterns across varying timeframes
+    \end{itemize}
+
+    \pause
+    \vspace{1em}
+
+    \item \textbf{Excluding co-located applicants}
+    \begin{itemize}
+        \item Exclude individuals residing in same county as immigration office
+        \item Results unchanged --- effects stem from decision-maker behavior
+    \end{itemize}
+\end{itemize}
+
+\end{frame}
+
+
+\begin{frame}{Mechanism: News Coverage (Preliminary)}
+
+Interaction with total readership of newspapers that reported on attacks.
+
+\vspace{0.5em}
+\small
+\begin{table}[]
+\centering
+\begin{tabular}{l@{\hskip 2em}c@{\hskip 2em}cc}
+\toprule
+ & (1) & \multicolumn{2}{c}{(2)} \\
+ \cmidrule(lr){2-2} \cmidrule(lr){3-4}
+Months relative to attack & \textit{Arson} & \textit{Arson} & \textit{Arson} $\times$ \textit{News} \\
+\midrule
+\textit{Pre-treatment} \\[0.2em]
+\quad $[-6, -1]$ & $(.)$ & $(.)$ & $(.)$ \\[0.5em]
+\textit{Post-treatment} \\[0.2em]
+\quad $[0, 2]$ & $(.)$ & $(.)$ & $(.)$ \\[0.5em]
+\quad $[3, 5]$ & $(-)$ & $(.)$ & $(.)$ \\[0.5em]
+\quad $[6, 8]$ & $(-)$\sym{***} & $(.)$ & $(-)$\sym{***} \\[0.5em]
+\quad $[9, 11]$ & $(-)$\sym{**} & $(.)$ & $(-)$\sym{**} \\
+\bottomrule
+\end{tabular}
+\end{table}
+\normalsize
+
+\begin{itemize}
+    \item Base effect of arson becomes insignificant when interacted with news coverage
+    \item Negative interaction: higher readership amplifies the effect of attacks
+\end{itemize}
+
+\end{frame}
+
+
+\begin{frame}{Mechanism: Severity of Attack (Preliminary)}
+
+Interaction with severity of attack (aggravated arson vs.\ simple arson).
+
+\vspace{0.5em}
+\small
+\begin{table}[]
+\centering
+\begin{tabular}{l@{\hskip 2em}c@{\hskip 2em}cc}
+\toprule
+ & (1) & \multicolumn{2}{c}{(2)} \\
+ \cmidrule(lr){2-2} \cmidrule(lr){3-4}
+Months relative to attack & \textit{Arson} & \textit{Arson} & \textit{Arson} $\times$ \textit{Heavy} \\
+\midrule
+\textit{Pre-treatment} \\[0.2em]
+\quad $[-6, -1]$ & $(.)$ & $(.)$ & $(.)$ \\[0.5em]
+\textit{Post-treatment} \\[0.2em]
+\quad $[0, 2]$ & $(.)$ & $(.)$ & $(.)$ \\[0.5em]
+\quad $[3, 5]$ & $(-)$ & $(-)$ & $(.)$ \\[0.5em]
+\quad $[6, 8]$ & $(-)$\sym{***} & $(-)$\sym{***} & $(.)$ \\[0.5em]
+\quad $[9, 11]$ & $(-)$\sym{**} & $(-)$\sym{**} & $(+)$\sym{*} \\
+\bottomrule
+\end{tabular}
+\end{table}
+\normalsize
+
+
+\begin{itemize}
+    \item Positive interaction: heavy attacks dampen the negative effect at longer horizons      \item For more severe attacks the empathy effect may dominate.
+\end{itemize}
+
+\end{frame}
+
+
+
+
+
+%------------------------------------------------------------------
+
+
+
+
+\begin{frame}{Outlook}
+
+\begin{itemize}
+    \item \textbf{News coverage mechanism}: Use data on media coverage to instrument for information channel.
+    \vspace{1em}
+    \item \textbf{Heterogeneity}: Explore variation by local political context and applicant characteristics.
+\end{itemize}
+
+\vspace{0.5em}
+\hyperlink{appeals}{\beamerbutton{Appeals Duration}} \hspace{0.5em}
+\hyperlink{news_dag}{\beamerbutton{News DAG}}
+
+\end{frame}
+
+
+
+\appendix
+\begin{frame}
+\centering
+\large
+\textcolor{blue}{Appendix}
+    
+\end{frame}
+
+\begin{frame}{Mechanism: Instrumenting the Information Channel (WIP)}
+\hypertarget{news}{}
+
+\begin{itemize}
+    \item \textbf{Data}. GDELT daily counts of online news articles (\(\approx\!40\) million German webpages, 2015-2020; keyword matches only).
+    \vspace{0.5em}
+    \item Replace lagged attacks $arson_{it-1}$ with lagged media coverage of attacks 
+    $$news_{it-1} := \text{Number of news reports about attacks in county i, in time t} $$
+
+    \item Exogenous variation in media coverage comes from the national ``crowding‑out'' shock $C_t$ (see \hyperlink{dag_news}{\beamerbutton{DAG}}):
+    \vspace{0.5em}
+    \[
+        news_{it} = \pi\,C_t D_{it} + \gamma_t  + \gamma_i + u_{it}
+    \]
+    \vspace{0.3em}
+    \scriptsize where $D_{it}$ = attack indicator, $C_t$ = national news crowding-out, $\gamma_t$/$\gamma_i$ = time/county FE \normalsize
+        \vspace{0.5em}
+    \item \textbf{Identification}. Valid instrument for $news_{it}$ given \(\mathbb{E}_t[C_t D_{it}]=0\) 
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}{ Identifying Appeals }
+\hypertarget{appeals}{}
+
+\begin{figure}[h!]
+\centering
+\begin{minipage}{0.49\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{Figures/fig_dur_syria_dec.png}
+    \caption{Durations for full protection (Syrians)}
+    \label{fig:evt_bamf_syria}
+\end{minipage}%
+\hfill
+\scriptsize
+\begin{minipage}{0.49\textwidth}
+
+    \centering
+    \includegraphics[width=\linewidth]{Figures/fig_dur_syria_subs.png}
+     \caption{Durations for subsidiary protection (Syrians)}
+    \label{fig:evt_kreis_syria}
+\end{minipage}
+
+\end{figure}
+\small
+   \begin{itemize}
+    \item Successful application durations increase at tails when approval rates drop.
+    \item Given appeal, we can approximate original decision and appeal outcome.
+    \item External data is available on number of appeals and average time for appeal.
+
+\end{itemize}
+\end{frame}
+
+
+
+\begin{frame}{Time to Decision}
+\hypertarget{time_to_decision}{}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.65\linewidth]{Presentation/Pictures/interview_to_decision.pdf}
+    \caption{Months between Interview and Decision}
+    \label{fig:enter-label}
+\end{figure}
+\small
+   \begin{itemize}
+    \item The time between interview and decision is the time during which the decision-making process occurs
+    \item Average duration between interview and decision is always smaller than 6 months for most countries
+\end{itemize}
+\hyperlink{evt_full}{\beamerbutton{Back}}
+\end{frame}
+
+
+
+
+\begin{frame}{Syria Policy Change Descriptives}
+\hypertarget{syria_desc}{}
+
+\begin{figure}[h!]
+\centering
+\centering
+\includegraphics[width=0.7\linewidth]{Figures/fig_desc_syria_dec.png}
+\caption{Syria Decisions over time}
+\label{fig:evt_bamf_syria}
+
+\hyperlink{syria_policy}{\beamerbutton{Back}}
+\end{figure}
+\end{frame}
+
+
+\begin{frame}{Descriptives}
+\hypertarget{sample_desc}{}
+
+\begin{table}[]
+
+\centering
+\begin{tabularx}{0.8\textwidth}{@{\extracolsep{\fill}}lccccc}
+    \hline
+    Variable & Mean & SD & Min & Max & N \\
+    \hline
+    \textbf{Demographics}\\
+    Male & 0.67 & 0.47 & 0 & 1 & 173,126 \\
+    Female & 0.33 & 0.47 & 0 & 1 & 173,126 \\
+    Other & 0.00 & 0.02 & 0 & 1 & 173,126 \\
+    Age & 28.17 & 11.68 & 5 & 96 & 173,118 \\
+    Under-18 & 0.17 & 0.37 & 0 & 1 & 173,126 \\
+    Muslim-majority country & 0.63 & 0.48 & 0 & 1 & 173,126 \\
+    \\
+    \textbf{Application outcomes}\\
+    Accepted & 0.58 & 0.49 & 0 & 1 & 173,126 \\
+    - Subsidiary protection & 0.31 & 0.71 & 0 & 1 & 173,126 \\
+    - Refugee status & 0.67 & 1.02 & 0 & 1 & 173,126 \\
+    - Asylum & 0.02 & 0.16 & 0 & 1 & 173,126 \\
+    \hline
+\end{tabularx} 
+
+\end{table}
+\hyperlink{data_frame}{\beamerbutton{Back}}
+\end{frame}
+
+
+
+\begin{frame}{Syria Policy Change Event Study}
+\hypertarget{syria_evt}{}
+
+\begin{figure}[h!]
+\centering
+\begin{minipage}{0.49\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{Figures/fig_reg_bamf_syria.png}
+    \caption{Far-right vote share at BAMF county}
+    \label{fig:evt_bamf_syria}
+\end{minipage}%
+\hfill
+\scriptsize
+\begin{minipage}{0.49\textwidth}
+
+    \centering
+    \includegraphics[width=\linewidth]{Figures/fig_reg_kreis_syria.png}
+    \caption{Far-right vote share at Residence}
+    \label{fig:evt_kreis_syria}
+\end{minipage}
+\hyperlink{syria_reg}{\beamerbutton{Back}}
+\end{figure}
+\end{frame}
+
+
+
+\begin{frame}{Suggestive Evidence}
+\hypertarget{afd_corr}{}
+
+\scriptsize
+\begin{table}[]
+    \centering
+    \input{Tables/tbl_afd}
+    \caption{Arson attacks}
+    \label{tab:my_label}
+\end{table}
+\normalsize
+\begin{itemize}
+    \item Approval rates in immigration offices are aligned with local preferences for immigration, a 10\% vote share for the AfD reduces the approval rate by 1 pp.
+    \item Given preferences at the immigration office county, anti-immigrant sentiment of the residence county does not seem to have a relevant effect
+\end{itemize}
+\hyperlink{syria_reg}{\beamerbutton{Back}}
+\end{frame}
+
+
+\begin{frame}{BAMF Counties with Arson Attacks}
+\hypertarget{treated_bamf}{}
+
+\begin{table}[]
+    \centering
+    \input{Tables/tbl_treated_bamf}
+    \caption{Counties with branch office and arson attack}
+    \label{tab:treated_bamf}
+\end{table}
+\hyperlink{threats}{\beamerbutton{Back}}
+\end{frame}
+
+
+
+
+\begin{frame}{Selectivity of arson attacks }
+\hypertarget{balance}{}
+
+\begin{figure}[h!]
+\centering
+\begin{minipage}{0.49\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{Figures/fig_balance_bamf.png}
+    \caption{Subset of BAMF Counties}
+    \label{fig:evt_bamf_syria}
+\end{minipage}%
+\hfill
+\scriptsize
+\begin{minipage}{0.49\textwidth}
+
+    \centering
+    \includegraphics[width=\linewidth]{Figures/fig_balance_all.png}
+    \caption{All counties}
+    \label{fig:evt_kreis_syria}
+\end{minipage}
+\hyperlink{threats}{\beamerbutton{Back}}
+\end{figure}
+\end{frame}
+
+
+
+
+\begin{frame}{Isolating the information channel}
+\hypertarget{news_dag}{}
+\textbf{Instrument: "crowd-out" by a national story ($C$).}
+
+\begin{itemize}
+  \item \textbf{Open path carrying identification}:  $C \!\rightarrow\! N \!\rightarrow\! Y$.
+  \item Result identifies $\beta_{\text{info}}$: effect of news coverage on asylum decisions.
+\end{itemize}
+
+\begin{center}
+\tikzset{
+    > = stealth,
+    dashed link/.style = {arrows = ->, dashed, opacity=.45},
+    solid link/.style  = {arrows = ->}
+}
+\tikz{
+    \node (S0) at (0,2) {$S$ (Sentiment)};
+    \node (A0) at (-2,0)   {$A$ (Arson)};
+    \node (N0) at (0,0)   {$N$ (News)};
+    \node (C)  at (0,-1.5)  {$C$ (Crowd-out)};
+    \node (Y1) at (2,0)    {$Y$ (Decision)};
+
+    % data-generating process -----------------------------------
+    \path[dashed link]  (S0) edge (Y1);
+    \path[dashed link] (S0) edge (N0);   % blocked in IV
+    \path[dashed link]  (S0) edge (A0);
+    \path[dashed link]  (A0) edge (N0);
+    \path[solid link]  (N0) edge (Y1);
+    \path[solid link]  (C)  edge (N0);
+}
+\end{center}
+
+\hyperlink{news}{\beamerbutton{Back}}
+\end{frame}
+
+
+\begin{frame}{References}
+    \bibliographystyle{apalike}  % You can also use 'apalike', 'abbrvnat', etc.
+    \bibliography{library}  % Link to the .bib file
+\end{frame}
+
+
+\end{document}

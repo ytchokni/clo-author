@@ -1,0 +1,80 @@
+Beschreibung der Transfer-Dateien
+FDZ-Aktenzeichen: GWAP_9633_2_2024_07
+Bearbeitet von: Yogam Tchokni
+
+
+EXTERNE DATEN
+================================================================================
+
+bkz_ags_crosswalk_azr.csv — BKZ-AGS-Zuordnung aus dem AZR
+
+  Inhalt: Zuordnung von BAMF-Behördenkennzeichen (BKZ) zu amtlichen
+  Gemeindeschlüsseln (AGS), basierend auf den im AZR selbst hinterlegten
+  Zuordnungen (nicht geocodiert). 2.047 BKZ-Codes.
+
+  Variablen: bkz, bkz_name, ags_azr, ags_name
+
+  Quelle: Eigene Extraktion aus dem AZR-Testdatensatz 2023 (Modul M,
+  Variable zm_mb und zugehörige AGS-Information).
+
+  Begründung: Wird für den Selektiven-Attrition-Test benötigt
+  (00_attrition_2023.do). Die bei früheren Analysen verwendete geocodierte
+  Zuordnung (bkz_info.csv) führte zu fehlerhaften Zuordnungen bei
+  Stadt-/Landkreis-Paaren. Die AZR-eigene Zuordnung vermeidet diese Fehler.
+
+  Aggregationsebene: BKZ × AGS (Behördenebene).
+  Keine Einzeldaten oder personenbezogenen Daten enthalten.
+
+
+PROGRAMMDATEIEN
+================================================================================
+
+Aktualisierte Programme (ersetzen vorhandene Versionen):
+
+  00_master.do                  Master-Datei, ruft alle Programme auf.
+                                Neu: Programme 15, 17–19 hinzugefügt.
+
+  utils.do                      Hilfsprogramme (create_event_dummies,
+                                save_summary_stats). Neu: event_var() Option.
+
+  11_rob_max_duration.do        Robustness: alternative Zensierungszeitpunkte.
+                                Neu: dec_fluc Schätzung hinzugefügt.
+
+  13_did_model.do               Difference-in-Differences mit Teilstichproben.
+                                Fehlerbehebungen: s_far17 Variable, eststo
+                                Namenstrunkierung, Standardisierung (sd statt
+                                mean), fehlende esttab-Ausgaben ergänzt.
+
+  14_balancing.do               Balancierungstests vor Behandlung.
+                                Neu: N und Mittelwert der abhängigen Variable.
+
+  15_stacking.do                Baker et al. (2022) Stacking-Schätzer.
+                                Fix: areg durch reghdfe ersetzt.
+                                Neu: optionaler Sun/Abraham (2021) Schätzer.
+
+Neue Programme:
+
+  17_wild_bootstrap.do          Wild Cluster Bootstrap (Roodman et al. 2019).
+                                Frisch-Waugh-Lovell Residualisierung für
+                                Kompatibilität mit mehrdimensionalen FE.
+
+  18_placebo_residence.do       Placebo-Test: Behandlung am Wohnort statt
+                                an der BAMF-Außenstelle. Erwartet: kein Effekt.
+
+  19_descriptive_treatment.do   Deskriptive Statistiken: Stichprobenaufbau,
+                                Vergleich behandelter/unbehandelter Stellen,
+                                Nationalitäten, monatliche Anerkennungsraten,
+                                bedingte Fallzahlen, Kontrollgruppenzusammen-
+                                setzung über Zeit.
+
+  00_attrition_2023.do          Selektive Attrition: Kreisvergleich 2023/2021.
+                                Nutzt bkz_ags_crosswalk_azr.csv (nicht die
+                                geocodierte bkz_info.csv).
+                                Separat auszuführen (nicht im Master).
+
+
+SONSTIGE DATEIEN
+================================================================================
+
+  Arbeitsplan.txt              Arbeitsplan für den Gastaufenthalt.
+  Beschreibung.txt              Diese Datei.

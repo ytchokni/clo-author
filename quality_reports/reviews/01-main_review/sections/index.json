@@ -1,0 +1,57 @@
+[
+  {
+    "file": "00_chunk.md",
+    "heading": "Chunk 1: \\documentclass[12pt, a4paper]{article}",
+    "chars": 7516
+  },
+  {
+    "file": "01_chunk.md",
+    "heading": "Chunk 2: % [WHY THIS SETTING]",
+    "chars": 7702
+  },
+  {
+    "file": "02_chunk.md",
+    "heading": "Chunk 3: %===========================================================",
+    "chars": 7817
+  },
+  {
+    "file": "03_chunk.md",
+    "heading": "Chunk 4: % [INTERVIEW PROCESS]",
+    "chars": 7646
+  },
+  {
+    "file": "04_chunk.md",
+    "heading": "Chunk 5: Data quality considerations: The interpellation data have se",
+    "chars": 7013
+  },
+  {
+    "file": "05_chunk.md",
+    "heading": "Chunk 6: \\paragraph{Sample Restrictions and Identifying Assumption.} ",
+    "chars": 7428
+  },
+  {
+    "file": "06_chunk.md",
+    "heading": "Chunk 7: The final consideration involves data retention policies. Re",
+    "chars": 7777
+  },
+  {
+    "file": "07_chunk.md",
+    "heading": "Chunk 8: Table~\\ref{tab:event_study} reports the corresponding point ",
+    "chars": 7860
+  },
+  {
+    "file": "08_chunk.md",
+    "heading": "Chunk 9: \\begin{figure}[htbp]",
+    "chars": 7237
+  },
+  {
+    "file": "09_chunk.md",
+    "heading": "Chunk 10: Several limitations warrant emphasis. The administrative dat",
+    "chars": 7271
+  },
+  {
+    "file": "10_chunk.md",
+    "heading": "Chunk 11: \\begin{table}[httb!]",
+    "chars": 7300
+  }
+]

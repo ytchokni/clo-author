@@ -1,0 +1,55 @@
+// Dieses Dokument wurde durch das BAMF-FDZ hinsichtlich stat. Geheimhaltung geprüft. Es wurden keine Änderungen vorgenommen \
+
+1. Identify applications where state of application and state of residence are different
+
+- Appears in 10% of cases will be excluded as special procedure
+
+2. Identify abschiebungsverbot and delay between title and asylstatus
+- Can be substantial e.g. 8 months
+
+3. Quantify missings in as status use ane title
+- Inconsequential amount, maybe 5k total 2%
+
+5. Was ist ane_title 2025 vorübergehender Schutz
+
+
+6. Fragen was BAMF inaktive AS ist
+
+- Patrick will get back to me
+
+7. Create country groupings
+- Find policy changes for bamf for different countries that are relevant
+
+9 These are missing from treatment
+
+99057. BAMF-Aussenst. Neustadt
+9069. BAMF AS: Sigmaringen 
+
+10. PC Specification
+
+RAM 16 GB
+Processor Intel Core i5-9400 CPU 2.90 GHZ
+
+11. Differential Einbürgerungen AZR Voll
+
+arson -> higher einbürgerung -> lower approval rate
+
+why would arson affect differentially pre and post decision
+
+12. How to interpret loglog
+
+13. When do we expect to see an effect, how long between interview decision and azr entry
+
+14. Maybe repeat make bkz mapping more granular to gemeinde especially when multiple bkz of same type in same county
+	-> reduces sample of same_county
+
+15. Check presentation for BAMF AZR Konferenz
+
+16. Should i be interacting event dummies with time since application
+
+17. Continuous time hazard?
+
+18. Could restrict to only show approved if from same branch
+
+
+19 How to manage event window

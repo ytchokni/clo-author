@@ -1,0 +1,364 @@
+year,ags,gen,headcount,anker,ankunftszentrum,entscheidungszentrum,group_4,group_5,group_6
+2017.0,1002,Kiel,12.0,0,0,0,1,0,0
+2017.0,1004,Neumünster,12.0,0,0,0,1,0,0
+2017.0,1058,Rendsburg-Eckernförde,14.0,0,0,0,1,0,0
+2017.0,1060,Segeberg,21.0,0,0,0,1,0,0
+2017.0,1061,Steinburg,18.0,0,0,0,1,0,0
+2017.0,2000,Hamburg,114.0,0,0,0,1,0,0
+2017.0,3101,Braunschweig,44.0,0,0,0,0,1,0
+2017.0,3358,Heidekreis,32.0,0,0,0,0,1,0
+2017.0,3403,Oldenburg (Oldb),38.0,0,0,0,0,1,0
+2017.0,3459,Osnabrück,47.0,0,0,0,0,1,0
+2017.0,4011,Bremen,25.0,0,0,0,0,1,0
+2017.0,5111,Düsseldorf,122.0,0,0,0,0,1,0
+2017.0,5113,Essen,28.0,0,0,0,0,1,0
+2017.0,5116,Mönchengladbach,30.0,0,0,0,0,1,0
+2017.0,5314,Bonn,109.0,0,0,0,0,1,1
+2017.0,5315,Köln,7.0,0,0,0,0,1,0
+2017.0,5515,Münster,73.0,0,0,0,0,1,0
+2017.0,5711,Bielefeld,84.0,0,0,0,0,1,0
+2017.0,5913,Dortmund,165.0,0,0,0,0,3,0
+2017.0,5970,Siegen-Wittgenstein,6.0,0,0,0,0,1,0
+2017.0,6412,Frankfurt am Main,167.0,0,0,0,0,1,1
+2017.0,6440,Wetteraukreis,46.0,False,False,False,0,2,0
+2017.0,6531,Gießen,675.0,False,True,False,0,2,0
+2017.0,7141,Rhein-Lahn-Kreis,17.0,0,0,0,0,0,1
+2017.0,7211,Trier,65.0,0,0,0,0,0,2
+2017.0,7232,Eifelkreis Bitburg-Prüm,5.0,0,0,0,0,1,0
+2017.0,7235,Trier-Saarburg,10.0,0,0,0,0,0,1
+2017.0,7316,Neustadt an der Weinstraße,15.0,0,0,0,0,1,0
+2017.0,7336,Kusel,7.0,0,0,0,0,0,1
+2017.0,7339,Mainz-Bingen,9.0,0,0,0,0,0,1
+2017.0,8136,Ostalbkreis,21.0,0,0,0,0,0,1
+2017.0,8212,Karlsruhe,100.0,0,0,0,0,0,2
+2017.0,8221,Heidelberg,74.0,0,0,0,0,0,1
+2017.0,8222,Mannheim,78.0,False,False,True,0,0,1
+2017.0,8311,Freiburg im Breisgau,31.0,0,0,0,0,0,1
+2017.0,8415,Reutlingen,19.0,0,0,0,0,0,2
+2017.0,8437,Sigmaringen,18.0,0,0,0,0,0,1
+2017.0,9162,München,153.0,0,0,0,0,0,1
+2017.0,9163,Rosenheim,0.0,0,0,0,0,0,1
+2017.0,9172,Berchtesgadener Land,0.0,0,0,0,0,0,1
+2017.0,9177,Erding,0.0,0,0,0,0,0,1
+2017.0,9186,Pfaffenhofen a.d.Ilm,10.0,0,0,0,0,0,1
+2017.0,9262,Passau,1.0,0,0,0,0,0,1
+2017.0,9271,Deggendorf,24.0,0,0,0,0,0,1
+2017.0,9362,Regensburg,33.0,0,0,0,0,0,1
+2017.0,9461,Bamberg,62.0,0,0,0,0,0,1
+2017.0,9564,Nürnberg,218.0,0,0,2,0,0,2
+2017.0,9573,Fürth,105.0,0,0,0,0,0,1
+2017.0,9662,Schweinfurt,29.0,0,0,0,0,0,1
+2017.0,9761,Augsburg,30.0,0,0,0,0,0,1
+2017.0,10041,Regionalverband Saarbrücken,5.0,0,0,0,0,0,1
+2017.0,10044,Saarlouis,27.0,0,0,0,0,0,1
+2017.0,11000,Berlin,152.0,False,False,True,0,0,1
+2017.0,12067,Oder-Spree,56.0,0,0,0,2,0,0
+2017.0,13004,Schwerin,17.0,0,0,0,1,0,0
+2017.0,13071,Mecklenburgische Seenplatte,25.0,0,0,0,0,1,0
+2017.0,13076,Ludwigslust-Parchim,21.0,0,0,0,1,0,0
+2017.0,14511,Chemnitz,74.0,0,0,0,0,0,1
+2017.0,14612,Dresden,31.0,0,0,0,0,0,1
+2017.0,14713,Leipzig,39.0,0,0,0,0,0,1
+2017.0,15085,Harz,62.0,0,0,0,0,0,2
+2017.0,16054,Suhl,31.0,0,0,0,0,0,1
+2017.0,16064,Unstrut-Hainich-Kreis,9.0,0,0,0,0,0,1
+2017.0,16074,Saale-Holzland-Kreis,32.0,0,0,0,0,0,1
+2018.0,1002,Kiel,19.0,0,0,0,1,0,0
+2018.0,1004,Neumünster,15.0,0,0,0,1,0,0
+2018.0,1058,Rendsburg-Eckernförde,13.0,0,0,0,1,0,0
+2018.0,1060,Segeberg,22.0,0,0,0,1,0,0
+2018.0,1061,Steinburg,11.0,0,0,0,1,0,0
+2018.0,2000,Hamburg,46.0,0,0,0,1,0,0
+2018.0,3101,Braunschweig,33.0,0,0,0,0,1,0
+2018.0,3358,Heidekreis,29.0,0,0,0,0,1,0
+2018.0,3403,Oldenburg (Oldb),38.0,0,0,0,0,1,0
+2018.0,3459,Osnabrück,40.0,0,0,0,0,1,0
+2018.0,4011,Bremen,22.0,0,0,0,0,1,0
+2018.0,5111,Düsseldorf,97.0,0,0,0,0,1,0
+2018.0,5113,Essen,22.0,0,0,0,0,1,0
+2018.0,5116,Mönchengladbach,29.0,0,0,0,0,1,0
+2018.0,5314,Bonn,80.0,0,0,0,0,1,1
+2018.0,5315,Köln,12.0,0,0,0,0,1,0
+2018.0,5515,Münster,72.0,0,0,0,0,1,0
+2018.0,5711,Bielefeld,82.0,0,0,0,0,1,0
+2018.0,5913,Dortmund,127.0,0,0,0,0,3,0
+2018.0,6412,Frankfurt am Main,126.0,0,0,0,0,1,1
+2018.0,6440,Wetteraukreis,13.0,0,0,0,0,1,0
+2018.0,6531,Gießen,169.0,0,0,0,0,1,0
+2018.0,7141,Rhein-Lahn-Kreis,16.0,0,0,0,0,0,1
+2018.0,7211,Trier,67.0,0,0,0,0,0,2
+2018.0,7235,Trier-Saarburg,5.0,0,0,0,0,0,1
+2018.0,7316,Neustadt an der Weinstraße,16.0,0,0,0,0,1,0
+2018.0,7336,Kusel,5.0,0,0,0,0,0,1
+2018.0,7339,Mainz-Bingen,9.0,0,0,0,0,0,1
+2018.0,8136,Ostalbkreis,19.0,0,0,0,0,0,1
+2018.0,8212,Karlsruhe,76.0,0,0,0,0,0,2
+2018.0,8221,Heidelberg,55.0,0,0,0,0,0,1
+2018.0,8222,Mannheim,19.0,False,False,True,0,0,1
+2018.0,8311,Freiburg im Breisgau,24.0,0,0,0,0,0,1
+2018.0,8415,Reutlingen,16.0,0,0,0,0,0,2
+2018.0,8437,Sigmaringen,16.0,0,0,0,0,0,1
+2018.0,9162,München,123.0,0,0,0,0,0,1
+2018.0,9163,Rosenheim,0.0,0,0,0,0,0,1
+2018.0,9172,Berchtesgadener Land,0.0,0,0,0,0,0,1
+2018.0,9177,Erding,0.0,0,0,0,0,0,1
+2018.0,9186,Pfaffenhofen a.d.Ilm,10.0,0,0,0,0,0,1
+2018.0,9262,Passau,0.0,0,0,0,0,0,1
+2018.0,9271,Deggendorf,23.0,0,0,0,0,0,1
+2018.0,9362,Regensburg,37.0,0,0,0,0,0,1
+2018.0,9461,Bamberg,33.0,0,0,0,0,0,1
+2018.0,9564,Nürnberg,71.0,0,0,2,0,0,2
+2018.0,9573,Fürth,87.0,0,0,0,0,0,1
+2018.0,9662,Schweinfurt,26.0,0,0,0,0,0,1
+2018.0,9761,Augsburg,22.0,0,0,0,0,0,1
+2018.0,10041,Regionalverband Saarbrücken,7.0,0,0,0,0,0,1
+2018.0,10044,Saarlouis,18.0,0,0,0,0,0,1
+2018.0,11000,Berlin,212.0,False,False,True,2,0,1
+2018.0,12067,Oder-Spree,46.0,0,0,0,2,0,0
+2018.0,13004,Schwerin,14.0,0,0,0,1,0,0
+2018.0,13071,Mecklenburgische Seenplatte,22.0,0,0,0,0,1,0
+2018.0,13076,Ludwigslust-Parchim,19.0,0,0,0,1,0,0
+2018.0,14511,Chemnitz,37.0,0,0,0,0,0,1
+2018.0,14612,Dresden,22.0,0,0,0,0,0,1
+2018.0,14713,Leipzig,25.0,0,0,0,0,0,1
+2018.0,15085,Harz,59.0,0,0,0,0,0,1
+2018.0,16054,Suhl,24.0,0,0,0,0,0,1
+2018.0,16064,Unstrut-Hainich-Kreis,9.0,0,0,0,0,0,1
+2018.0,16074,Saale-Holzland-Kreis,17.0,0,0,0,0,0,1
+2019.0,1004,Neumünster,104.0,False,False,False,1,0,0
+2019.0,2000,Hamburg,127.0,False,False,False,1,0,0
+2019.0,3101,Braunschweig,62.0,False,False,False,1,0,0
+2019.0,3159,Göttingen,47.0,False,False,False,1,0,0
+2019.0,3358,Heidekreis,62.0,0,0,0,1,0,0
+2019.0,3403,Oldenburg (Oldb),67.0,False,False,False,1,0,0
+2019.0,3404,Osnabrück,102.0,False,False,False,1,0,0
+2019.0,3459,Osnabrück,102.0,False,True,False,1,0,0
+2019.0,4011,Bremen,39.0,False,True,False,1,0,0
+2019.0,5111,Düsseldorf,199.0,False,False,False,1,0,0
+2019.0,5113,Essen,66.0,False,False,False,1,0,0
+2019.0,5116,Mönchengladbach,76.0,False,True,False,1,0,0
+2019.0,5314,Bonn,250.0,0,1,1,2,1,0
+2019.0,5315,Köln,31.0,False,False,False,1,0,0
+2019.0,5711,Bielefeld,144.0,False,True,False,1,0,0
+2019.0,5911,Bochum,133.0,False,False,False,1,0,0
+2019.0,5974,Soest,59.0,False,False,False,0,1,0
+2019.0,5978,Unna,153.0,False,False,False,1,0,0
+2019.0,6412,Frankfurt am Main,199.0,False,False,False,1,2,0
+2019.0,6440,Wetteraukreis,103.0,False,False,False,0,2,0
+2019.0,6531,Gießen,580.0,False,True,False,0,2,0
+2019.0,6534,Marburg-Biedenkopf,18.0,False,False,False,0,1,0
+2019.0,7141,Rhein-Lahn-Kreis,12.0,0,0,0,0,1,0
+2019.0,7211,Trier,106.0,False,False,False,0,1,0
+2019.0,7316,Neustadt an der Weinstraße,33.0,0,0,0,0,1,0
+2019.0,7318,Speyer,61.0,False,False,False,0,2,0
+2019.0,7339,Mainz-Bingen,10.0,0,0,0,0,1,0
+2019.0,8111,Stuttgart,72.0,False,False,False,0,1,0
+2019.0,8136,Ostalbkreis,29.0,False,False,False,0,1,0
+2019.0,8212,Karlsruhe,117.0,False,False,False,0,1,0
+2019.0,8221,Heidelberg,201.0,False,True,False,0,1,0
+2019.0,8222,Mannheim,47.0,False,False,True,0,1,0
+2019.0,8311,Freiburg im Breisgau,34.0,False,False,False,0,1,0
+2019.0,8437,Sigmaringen,46.0,False,False,False,0,1,0
+2019.0,9161,Ingolstadt,36.0,False,False,False,0,1,0
+2019.0,9162,München,200.0,False,False,False,0,1,0
+2019.0,9163,Rosenheim,0.0,0,0,0,0,1,0
+2019.0,9172,Berchtesgadener Land,0.0,0,0,0,0,1,0
+2019.0,9177,Erding,0.0,0,0,0,0,1,0
+2019.0,9262,Passau,0.0,0,0,0,0,1,0
+2019.0,9271,Deggendorf,49.0,False,False,False,0,1,0
+2019.0,9362,Regensburg,47.0,False,False,False,0,1,0
+2019.0,9471,Bamberg,66.0,False,False,False,0,1,0
+2019.0,9573,Fürth,155.0,False,False,False,0,1,0
+2019.0,9761,Augsburg,50.0,False,False,False,0,1,0
+2019.0,10044,Saarlouis,66.0,False,False,False,0,1,0
+2019.0,13004,Schwerin,52.0,0,0,0,2,0,0
+2019.0,13071,Mecklenburgische Seenplatte,43.0,0,0,0,1,0,0
+2019.0,13076,Ludwigslust-Parchim,31.0,0,0,0,1,0,0
+2019.0,14627,Meißen,132.0,False,False,False,0,1,0
+2019.0,15085,Harz,177.0,False,True,False,0,2,0
+2019.0,16054,Suhl,131.0,False,True,False,0,2,0
+2019.0,16074,Saale-Holzland-Kreis,44.0,0,0,0,0,1,0
+2020.0,1004,Neumünster,77.0,False,False,False,1,0,0
+2020.0,2000,Hamburg,65.0,False,False,False,1,0,0
+2020.0,3101,Braunschweig,31.0,False,False,False,1,0,0
+2020.0,3358,Heidekreis,30.0,0,0,0,1,0,0
+2020.0,3403,Oldenburg (Oldb),36.0,False,False,False,1,0,0
+2020.0,3404,Osnabrück,53.0,False,False,False,1,0,0
+2020.0,3459,Osnabrück,53.0,False,True,False,1,0,0
+2020.0,4011,Bremen,21.0,False,True,False,1,0,0
+2020.0,5111,Düsseldorf,101.0,False,False,False,1,0,0
+2020.0,5113,Essen,37.0,False,False,False,1,0,0
+2020.0,5116,Mönchengladbach,42.0,False,True,False,1,0,0
+2020.0,5314,Bonn,81.0,False,True,False,2,0,0
+2020.0,5315,Köln,15.0,False,False,False,1,0,0
+2020.0,5711,Bielefeld,72.0,False,True,False,1,0,0
+2020.0,5911,Bochum,64.0,False,False,False,1,0,0
+2020.0,5974,Soest,40.0,False,False,False,0,1,0
+2020.0,5978,Unna,74.0,False,False,False,1,0,0
+2020.0,6412,Frankfurt am Main,123.0,False,False,False,1,2,0
+2020.0,6440,Wetteraukreis,55.0,False,False,False,0,2,0
+2020.0,6531,Gießen,389.0,False,True,False,0,2,0
+2020.0,7211,Trier,72.0,False,False,False,0,1,0
+2020.0,7316,Neustadt an der Weinstraße,22.0,0,0,0,0,1,0
+2020.0,7318,Speyer,28.0,0,0,0,0,1,0
+2020.0,8111,Stuttgart,13.0,False,False,False,0,1,0
+2020.0,8136,Ostalbkreis,15.0,False,False,False,0,1,0
+2020.0,8212,Karlsruhe,91.0,False,False,False,0,1,0
+2020.0,8221,Heidelberg,109.0,False,True,False,0,1,0
+2020.0,8311,Freiburg im Breisgau,17.0,False,False,False,0,1,0
+2020.0,8437,Sigmaringen,21.0,False,False,False,0,1,0
+2020.0,9161,Ingolstadt,20.0,False,False,False,0,1,0
+2020.0,9162,München,100.0,False,False,False,0,1,0
+2020.0,9163,Rosenheim,0.0,0,0,0,0,1,0
+2020.0,9172,Berchtesgadener Land,0.0,0,0,0,0,1,0
+2020.0,9177,Erding,0.0,0,0,0,0,1,0
+2020.0,9262,Passau,0.0,0,0,0,0,1,0
+2020.0,9271,Deggendorf,34.0,False,False,False,0,1,0
+2020.0,9362,Regensburg,23.0,False,False,False,0,1,0
+2020.0,9471,Bamberg,34.0,False,False,False,0,1,0
+2020.0,9573,Fürth,76.0,False,False,False,0,1,0
+2020.0,9761,Augsburg,27.0,False,False,False,0,1,0
+2020.0,10044,Saarlouis,36.0,False,False,False,0,1,0
+2020.0,13004,Schwerin,26.0,0,0,0,2,0,0
+2020.0,13071,Mecklenburgische Seenplatte,23.0,0,0,0,1,0,0
+2020.0,13076,Ludwigslust-Parchim,16.0,0,0,0,1,0,0
+2020.0,14627,Meißen,66.0,False,False,False,0,1,0
+2020.0,15085,Harz,90.0,False,True,False,0,2,0
+2020.0,16054,Suhl,63.0,False,True,False,0,2,0
+2020.0,16074,Saale-Holzland-Kreis,27.0,0,0,0,0,1,0
+2021.0,1004,Neumünster,71.0,False,False,False,1,0,0
+2021.0,2000,Hamburg,65.0,False,False,False,1,0,0
+2021.0,3101,Braunschweig,27.0,False,False,False,1,0,0
+2021.0,3358,Heidekreis,29.0,0,0,0,1,0,0
+2021.0,3403,Oldenburg (Oldb),35.0,False,False,False,1,0,0
+2021.0,3404,Osnabrück,55.0,False,False,False,1,0,0
+2021.0,3459,Osnabrück,55.0,False,True,False,1,0,0
+2021.0,4011,Bremen,24.0,False,True,False,1,0,0
+2021.0,5111,Düsseldorf,88.0,False,False,False,1,0,0
+2021.0,5113,Essen,30.0,False,False,False,1,0,0
+2021.0,5116,Mönchengladbach,40.0,False,True,False,1,0,0
+2021.0,5314,Bonn,72.0,False,True,False,2,0,0
+2021.0,5315,Köln,15.0,False,False,False,1,0,0
+2021.0,5711,Bielefeld,74.0,False,True,False,1,0,0
+2021.0,5911,Bochum,68.0,False,False,False,1,0,0
+2021.0,5974,Soest,20.0,False,False,False,0,1,0
+2021.0,5978,Unna,69.0,False,False,False,1,0,0
+2021.0,6412,Frankfurt am Main,96.0,False,False,False,1,2,0
+2021.0,6440,Wetteraukreis,49.0,False,False,False,0,2,0
+2021.0,6531,Gießen,231.0,False,True,False,0,2,0
+2021.0,7211,Trier,78.0,False,False,False,0,1,0
+2021.0,7316,Neustadt an der Weinstraße,10.0,0,0,0,0,1,0
+2021.0,7318,Speyer,26.0,0,0,0,0,1,0
+2021.0,8111,Stuttgart,16.0,False,False,False,0,1,0
+2021.0,8136,Ostalbkreis,13.0,False,False,False,0,1,0
+2021.0,8212,Karlsruhe,90.0,False,False,False,0,1,0
+2021.0,8221,Heidelberg,102.0,False,True,False,0,1,0
+2021.0,8311,Freiburg im Breisgau,16.0,False,False,False,0,1,0
+2021.0,8437,Sigmaringen,21.0,False,False,False,0,1,0
+2021.0,9161,Ingolstadt,19.0,False,False,False,0,1,0
+2021.0,9162,München,83.0,False,False,False,0,1,0
+2021.0,9271,Deggendorf,16.0,False,False,False,0,1,0
+2021.0,9362,Regensburg,22.0,False,False,False,0,1,0
+2021.0,9471,Bamberg,32.0,False,False,False,0,1,0
+2021.0,9573,Fürth,65.0,False,False,False,0,1,0
+2021.0,9761,Augsburg,26.0,False,False,False,0,1,0
+2021.0,10044,Saarlouis,40.0,False,False,False,0,1,0
+2021.0,13004,Schwerin,30.0,0,0,0,2,0,0
+2021.0,13071,Mecklenburgische Seenplatte,23.0,0,0,0,1,0,0
+2021.0,13076,Ludwigslust-Parchim,17.0,0,0,0,1,0,0
+2021.0,14627,Meißen,67.0,False,False,False,0,1,0
+2021.0,15085,Harz,86.0,False,True,False,0,2,0
+2021.0,16054,Suhl,63.0,False,True,False,0,2,0
+2021.0,16074,Saale-Holzland-Kreis,24.0,0,0,0,0,1,0
+2022.0,1004,Neumünster,68.0,False,False,False,1,0,0
+2022.0,2000,Hamburg,62.0,False,False,False,1,0,0
+2022.0,3101,Braunschweig,24.0,False,False,False,1,0,0
+2022.0,3358,Heidekreis,23.0,0,0,0,1,0,0
+2022.0,3403,Oldenburg (Oldb),34.0,False,False,False,1,0,0
+2022.0,3404,Osnabrück,53.0,False,False,False,1,0,0
+2022.0,3459,Osnabrück,53.0,False,True,False,1,0,0
+2022.0,4011,Bremen,22.0,False,True,False,1,0,0
+2022.0,5111,Düsseldorf,92.0,False,False,False,1,0,0
+2022.0,5113,Essen,31.0,False,False,False,1,0,0
+2022.0,5116,Mönchengladbach,39.0,False,True,False,1,0,0
+2022.0,5314,Bonn,69.0,False,True,False,1,0,0
+2022.0,5315,Köln,14.0,False,False,False,1,0,0
+2022.0,5711,Bielefeld,69.0,False,True,False,1,0,0
+2022.0,5911,Bochum,90.0,False,False,False,1,0,0
+2022.0,5974,Soest,19.0,False,False,False,0,1,0
+2022.0,5978,Unna,41.0,False,False,False,1,0,0
+2022.0,6412,Frankfurt am Main,93.0,False,False,False,1,2,0
+2022.0,6440,Wetteraukreis,43.0,False,False,False,0,2,0
+2022.0,6531,Gießen,228.0,False,True,False,0,2,0
+2022.0,7211,Trier,85.0,False,False,False,0,1,0
+2022.0,7316,Neustadt an der Weinstraße,11.0,0,0,0,0,1,0
+2022.0,7318,Speyer,34.0,0,0,0,0,1,0
+2022.0,8111,Stuttgart,15.0,False,False,False,0,1,0
+2022.0,8136,Ostalbkreis,13.0,False,False,False,0,1,0
+2022.0,8212,Karlsruhe,87.0,False,False,False,0,1,0
+2022.0,8221,Heidelberg,102.0,False,True,False,0,1,0
+2022.0,8311,Freiburg im Breisgau,17.0,False,False,False,0,1,0
+2022.0,8437,Sigmaringen,22.0,False,False,False,0,1,0
+2022.0,9161,Ingolstadt,21.0,False,False,False,0,1,0
+2022.0,9162,München,81.0,False,False,False,0,1,0
+2022.0,9271,Deggendorf,15.0,False,False,False,0,1,0
+2022.0,9362,Regensburg,24.0,False,False,False,0,1,0
+2022.0,9471,Bamberg,26.0,False,False,False,0,1,0
+2022.0,9573,Fürth,71.0,False,False,False,0,1,0
+2022.0,9761,Augsburg,26.0,False,False,False,0,1,0
+2022.0,10044,Saarlouis,40.0,False,False,False,0,1,0
+2022.0,13004,Schwerin,32.0,0,0,0,2,0,0
+2022.0,13071,Mecklenburgische Seenplatte,23.0,0,0,0,1,0,0
+2022.0,13076,Ludwigslust-Parchim,15.0,0,0,0,1,0,0
+2022.0,14627,Meißen,65.0,False,False,False,0,1,0
+2022.0,15085,Harz,78.0,False,True,False,0,2,0
+2022.0,16054,Suhl,65.0,False,True,False,0,2,0
+2022.0,16074,Saale-Holzland-Kreis,28.0,0,0,0,0,1,0
+2023.0,1004,Neumünster,68.0,False,False,False,1,0,0
+2023.0,2000,Hamburg,61.0,False,False,False,1,0,0
+2023.0,3101,Braunschweig,30.0,False,False,False,1,0,0
+2023.0,3159,Göttingen,23.0,False,False,False,1,0,0
+2023.0,3358,Heidekreis,28.0,0,0,0,1,0,0
+2023.0,3403,Oldenburg (Oldb),38.0,False,False,False,1,0,0
+2023.0,3404,Osnabrück,58.0,False,False,False,1,0,0
+2023.0,3459,Osnabrück,58.0,False,True,False,1,0,0
+2023.0,4011,Bremen,24.0,False,True,False,1,0,0
+2023.0,5111,Düsseldorf,97.0,False,False,False,1,0,0
+2023.0,5113,Essen,37.0,False,False,False,1,0,0
+2023.0,5116,Mönchengladbach,46.0,False,True,False,1,0,0
+2023.0,5158,Mettmann,27.0,False,True,False,1,0,0
+2023.0,5314,Bonn,103.0,False,True,False,2,0,0
+2023.0,5315,Köln,15.0,False,False,False,1,0,0
+2023.0,5711,Bielefeld,64.0,False,True,False,1,0,0
+2023.0,5911,Bochum,89.0,False,False,False,1,0,0
+2023.0,5974,Soest,25.0,False,False,False,0,1,0
+2023.0,5978,Unna,42.0,False,False,False,1,0,0
+2023.0,6412,Frankfurt am Main,19.0,False,False,False,0,1,0
+2023.0,6440,Wetteraukreis,13.0,False,False,False,0,1,0
+2023.0,6531,Gießen,102.0,False,True,False,0,1,0
+2023.0,6534,Marburg-Biedenkopf,13.0,False,False,False,0,1,0
+2023.0,7211,Trier,92.0,False,False,False,0,1,0
+2023.0,7318,Speyer,33.0,False,False,False,0,1,0
+2023.0,8111,Stuttgart,12.0,False,False,False,0,1,0
+2023.0,8136,Ostalbkreis,14.0,False,False,False,0,1,0
+2023.0,8212,Karlsruhe,91.0,False,False,False,0,1,0
+2023.0,8221,Heidelberg,102.0,False,True,False,0,1,0
+2023.0,8311,Freiburg im Breisgau,19.0,False,False,False,0,1,0
+2023.0,8437,Sigmaringen,28.0,False,False,False,0,1,0
+2023.0,9161,Ingolstadt,21.0,False,False,False,0,1,0
+2023.0,9162,München,91.0,False,False,False,0,1,0
+2023.0,9271,Deggendorf,18.0,False,False,False,0,1,0
+2023.0,9362,Regensburg,28.0,False,False,False,0,1,0
+2023.0,9471,Bamberg,32.0,False,False,False,0,1,0
+2023.0,9573,Fürth,74.0,False,False,False,0,1,0
+2023.0,9761,Augsburg,30.0,False,False,False,0,1,0
+2023.0,10044,Saarlouis,36.0,False,False,False,0,1,0
+2023.0,11000,Berlin,168.0,0,1,0,2,0,0
+2023.0,12053,Frankfurt (Oder),43.0,False,False,False,1,0,0
+2023.0,13004,Schwerin,16.0,False,True,False,1,0,0
+2023.0,13076,Ludwigslust-Parchim,19.0,False,False,False,1,0,0
+2023.0,14511,Chemnitz,64.0,False,False,False,1,0,0
+2023.0,14612,Dresden,35.0,False,False,False,1,0,0
+2023.0,14627,Meißen,29.0,False,False,False,0,1,0
+2023.0,15085,Harz,49.0,False,True,False,0,1,0
+2023.0,16054,Suhl,33.0,False,True,False,0,1,0

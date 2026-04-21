@@ -1,0 +1,8 @@
+*// Dieses Dokument wurde durch das BAMF-FDZ hinsichtlich stat. Geheimhaltung geprüft. Es wurden keine Änderungen vorgenommen. \\*
+
+Take-home:
+
+Treatment Indicator Same County Broken?
+recode_treatment km thresholds cty broken? arson_cty always = 0
+Add treatment for residence counties to see difference in effects
+Service Area broken, aufenthaltstitel mostly reported by municipal & district admin, and foreigners office, see Karlsruhe and Munich as examples where the city receives almost no cases

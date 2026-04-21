@@ -1,0 +1,119 @@
+[
+  {
+    "title": "Headline 29-38% framing conflates peak event-study coefficients with average/cumulative effect",
+    "quote": "The peak effect occurs in month 6, with a decline of 2.0 percentage points (significant at the 1\\% level), followed by 1.5 percentage points in month 7 (significant at the 10\\% level; Table~\\ref{tab:event_study}, Column 2). Against a baseline monthly approval rate of 5.2\\%, these represent relative declines of 29--38\\%.",
+    "explanation": "The '29-38% decline' figure is computed from just the two single-month peak coefficients (-2.0/5.2 = 38%; -1.5/5.2 = 29%) at k=6 and k=7, only one of which is significant at the 1% level and the other only at the 10% level. Readers encountering this framing in the abstract and introduction are likely to take it as a representative effect size. The companion collapsed DiD estimate in the same section is -0.9 pp on a 4.5% base -- roughly 20% -- which is the more appropriate average summary. The paper should clearly label 29-38% as a peak/transitory single-month effect and juxtapose it with the approximately 20% average post-treatment decline from the collapsed DiD so a reader cannot walk away thinking the treatment produces a sustained ~1/3 cut in approvals. The current phrasing in the introduction and conclusion echoes the peak number without that caveat, which risks overstating the magnitude.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 6 (Results)",
+    "related_sections": ["Abstract", "Section 1 (Introduction)", "Section 7 (Conclusion)"]
+  },
+  {
+    "title": "Two different baseline means (5.2% vs 4.5%) with only a brief, mechanical explanation",
+    "quote": "a reduction of 0.9 percentage points in approval probability (s.e.\\ $= 0.004$), relative to a baseline mean of 4.5\\% in the collapsed sample (lower than the 5.2\\% event-study mean due to the longer observation window and different sample composition)",
+    "explanation": "The event-study baseline is 5.2% but the collapsed DiD baseline is 4.5%; the 15% reduction in the denominator between the two specifications is non-trivial and mechanically inflates the implied percent decline of the collapsed estimate from ~17% (0.9/5.2) to 20% (0.9/4.5). The parenthetical explanation ('longer observation window and different sample composition') is the only justification provided and is asserted rather than documented. Two problems: (i) a reader cannot verify whether the 4.5% baseline is computed on the same never-treated/pre-treated subset used to estimate the reference period in the event-study, or whether it is a raw monthly mean over a differently defined sample; (ii) the choice to report the smaller denominator is numerically favorable to the author's headline claim. At minimum, the paper should report the collapsed effect against both 5.2% and 4.5% so the reader can see the reduction is not an artifact of denominator choice, and should describe what 'different sample composition' entails (inclusion/exclusion rules, unit of observation, treatment of never-treated weights).",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 6 (Results)",
+    "related_sections": ["Section 5 (Empirical Strategy)"]
+  },
+  {
+    "title": "Tension between ~20% collapsed DiD effect and 29-38% peak event-study effect implies the peak is transitory",
+    "quote": "equivalent to a 20\\% decline in the monthly approval rate",
+    "explanation": "A collapsed DiD of -0.9 pp on 4.5% (~20%) averaged over the entire post-treatment window is mathematically consistent with a 29-38% effect only at the peak month and substantially smaller effects in other post-treatment bins -- i.e., the headline 29-38% number is a transitory peak, not a sustained effect. The paper never makes this arithmetic reconciliation explicit. Given the event window of 11 post-treatment months (k=0 to k=10), a uniform 20% decline would imply -0.9 pp in every month; the observed pattern is concentrated in k=6-9 with near-zero coefficients elsewhere. The paper should explicitly decompose: how much of the collapsed DiD is driven by the k=6-9 bins versus the remaining post-treatment months, and whether the 29-38% framing is meaningfully representative of the treatment impact the paper claims identifies 'bureaucratic discretion.'",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 6 (Results)",
+    "related_sections": ["Section 7 (Conclusion)"]
+  },
+  {
+    "title": "Heterogeneity by baseline approval probability is plausibly mechanical (floor effect), not substantive",
+    "quote": "The effect is heterogeneous: it is concentrated among applicants from majority nationalities ($-0.022$, s.e.\\ $= 0.011$) and those with higher baseline approval probability ($-0.016$, s.e.\\ $= 0.006$). No effect is detected for applicants with very low baseline approval probability, consistent with a floor effect.",
+    "explanation": "The paper itself concedes the pattern is 'consistent with a floor effect' for low-baseline groups, but it simultaneously frames the -0.022 coefficient for 'majority nationalities' (Syrian and Afghan) and the -0.016 for 'higher baseline approval probability' subgroup as substantive mechanism evidence (these are the groups repeatedly highlighted in the conclusion). A floor effect is a purely statistical/mechanical phenomenon: you cannot reduce a 0-2% baseline by more than 0-2 pp. Therefore: (a) heterogeneity by baseline approval probability is essentially uninformative about mechanism; it re-expresses the fact that the dependent variable is bounded at zero; (b) 'majority nationalities' (Syrian, Afghan) have the highest baseline approval rates by construction, so the majority-nationality finding may be largely the same floor-effect pattern dressed in nationality labels, not independent evidence of a 'majority targeting' mechanism. The paper should explicitly address whether, after controlling for baseline approval probability, there is any residual nationality effect. Otherwise the heterogeneity is non-identified from the floor-effect confound.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 6 (Results)",
+    "related_sections": ["Section 7 (Conclusion)", "Abstract"]
+  },
+  {
+    "title": "News-coverage mechanism: inconsistency between continuous 'total readership' description and 'above-median indicator' figure",
+    "quote": "I then calculate total readership as the sum of circulation figures for all newspapers reporting on the attack [...] Figure \\ref{fig:news_event} presents interaction coefficients from an event study interacting event-time dummies with total readership.",
+    "explanation": "The prose in the mechanism section describes the readership measure as a continuous 'sum of circulation figures' and says Figure fig:news_event interacts event-time dummies with 'total readership' (i.e., continuous). But the caption of the same figure reads 'Interaction coefficients from event study with above-median newspaper readership indicator,' which is a dichotomized version. The tables appendix (Table tab:split_geo) also describes 'News Coverage splits by median newspaper readership,' using median dichotomization. This is a concrete internal contradiction: the mechanism prose and the figure/tables disagree about whether the moderator is continuous or a binary above-median indicator. Beyond the inconsistency, the choice to dichotomize at the median is not justified or pre-registered; a continuous specification would be more informative and more principled. If both were run, the paper should report both explicitly; if only one is estimated, the text must be reconciled with the figure/table notes.",
+    "comment_type": "technical",
+    "confidence": "high",
+    "source_section": "Section 6 (Mechanisms)",
+    "related_sections": ["Appendix F", "Appendix E (tab:split_geo)"]
+  },
+  {
+    "title": "Severity mechanism: prominent framing in abstract/conclusion, but estimates are in the Appendix and admittedly imprecise",
+    "quote": "the interaction with the aggravated arson indicator is positive in months 9--11, suggesting that more severe attacks may trigger a countervailing response that partially offsets the negative effect at longer horizons, though individual interaction coefficients are imprecisely estimated.",
+    "explanation": "The severity result is featured prominently in the abstract and in the conclusion ('severe attacks [...] show a partial and imprecisely estimated offset at longer horizons') as evidence for the 'empathy channel' that is one of two central theoretical predictions in Section 2. Yet the supporting figure (fig:severity_event) lives in Appendix F, and the text acknowledges the individual interaction coefficients are 'imprecisely estimated.' Prominently interpreting an imprecisely-estimated appendix result as support for a theoretical mechanism risks overclaiming: (a) readers of the body text are told severity matters, while the supporting evidence is quarantined in the appendix; (b) 'positive in months 9-11' is a k-bin window that was not pre-specified and follows a negative effect that returns to baseline by month 10 in the main specification, raising concerns about specification search; (c) the cited analogies to Feinberg/Wasow come from protest backlash research, which is a literature on public-opinion response, not on bureaucratic decision-making -- the transfer of interpretation needs more justification. A more cautious framing in the abstract/conclusion -- or a decision not to feature the severity finding unless the Appendix evidence can be strengthened -- is warranted.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 6 (Mechanisms)",
+    "related_sections": ["Abstract", "Section 2 (Conceptual Framework)", "Section 7 (Conclusion)", "Appendix F"]
+  },
+  {
+    "title": "Explicit refusal to apply multiple-testing corrections is problematic given the number of comparisons",
+    "quote": "The event-study specification tests approximately 15 event-time bins, and I examine multiple subsamples and interaction specifications. With this many comparisons, finding individually significant coefficients in some bins is expected by chance. I do not apply formal multiple testing corrections, as the economic interpretation relies on the joint pattern of coefficients---effects concentrated in months 6--9, consistent with the institutional lag between interviews and decisions---rather than on any individual coefficient's significance.",
+    "explanation": "The paper correctly identifies the problem and then declines to address it. Three issues with the author's defense: (1) the 'joint pattern' argument is qualitative, not a formal test. Standard tools exist -- joint F/Wald tests of the k=6-9 coefficients, Romano-Wolf stepdown across bins/subsamples, min-p resampling (Anderson 2008), or sharpened q-values (Benjamini-Hochberg) -- and would directly operationalize the 'joint pattern' claim. Declining to report any of these is a self-consistency problem: the paper demands clean causal interpretation of its headline estimates but exempts itself from the multiple-testing standard now expected in applied microeconomics. (2) The headline 29-38% number depends specifically on the m=6 and m=7 coefficients being individually significant; if those individual significance statements fail under correction, the prose framing 'significant at the 1% level' and 'significant at the 10% level' is misleading. (3) The paper reports additional subsample interactions (MENA, Syria, gender, East Germany, AfD, news, severity) without any family-wise or false-discovery correction; with 8+ subgroups and 15 bins, the expected number of nominally significant bins under the null is substantial. At minimum, the paper should report a joint test of the k=6-9 coefficients and a Romano-Wolf or similar correction across subsample contrasts.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 6 (Limitations)",
+    "related_sections": ["Section 6 (Results)", "Section 6 (Mechanisms)", "Section 6 (Heterogeneous Effects)"]
+  },
+  {
+    "title": "Figure filename 'fluc' vs 'full'/'fluch' -- possible labeling inconsistency",
+    "quote": "\\includegraphics[width=\\textwidth]{Figures/event_study/fig_interaction_regul_s_fluc.png}\n    \\textbf{(b) Full Protection}",
+    "explanation": "The file is named 'fig_interaction_regul_s_fluc.png' but is labeled as '(b) Full Protection.' The token 'fluc' is not transparent and in a German-data project most naturally reads as an abbreviation of 'Fluchtlingsschutz' / 'Flucht' (refugee/flight) rather than 'full.' Comparable files in the repo use 'acce' (probably Anerkennung/accepted = any protection) paired here with (a) Any Protection. If 'fluc' is intended to denote 'full' it is a misleading slug; if it denotes 'Flucht' (which in the BAMF system specifically refers to Geneva Convention refugee status = 'full refugee status' in the paper's wording), the caption is correct but the slug is an unexplained German-English mix. Either way, the naming should be verified to ensure the figure panel (b) indeed corresponds to 'Full Protection' and not to a different outcome definition (e.g., any-protection versus Geneva-Convention-only), which matters for the claim in Section 6 that 'the pattern for full refugee status is nearly identical.' A mislabeled file would invalidate that robustness statement. Related: Appendix F's severity figure uses 'fluc' identically for panel (b), so if it is mislabeled the error propagates.",
+    "comment_type": "technical",
+    "confidence": "medium",
+    "source_section": "Section 6 (Mechanisms)",
+    "related_sections": ["Appendix F"]
+  },
+  {
+    "title": "Precision of collapsed DiD SE = 0.004 given 48 clusters is at the edge of cluster-robust reliability",
+    "quote": "The overall effect is a reduction of 0.9 percentage points in approval probability (s.e.\\ $= 0.004$), relative to a baseline mean of 4.5\\% in the collapsed sample",
+    "explanation": "A coefficient of -0.009 with s.e. 0.004 gives |t| = 2.25 and p approximately 0.024 -- marginally significant at the 5% level with a conventional normal critical value. But SEs are clustered at the BAMF branch office level, and there are only 48 clusters (the paper's identification count). Standard results (Cameron-Gelbach-Miller 2008; MacKinnon-Webb 2018) indicate cluster-robust variance estimators can substantially under-estimate variability with fewer than ~50 clusters, and the appropriate small-sample correction (Satterthwaite d.f., CR2/CR3, or wild cluster bootstrap) often moves p-values materially. With 48 clusters, using t with approximately G-1 = 47 d.f. gives a critical value closer to 2.01 rather than 1.96, so the point estimate is still nominally significant at 5% but the margin is thin. More importantly, the paper never reports robust small-sample-corrected SEs (wild cluster bootstrap, CR2 with Satterthwaite correction), which is now the expected practice in applied work with few clusters. Given that the -0.022 (s.e. 0.011) and -0.016 (s.e. 0.006) subsample coefficients also rely on |t| ~2, multiple subsample 'effects' are likely fragile to a small-cluster correction. The paper should report wild cluster bootstrap p-values for Table tab:main_results as a minimum; without that, the statistical claims at the 'marginal' end of the table may not survive standard small-cluster adjustments.",
+    "comment_type": "technical",
+    "confidence": "high",
+    "source_section": "Section 6 (Results)",
+    "related_sections": ["Section 5 (Empirical Strategy)", "Appendix E"]
+  },
+  {
+    "title": "'Concentrated in months 6-9' versus 'effects of similar magnitude in 8-9 but not individually significant' -- inconsistent window used for summary",
+    "quote": "Approval rates decline in months 6--9 following an arson attack near the BAMF branch office, returning to baseline by month 10. The peak effect occurs in month 6, with a decline of 2.0 percentage points (significant at the 1\\% level), followed by 1.5 percentage points in month 7 (significant at the 10\\% level; Table~\\ref{tab:event_study}, Column 2). [...] Effects of similar magnitude persist in months 8--9 but are not individually statistically significant.",
+    "explanation": "The results text repeatedly switches the effective 'effect window' between 'months 6-7' (for the headline 29-38%), 'months 6-9' (for the joint-pattern / multiple-testing defense and for the conclusion's back-of-envelope), and 'months 6-7' again when discussing the peak. The limitations paragraph then defends against multiple testing precisely by invoking 'effects concentrated in months 6-9,' but two of those four coefficients are not individually significant. This is an implicit garden-of-forking-paths choice: readers are given the narrower window (6-7) when citing point estimates, the broader window (6-9) when defending the joint pattern, and in the conclusion a still-different cumulative 5.6 pp calculation over 'months 6-9' appears (per the summary notes). Pick one window and justify it ex ante (e.g., tied to the 4-6 month interview-to-decision institutional lag + typical notification lag = a pre-specified 6-9 window) and use it consistently across the abstract, results, BOTE, and limitations paragraph.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 6 (Results)",
+    "related_sections": ["Section 6 (Limitations)", "Section 7 (Conclusion)", "Abstract"]
+  },
+  {
+    "title": "Floor-effect language undermines the 'majority nationalities' finding as a mechanism test",
+    "quote": "it is concentrated among applicants from majority nationalities ($-0.022$, s.e.\\ $= 0.011$) and those with higher baseline approval probability ($-0.016$, s.e.\\ $= 0.006$). No effect is detected for applicants with very low baseline approval probability, consistent with a floor effect.",
+    "explanation": "The paper presents 'concentrated among applicants from majority nationalities' as a theoretically meaningful finding (majority groups are most visibly associated with the refugee crisis, as the conclusion puts it). But the paper's own 'consistent with a floor effect' phrase, applied to the 'low baseline approval' subsample, raises the identification concern that the nationality heterogeneity is itself a restatement of the floor effect: Syrians and Afghans mechanically have the highest approval rates (Syria >90% during this period, Afghanistan high), so 'majority nationalities' and 'higher baseline approval probability' are substantially overlapping subsamples. To establish a genuine mechanism rather than a mechanical floor, the paper needs to either (a) show that within the high-baseline-approval group, the effect is itself concentrated among majority rather than non-majority nationalities with equally high baseline approval, or (b) use a log-odds or complementary log-log specification where the floor does not translate mechanically into heterogeneity, or (c) demonstrate that the effect is proportionally larger for majority nationalities rather than just absolutely larger. The current framing cannot distinguish a 'popular-sentiment targeting' mechanism from a statistical ceiling/floor artifact.",
+    "comment_type": "logical",
+    "confidence": "high",
+    "source_section": "Section 6 (Results)",
+    "related_sections": ["Section 7 (Conclusion)", "Abstract", "Appendix E (tab:split_demo)"]
+  },
+  {
+    "title": "Robustness section's 'timing vs content' logic relies on a testable implication that is asserted rather than quantified",
+    "quote": "Timing shifts large enough to affect the 12-month estimate would largely resolve within 18 or 24 months; the stability of the estimates across windows is inconsistent with this mechanism.",
+    "explanation": "The argument is reasonable in structure but needs quantification. Under the 'timing-shift' alternative, officers defer k decisions per treated applicant, so the expected magnitude of bias in the 12-month estimate is proportional to the fraction of initially-denied cases that would have been approved if observed later. The stability across 12/18/24-month windows is the correct diagnostic, but the current prose never quantifies the bound: how small does the deferral margin have to be for the 18- and 24-month estimates to differ from the 12-month estimate by less than, say, 10% of the point estimate? Without that calculation, 'essentially unchanged' is a qualitative claim whose implied null on deferral size is not visible. A simple calibration exercise would either strengthen the argument substantially or reveal that the available power cannot distinguish 'no deferral' from 'small deferral.' The paper currently leans on the stability result without noting that with roughly a -0.9 pp overall effect, modest SE, and a thin post-12-month tail of decisions, the test may have low power to detect deferral that is economically meaningful.",
+    "comment_type": "logical",
+    "confidence": "medium",
+    "source_section": "Section 6 (Robustness)",
+    "related_sections": ["Section 5 (Empirical Strategy)"]
+  },
+  {
+    "title": "Spillover argument has a logical tension with the news-coverage mechanism",
+    "quote": "If national media coverage also reaches officers at distant offices, the true effect of localized violence exceeds the estimates reported here.",
+    "explanation": "The paper argues that news coverage amplifies the effect (mechanisms section) AND that national news coverage biases the estimates toward zero via spillover into the comparison group (Section 5 / threats). Both can be true simultaneously, but the paper should reconcile them: the news-coverage interaction test is identified from differences across attacks in the intensity of national coverage, conditional on the treated office. If the same national-coverage variation also treats the comparison group, the interaction coefficient is itself attenuated, and the identifying assumption for the interaction (that above-median coverage has a larger effect on the treated office than on the comparison group) requires coverage to be localizing rather than uniformly national. The paper's two claims -- 'spillover attenuates the estimate' and 'high-coverage attacks have larger estimated effects' -- need a joint narrative about what fraction of coverage is local vs national for each attack. Otherwise a reader cannot tell whether the interaction coefficient reflects a genuine salience mechanism or variance in local coverage orthogonal to the national spillover channel.",
+    "comment_type": "logical",
+    "confidence": "medium",
+    "source_section": "Section 6 (Mechanisms)",
+    "related_sections": ["Section 5.3 (Threats to Identification)"]
+  }
+]

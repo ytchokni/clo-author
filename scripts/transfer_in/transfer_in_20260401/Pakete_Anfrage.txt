@@ -1,0 +1,12 @@
+Stata-Pakete-Anfrage
+Forschungsvorhaben: GWAP_9633_2_2024_07
+Bearbeitet von: Yogam Tchokni
+
+Folgendes Stata-Paket wird zusätzlich zu den bereits installierten
+Paketen am Gastwissenschaftsarbeitsplatz benötigt:
+
+- boottest        (Roodman et al. 2019, Wild Cluster Bootstrap)
+                   SSC: ssc install boottest
+                   Benötigt für: 17_wild_bootstrap.do
+
+Vielen Dank!
