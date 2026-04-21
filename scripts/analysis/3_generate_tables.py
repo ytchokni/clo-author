@@ -125,7 +125,7 @@ def generate_table1(data_main, output_path):
     with open(output_path, 'w') as f:
         f.write('\n'.join(latex))
 
-    print(f"Saved Table 1 to {output_path}")
+    logger.info("Saved Table 1 to %s", output_path)
 
 
 def generate_table2(data_int, output_path):
@@ -265,7 +265,7 @@ def generate_table2(data_int, output_path):
     with open(output_path, 'w') as f:
         f.write('\n'.join(latex))
 
-    print(f"Saved Table 2 to {output_path}")
+    logger.info("Saved Table 2 to %s", output_path)
 
 
 def generate_table3(data_time, data_dist, output_path):
@@ -383,7 +383,7 @@ def generate_table3(data_time, data_dist, output_path):
     with open(output_path, 'w') as f:
         f.write('\n'.join(latex))
 
-    print(f"Saved Table 3 to {output_path}")
+    logger.info("Saved Table 3 to %s", output_path)
 
 
 def generate_balance_table(balance_csv, variables, col_labels, output_path):
@@ -484,7 +484,7 @@ def generate_balance_table(balance_csv, variables, col_labels, output_path):
     with open(output_path, 'w') as f:
         f.write('\n'.join(latex))
 
-    print(f"Saved balance table to {output_path}")
+    logger.info("Saved balance table to %s", output_path)
 
 
 def generate_did_summary_table(did_csv, output_path):
@@ -576,7 +576,7 @@ def generate_did_summary_table(did_csv, output_path):
     with open(output_path, 'w') as f:
         f.write('\n'.join(latex))
 
-    print(f"Saved DiD summary table to {output_path}")
+    logger.info("Saved DiD summary table to %s", output_path)
 
 
 def generate_stacking_table(stacking_csv, output_path):
@@ -662,7 +662,7 @@ def generate_stacking_table(stacking_csv, output_path):
 
     with open(output_path, 'w') as f:
         f.write('\n'.join(latex))
-    print(f"Saved stacking table to {output_path}")
+    logger.info("Saved stacking table to %s", output_path)
 
 
 def generate_placebo_table(placebo_csv, output_path):
@@ -741,7 +741,7 @@ def generate_placebo_table(placebo_csv, output_path):
 
     with open(output_path, 'w') as f:
         f.write('\n'.join(latex))
-    print(f"Saved placebo table to {output_path}")
+    logger.info("Saved placebo table to %s", output_path)
 
 
 def generate_afd_table(afd_csv, output_path):
@@ -825,7 +825,7 @@ def generate_afd_table(afd_csv, output_path):
 
     with open(output_path, 'w') as f:
         f.write('\n'.join(latex))
-    print(f"Saved AfD controls table to {output_path}")
+    logger.info("Saved AfD controls table to %s", output_path)
 
 
 def main():
@@ -840,42 +840,54 @@ def main():
     tables_dir = TABLES_DIR
 
     # Parse data
-    print("Parsing log files...")
+    logger.info("Parsing log files...")
     # Use parse_esttab_log for main spec since nevertreated section uses quiet mode
-    data_main = parse_esttab_log(f"{logs_dir}/06a_ols_specification.log", use_nevertreated=True)
-    print(f"Main spec columns: {list(data_main.keys())}")
+    try:
+        data_main = parse_esttab_log(f"{logs_dir}/06a_ols_specification.log", use_nevertreated=True)
+    except FileNotFoundError:
+        logger.warning("Skipping missing log: %s", f"{logs_dir}/06a_ols_specification.log")
+        data_main = {}
+    logger.info("Main spec columns: %s", list(data_main.keys()))
 
-    data_time = parse_esttab_log(f"{logs_dir}/10_rob_timeframe.log")
-    print(f"Timeframe columns: {list(data_time.keys())}")
+    try:
+        data_time = parse_esttab_log(f"{logs_dir}/10_rob_timeframe.log")
+    except FileNotFoundError:
+        logger.warning("Skipping missing log: %s", f"{logs_dir}/10_rob_timeframe.log")
+        data_time = {}
+    logger.info("Timeframe columns: %s", list(data_time.keys()))
 
-    data_dist = parse_esttab_log(f"{logs_dir}/09_rob_distances.log")
-    print(f"Distance columns: {list(data_dist.keys())}")
+    try:
+        data_dist = parse_esttab_log(f"{logs_dir}/09_rob_distances.log")
+    except FileNotFoundError:
+        logger.warning("Skipping missing log: %s", f"{logs_dir}/09_rob_distances.log")
+        data_dist = {}
+    logger.info("Distance columns: %s", list(data_dist.keys()))
 
     interactions_path = f"{logs_dir}/08_interactions.log"
     if os.path.exists(interactions_path):
         data_int = parse_esttab_with_interactions(interactions_path)
-        print(f"Interaction outcomes: {list(data_int.keys())}")
+        logger.info("Interaction outcomes: %s", list(data_int.keys()))
         if 'acce' in data_int:
-            print(f"Interaction specs: {list(data_int['acce'].keys())}")
+            logger.info("Interaction specs: %s", list(data_int['acce'].keys()))
     else:
         data_int = {'acce': {}, 'fluc': {}}
-        print(f"Skipping interactions: {interactions_path} not found")
+        logger.warning("Skipping interactions: %s not found", interactions_path)
 
     # Generate tables
-    print("\nGenerating LaTeX tables...")
+    logger.info("Generating LaTeX tables...")
 
     generate_table1(data_main, f"{tables_dir}/table1_main_results.tex")
     if os.path.exists(interactions_path):
         generate_table2(data_int, f"{tables_dir}/table2_interactions.tex")
     else:
-        print("Skipping Table 2 (interactions): log file not found")
+        logger.warning("Skipping Table 2 (interactions): log file not found")
     generate_table3(data_time, data_dist, f"{tables_dir}/table3_robustness.tex")
 
     # Balance test tables from CSV
     results_dir = RESULTS_DIR
     balance_csv = f"{results_dir}/balance_tests.csv"
     if os.path.exists(balance_csv):
-        print("\nGenerating balance test tables from CSV...")
+        logger.info("Generating balance test tables from CSV...")
 
         # Applicant characteristics
         char_vars = ['c_single_m~e', 'c_afric', 'c_meast', 'c_europ', 'c_syria']
@@ -890,42 +902,43 @@ def main():
         generate_balance_table(balance_csv, pred_vars, pred_labels,
                                f"{tables_dir}/table_balance_predicted.tex")
     else:
-        print(f"\nSkipping balance tables: {balance_csv} not found")
+        logger.warning("Skipping balance tables: %s not found", balance_csv)
 
     # DiD summary table from CSV
     did_csv = f"{results_dir}/did_summary.csv"
     if os.path.exists(did_csv):
-        print("\nGenerating DiD summary table from CSV...")
+        logger.info("Generating DiD summary table from CSV...")
         generate_did_summary_table(did_csv, f"{tables_dir}/table_did_summary.tex")
     else:
-        print(f"\nSkipping DiD summary table: {did_csv} not found")
+        logger.warning("Skipping DiD summary table: %s not found", did_csv)
 
     # Stacking results table
     stacking_csv = f"{results_dir}/stacking_results.csv"
     if os.path.exists(stacking_csv):
-        print("\nGenerating stacking estimator table...")
+        logger.info("Generating stacking estimator table...")
         generate_stacking_table(stacking_csv, f"{tables_dir}/table_stacking.tex")
     else:
-        print(f"\nSkipping stacking table: {stacking_csv} not found")
+        logger.warning("Skipping stacking table: %s not found", stacking_csv)
 
     # Placebo test table
     placebo_csv = f"{results_dir}/placebo_residence.csv"
     if os.path.exists(placebo_csv):
-        print("\nGenerating placebo residence table...")
+        logger.info("Generating placebo residence table...")
         generate_placebo_table(placebo_csv, f"{tables_dir}/table_placebo_residence.tex")
     else:
-        print(f"\nSkipping placebo table: {placebo_csv} not found")
+        logger.warning("Skipping placebo table: %s not found", placebo_csv)
 
     # AfD controls table
     afd_csv = f"{results_dir}/afd_controls.csv"
     if os.path.exists(afd_csv):
-        print("\nGenerating AfD controls table...")
+        logger.info("Generating AfD controls table...")
         generate_afd_table(afd_csv, f"{tables_dir}/table_afd_controls.tex")
     else:
-        print(f"\nSkipping AfD controls table: {afd_csv} not found")
+        logger.warning("Skipping AfD controls table: %s not found", afd_csv)
 
-    print("\nDone!")
+    logger.info("Done!")
 
 
 if __name__ == "__main__":
+    configure_logging()
     main()

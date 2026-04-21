@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import csv
 import logging
+import os
 import pathlib
 import re
 import sys
@@ -122,10 +123,10 @@ def export_simple_results_to_csv(results_dict, output_path, specification_name="
     if rows:
         df = pd.DataFrame(rows)
         df.to_csv(output_path, index=False, float_format='%.6f')
-        print(f"Exported {len(rows)} coefficients to {output_path}")
+        logger.info("Exported %d coefficients to %s", len(rows), output_path)
         return df
     else:
-        print(f"No data to export for {output_path}")
+        logger.warning("No data to export for %s", output_path)
         return None
 
 
@@ -202,10 +203,10 @@ def export_interaction_results_to_csv(results_dict, output_path):
     if rows:
         df = pd.DataFrame(rows)
         df.to_csv(output_path, index=False, float_format='%.6f')
-        print(f"Exported {len(rows)} coefficients to {output_path}")
+        logger.info("Exported %d coefficients to %s", len(rows), output_path)
         return df
     else:
-        print(f"No data to export for {output_path}")
+        logger.warning("No data to export for %s", output_path)
         return None
 
 
@@ -218,7 +219,7 @@ def create_wide_format_csv(results_dict, output_path):
         output_path: Path to save CSV file
     """
     if not results_dict:
-        print(f"No data to export for {output_path}")
+        logger.warning("No data to export for %s", output_path)
         return None
 
     # Get all unique time periods
@@ -262,7 +263,7 @@ def create_wide_format_csv(results_dict, output_path):
     # Write to CSV
     df = pd.DataFrame(rows)
     df.to_csv(output_path, index=False, float_format='%.6f')
-    print(f"Exported wide format to {output_path}")
+    logger.info("Exported wide format to %s", output_path)
     return df
 
 
@@ -279,16 +280,13 @@ def main():
     ensure_dirs()
     output_dir = RESULTS_DIR
 
-    print("="*80)
-    print("EXTRACTING ALL REGRESSION RESULTS TO CSV")
-    print("="*80)
-    print()
+    logger.info("Extracting all regression results to CSV")
 
     # Dictionary to store all results
     all_results = {}
 
     # 1. Main specification (OLS) - Both versions
-    print("1. Parsing main OLS specification...")
+    logger.info("1. Parsing main OLS specification...")
     try:
         # Version 1: Not yet treated (excludes never treated units)
         data_main_notyet = parse_esttab_log(return_stars=False, filepath=f"{logs_dir}/06a_ols_specification.log", use_nevertreated=False)
@@ -303,7 +301,7 @@ def main():
                 data_main_notyet,
                 f"{output_dir}/main_ols_results_notyet_wide.csv"
             )
-        print(f"   Not yet treated version: {list(data_main_notyet.keys())}")
+        logger.info("   Not yet treated version: %s", list(data_main_notyet.keys()))
 
         # Version 2: Including never treated units (main preferred specification)
         data_main_nevertreated = parse_esttab_log(return_stars=False, filepath=f"{logs_dir}/06a_ols_specification.log", use_nevertreated=True)
@@ -328,13 +326,13 @@ def main():
                 data_main_nevertreated,
                 f"{output_dir}/main_ols_results_wide.csv"
             )
-        print(f"   Never treated version: {list(data_main_nevertreated.keys())}")
-    except Exception as e:
-        print(f"   Error parsing main OLS: {e}")
-    print()
+        logger.info("   Never treated version: %s", list(data_main_nevertreated.keys()))
+    except (FileNotFoundError, OSError, ValueError):
+        logger.exception("Error parsing main OLS log")
+        raise
 
     # 2. Interactions
-    print("2. Parsing interaction specifications...")
+    logger.info("2. Parsing interaction specifications...")
     interactions_path = f"{logs_dir}/08_interactions.log"
     if os.path.exists(interactions_path):
         try:
@@ -346,17 +344,16 @@ def main():
                     f"{output_dir}/interaction_results.csv"
                 )
                 if 'acce' in data_int:
-                    print(f"   Found acceptance specifications: {list(data_int['acce'].keys())}")
+                    logger.info("   Found acceptance specifications: %s", list(data_int['acce'].keys()))
                 if 'fluc' in data_int:
-                    print(f"   Found full protection specifications: {list(data_int['fluc'].keys())}")
-        except Exception as e:
-            print(f"   Error parsing interactions: {e}")
+                    logger.info("   Found full protection specifications: %s", list(data_int['fluc'].keys()))
+        except (FileNotFoundError, OSError, ValueError):
+            logger.warning("Skipping interactions due to parse error", exc_info=True)
     else:
-        print(f"   Skipping: {interactions_path} not found")
-    print()
+        logger.warning("   Skipping: %s not found", interactions_path)
 
     # 3. Robustness: Distance thresholds
-    print("3. Parsing distance robustness checks...")
+    logger.info("3. Parsing distance robustness checks...")
     try:
         data_dist = parse_esttab_log(return_stars=False, filepath=f"{logs_dir}/09_rob_distances.log", evt_min=-9, evt_max=12)
         if data_dist:
@@ -370,13 +367,12 @@ def main():
                 data_dist,
                 f"{output_dir}/robustness_distances_wide.csv"
             )
-        print(f"   Found specifications: {list(data_dist.keys())}")
-    except Exception as e:
-        print(f"   Error parsing distances: {e}")
-    print()
+        logger.info("   Found specifications: %s", list(data_dist.keys()))
+    except (FileNotFoundError, OSError, ValueError):
+        logger.warning("Skipping distance robustness: parse error", exc_info=True)
 
     # 4. Robustness: Timeframe
-    print("4. Parsing timeframe robustness checks...")
+    logger.info("4. Parsing timeframe robustness checks...")
     try:
         data_time = parse_esttab_log(return_stars=False, filepath=f"{logs_dir}/10_rob_timeframe.log", evt_min=-9, evt_max=12)
         if data_time:
@@ -390,13 +386,12 @@ def main():
                 data_time,
                 f"{output_dir}/robustness_timeframe_wide.csv"
             )
-        print(f"   Found specifications: {list(data_time.keys())}")
-    except Exception as e:
-        print(f"   Error parsing timeframe: {e}")
-    print()
+        logger.info("   Found specifications: %s", list(data_time.keys()))
+    except (FileNotFoundError, OSError, ValueError):
+        logger.warning("Skipping timeframe robustness: parse error", exc_info=True)
 
     # 5. Robustness: Maximum duration
-    print("5. Parsing max duration robustness checks...")
+    logger.info("5. Parsing max duration robustness checks...")
     try:
         data_dur = parse_esttab_log(return_stars=False, filepath=f"{logs_dir}/11_rob_max_duration.log", evt_min=-9, evt_max=12)
         if data_dur:
@@ -410,13 +405,12 @@ def main():
                 data_dur,
                 f"{output_dir}/robustness_max_duration_wide.csv"
             )
-        print(f"   Found specifications: {list(data_dur.keys())}")
-    except Exception as e:
-        print(f"   Error parsing max duration: {e}")
-    print()
+        logger.info("   Found specifications: %s", list(data_dur.keys()))
+    except (FileNotFoundError, OSError, ValueError):
+        logger.warning("Skipping max duration robustness: parse error", exc_info=True)
 
     # 6. Residence treatment
-    print("6. Parsing residence treatment specification...")
+    logger.info("6. Parsing residence treatment specification...")
     try:
         data_res = parse_esttab_log(return_stars=False, filepath=f"{logs_dir}/12_residence_treatment.log", evt_min=-9, evt_max=12)
         if data_res:
@@ -430,13 +424,12 @@ def main():
                 data_res,
                 f"{output_dir}/residence_treatment_wide.csv"
             )
-        print(f"   Found specifications: {list(data_res.keys())}")
-    except Exception as e:
-        print(f"   Error parsing residence treatment: {e}")
-    print()
+        logger.info("   Found specifications: %s", list(data_res.keys()))
+    except (FileNotFoundError, OSError, ValueError):
+        logger.warning("Skipping residence treatment: parse error", exc_info=True)
 
     # 7. News specification (if exists)
-    print("7. Parsing news specification...")
+    logger.info("7. Parsing news specification...")
     try:
         data_news = parse_esttab_log(return_stars=False, filepath=f"{logs_dir}/07_news_specification.log")
         if data_news:
@@ -450,13 +443,12 @@ def main():
                 data_news,
                 f"{output_dir}/news_specification_wide.csv"
             )
-        print(f"   Found specifications: {list(data_news.keys())}")
-    except Exception as e:
-        print(f"   Error parsing news specification: {e}")
-    print()
+        logger.info("   Found specifications: %s", list(data_news.keys()))
+    except (FileNotFoundError, OSError, ValueError):
+        logger.warning("Skipping news specification: parse error", exc_info=True)
 
     # 8. DiD model summary
-    print("8. Parsing DiD model results...")
+    logger.info("8. Parsing DiD model results...")
     try:
         did_path = f"{logs_dir}/13_did_model.log"
         if os.path.exists(did_path):
@@ -485,19 +477,18 @@ def main():
                 if did_rows:
                     df_did = pd.DataFrame(did_rows)
                     df_did.to_csv(f"{output_dir}/did_summary.csv", index=False, float_format='%.6f')
-                    print(f"   Exported {len(did_rows)} DiD specifications to did_summary.csv")
+                    logger.info("   Exported %d DiD specifications to did_summary.csv", len(did_rows))
                 else:
-                    print("   No DiD results found")
+                    logger.warning("   No DiD results found")
             else:
-                print("   No DiD blocks parsed")
+                logger.warning("   No DiD blocks parsed")
         else:
-            print(f"   Skipping: {did_path} not found")
-    except Exception as e:
-        print(f"   Error parsing DiD model: {e}")
-    print()
+            logger.warning("   Skipping: %s not found", did_path)
+    except (FileNotFoundError, OSError, ValueError, KeyError):
+        logger.warning("Skipping DiD model: parse error", exc_info=True)
 
     # 9. Balance tests
-    print("9. Parsing balance test results...")
+    logger.info("9. Parsing balance test results...")
     try:
         bal_path = f"{logs_dir}/14_balancing.log"
         if os.path.exists(bal_path):
@@ -531,19 +522,18 @@ def main():
                     bal_rows.sort(key=lambda x: (x['variable'], x['time_period']))
                     df_bal = pd.DataFrame(bal_rows)
                     df_bal.to_csv(f"{output_dir}/balance_tests.csv", index=False, float_format='%.6f')
-                    print(f"   Exported {len(bal_rows)} balance test coefficients to balance_tests.csv")
+                    logger.info("   Exported %d balance test coefficients to balance_tests.csv", len(bal_rows))
                 else:
-                    print("   No balance test results found")
+                    logger.warning("   No balance test results found")
             else:
-                print("   No balance test blocks parsed")
+                logger.warning("   No balance test blocks parsed")
         else:
-            print(f"   Skipping: {bal_path} not found")
-    except Exception as e:
-        print(f"   Error parsing balance tests: {e}")
-    print()
+            logger.warning("   Skipping: %s not found", bal_path)
+    except (FileNotFoundError, OSError, ValueError, KeyError):
+        logger.warning("Skipping balance tests: parse error", exc_info=True)
 
     # 10. Stacking estimator
-    print("10. Parsing stacking estimator...")
+    logger.info("10. Parsing stacking estimator...")
     stack_path = f"{logs_dir}/15_stacking.log"
     if os.path.exists(stack_path):
         try:
@@ -552,15 +542,14 @@ def main():
                 all_results['stacking'] = data_stack
                 export_simple_results_to_csv(data_stack, f"{output_dir}/stacking_results.csv", "Stacking Estimator")
                 create_wide_format_csv(data_stack, f"{output_dir}/stacking_results_wide.csv")
-            print(f"   Found specifications: {list(data_stack.keys()) if data_stack else []}")
-        except Exception as e:
-            print(f"   Error parsing stacking: {e}")
+            logger.info("   Found specifications: %s", list(data_stack.keys()) if data_stack else [])
+        except (FileNotFoundError, OSError, ValueError):
+            logger.warning("Skipping stacking: parse error", exc_info=True)
     else:
-        print(f"   Skipping: {stack_path} not found")
-    print()
+        logger.warning("   Skipping: %s not found", stack_path)
 
     # 11. Wild bootstrap
-    print("11. Parsing wild bootstrap p-values...")
+    logger.info("11. Parsing wild bootstrap p-values...")
     boot_path = f"{logs_dir}/17_wild_bootstrap.log"
     if os.path.exists(boot_path):
         try:
@@ -568,17 +557,16 @@ def main():
             if boot_rows:
                 df_boot = pd.DataFrame(boot_rows)
                 df_boot.to_csv(f"{output_dir}/wild_bootstrap.csv", index=False, float_format='%.6f')
-                print(f"   Exported {len(boot_rows)} bootstrap p-values to wild_bootstrap.csv")
+                logger.info("   Exported %d bootstrap p-values to wild_bootstrap.csv", len(boot_rows))
             else:
-                print("   No bootstrap results found")
-        except Exception as e:
-            print(f"   Error parsing bootstrap: {e}")
+                logger.warning("   No bootstrap results found")
+        except (FileNotFoundError, OSError, ValueError):
+            logger.warning("Skipping wild bootstrap: parse error", exc_info=True)
     else:
-        print(f"   Skipping: {boot_path} not found")
-    print()
+        logger.warning("   Skipping: %s not found", boot_path)
 
     # 12. Placebo residence
-    print("12. Parsing placebo residence test...")
+    logger.info("12. Parsing placebo residence test...")
     plac_path = f"{logs_dir}/18_placebo_residence.log"
     if os.path.exists(plac_path):
         try:
@@ -587,15 +575,14 @@ def main():
                 all_results['placebo_residence'] = data_plac
                 export_simple_results_to_csv(data_plac, f"{output_dir}/placebo_residence.csv", "Placebo Residence")
                 create_wide_format_csv(data_plac, f"{output_dir}/placebo_residence_wide.csv")
-            print(f"   Found specifications: {list(data_plac.keys()) if data_plac else []}")
-        except Exception as e:
-            print(f"   Error parsing placebo residence: {e}")
+            logger.info("   Found specifications: %s", list(data_plac.keys()) if data_plac else [])
+        except (FileNotFoundError, OSError, ValueError):
+            logger.warning("Skipping placebo residence: parse error", exc_info=True)
     else:
-        print(f"   Skipping: {plac_path} not found")
-    print()
+        logger.warning("   Skipping: %s not found", plac_path)
 
     # 13. AfD controls
-    print("13. Parsing AfD controls...")
+    logger.info("13. Parsing AfD controls...")
     afd_path = f"{logs_dir}/16_afd_controls.log"
     if os.path.exists(afd_path):
         try:
@@ -604,15 +591,14 @@ def main():
                 all_results['afd_controls'] = data_afd
                 export_simple_results_to_csv(data_afd, f"{output_dir}/afd_controls.csv", "AfD Controls")
                 create_wide_format_csv(data_afd, f"{output_dir}/afd_controls_wide.csv")
-            print(f"   Found specifications: {list(data_afd.keys()) if data_afd else []}")
-        except Exception as e:
-            print(f"   Error parsing AfD controls: {e}")
+            logger.info("   Found specifications: %s", list(data_afd.keys()) if data_afd else [])
+        except (FileNotFoundError, OSError, ValueError):
+            logger.warning("Skipping AfD controls: parse error", exc_info=True)
     else:
-        print(f"   Skipping: {afd_path} not found")
-    print()
+        logger.warning("   Skipping: %s not found", afd_path)
 
     # 14. Descriptive treatment
-    print("14. Parsing descriptive treatment statistics...")
+    logger.info("14. Parsing descriptive treatment statistics...")
     desc_path = f"{logs_dir}/19_descriptive_treatment.log"
     if os.path.exists(desc_path):
         try:
@@ -620,17 +606,16 @@ def main():
             if desc_stats:
                 df_desc = pd.DataFrame([desc_stats])
                 df_desc.to_csv(f"{output_dir}/descriptive_treatment.csv", index=False)
-                print(f"   Exported {len(desc_stats)} statistics to descriptive_treatment.csv")
+                logger.info("   Exported %d statistics to descriptive_treatment.csv", len(desc_stats))
             else:
-                print("   No descriptive statistics found")
-        except Exception as e:
-            print(f"   Error parsing descriptive treatment: {e}")
+                logger.warning("   No descriptive statistics found")
+        except (FileNotFoundError, OSError, ValueError):
+            logger.warning("Skipping descriptive treatment: parse error", exc_info=True)
     else:
-        print(f"   Skipping: {desc_path} not found")
-    print()
+        logger.warning("   Skipping: %s not found", desc_path)
 
     # 15. Create a master CSV combining key results
-    print("15. Creating master results file...")
+    logger.info("15. Creating master results file...")
     try:
         master_rows = []
 
@@ -668,37 +653,13 @@ def main():
         if master_rows:
             df_master = pd.DataFrame(master_rows)
             df_master.to_csv(f"{output_dir}/all_results_master.csv", index=False, float_format='%.6f')
-            print(f"   Exported {len(master_rows)} total coefficients to master file")
-    except Exception as e:
-        print(f"   Error creating master file: {e}")
-    print()
+            logger.info("   Exported %d total coefficients to master file", len(master_rows))
+    except (ValueError, KeyError):
+        logger.exception("Error creating master file")
 
-    print("="*80)
-    print("EXTRACTION COMPLETE!")
-    print("="*80)
-    print(f"\nResults saved to: {output_dir}/")
-    print("\nFiles created:")
-    print("  Main OLS Specification:")
-    print("    - main_ols_results_notyet.csv (excluding never treated)")
-    print("    - main_ols_results_nevertreated.csv (including never treated - PREFERRED)")
-    print("    - main_ols_results.csv (default = nevertreated version)")
-    print("  Other Specifications:")
-    print("    - interaction_results.csv")
-    print("    - robustness_distances.csv")
-    print("    - robustness_timeframe.csv")
-    print("    - robustness_max_duration.csv")
-    print("    - residence_treatment.csv")
-    print("    - news_specification.csv")
-    print("  New Specifications:")
-    print("    - stacking_results.csv (Baker et al. stacking estimator)")
-    print("    - wild_bootstrap.csv (bootstrap p-values)")
-    print("    - placebo_residence.csv (placebo test)")
-    print("    - afd_controls.csv (AfD vote trend controls)")
-    print("    - descriptive_treatment.csv (sample construction stats)")
-    print("  Combined:")
-    print("    - all_results_master.csv (all results combined)")
-    print()
+    logger.info("Extraction complete. Results saved to: %s", output_dir)
 
 
 if __name__ == "__main__":
+    configure_logging()
     main()

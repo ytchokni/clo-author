@@ -15,7 +15,7 @@ import os
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-from _paths import RESULTS_DIR, FIGURES_DIR, ensure_dirs  # noqa: E402
+from _paths import RESULTS_DIR, FIGURES_DIR, ensure_dirs, configure_logging  # noqa: E402
 import logging  # noqa: E402
 logger = logging.getLogger(__name__)
 
@@ -61,6 +61,10 @@ plt.rcParams.update({
 
 def load_results_from_csv(filepath):
     """Load regression results from CSV file."""
+    filepath = pathlib.Path(filepath)
+    if not filepath.exists():
+        logger.error("Missing results CSV: %s", filepath)
+        raise FileNotFoundError(filepath)
     df = pd.read_csv(filepath)
     results = {}
     specs = df['specification'].unique()
@@ -324,7 +328,7 @@ def plot_split_sample_forest(did_csv, output_path):
     plt.tight_layout()
     plt.savefig(output_path, bbox_inches='tight', format='pdf')
     plt.close()
-    print(f"   Saved forest plot to {output_path}")
+    logger.info("Saved forest plot to %s", output_path)
 
 
 def plot_balance_panels(data, col_names, labels, output_path, time_range=(-5, 10)):
@@ -385,12 +389,10 @@ def generate_plots_for_version(version_name, main_csv, figures_dir):
     """Generate all plots for a specific control group version."""
     suffix = f"_{version_name}"
 
-    print(f"\n{'='*80}")
-    print(f"GENERATING PLOTS: {version_name.upper()} VERSION")
-    print(f"{'='*80}\n")
+    logger.info("Generating plots: %s version", version_name.upper())
 
     # Main specification plots
-    print("1. Main specification plots...")
+    logger.info("1. Main specification plots...")
     data_main = load_results_from_csv(main_csv)
     spec_labels = {
         'acce_1': 'Full Sample', 'acce_2': 'Residence FE', 'acce_3': 'Regular Apps',
@@ -428,7 +430,7 @@ def generate_plots_for_version(version_name, main_csv, figures_dir):
                                 'Non-MENA', 'Low Acc. Prob.'],
                                figures_dir / f'fig_main_samples_fluc{suffix}.pdf',
                                time_range=(-5, 10))
-    print("   Done")
+    logger.info("   Done")
 
 
 def main():
@@ -437,9 +439,7 @@ def main():
     results_dir = RESULTS_DIR
     figures_dir = FIGURES_DIR
 
-    print("=" * 80)
-    print("GENERATING ALL EVENT STUDY PLOTS")
-    print("=" * 80)
+    logger.info("Generating all event study plots")
 
     # Generate plots for both versions
     generate_plots_for_version("nevertreated",
@@ -450,12 +450,10 @@ def main():
                                figures_dir)
 
     # ── Shared plots (interactions, robustness) ──────────────────────────────
-    print(f"\n{'='*80}")
-    print("GENERATING SHARED PLOTS (interactions, robustness)")
-    print(f"{'='*80}\n")
+    logger.info("Generating shared plots (interactions, robustness)")
 
     # 1. Interaction plots
-    print("1. Interaction plots...")
+    logger.info("1. Interaction plots...")
     data_int = load_interaction_results_from_csv(f"{results_dir}/interaction_results.csv")
     for outcome in ['acce', 'fluc']:
         if outcome in data_int:
@@ -464,10 +462,10 @@ def main():
                 plot_interaction_effect(data_int, outcome, spec,
                                        figures_dir / f'fig_interaction_{spec_clean}_{outcome}.pdf',
                                        time_range=(-5, 10))
-    print("   Done")
+    logger.info("   Done")
 
     # 2. Distance robustness
-    print("2. Distance robustness plots...")
+    logger.info("2. Distance robustness plots...")
     data_dist = load_results_from_csv(f"{results_dir}/robustness_distances.csv")
     plot_robustness_comparison(data_dist,
                                ['acce_10km', 'acce_25km', 'acce_50km'],
@@ -479,10 +477,10 @@ def main():
                                ['10km', '25km (main)', '50km'],
                                figures_dir / 'fig_rob_distances_fluc.pdf',
                                time_range=(-9, 11))
-    print("   Done")
+    logger.info("   Done")
 
     # 3. Timeframe robustness
-    print("3. Timeframe robustness plots...")
+    logger.info("3. Timeframe robustness plots...")
     data_time = load_results_from_csv(f"{results_dir}/robustness_timeframe.csv")
     plot_robustness_comparison(data_time,
                                ['acce_2018', 'acce_2017', 'acce_2016'],
@@ -494,20 +492,20 @@ def main():
                                ['2015-2018', '2015-2017', '2015-2016'],
                                figures_dir / 'fig_rob_timeframe_fluc.pdf',
                                time_range=(-9, 11))
-    print("   Done")
+    logger.info("   Done")
 
     # 4. Max duration robustness
-    print("4. Max duration robustness plots...")
+    logger.info("4. Max duration robustness plots...")
     data_dur = load_results_from_csv(f"{results_dir}/robustness_max_duration.csv")
     plot_robustness_comparison(data_dur,
                                ['acce_18', 'acce_24'],
                                ['18 months', '24 months'],
                                figures_dir / 'fig_rob_duration_acce.pdf',
                                time_range=(-9, 11))
-    print("   Done")
+    logger.info("   Done")
 
     # 5. Residence treatment
-    print("5. Residence treatment plots...")
+    logger.info("5. Residence treatment plots...")
     data_res = load_results_from_csv(f"{results_dir}/residence_treatment.csv")
     plot_event_study(data_res, 'acce_1',
                      figures_dir / 'fig_residence_treatment_acce.pdf',
@@ -515,12 +513,12 @@ def main():
     plot_event_study(data_res, 'fluc_1',
                      figures_dir / 'fig_residence_treatment_fluc.pdf',
                      time_range=(-5, 10))
-    print("   Done")
+    logger.info("   Done")
 
     # 6. Balance test plots (panel grids)
     balance_csv = f"{results_dir}/balance_tests.csv"
     if os.path.exists(balance_csv):
-        print("6. Balance test plots...")
+        logger.info("6. Balance test plots...")
         balance_df = pd.read_csv(balance_csv)
         # Convert to dict format
         balance_data = {}
@@ -546,23 +544,23 @@ def main():
         plot_balance_panels(balance_data, pred_vars, pred_labels,
                             figures_dir / 'fig_balance_predicted.pdf',
                             time_range=(-5, 10))
-        print("   Done")
+        logger.info("   Done")
     else:
-        print(f"6. Skipping balance plots: {balance_csv} not found")
+        logger.warning("6. Skipping balance plots: %s not found", balance_csv)
 
     # 7. DiD split sample forest plot
     did_csv = f"{results_dir}/did_summary.csv"
     if os.path.exists(did_csv):
-        print("7. DiD split sample forest plot...")
+        logger.info("7. DiD split sample forest plot...")
         plot_split_sample_forest(did_csv, figures_dir / 'fig_did_split_samples.pdf')
-        print("   Done")
+        logger.info("   Done")
     else:
-        print(f"7. Skipping forest plot: {did_csv} not found")
+        logger.warning("7. Skipping forest plot: %s not found", did_csv)
 
     # 8. Stacking estimator event study
     stacking_csv = f"{results_dir}/stacking_results.csv"
     if os.path.exists(stacking_csv):
-        print("8. Stacking estimator plots...")
+        logger.info("8. Stacking estimator plots...")
         data_stack = load_results_from_csv(stacking_csv)
         for spec in data_stack:
             outcome = spec.split('_')[0]
@@ -583,14 +581,14 @@ def main():
                                        [s.replace('fluc_', '') for s in stack_fluc],
                                        figures_dir / 'fig_stacking_comparison_fluc.pdf',
                                        time_range=(-5, 10))
-        print("   Done")
+        logger.info("   Done")
     else:
-        print(f"8. Skipping stacking plots: {stacking_csv} not found")
+        logger.warning("8. Skipping stacking plots: %s not found", stacking_csv)
 
     # 9. Placebo residence event study
     placebo_csv = f"{results_dir}/placebo_residence.csv"
     if os.path.exists(placebo_csv):
-        print("9. Placebo residence plots...")
+        logger.info("9. Placebo residence plots...")
         data_plac = load_results_from_csv(placebo_csv)
         for spec in data_plac:
             spec_clean = spec.replace('~', '_')
@@ -612,15 +610,15 @@ def main():
             plt.tight_layout()
             plt.savefig(figures_dir / f'fig_placebo_{spec_clean}.pdf', bbox_inches='tight', format='pdf')
             plt.close()
-        print("   Done")
+        logger.info("   Done")
     else:
-        print(f"9. Skipping placebo plots: {placebo_csv} not found")
+        logger.warning("9. Skipping placebo plots: %s not found", placebo_csv)
 
     # 10. AfD controls comparison
     afd_csv = f"{results_dir}/afd_controls.csv"
     main_csv = f"{results_dir}/main_ols_results_nevertreated.csv"
     if os.path.exists(afd_csv):
-        print("10. AfD controls plots...")
+        logger.info("10. AfD controls plots...")
         data_afd = load_results_from_csv(afd_csv)
         # Individual event studies
         for spec in data_afd:
@@ -640,19 +638,13 @@ def main():
                 plot_robustness_comparison(combined, list(combined.keys()), labels,
                                            figures_dir / 'fig_afd_vs_main_acce.pdf',
                                            time_range=(-5, 10))
-        print("   Done")
+        logger.info("   Done")
     else:
-        print(f"10. Skipping AfD plots: {afd_csv} not found")
+        logger.warning("10. Skipping AfD plots: %s not found", afd_csv)
 
-    print(f"\n{'='*80}")
-    print("ALL PLOTS GENERATED SUCCESSFULLY!")
-    print(f"{'='*80}\n")
-    print(f"Plots saved to: {figures_dir}/")
-    print("\nMain specification plots have two versions:")
-    print("  - *_nevertreated.pdf (includes never treated units - PREFERRED)")
-    print("  - *_notyet.pdf (excludes never treated units)")
-    print()
+    logger.info("All plots generated. Saved to: %s", figures_dir)
 
 
 if __name__ == "__main__":
+    configure_logging()
     main()
