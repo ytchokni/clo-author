@@ -140,10 +140,6 @@ def generate_table2(data_int, output_path):
     post_periods = [5, 6, 7, 8, 9, 10]
 
     latex = []
-    latex.append(r"\begin{table}[htbp]")
-    latex.append(r"\centering")
-    latex.append(r"\caption{Event Study Results: Heterogeneous Effects}")
-    latex.append(r"\label{tab:interactions}")
     latex.append(r"\begin{tabular}{l" + "cc" * len(specs) + "}")
     latex.append(r"\toprule")
 
@@ -265,13 +261,6 @@ def generate_table2(data_int, output_path):
 
     latex.append(r"\bottomrule")
     latex.append(r"\end{tabular}")
-    latex.append(r"\begin{tablenotes}")
-    latex.append(r"\small")
-    latex.append(r"\item Notes: Base = base effect; Inter. = interaction effect.")
-    latex.append(r"\item Standard errors clustered at the BAMF office level in parentheses.")
-    latex.append(r"\item * p<0.10, ** p<0.05, *** p<0.01")
-    latex.append(r"\end{tablenotes}")
-    latex.append(r"\end{table}")
 
     with open(output_path, 'w') as f:
         f.write('\n'.join(latex))
@@ -292,10 +281,6 @@ def generate_table3(data_time, data_dist, output_path):
     post_periods = [5, 6, 7, 8, 9, 10]
 
     latex = []
-    latex.append(r"\begin{table}[htbp]")
-    latex.append(r"\centering")
-    latex.append(r"\caption{Robustness: Timeframe and Distance Thresholds}")
-    latex.append(r"\label{tab:robustness}")
     latex.append(r"\begin{tabular}{l" + "c" * 6 + "}")
     latex.append(r"\toprule")
 
@@ -394,12 +379,6 @@ def generate_table3(data_time, data_dist, output_path):
 
     latex.append(r"\bottomrule")
     latex.append(r"\end{tabular}")
-    latex.append(r"\begin{tablenotes}")
-    latex.append(r"\small")
-    latex.append(r"\item Notes: Outcome is Any Approval. Standard errors in parentheses.")
-    latex.append(r"\item * p<0.10, ** p<0.05, *** p<0.01")
-    latex.append(r"\end{tablenotes}")
-    latex.append(r"\end{table}")
 
     with open(output_path, 'w') as f:
         f.write('\n'.join(latex))
