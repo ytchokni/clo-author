@@ -111,8 +111,6 @@ def plot_event_study(data, col_name, output_path, time_range=(-5, 10)):
 
     coefs = [series[t][0] for t in times]
     ses = [series[t][1] for t in times]
-    ci_lo = [c - 1.96 * s for c, s in zip(coefs, ses)]
-    ci_hi = [c + 1.96 * s for c, s in zip(coefs, ses)]
 
     fig, ax = plt.subplots(figsize=(10, 6))
 
@@ -184,8 +182,6 @@ def plot_interaction_effect(data_int, outcome, spec_name, output_path, time_rang
 
     coefs = [interaction_series[t][0] for t in times]
     ses = [interaction_series[t][1] for t in times]
-    ci_lo = [c - 1.96 * s for c, s in zip(coefs, ses)]
-    ci_hi = [c + 1.96 * s for c, s in zip(coefs, ses)]
 
     fig, ax = plt.subplots(figsize=(10, 6))
 
@@ -356,8 +352,6 @@ def plot_balance_panels(data, col_names, labels, output_path, time_range=(-5, 10
 
         coefs = [series[t][0] for t in times]
         ses = [series[t][1] for t in times]
-        ci_lo = [c - 1.96 * s for c, s in zip(coefs, ses)]
-        ci_hi = [c + 1.96 * s for c, s in zip(coefs, ses)]
 
         cis = [1.96 * s for s in ses]
         ax.errorbar(times, coefs, yerr=cis, fmt='o-', color=color,

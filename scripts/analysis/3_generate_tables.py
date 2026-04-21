@@ -59,6 +59,114 @@ def unpack_entry(entry):
     return entry[0], entry[1], None
 
 
+def emit_event_study_tabular(
+    csv_path: pathlib.Path,
+    out_path: pathlib.Path,
+    col_labels: list,
+    row_labels: dict,
+    extra_header_lines: list | None = None,
+) -> None:
+    """Write a bare tabular for event-study results (INV-13).
+
+    csv_path          Wide-format CSV with columns: specification, time_period,
+                      coefficient, std_error.
+    out_path          Destination .tex file.
+    col_labels        List of (col_key, display_label) pairs in column order.
+                      Only columns whose key exists in the parsed data are emitted.
+    row_labels        Unused — period labels are generated from period numbers.
+                      Reserved for future per-row label overrides.
+    extra_header_lines  Optional list of raw LaTeX lines inserted after \\toprule
+                        and before \\cmidrule / column-label row (e.g. a spanning
+                        multicolumn header for the AfD table).
+    """
+    df = pd.read_csv(csv_path)
+
+    # Build data dict: {spec: {time_period: (coef, se)}}
+    data: dict = {}
+    for spec in df['specification'].unique():
+        spec_df = df[df['specification'] == spec]
+        data[spec] = {}
+        for _, row in spec_df.iterrows():
+            data[spec][row['time_period']] = (row['coefficient'], row['std_error'])
+
+    # Filter col_labels to columns present in data
+    col_specs = [(c, lbl) for c, lbl in col_labels if c in data]
+    n_cols = len(col_specs)
+
+    pre_periods = [-5, -4, -3, -2]
+    post_periods = list(range(0, 11))
+
+    latex = []
+    latex.append(r"\begin{tabular}{l" + "c" * n_cols + "}")
+    latex.append(r"\toprule")
+
+    if extra_header_lines:
+        latex.extend(extra_header_lines)
+
+    header = " & " + " & ".join(
+        [f"\\multicolumn{{1}}{{c}}{{{lbl}}}" for _, lbl in col_specs]
+    )
+    latex.append(header + r" \\")
+    latex.append(r"\cmidrule(lr){2-" + str(n_cols + 1) + "}")
+    latex.append(r"\midrule")
+
+    latex.append(
+        r"\multicolumn{" + str(n_cols + 1) + r"}{l}{\textit{Pre-treatment}} \\"
+    )
+    for t in pre_periods:
+        row = [f"$k={t}$"]
+        for col, _ in col_specs:
+            if t in data.get(col, {}):
+                coef, se = data[col][t]
+                c_str, _ = format_coef(coef, se)
+                row.append(c_str)
+            else:
+                row.append("")
+        latex.append(" & ".join(row) + r" \\")
+        se_row = [""]
+        for col, _ in col_specs:
+            if t in data.get(col, {}):
+                _, se = data[col][t]
+                se_row.append(f"({se:.3f})")
+            else:
+                se_row.append("")
+        latex.append(" & ".join(se_row) + r" \\[0.5ex]")
+
+    ref_row = [r"$k=-1$ (ref.)"] + ["0.000"] * n_cols
+    latex.append(" & ".join(ref_row) + r" \\")
+    latex.append(r"\midrule")
+    latex.append(
+        r"\multicolumn{" + str(n_cols + 1) + r"}{l}{\textit{Post-treatment}} \\"
+    )
+
+    for t in post_periods:
+        row = [f"$k=+{t}$"]
+        for col, _ in col_specs:
+            if t in data.get(col, {}):
+                coef, se = data[col][t]
+                c_str, _ = format_coef(coef, se)
+                row.append(c_str)
+            else:
+                row.append("")
+        latex.append(" & ".join(row) + r" \\")
+        se_row = [""]
+        for col, _ in col_specs:
+            if t in data.get(col, {}):
+                _, se = data[col][t]
+                se_row.append(f"({se:.3f})")
+            else:
+                se_row.append("")
+        latex.append(" & ".join(se_row) + r" \\[0.5ex]")
+
+    latex.append(r"\bottomrule")
+    latex.append(r"\end{tabular}")
+
+    out_path = pathlib.Path(out_path)
+    with open(out_path, 'w') as f:
+        f.write('\n'.join(latex))
+    logger.info("Saved event-study tabular to %s", out_path)
+
+
 def generate_table1(data_main, output_path):
     """
     Table 1: Main Results in the old format.
@@ -581,251 +689,37 @@ def generate_did_summary_table(did_csv, output_path):
 
 def generate_stacking_table(stacking_csv, output_path):
     """Generate a LaTeX table for the stacking estimator results."""
-    df = pd.read_csv(stacking_csv)
-
-    # Build data dict: {spec: {time: (coef, se)}}
-    data = {}
-    for spec in df['specification'].unique():
-        spec_df = df[df['specification'] == spec]
-        data[spec] = {}
-        for _, row in spec_df.iterrows():
-            data[spec][row['time_period']] = (row['coefficient'], row['std_error'])
-
-    # Show acce and fluc columns for both not-yet and never-treated
-    col_specs = [
+    col_labels = [
         ('acce_nt', 'Acce (NT)'), ('fluc_nt', 'Fluc (NT)'),
         ('acce_ny', 'Acce (NY)'), ('fluc_ny', 'Fluc (NY)'),
     ]
-    # Filter to columns that exist
-    col_specs = [(c, l) for c, l in col_specs if c in data]
-    n_cols = len(col_specs)
-
-    pre_periods = [-5, -4, -3, -2]
-    post_periods = list(range(0, 11))
-
-    latex = []
-    latex.append(r"\begin{tabular}{l" + "c" * n_cols + "}")
-    latex.append(r"\toprule")
-    header = " & " + " & ".join([f"\\multicolumn{{1}}{{c}}{{{lbl}}}" for _, lbl in col_specs])
-    latex.append(header + r" \\")
-    latex.append(r"\cmidrule(lr){2-" + str(n_cols + 1) + "}")
-    latex.append(r"\midrule")
-
-    latex.append(r"\multicolumn{" + str(n_cols + 1) + r"}{l}{\textit{Pre-treatment}} \\")
-    for t in pre_periods:
-        row = [f"$k={t}$"]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                coef, se = data[col][t]
-                c_str, _ = format_coef(coef, se)
-                row.append(c_str)
-            else:
-                row.append("")
-        latex.append(" & ".join(row) + r" \\")
-        se_row = [""]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                _, se = data[col][t]
-                se_row.append(f"({se:.3f})")
-            else:
-                se_row.append("")
-        latex.append(" & ".join(se_row) + r" \\[0.5ex]")
-
-    row = ["$k=-1$ (ref.)"]
-    for _ in col_specs:
-        row.append("0.000")
-    latex.append(" & ".join(row) + r" \\")
-    latex.append(r"\midrule")
-    latex.append(r"\multicolumn{" + str(n_cols + 1) + r"}{l}{\textit{Post-treatment}} \\")
-
-    for t in post_periods:
-        row = [f"$k=+{t}$"]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                coef, se = data[col][t]
-                c_str, _ = format_coef(coef, se)
-                row.append(c_str)
-            else:
-                row.append("")
-        latex.append(" & ".join(row) + r" \\")
-        se_row = [""]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                _, se = data[col][t]
-                se_row.append(f"({se:.3f})")
-            else:
-                se_row.append("")
-        latex.append(" & ".join(se_row) + r" \\[0.5ex]")
-
-    latex.append(r"\bottomrule")
-    latex.append(r"\end{tabular}")
-
-    with open(output_path, 'w') as f:
-        f.write('\n'.join(latex))
-    logger.info("Saved stacking table to %s", output_path)
+    emit_event_study_tabular(stacking_csv, output_path, col_labels, {})
 
 
 def generate_placebo_table(placebo_csv, output_path):
     """Generate a LaTeX table for the placebo residence test."""
+    # Column labels are derived from sorted specification names in the CSV.
     df = pd.read_csv(placebo_csv)
-
-    data = {}
-    for spec in df['specification'].unique():
-        spec_df = df[df['specification'] == spec]
-        data[spec] = {}
-        for _, row in spec_df.iterrows():
-            data[spec][row['time_period']] = (row['coefficient'], row['std_error'])
-
-    col_specs = [(c, c.replace('_', ' ').title()) for c in sorted(data.keys())]
-    n_cols = len(col_specs)
-
-    pre_periods = [-5, -4, -3, -2]
-    post_periods = list(range(0, 11))
-
-    latex = []
-    latex.append(r"\begin{tabular}{l" + "c" * n_cols + "}")
-    latex.append(r"\toprule")
-    header = " & " + " & ".join([f"\\multicolumn{{1}}{{c}}{{{lbl}}}" for _, lbl in col_specs])
-    latex.append(header + r" \\")
-    latex.append(r"\cmidrule(lr){2-" + str(n_cols + 1) + "}")
-    latex.append(r"\midrule")
-
-    latex.append(r"\multicolumn{" + str(n_cols + 1) + r"}{l}{\textit{Pre-treatment}} \\")
-    for t in pre_periods:
-        row = [f"$k={t}$"]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                coef, se = data[col][t]
-                c_str, _ = format_coef(coef, se)
-                row.append(c_str)
-            else:
-                row.append("")
-        latex.append(" & ".join(row) + r" \\")
-        se_row = [""]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                _, se = data[col][t]
-                se_row.append(f"({se:.3f})")
-            else:
-                se_row.append("")
-        latex.append(" & ".join(se_row) + r" \\[0.5ex]")
-
-    row = ["$k=-1$ (ref.)"]
-    for _ in col_specs:
-        row.append("0.000")
-    latex.append(" & ".join(row) + r" \\")
-    latex.append(r"\midrule")
-    latex.append(r"\multicolumn{" + str(n_cols + 1) + r"}{l}{\textit{Post-treatment}} \\")
-
-    for t in post_periods:
-        row = [f"$k=+{t}$"]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                coef, se = data[col][t]
-                c_str, _ = format_coef(coef, se)
-                row.append(c_str)
-            else:
-                row.append("")
-        latex.append(" & ".join(row) + r" \\")
-        se_row = [""]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                _, se = data[col][t]
-                se_row.append(f"({se:.3f})")
-            else:
-                se_row.append("")
-        latex.append(" & ".join(se_row) + r" \\[0.5ex]")
-
-    latex.append(r"\bottomrule")
-    latex.append(r"\end{tabular}")
-
-    with open(output_path, 'w') as f:
-        f.write('\n'.join(latex))
-    logger.info("Saved placebo table to %s", output_path)
+    col_labels = [
+        (c, c.replace('_', ' ').title()) for c in sorted(df['specification'].unique())
+    ]
+    emit_event_study_tabular(placebo_csv, output_path, col_labels, {})
 
 
 def generate_afd_table(afd_csv, output_path):
     """Generate a LaTeX table for the AfD controls results."""
-    df = pd.read_csv(afd_csv)
-
-    data = {}
-    for spec in df['specification'].unique():
-        spec_df = df[df['specification'] == spec]
-        data[spec] = {}
-        for _, row in spec_df.iterrows():
-            data[spec][row['time_period']] = (row['coefficient'], row['std_error'])
-
-    col_specs = [
+    col_labels = [
         ('acce_afd', 'Acce'), ('fluc_afd', 'Fluc'),
         ('acce_afd2', 'Acce+ResFE'), ('fluc_afd2', 'Fluc+ResFE'),
     ]
-    col_specs = [(c, l) for c, l in col_specs if c in data]
-    n_cols = len(col_specs)
-
-    pre_periods = [-5, -4, -3, -2]
-    post_periods = list(range(0, 11))
-
-    latex = []
-    latex.append(r"\begin{tabular}{l" + "c" * n_cols + "}")
-    latex.append(r"\toprule")
-    latex.append(r" & \multicolumn{" + str(n_cols) + r"}{c}{With AfD Vote Trend Controls} \\")
-    latex.append(r"\cmidrule(lr){2-" + str(n_cols + 1) + "}")
-    header = " & " + " & ".join([f"\\multicolumn{{1}}{{c}}{{{lbl}}}" for _, lbl in col_specs])
-    latex.append(header + r" \\")
-    latex.append(r"\midrule")
-
-    latex.append(r"\multicolumn{" + str(n_cols + 1) + r"}{l}{\textit{Pre-treatment}} \\")
-    for t in pre_periods:
-        row = [f"$k={t}$"]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                coef, se = data[col][t]
-                c_str, _ = format_coef(coef, se)
-                row.append(c_str)
-            else:
-                row.append("")
-        latex.append(" & ".join(row) + r" \\")
-        se_row = [""]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                _, se = data[col][t]
-                se_row.append(f"({se:.3f})")
-            else:
-                se_row.append("")
-        latex.append(" & ".join(se_row) + r" \\[0.5ex]")
-
-    row = ["$k=-1$ (ref.)"]
-    for _ in col_specs:
-        row.append("0.000")
-    latex.append(" & ".join(row) + r" \\")
-    latex.append(r"\midrule")
-    latex.append(r"\multicolumn{" + str(n_cols + 1) + r"}{l}{\textit{Post-treatment}} \\")
-
-    for t in post_periods:
-        row = [f"$k=+{t}$"]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                coef, se = data[col][t]
-                c_str, _ = format_coef(coef, se)
-                row.append(c_str)
-            else:
-                row.append("")
-        latex.append(" & ".join(row) + r" \\")
-        se_row = [""]
-        for col, _ in col_specs:
-            if t in data.get(col, {}):
-                _, se = data[col][t]
-                se_row.append(f"({se:.3f})")
-            else:
-                se_row.append("")
-        latex.append(" & ".join(se_row) + r" \\[0.5ex]")
-
-    latex.append(r"\bottomrule")
-    latex.append(r"\end{tabular}")
-
-    with open(output_path, 'w') as f:
-        f.write('\n'.join(latex))
-    logger.info("Saved AfD controls table to %s", output_path)
+    # Count how many of these columns are actually present in the CSV.
+    df = pd.read_csv(afd_csv)
+    present = [c for c, _ in col_labels if c in df['specification'].unique()]
+    n_present = len(present)
+    extra = [
+        r" & \multicolumn{" + str(n_present) + r"}{c}{With AfD Vote Trend Controls} \\",
+    ]
+    emit_event_study_tabular(afd_csv, output_path, col_labels, {}, extra_header_lines=extra)
 
 
 def main():

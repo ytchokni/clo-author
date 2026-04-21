@@ -12,6 +12,18 @@ import re
 import pandas as pd
 
 
+def assign_stars(t_stat: float) -> str:
+    """Return significance stars for a t-statistic using 10/5/1% thresholds."""
+    abs_t = abs(t_stat)
+    if abs_t >= 2.576:
+        return "***"
+    if abs_t >= 1.96:
+        return "**"
+    if abs_t >= 1.645:
+        return "*"
+    return ""
+
+
 def get_time_map(evt_min=-5, evt_ref=-1, evt_max=10):
     """Return mapping of Stata variable names to event-time periods.
 

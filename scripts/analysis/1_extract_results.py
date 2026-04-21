@@ -27,6 +27,7 @@ from parsers import (  # noqa: E402
     parse_did_model_log,
     parse_balancing_log,
     get_time_map,
+    assign_stars,
 )
 from _paths import LOGS_DIR, RESULTS_DIR, ensure_dirs, configure_logging  # noqa: E402
 
@@ -92,15 +93,7 @@ def export_simple_results_to_csv(results_dict, output_path, specification_name="
             # Calculate t-statistic and p-value approximation
             if se > 0:
                 t_stat = coef / se
-                # Significance levels
-                if abs(t_stat) > 2.576:
-                    sig_level = "***"
-                elif abs(t_stat) > 1.96:
-                    sig_level = "**"
-                elif abs(t_stat) > 1.645:
-                    sig_level = "*"
-                else:
-                    sig_level = ""
+                sig_level = assign_stars(t_stat)
             else:
                 t_stat = None
                 sig_level = ""
@@ -146,14 +139,7 @@ def export_interaction_results_to_csv(results_dict, output_path):
             for time_period, (coef, se) in effects.get('base', {}).items():
                 if se > 0:
                     t_stat = coef / se
-                    if abs(t_stat) > 2.576:
-                        sig_level = "***"
-                    elif abs(t_stat) > 1.96:
-                        sig_level = "**"
-                    elif abs(t_stat) > 1.645:
-                        sig_level = "*"
-                    else:
-                        sig_level = ""
+                    sig_level = assign_stars(t_stat)
                 else:
                     t_stat = None
                     sig_level = ""
@@ -173,14 +159,7 @@ def export_interaction_results_to_csv(results_dict, output_path):
             for time_period, (coef, se) in effects.get('interaction', {}).items():
                 if se > 0:
                     t_stat = coef / se
-                    if abs(t_stat) > 2.576:
-                        sig_level = "***"
-                    elif abs(t_stat) > 1.96:
-                        sig_level = "**"
-                    elif abs(t_stat) > 1.645:
-                        sig_level = "*"
-                    else:
-                        sig_level = ""
+                    sig_level = assign_stars(t_stat)
                 else:
                     t_stat = None
                     sig_level = ""
@@ -241,15 +220,7 @@ def create_wide_format_csv(results_dict, output_path):
 
                 # Add significance
                 if se > 0:
-                    t_stat = abs(coef / se)
-                    if t_stat > 2.576:
-                        sig = "***"
-                    elif t_stat > 1.96:
-                        sig = "**"
-                    elif t_stat > 1.645:
-                        sig = "*"
-                    else:
-                        sig = ""
+                    sig = assign_stars(coef / se)
                 else:
                     sig = ""
                 row[f'{spec_name}_sig'] = sig
@@ -499,14 +470,7 @@ def main():
                     for time_period, (coef, se) in time_data.items():
                         if se > 0:
                             t_stat = coef / se
-                            if abs(t_stat) > 2.576:
-                                sig = "***"
-                            elif abs(t_stat) > 1.96:
-                                sig = "**"
-                            elif abs(t_stat) > 1.645:
-                                sig = "*"
-                            else:
-                                sig = ""
+                            sig = assign_stars(t_stat)
                         else:
                             t_stat = None
                             sig = ""
