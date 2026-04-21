@@ -242,9 +242,9 @@ def main():
     """Main function to extract all regression results."""
 
     # Define paths — prefer new log directory if it exists and has logs
-    logs_dir_new = "../logs/next_transfer_out/log"
-    logs_dir_old = "../logs/20260310_transfer_out/log"
-    if os.path.exists(logs_dir_new) and any(f.endswith('.log') for f in os.listdir(logs_dir_new)):
+    logs_dir_new = LOGS_DIR / "next_transfer_out" / "log"
+    logs_dir_old = LOGS_DIR / "20260310_transfer_out" / "log"
+    if logs_dir_new.exists() and any(f.endswith('.log') for f in os.listdir(logs_dir_new)):
         logs_dir = logs_dir_new
     else:
         logs_dir = logs_dir_old

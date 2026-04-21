@@ -20,7 +20,7 @@ from parsers import (  # noqa: E402
     parse_balancing_log,
     get_time_map,
 )
-from _paths import RESULTS_DIR, TABLES_DIR, ensure_dirs, configure_logging  # noqa: E402
+from _paths import LOGS_DIR, RESULTS_DIR, TABLES_DIR, ensure_dirs, configure_logging  # noqa: E402
 
 logger = logging.getLogger(__name__)
 
@@ -724,9 +724,9 @@ def generate_afd_table(afd_csv, output_path):
 
 def main():
     # Prefer new log directory if it exists and has logs
-    logs_dir_new = "../logs/next_transfer_out/log"
-    logs_dir_old = "../logs/20260310_transfer_out/log"
-    if os.path.exists(logs_dir_new) and any(f.endswith('.log') for f in os.listdir(logs_dir_new)):
+    logs_dir_new = LOGS_DIR / "next_transfer_out" / "log"
+    logs_dir_old = LOGS_DIR / "20260310_transfer_out" / "log"
+    if logs_dir_new.exists() and any(f.endswith('.log') for f in os.listdir(logs_dir_new)):
         logs_dir = logs_dir_new
     else:
         logs_dir = logs_dir_old
