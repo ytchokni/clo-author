@@ -32,8 +32,8 @@ PALETTE = ['#2C3E50', '#E74C3C', '#3498DB', '#27AE60', '#F39C12', '#9B59B6']
 
 # ── Global rcParams (ggplot2 aesthetic) ──────────────────────────────────────
 plt.rcParams.update({
-    'font.family': 'sans-serif',
-    'font.sans-serif': ['Helvetica', 'Arial', 'DejaVu Sans'],
+    'font.family': 'serif',
+    'font.serif': ['Computer Modern Roman', 'Times New Roman', 'DejaVu Serif'],
     'font.size': 11,
     'axes.facecolor': COLORS['bg'],
     'axes.edgecolor': COLORS['light_gray'],
@@ -126,7 +126,7 @@ def plot_event_study(data, col_name, output_path, time_range=(-5, 10)):
     ax.set_xlim(time_range[0] - 0.5, time_range[1] + 0.5)
 
     plt.tight_layout()
-    plt.savefig(output_path, dpi=300, bbox_inches='tight')
+    plt.savefig(output_path, bbox_inches='tight', format='pdf')
     plt.close()
 
 
@@ -163,7 +163,7 @@ def plot_robustness_comparison(data, col_names, labels, output_path, time_range=
     ax.legend(loc='best', fontsize=9)
 
     plt.tight_layout()
-    plt.savefig(output_path, dpi=300, bbox_inches='tight')
+    plt.savefig(output_path, bbox_inches='tight', format='pdf')
     plt.close()
 
 
@@ -197,7 +197,7 @@ def plot_interaction_effect(data_int, outcome, spec_name, output_path, time_rang
     ax.set_xlim(time_range[0] - 0.5, time_range[1] + 0.5)
 
     plt.tight_layout()
-    plt.savefig(output_path, dpi=300, bbox_inches='tight')
+    plt.savefig(output_path, bbox_inches='tight', format='pdf')
     plt.close()
 
 
@@ -322,7 +322,7 @@ def plot_split_sample_forest(did_csv, output_path):
     ax.tick_params(axis='y', length=0)
 
     plt.tight_layout()
-    plt.savefig(output_path, dpi=300, bbox_inches='tight')
+    plt.savefig(output_path, bbox_inches='tight', format='pdf')
     plt.close()
     print(f"   Saved forest plot to {output_path}")
 
@@ -340,14 +340,14 @@ def plot_balance_panels(data, col_names, labels, output_path, time_range=(-5, 10
         color = PALETTE[idx % len(PALETTE)]
 
         if col_name not in data or not data[col_name]:
-            ax.set_title(label, fontsize=10, color=COLORS['primary'])
+            # Panel label omitted — figure title lives in LaTeX \caption{} (INV-12).
             ax.text(0.5, 0.5, 'No data', transform=ax.transAxes, ha='center', va='center')
             continue
 
         series = data[col_name]
         times = sorted([t for t in series.keys() if time_range[0] <= t <= time_range[1]])
         if not times:
-            ax.set_title(label, fontsize=10, color=COLORS['primary'])
+            # Panel label omitted — figure title lives in LaTeX \caption{} (INV-12).
             continue
 
         coefs = [series[t][0] for t in times]
@@ -360,7 +360,7 @@ def plot_balance_panels(data, col_names, labels, output_path, time_range=(-5, 10
                     ecolor=color, capsize=2, elinewidth=0.8, markersize=3, alpha=0.7, zorder=3)
         ax.axhline(y=0, color=COLORS['gray'], linestyle='-', linewidth=0.8)
         ax.axvline(x=-0.5, color=COLORS['accent'], linestyle='--', linewidth=0.8)
-        ax.set_title(label, fontsize=10, color=COLORS['primary'])
+        # Panel label omitted — figure title lives in LaTeX \caption{} (INV-12).
         ax.set_xticks(np.arange(time_range[0], time_range[1] + 1, 2))
         ax.set_xlim(time_range[0] - 0.5, time_range[1] + 0.5)
 
@@ -375,7 +375,7 @@ def plot_balance_panels(data, col_names, labels, output_path, time_range=(-5, 10
              fontsize=12, color=COLORS['primary'])
 
     plt.tight_layout(rect=[0.04, 0.04, 1, 1])
-    plt.savefig(output_path, dpi=300, bbox_inches='tight')
+    plt.savefig(output_path, bbox_inches='tight', format='pdf')
     plt.close()
 
 
@@ -404,15 +404,15 @@ def generate_plots_for_version(version_name, main_csv, figures_dir):
             spec_num = spec.split('_')[1]
             outcome = spec.split('_')[0]
             plot_event_study(data_main, spec,
-                             f'{figures_dir}/fig_main_spec{spec_num}_{outcome}{suffix}.png',
+                             figures_dir / f'fig_main_spec{spec_num}_{outcome}{suffix}.pdf',
                              time_range=(-5, 10))
 
     # Preferred specifications for main figures
     plot_event_study(data_main, 'acce_2',
-                     f'{figures_dir}/fig_event_study_acce{suffix}.png',
+                     figures_dir / f'fig_event_study_acce{suffix}.pdf',
                      time_range=(-5, 10))
     plot_event_study(data_main, 'fluc_2',
-                     f'{figures_dir}/fig_event_study_full{suffix}.png',
+                     figures_dir / f'fig_event_study_full{suffix}.pdf',
                      time_range=(-5, 10))
 
     # Sample comparison plots
@@ -420,13 +420,13 @@ def generate_plots_for_version(version_name, main_csv, figures_dir):
                                ['acce_1', 'acce_3', 'acce_4', 'acce_5', 'acce_6'],
                                ['Full Sample', 'Regular Apps', 'Diff. County',
                                 'Non-MENA', 'Low Acc. Prob.'],
-                               f'{figures_dir}/fig_main_samples_acce{suffix}.png',
+                               figures_dir / f'fig_main_samples_acce{suffix}.pdf',
                                time_range=(-5, 10))
     plot_robustness_comparison(data_main,
                                ['fluc_1', 'fluc_3', 'fluc_4', 'fluc_5', 'fluc_6'],
                                ['Full Sample', 'Regular Apps', 'Diff. County',
                                 'Non-MENA', 'Low Acc. Prob.'],
-                               f'{figures_dir}/fig_main_samples_fluc{suffix}.png',
+                               figures_dir / f'fig_main_samples_fluc{suffix}.pdf',
                                time_range=(-5, 10))
     print("   Done")
 
@@ -462,7 +462,7 @@ def main():
             for spec in data_int[outcome].keys():
                 spec_clean = spec.replace('~', '_')
                 plot_interaction_effect(data_int, outcome, spec,
-                                       f'{figures_dir}/fig_interaction_{spec_clean}_{outcome}.png',
+                                       figures_dir / f'fig_interaction_{spec_clean}_{outcome}.pdf',
                                        time_range=(-5, 10))
     print("   Done")
 
@@ -472,12 +472,12 @@ def main():
     plot_robustness_comparison(data_dist,
                                ['acce_10km', 'acce_25km', 'acce_50km'],
                                ['10km', '25km (main)', '50km'],
-                               f'{figures_dir}/fig_rob_distances_acce.png',
+                               figures_dir / 'fig_rob_distances_acce.pdf',
                                time_range=(-9, 11))
     plot_robustness_comparison(data_dist,
                                ['fluc_10km', 'fluc_25km', 'fluc_50km'],
                                ['10km', '25km (main)', '50km'],
-                               f'{figures_dir}/fig_rob_distances_fluc.png',
+                               figures_dir / 'fig_rob_distances_fluc.pdf',
                                time_range=(-9, 11))
     print("   Done")
 
@@ -487,12 +487,12 @@ def main():
     plot_robustness_comparison(data_time,
                                ['acce_2018', 'acce_2017', 'acce_2016'],
                                ['2015-2018', '2015-2017', '2015-2016'],
-                               f'{figures_dir}/fig_rob_timeframe_acce.png',
+                               figures_dir / 'fig_rob_timeframe_acce.pdf',
                                time_range=(-9, 11))
     plot_robustness_comparison(data_time,
                                ['fluc_2018', 'fluc_2017', 'fluc_2016'],
                                ['2015-2018', '2015-2017', '2015-2016'],
-                               f'{figures_dir}/fig_rob_timeframe_fluc.png',
+                               figures_dir / 'fig_rob_timeframe_fluc.pdf',
                                time_range=(-9, 11))
     print("   Done")
 
@@ -502,7 +502,7 @@ def main():
     plot_robustness_comparison(data_dur,
                                ['acce_18', 'acce_24'],
                                ['18 months', '24 months'],
-                               f'{figures_dir}/fig_rob_duration_acce.png',
+                               figures_dir / 'fig_rob_duration_acce.pdf',
                                time_range=(-9, 11))
     print("   Done")
 
@@ -510,10 +510,10 @@ def main():
     print("5. Residence treatment plots...")
     data_res = load_results_from_csv(f"{results_dir}/residence_treatment.csv")
     plot_event_study(data_res, 'acce_1',
-                     f'{figures_dir}/fig_residence_treatment_acce.png',
+                     figures_dir / 'fig_residence_treatment_acce.pdf',
                      time_range=(-5, 10))
     plot_event_study(data_res, 'fluc_1',
-                     f'{figures_dir}/fig_residence_treatment_fluc.png',
+                     figures_dir / 'fig_residence_treatment_fluc.pdf',
                      time_range=(-5, 10))
     print("   Done")
 
@@ -536,7 +536,7 @@ def main():
         char_vars = ['c_single_m~e', 'c_afric', 'c_meast', 'c_europ', 'c_syria']
         char_labels = ['Single Male', 'African', 'Middle Eastern', 'European', 'Syrian']
         plot_balance_panels(balance_data, char_vars, char_labels,
-                            f'{figures_dir}/fig_balance_characteristics.png',
+                            figures_dir / 'fig_balance_characteristics.pdf',
                             time_range=(-5, 10))
 
         # Predicted approval rates
@@ -544,7 +544,7 @@ def main():
         pred_labels = ['Pred. Approval (NT)', 'Pred. Approval (Pre)',
                        'Pred. Full Prot. (NT)', 'Pred. Full Prot. (Pre)']
         plot_balance_panels(balance_data, pred_vars, pred_labels,
-                            f'{figures_dir}/fig_balance_predicted.png',
+                            figures_dir / 'fig_balance_predicted.pdf',
                             time_range=(-5, 10))
         print("   Done")
     else:
@@ -554,7 +554,7 @@ def main():
     did_csv = f"{results_dir}/did_summary.csv"
     if os.path.exists(did_csv):
         print("7. DiD split sample forest plot...")
-        plot_split_sample_forest(did_csv, f'{figures_dir}/fig_did_split_samples.png')
+        plot_split_sample_forest(did_csv, figures_dir / 'fig_did_split_samples.pdf')
         print("   Done")
     else:
         print(f"7. Skipping forest plot: {did_csv} not found")
@@ -568,7 +568,7 @@ def main():
             outcome = spec.split('_')[0]
             spec_clean = spec.replace('~', '_')
             plot_event_study(data_stack, spec,
-                             f'{figures_dir}/fig_stacking_{spec_clean}.png',
+                             figures_dir / f'fig_stacking_{spec_clean}.pdf',
                              time_range=(-5, 10))
         # Comparison plot: not-yet vs never-treated
         stack_acce = [s for s in data_stack if s.startswith('acce_')]
@@ -576,12 +576,12 @@ def main():
         if stack_acce:
             plot_robustness_comparison(data_stack, stack_acce,
                                        [s.replace('acce_', '') for s in stack_acce],
-                                       f'{figures_dir}/fig_stacking_comparison_acce.png',
+                                       figures_dir / 'fig_stacking_comparison_acce.pdf',
                                        time_range=(-5, 10))
         if stack_fluc:
             plot_robustness_comparison(data_stack, stack_fluc,
                                        [s.replace('fluc_', '') for s in stack_fluc],
-                                       f'{figures_dir}/fig_stacking_comparison_fluc.png',
+                                       figures_dir / 'fig_stacking_comparison_fluc.pdf',
                                        time_range=(-5, 10))
         print("   Done")
     else:
@@ -607,12 +607,10 @@ def main():
                 ax.axvline(x=-0.5, color=COLORS['accent'], linestyle='--', linewidth=0.8)
                 ax.set_xlabel('Months relative to first attack')
                 ax.set_ylabel('Effect on approval probability')
-                ax.set_title('Placebo Test: Residence-Based Treatment\n(Expected: No Effect)',
-                             fontsize=12, color=COLORS['primary'])
                 ax.set_xticks(np.arange(-5, 11, 1))
                 ax.set_xlim(-5.5, 10.5)
             plt.tight_layout()
-            plt.savefig(f'{figures_dir}/fig_placebo_{spec_clean}.png', dpi=300, bbox_inches='tight')
+            plt.savefig(figures_dir / f'fig_placebo_{spec_clean}.pdf', bbox_inches='tight', format='pdf')
             plt.close()
         print("   Done")
     else:
@@ -628,7 +626,7 @@ def main():
         for spec in data_afd:
             spec_clean = spec.replace('~', '_')
             plot_event_study(data_afd, spec,
-                             f'{figures_dir}/fig_afd_{spec_clean}.png',
+                             figures_dir / f'fig_afd_{spec_clean}.pdf',
                              time_range=(-5, 10))
         # Overlay with main results if available
         if os.path.exists(main_csv):
@@ -640,7 +638,7 @@ def main():
                 combined.update({s: data_afd[s] for s in acce_afd_specs})
                 labels = ['Main (Res. FE)'] + [s.replace('acce_', 'AfD ') for s in acce_afd_specs]
                 plot_robustness_comparison(combined, list(combined.keys()), labels,
-                                           f'{figures_dir}/fig_afd_vs_main_acce.png',
+                                           figures_dir / 'fig_afd_vs_main_acce.pdf',
                                            time_range=(-5, 10))
         print("   Done")
     else:
@@ -651,8 +649,8 @@ def main():
     print(f"{'='*80}\n")
     print(f"Plots saved to: {figures_dir}/")
     print("\nMain specification plots have two versions:")
-    print("  - *_nevertreated.png (includes never treated units - PREFERRED)")
-    print("  - *_notyet.png (excludes never treated units)")
+    print("  - *_nevertreated.pdf (includes never treated units - PREFERRED)")
+    print("  - *_notyet.pdf (excludes never treated units)")
     print()
 
 
