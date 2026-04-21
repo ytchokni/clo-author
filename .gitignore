@@ -57,3 +57,6 @@ paper/quarto/.quarto/
 # *.rds
 # output/**/*.rds
 docs/
+
+# Git worktrees
+.worktrees/
