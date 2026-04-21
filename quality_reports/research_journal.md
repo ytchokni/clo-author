@@ -33,4 +33,11 @@
 **Target:** `paper/main.tex` Section 4 prose, L280 & L290 notes, L581 conclusion; `paper/tables/tbl_desc_appl.tex` Panel A row 3
 **Score:** Pending writer-critic re-review (not dispatched — pending user's call)
 **Verdict:** Addressed four data-incorporation issues flagged by critics: (1) relabelled "After decision-year restriction" as "After sample-period restriction (calendar years 2016–2018)" after verifying against `05_recode_panel.do:53` that `year = yofd(dofm(year_month))` is observation-month calendar year; (2) rewrote Section 4 prose to partition person-months (not persons) and explicitly note the not-yet-treated/treated overlap; (3) expanded table note to define τ, event window, 25km radius, and risk-set censoring rule; (4) clarified the conclusion's 750k back-of-envelope as "applicants satisfying the same sample restrictions" rather than the registry universe. Pre-existing preamble items (natbib, hyperref/cleveref, manual `\ref`) deferred to scheduled cleanup pass per plan.
+
+### 2026-04-21 17:30 — coder (revision round 1)
+**Phase:** Execution
+**Target:** scripts/analysis/1_extract_results.py, 2_generate_plots.py, 3_generate_tables.py, parsers.py, _paths.py
+**Score:** N/A (awaiting coder-critic re-review)
+**Verdict:** Cleared all 6 Major + 7 Minor findings from 2026-04-21 coder-critic review. INV-12/13/15/18 pass static grep. INV-16 has one residual violation: `../logs/...` literal strings in `1_extract_results.py:245-246` and `3_generate_tables.py:727-728` (log-dir fallback logic not yet migrated to `_paths`). Path migration otherwise complete: outputs anchored to paper/figures/event_study/, paper/tables/, data/results/regression_results/. Ready for coder-critic round 2.
+**Report:** quality_reports/plans/2026-04-21_coder-critic-fixes.md
 **Report:** Same file (this journal) and SESSION_REPORT 2026-04-21 entry
