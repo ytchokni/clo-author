@@ -5,10 +5,19 @@ This script reads the CSV files and generates all event study plots for BOTH con
 Uses a ggplot2-inspired aesthetic with CI bands and clean styling.
 """
 
+import pathlib
+import sys
+
 import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
 import os
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+
+from _paths import RESULTS_DIR, FIGURES_DIR, ensure_dirs  # noqa: E402
+import logging  # noqa: E402
+logger = logging.getLogger(__name__)
 
 # ── Color palette ────────────────────────────────────────────────────────────
 COLORS = {
@@ -424,9 +433,9 @@ def generate_plots_for_version(version_name, main_csv, figures_dir):
 
 def main():
     """Main function - generates plots for BOTH control group versions."""
-    results_dir = "../../Results/regression_results"
-    figures_dir = "../../Figures/event_study"
-    os.makedirs(figures_dir, exist_ok=True)
+    ensure_dirs()
+    results_dir = RESULTS_DIR
+    figures_dir = FIGURES_DIR
 
     print("=" * 80)
     print("GENERATING ALL EVENT STUDY PLOTS")

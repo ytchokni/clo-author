@@ -857,10 +857,8 @@ def main():
         logs_dir = logs_dir_new
     else:
         logs_dir = logs_dir_old
-    tables_dir = "../../Tables"
-
-    # Create tables directory if it doesn't exist
-    os.makedirs(tables_dir, exist_ok=True)
+    ensure_dirs()
+    tables_dir = TABLES_DIR
 
     # Parse data
     print("Parsing log files...")
@@ -895,7 +893,7 @@ def main():
     generate_table3(data_time, data_dist, f"{tables_dir}/table3_robustness.tex")
 
     # Balance test tables from CSV
-    results_dir = "../../Results/regression_results"
+    results_dir = RESULTS_DIR
     balance_csv = f"{results_dir}/balance_tests.csv"
     if os.path.exists(balance_csv):
         print("\nGenerating balance test tables from CSV...")

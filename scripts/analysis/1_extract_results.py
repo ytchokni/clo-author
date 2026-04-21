@@ -276,10 +276,8 @@ def main():
         logs_dir = logs_dir_new
     else:
         logs_dir = logs_dir_old
-    output_dir = "../../Results/regression_results"
-
-    # Create output directory if it doesn't exist
-    os.makedirs(output_dir, exist_ok=True)
+    ensure_dirs()
+    output_dir = RESULTS_DIR
 
     print("="*80)
     print("EXTRACTING ALL REGRESSION RESULTS TO CSV")
