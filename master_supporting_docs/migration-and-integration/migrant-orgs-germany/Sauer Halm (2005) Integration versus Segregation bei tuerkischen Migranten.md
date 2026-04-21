@@ -1,0 +1,30 @@
+![image 1](3-540-27042-6_7_images/imageFile1.png)
+
+# 2.2 Integration versus Segregation bei turkischen Migranten
+
+Martina Sauer, Dirk Halm
+
+In der Offentlichkeit wie auch in der Migrationsforschung (Heitmeyer et al. 1997, 2000) wird mitunter ein Trend zu Abschottung oder Segregation von Zuwanderem von der deutschen Gesellschaft festgestellt. Uber die Ursachen fiir diese vermeintliche Entwicklung herrschen in der Forschung zwar unterschiedliche Meinungen, klar scheint jedoch zu sein, dass kulturelle und gesellschaftliche Marginalisierung sowie Deprivation - das subjektive Gefiihl, sich in einer individuell ungerechten Lage zu befinden - wichtige Ursachen sein konnen (Hammig 2000; Strobel et al. 2000; Lajios 1991). Dem Zusammenhang von Segregationstendenzen, kultureller und gesellschaftlicher Integration bzw. Marginalisierung und Deprivation soil im Folgenden anhand von Befragungsdaten nachgegangen werden, die innerhalb der mit 2,5 Millionen Menschen groBten Zuwanderergruppe in Deutschland, der Tiirkischstammigen, erhoben wurden. Wir beziehen uns auf eine standardisierte telefonische Befragung des Zentrums fur Tiirkeistudien unter 1000 volljahrigen Turkischstammigen in Nordrhein-Westfalen im Jahr 2001.
+
+## 2.2.1 Vorannahmen
+
+Kaum ein Begriff wird so unscharf verwendet wie das Wort „Integration". Versucht man, die Fiille seiner Konnotationen grob zu sortieren, so stoBt man auf zwei Bedeutungsdimensionen: Es geht einerseits um Teilhabe, andererseits um Tdlhsibeformen (Strobel 1982; Kaufmann 1982; Auemheimer 1988; Esser 1990; Hoffmann-Nowotny 1990; Heckmann 1992; Nauck 1997).
+
+Entsprechend defmiert sich Segregation als Zustand, in dem die Teilhabechancen gering sind und zugleich eine Orientierung auf die tradierten Lebensformen der Herkunftsgesellschaft vorliegt. Teilhabechancen und Lebensformen stehen dabei in einem Interdependenzverhaltnis. Ausschlaggebend fur diese Interdependenz ist dabei aber nicht in erster Linie die „objektive" soziale Teilhabe, die iiber Indikatoren wie Bildungsstatus, berufliche Stellung und Einkommen bestimmt wird, sondem die subjektiven Wahmehmung des Status und der Aufstiegschancen im Sozialgefuge der Gesellschaft als angemessen und gerecht (Hammig 2000; vgl. auch Heitmeyer 1997). Werden soziale Teilhabechancen als zu niedrig und ungerecht empfiinden (Status-Deprivation), oder werden zur Erreichung eines als angemessen verstandenen Status keine adaquaten Mittel oder Wege gesehen (ZielMittel-Diskrepanz), entsteht ein Gefuhl der individuellen oder kollektiven Benachteiligung, das sich negativ auf die Bereitschaft zu Integration und zur Orientierung auf die Werte der Aufnahmegesellschaft auswirken kann. Ausschlaggebend fur die subjektive Einschatzung der Angemessenheit von Teilhabechancen
+
+![image 2](3-540-27042-6_7_images/imageFile2.png)
+
+68 Martina Sauer, Dirk Halm
+
+sind dabei die Vergleichs- oder Referenzgruppen, denn Statusdeprivation entsteht im sozialen Vergleich mit anderen Gruppen.
+
+Reaktionen auf bzw. Strategien zur „Bewaltigung" dieser (subjektiven) Benachteiligung konnen neben den nicht minderheitenspezifischen Reaktionsmustem wie Aggressivitat, Depressivitat, mangelndes Selbstwertgeflihl und Resignation auch migrantenspezifische Strategien wie eben Segregationsbestrebungen sein. Dies trifft insbesondere dann zu, wenn fiir die Benachteiligung die ethnische oder kulturelle Herkunft verantwortlich gemacht wird (Hammig 2000; vgl. auch Merton 1964; Bendit 1987).
+
+Fiir die Situation der turkischstammigen Migranten in Deutschland sind maBgebliche Unterschiede im Geflihl von Deprivation und Marginalisierung und damit in der Segregationsmotivation sowohl zwischen erster und zweiter Generation, aber auch innerhalb der zweiten Generation zu vermuten, da sich die Referenzgruppen der beiden Generationen und das kulturelle Zugehorigkeitsgefiihl innerhalb der zweiten Generation grundlegend unterscheiden konnen.
+
+Die erste „Gastarbeitergeneration" war und ist durch die Riickkehrperspektive und den vermeintlich zeitlich begrenzten Aufenthalt vorwiegend im Herkunftsland verwurzelt und flihlt sich dieser Kultur sehr viel starker zugehorig. Weder sie selbst, noch die Aufnahmegesellschaft stellten Anspriiche an eine wie auch immer geartete Integration ($en 1994). Von daher ist zu erwarten, dass in der ersten Generation, trotz sehr geringer sozialer Teilhabechancen (Sauer 2001) eine geringe Deprivation zu fmden ist.
+
+Die „objektive" Situation wie auch die subjektive Befmdlichkeit der zweiten und dritten Generation unterscheidet sich von der ersten Generation hingegen deutlich. (Auemheimer 1994; Bendit 1987; Esser 1989, 1990; Oztoprak 1997; Polat 1998; §en 1996; linger 2000; Weidacher 2000). Sie entwickelt ein anderes Verstandnis von ihrem Platz in der deutschen Gesellschaft und ein anderes, starkeres Selbstbewusstsein. Da sie ihren dauerhaften Aufenthalt in Deutschland realisieren, stellen sie andere Anspriiche an die Akzeptanz ihrer Kultur und an ihren Status (Hammig 2000). Durch eine verstarkte Diskriminierungsperzeption kann zusatzlich die Benachteiligung extern attributiert werden (Hammig 2000).
+
+Zugleich differenziert sich die zweite Migrantengeneration sehr viel starker als die erste: Es existieren gut gebildete und ausgebildete Migranten mit guten Berufsperspektiven, denen junge Migranten mit sehr schlechter Ausbildung und minimalen Berufschancen gegeniiberstehen; solche, die ausgepragte interethnische Kontakte unterhalten und solche, die weitgehend auf eigenethnische Peer-Groups konzentriert sind; Gruppen, die weitgehend die Werte der Aufnahmegesellschaft iibemommen haben und sich der Aufnahmegesellschaft zugehorig fuhlen und solche, die sich explizit an den Werten der Herkunftsgesellschaft orientieren und sich entweder dort, oder aber nirgends, zugehorig fuhlen; solche, die sich depriviert fuhlen und solche, deren Anspriiche subjektiv erfullt sind; solche, bei denen eine Starke Segregationsmotivation vorhanden ist und solche, die sich nicht abschotten m6chten(§en2001).
+

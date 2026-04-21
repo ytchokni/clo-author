@@ -1,0 +1,1196 @@
+id,date,year,location,state,ags_8,ags_5,gem_name,lat,lon,is_violent,incident_type,target,victim_nationalities,n_attacked,n_killed,n_life_threatening,n_severe_injury,n_wounded,success
+1,1991-01-05,1991,Hachenburg,DE-RP,07143229,07143,Hachenburg,50.6627538,7.8253173,True,murder,person,unknown,1,1,0,0,0,True
+2,1991-01-13,1991,Oelixdorf,DE-SH,01061079,01061,Oelixdorf,53.9269241,9.5694781,False,harassment,accomodation,foreigner,0,0,0,0,0,
+3,1991-01-14,1991,Eberswalde,DE-BB,12060052,12060,Eberswalde,52.8350807,13.7996542,False,property_damage,residential,unknown,0,0,0,0,0,True
+3,1991-01-14,1991,,,,,,,,True,murder,person,unknown,1,1,0,0,0,True
+3,1991-01-14,1991,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,True,arson,accomodation,foreigner,2,0,0,0,-1,True
+4,1991-01-20,1991,Nidda,DE-HE,06440016,06440,Nidda,50.4267,9.0286,,property_damage,accomodation,foreigner,2,0,0,0,0,
+5,1991-01-30,1991,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+5,1991-01-30,1991,Klötze,DE-SN,15081280,15081,Klötze,52.6276465,11.165058,True,assault,accomodation,foreigner,23,0,0,0,3,True
+7,1991-02-23,1991,,,,,,,,True,mob_attack,,unknown,2,0,0,0,0,True
+8,1991-02-24,1991,Leisnig,DE-SN,14522310,14522,Leisnig,51.16005,12.9265979,True,mob_attack,accomodation,foreigner,4,0,0,-1,-1,True
+8,1991-02-24,1991,Delitzsch,DE-SN,14730070,14730,Delitzsch,51.5255661,12.342857,True,assault,person,AFG,1,1,0,0,0,True
+9,1991-02-26,1991,Geisa,DE-TH,16063032,16063,Geisa,50.7144688,9.9498496,False,arson,accomodation,foreigner,0,0,0,0,0,True
+10,1991-03-01,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,VNM,1,0,0,0,1,True
+11,1991-03-02,1991,Dessau,DE-ST,15001000,15001,Dessau-Roßlau,51.8309956,12.2430723,True,arson,accomodation,unknown,2,0,0,0,0,True
+12,1991-03-05,1991,Klötze,DE-ST,15081280,15081,Klötze,52.6276465,11.165058,True,mob_attack,accomodation,foreigner,3,0,0,3,0,True
+13,1991-03-11,1991,Zielitz,DE-ST,15083580,15083,Zielitz,52.2884504,11.6752462,True,arson,accomodation,foreigner,2,0,0,0,0,True
+13,1991-03-11,1991,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,True,assault,person,SYR,1,0,0,0,1,True
+13,1991-03-11,1991,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,True,assault,person,ROU,1,0,0,0,1,True
+13,1991-03-11,1991,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,False,property_damage,accomodation,foreigner,0,0,0,0,0,True
+14,1991-03-18,1991,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,True,mob_attack,vehicle,FRA,2,0,0,0,0,True
+14,1991-03-18,1991,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,True,assault,person,FRA,2,0,0,0,0,True
+15,1991-03-30,1991,Zwenkau,DE-SN,14729430,14729,Zwenkau,51.2182735,12.324152,True,assault,person,ROU,2,0,0,1,0,True
+16,1991-03-31,1991,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,murder,person,MOZ,1,1,0,0,0,True
+17,1991-04-04,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,vandalism,accomodation,VNM,2,0,0,0,0,True
+18,1991-04-06,1991,Gerstungen,DE-TH,16063097,16063,Gerstungen,50.9364322,10.2024159,True,assault,accomodation,foreigner,2,0,0,2,0,True
+19,1991-04-08,1991,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,True,mob_attack,person,POL,2,0,0,0,0,True
+20,1991-04-10,1991,Freising,DE-BY,09178124,09178,Freising,48.4008273,11.7439565,True,arson,accomodation,foreigner,2,0,0,0,0,True
+20,1991-04-10,1991,Falkensee,DE-BB,12063080,12063,Falkensee,52.5606426,13.08824,True,assault,person,VNM,2,0,0,0,0,True
+21,1991-04-11,1991,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,mob_attack,person,unknown,2,0,0,0,0,True
+21,1991-04-11,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,VNM,1,0,0,0,0,True
+22,1991-04-13,1991,Görlitz,DE-SN,14626110,14626,Görlitz,51.1563185,14.991018,True,mob_attack,person,POL,2,0,0,0,2,True
+23,1991-04-14,1991,,DE-SN,,,,,,False,harassment,other,unknown,0,0,0,0,0,True
+24,1991-04-15,1991,Schwalbach,DE-HE,06436011,06436,Schwalbach am Taunus,50.1490109,8.5357434,True,arson,accomodation,foreigner,2,0,0,0,0,True
+24,1991-04-15,1991,Ulm,DE-BW,08421000,08421,Ulm,48.3984968,9.9912458,True,assault,person,GRC,2,0,0,0,1,True
+24,1991-04-15,1991,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,mob_attack,person,unknown;ROU,2,0,0,0,-1,True
+24,1991-04-15,1991,Tambach-Dietharz,DE-TH,16067065,16067,Tambach-Dietharz/Thür.Wald,50.7944768,10.6168081,True,assault,person,BGD,4,0,0,0,4,True
+24,1991-04-15,1991,Oschatz,DE-SN,14730230,14730,Oschatz,51.2979627,13.1081103,True,assault,accomodation,foreigner,2,0,0,0,0,True
+24,1991-04-15,1991,Castrop-Rauxel,DE-NW,05562004,05562,Castrop-Rauxel,51.5646195,7.3106175,True,arson,residential,unknown,2,0,0,0,0,True
+25,1991-04-18,1991,,DE-BB,,,,,,True,assault,vehicle,POL,2,0,0,0,2,True
+25,1991-04-18,1991,Bad Homburg,DE-HE,06434001,06434,Bad Homburg v.d.Höhe,50.2283803,8.6130128,True,mob_attack,person,TUR,100,0,0,0,-1,True
+26,1991-04-19,1991,,DE-BB,,,,,,True,assault,person,POL,1,0,0,0,1,True
+27,1991-04-20,1991,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+27,1991-04-20,1991,Erfurt,DE-TH,16051000,16051,Erfurt,50.9777974,11.0287364,True,threat,person,unknown,2,0,0,0,0,True
+27,1991-04-20,1991,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,False,harassment,other,unknown,0,0,0,0,0,True
+27,1991-04-20,1991,Seeheim,DE-HE,06432022,06432,Seeheim-Jugenheim,49.7699405,8.6429463,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+27,1991-04-20,1991,Magdeburg,DE-ST,15003000,15003,Magdeburg,52.1314783,11.6400789,True,mob_attack,other,unknown,2,0,0,0,-1,True
+27,1991-04-20,1991,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,True,mob_attack,other,unknown,2,0,0,0,-1,True
+27,1991-04-20,1991,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,True,assault,person,POL,2,0,0,0,0,True
+27,1991-04-20,1991,Bremen,DE-HB,04011000,04011,Bremen,53.0758196,8.8071646,True,assault,person,ISR,2,0,0,0,0,True
+28,1991-04-21,1991,Gieselwerder,DE-HE,06633030,06633,Wesertal,51.5983388,9.550225,False,property_damage,commercial,unknown,0,0,0,0,0,True
+28,1991-04-21,1991,Osnabrück,DE-NI,03404000,03404,Osnabrück,52.2719595,8.047635,True,assault,person,unknown,2,0,0,0,0,True
+28,1991-04-21,1991,Osnabrück,DE-NI,03404000,03404,Osnabrück,52.2719595,8.047635,True,arson,accomodation,unknown,2,0,0,0,0,True
+28,1991-04-21,1991,Bad Soden,DE-HE,06436001,06436,Bad Soden am Taunus,50.1517006,8.4899671,False,property_damage,other,unknown,0,0,0,0,0,True
+29,1991-04-22,1991,Schwalbach,DE-HE,06436011,06436,Schwalbach am Taunus,50.1490109,8.5357434,True,arson,accomodation,foreigner,2,0,0,0,0,True
+30,1991-04-23,1991,,DE-TH,,,,,,True,assault,person,BGD,4,0,0,0,0,True
+31,1991-04-27,1991,Lübeck,DE-SH,01003000,01003,Lübeck,53.866444,10.684738,True,arson,accomodation,foreigner,2,0,0,0,0,True
+32,1991-04-28,1991,Jüterbog,DE-BB,12072169,12072,Jüterbog,51.9916493,13.0801128,True,assault,person,foreigner,2,0,0,0,1,True
+32,1991-04-28,1991,Borna,DE-SN,14729050,14729,Borna,51.1241649,12.4999055,True,assault,accomodation,foreigner,2,0,0,0,-1,True
+32,1991-04-28,1991,Delitzsch,DE-SN,14730070,14730,Delitzsch,51.5255661,12.342857,True,assault,person,foreigner,3,0,0,0,3,True
+33,1991-05-01,1991,Brettstein,DE-ST,09172129,09172,Ramsau b.Berchtesgaden,47.6002224,12.8052699,True,assault,person,unknown,2,0,0,0,-1,True
+33,1991-05-01,1991,Zwethau,DE-SN,14730030,14730,Beilrode,51.5808449,13.0416926,True,assault,person,foreigner,2,0,0,0,0,True
+33,1991-05-01,1991,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,True,assault,person,YUG,1,0,0,1,0,True
+34,1991-05-03,1991,Wittenberge,DE-BB,12070424,12070,Wittenberge,52.9983723,11.7507204,True,mob_attack,residential,NAM,2,0,2,0,0,True
+35,1991-05-04,1991,Eilenburg,DE-SN,14730110,14730,Eilenburg,51.4586736,12.6344389,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+36,1991-05-09,1991,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,assault,accomodation,unknown,2,0,0,0,0,True
+36,1991-05-09,1991,Zeesen,DE-BB,12061260,12061,Königs Wusterhausen,52.2724034,13.6324535,True,mob_attack,residential,unknown,2,0,0,0,0,True
+36,1991-05-09,1991,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,False,vandalism,commercial,unknown,0,0,0,0,0,True
+36,1991-05-09,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,mob_attack,person,unknown,2,0,1,0,0,True
+37,1991-05-10,1991,Zittau,DE-SN,14626610,14626,Zittau,50.8960964,14.8064807,True,mob_attack,accomodation,SUN,2,0,0,0,1,True
+38,1991-05-12,1991,Kerken,DE-NW,05154028,05154,Kerken,51.4533998,6.3908707,True,assault,accomodation,unknown,2,0,0,0,0,True
+39,1991-05-13,1991,Rockolding,DE-BY,09186158,09186,Vohburg a.d.Donau,48.7438088,11.6025765,True,arson,accomodation,unknown,2,0,0,0,0,True
+39,1991-05-13,1991,Liebertwolkwitz,DE-SN,14713000,14713,Leipzig,51.2826373,12.4639511,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+40,1991-05-24,1991,Soest,DE-NW,05974040,05974,Soest,51.5725501,8.1061259,True,arson,accomodation,unknown,2,0,0,0,0,True
+41,1991-05-27,1991,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,True,assault,person,YUG,2,0,0,0,-1,True
+41,1991-05-27,1991,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+42,1991-06-01,1991,Friedrichshafen,DE-BW,08435016,08435,Friedrichshafen,47.6500279,9.4800858,True,assault,person,AGO,1,0,0,0,1,True
+42,1991-06-01,1991,Halberstadt,DE-ST,15085135,15085,Halberstadt,51.8953514,11.0520563,True,assault,person,foreigner,2,0,0,0,-1,True
+42,1991-06-01,1991,Stade,DE-NI,03359038,03359,Stade,53.599794,9.475438,True,arson,accomodation,foreigner,2,0,0,0,0,True
+42,1991-06-01,1991,Pirna,DE-SN,14628270,14628,Pirna,50.9616923,13.9386643,True,mob_attack,residential,ROU,2,0,0,0,0,True
+43,1991-06-02,1991,Kerken,DE-NW,05154028,05154,Kerken,51.4533998,6.3908707,True,assault,accomodation,foreigner,2,0,0,0,0,True
+43,1991-06-02,1991,Neubrandenburg,DE-MV,13071107,13071,Neubrandenburg,53.5574458,13.2602781,False,vandalism,accomodation,foreigner,2,0,0,0,0,True
+44,1991-06-06,1991,Nauenhain,DE-SN,14729150,14729,Geithain,51.0903722,12.7287627,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+46,1991-06-11,1991,Herne,DE-NW,05916000,05916,Herne,51.5380394,7.219985,True,arson,accomodation,foreigner,2,0,0,0,0,True
+47,1991-06-15,1991,Eberswalde,DE-BB,12060052,12060,Eberswalde,52.8350807,13.7996542,True,assault,person,DEU,2,0,0,1,0,True
+48,1991-06-16,1991,Bonn,DE-NW,05314000,05314,Bonn,50.7352621,7.1024635,True,arson,accomodation,unknown,2,0,0,0,0,True
+49,1991-06-18,1991,Quedlinburg,DE-ST,15085235,15085,Quedlinburg,51.7855428,11.1519933,True,assault,person,IRN,2,0,0,0,2,True
+50,1991-06-19,1991,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,True,assault,residential,SUN,2,0,0,0,0,True
+51,1991-06-22,1991,Rehagen,DE-BB,12072002,12072,Am Mellensee,52.1667867,13.3716547,True,vandalism,other,unknown,2,0,0,0,0,True
+51,1991-06-22,1991,Jüterbog,DE-BB,12072169,12072,Jüterbog,51.9916493,13.0801128,True,mob_attack,residential,unknown,2,0,0,0,0,True
+51,1991-06-22,1991,Leegebruch,DE-BB,12065180,12065,Leegebruch,52.7236613,13.193295,True,mob_attack,commercial,unknown,2,0,0,0,1,True
+52,1991-06-29,1991,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,person,USA,1,0,0,0,0,True
+52,1991-06-29,1991,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,person,TUR,2,0,0,0,-1,True
+53,1991-07-08,1991,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,shooting,person,TUR;foreigner,5,0,1,1,0,True
+54,1991-07-10,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,mob_attack,person,TUR,1,0,0,0,0,True
+55,1991-07-27,1991,Görlitz,DE-SN,14626110,14626,Görlitz,51.1563185,14.991018,True,assault,accomodation,unknown,2,0,0,0,0,True
+56,1991-07-28,1991,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,arson,commercial,TUR,2,0,0,0,0,True
+57,1991-08-01,1991,Blankenburg,DE-ST,15085055,15085,Blankenburg (Harz),51.7902676,10.9551991,True,assault,person,foreigner,2,0,0,0,2,True
+58,1991-08-05,1991,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,assault,person,VNM,1,0,0,0,0,True
+59,1991-08-09,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,POL,1,0,0,1,0,True
+60,1991-08-10,1991,Neuruppin,DE-BB,12068320,12068,Neuruppin,52.9243859,12.8092919,True,assault,person,SUN,2,0,0,0,0,True
+60,1991-08-10,1991,Göttingen,DE-NI,03159016,03159,Göttingen,51.5328328,9.9351811,True,assault,person,AGO,3,0,0,0,-1,True
+60,1991-08-10,1991,Ückerndörp,DE-MV,,,,,,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+60,1991-08-10,1991,Aschersleben,DE-ST,15089015,15089,Aschersleben,51.7559549,11.462134,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+61,1991-08-11,1991,Wüsteneutzsch,DE-ST,15088205,15088,Leuna,51.3277961,12.0706589,True,mob_attack,residential,unknown,8,0,0,0,8,True
+61,1991-08-11,1991,Bad Lauchstädt,DE-ST,15088025,15088,Bad Lauchstädt,51.3874297,11.8679537,True,mob_attack,commercial,unknown,2,0,0,0,0,True
+62,1991-08-15,1991,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,False,desecration,memorial,unknown,0,0,0,0,0,True
+62,1991-08-15,1991,Aschersleben,DE-ST,15089015,15089,Aschersleben,51.7559549,11.462134,True,arson,accomodation,ROU,17,0,0,0,0,True
+62,1991-08-15,1991,Zittau,DE-SN,14626610,14626,Zittau,50.8960964,14.8064807,True,arson,accomodation,unknown,2,0,0,0,0,True
+63,1991-08-18,1991,Leisnig,DE-SN,14522310,14522,Leisnig,51.16005,12.9265979,True,arson,accomodation,foreigner,2,0,0,0,1,True
+63,1991-08-18,1991,Lößnitz,DE-SN,14521370,14521,Lößnitz,50.6210947,12.730753,False,property_damage,commercial,unknown,0,0,0,0,0,True
+63,1991-08-18,1991,Northeim,DE-NI,03155013,03155,Einbeck,51.7648548,9.858883,True,mob_attack,person,DEU;TUR,2,0,0,0,-1,True
+64,1991-08-19,1991,Kalefeld,DE-NI,03155006,03155,Kalefeld,51.7811948,10.0732322,True,arson,accomodation,foreigner,12,0,0,0,0,True
+65,1991-08-23,1991,Schwedt,DE-BB,12073532,12073,Schwedt/Oder,53.0586366,14.2840858,True,assault,vehicle,POL,1,0,0,0,1,True
+65,1991-08-23,1991,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,arson,accomodation,foreigner,2,0,0,0,0,True
+66,1991-08-24,1991,Aschersleben,DE-ST,15089015,15089,Aschersleben,51.7559549,11.462134,True,assault,accomodation,foreigner,2,0,0,0,0,True
+66,1991-08-24,1991,Spremberg,DE-BB,12071372,12071,Spremberg,51.5714513,14.3804302,True,arson,accomodation,ROU,37,0,0,0,0,True
+66,1991-08-24,1991,Wurzen,DE-SN,14729410,14729,Wurzen,51.3709574,12.7410574,True,mob_attack,accomodation,unknown,6,0,0,4,-1,True
+67,1991-08-30,1991,Tambach-Dietharz,DE-TH,16067065,16067,Tambach-Dietharz/Thür.Wald,50.7944768,10.6168081,True,assault,person,foreigner,2,0,0,0,-1,True
+67,1991-08-30,1991,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,True,assault,accomodation,foreigner,2,0,0,0,0,True
+67,1991-08-30,1991,Hoyerswerda,DE-SN,14625240,14625,Hoyerswerda,51.4333103,14.250083,True,vandalism,vehicle,foreigner,2,0,0,0,0,True
+68,1991-09-01,1991,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+70,1991-09-11,1991,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,assault,person,VNM,1,0,0,0,1,True
+70,1991-09-11,1991,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,assault,person,MOZ,1,0,0,0,1,True
+70,1991-09-11,1991,Freital,DE-SN,14628110,14628,Freital,51.016265,13.6530329,True,mob_attack,accomodation,VNM,2,0,0,0,2,True
+71,1991-09-17,1991,Hoyerswerda,DE-SN,14625240,14625,Hoyerswerda,51.4333103,14.250083,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+72,1991-09-18,1991,Freiburg,DE-BW,08311000,08311,Freiburg im Breisgau,47.9960901,7.8494005,True,arson,accomodation,unknown,2,0,0,0,0,True
+72,1991-09-18,1991,Deuben,DE-ST,15084490,15084,Teuchern,51.1179425,12.0841405,True,assault,accomodation,foreigner,2,0,0,0,0,True
+73,1991-09-19,1991,Freiburg,DE-BW,08311000,08311,Freiburg im Breisgau,47.9960901,7.8494005,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+73,1991-09-19,1991,Saarlouis,DE-SL,10044115,10044,Saarlouis,49.3164661,6.749846,True,arson,accomodation,GHA;NGA,3,1,0,0,2,True
+74,1991-09-20,1991,,,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+74,1991-09-20,1991,Saarwellingen,DE-SL,10044116,10044,Saarwellingen,49.3527139,6.8063014,True,arson,accomodation,foreigner,2,0,0,0,0,True
+74,1991-09-20,1991,Hoyerswerda,DE-SN,14625240,14625,Hoyerswerda,51.4333103,14.250083,False,harassment,accomodation,foreigner,2,0,0,0,0,True
+75,1991-09-21,1991,Thiendorf,DE-SN,14627290,14627,Thiendorf,51.2932144,13.7419701,True,mob_attack,accomodation,foreigner,8,0,0,0,8,True
+75,1991-09-21,1991,Freital,DE-SN,14628110,14628,Freital,51.016265,13.6530329,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+75,1991-09-21,1991,Jüterbog,DE-BB,12072169,12072,Jüterbog,51.9916493,13.0801128,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+75,1991-09-21,1991,Wesendahl,DE-BB,12064029,12064,Altlandsberg,52.6002063,13.8159389,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+75,1991-09-21,1991,Herleshausen,DE-HE,06636005,06636,Herleshausen,51.0327326,10.1143597,True,assault,person,AGO,1,0,0,1,0,True
+75,1991-09-21,1991,Jesteburg,DE-NI,03353020,03353,Jesteburg,53.3084976,9.9579929,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+75,1991-09-21,1991,Hoyerswerda,DE-SN,14625240,14625,Hoyerswerda,51.4333103,14.250083,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+76,1991-09-22,1991,Springe,DE-NI,03241017,03241,Springe,52.2099318,9.5581577,True,arson,accomodation,foreigner,2,0,0,0,0,True
+76,1991-09-22,1991,Breidenbeck,DE-NI,03360025,03360,Uelzen,52.9853927,10.5506621,True,arson,accomodation,foreigner,2,0,0,0,0,True
+76,1991-09-22,1991,Freiburg,DE-BW,08311000,08311,Freiburg im Breisgau,47.9960901,7.8494005,True,arson,accomodation,foreigner,2,0,0,0,0,True
+76,1991-09-22,1991,Hoyerswerda,DE-SN,14625240,14625,Hoyerswerda,51.4333103,14.250083,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+77,1991-09-23,1991,Weingarten,DE-BB,08436082,08436,Weingarten,47.8075299,9.6431145,False,arson,accomodation,unknown,2,0,0,0,0,True
+77,1991-09-23,1991,Kenzingen,DE-BW,08316020,08316,Kenzingen,48.1918267,7.7689368,True,arson,vehicle,POL,2,0,0,0,0,False
+77,1991-09-23,1991,Rosengarten-Tötensen,DE-NI,03353029,03353,Rosengarten,53.4116384,9.9354889,True,murder,person,foreigner,1,1,0,0,0,True
+78,1991-09-24,1991,March,DE-BW,08315132,08315,March,48.0578573,7.7790038,True,arson,accomodation,foreigner,2,0,0,0,0,True
+78,1991-09-24,1991,Bodelshausen,DE-BW,08416006,08416,Bodelshausen,48.3939085,8.9722782,False,vandalism,accomodation,foreigner,0,0,0,0,0,True
+78,1991-09-24,1991,Hoyerswerda,DE-SN,14625240,14625,Hoyerswerda,51.4333103,14.250083,True,mob_attack,accomodation,foreigner,230,0,0,4,29,True
+79,1991-09-25,1991,Schwedt,DE-BB,12073532,12073,Schwedt/Oder,53.0586366,14.2840858,True,arson,accomodation,foreigner,2,0,0,0,0,True
+79,1991-09-25,1991,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,arson,accomodation,foreigner,2,0,0,0,0,True
+79,1991-09-25,1991,Tambach-Dietharz,DE-TH,16067065,16067,Tambach-Dietharz/Thür.Wald,50.7944768,10.6168081,True,arson,accomodation,foreigner,2,0,0,0,0,True
+79,1991-09-25,1991,Münster,DE-NW,05515000,05515,Münster,51.9625101,7.6251879,True,arson,accomodation,NGA,2,0,0,2,0,True
+79,1991-09-25,1991,Essen,DE-NW,05113000,05113,Essen,51.4582235,7.0158171,True,arson,accomodation,foreigner,2,0,0,0,0,True
+80,1991-09-26,1991,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,assault,accomodation,DEU,2,0,0,0,0,True
+80,1991-09-26,1991,Ahlen,DE-NW,05570004,05570,Ahlen,51.7627633,7.8909086,False,arson,accomodation,foreigner,0,0,0,0,0,True
+80,1991-09-26,1991,Brandenburg,DE-BB,12065198,12065,Löwenberger Land,52.8455492,13.2461296,True,mob_attack,accomodation,CUB;DEU,2,0,0,0,0,True
+80,1991-09-26,1991,Hannover,DE-NI,03241001,03241,Hannover,52.3744779,9.7385532,True,assault,accomodation,foreigner,2,0,0,0,0,True
+81,1991-09-27,1991,Herford,DE-NW,05758012,05758,Herford,52.1152245,8.6711118,True,assault,accomodation,RUS,2,0,0,0,0,True
+81,1991-09-27,1991,Recklinghausen,DE-NW,05562032,05562,Recklinghausen,51.6143815,7.1978546,True,mob_attack,accomodation,unknown,2,0,0,0,0,True
+82,1991-09-28,1991,Weißenfels,DE-ST,15084550,15084,Weißenfels,51.1999793,11.9667857,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+82,1991-09-28,1991,Wallendorf,DE-ST,07232131,07232,Wallendorf,49.8774776,6.2878907,True,arson,accomodation,foreigner,2,0,0,0,0,True
+82,1991-09-28,1991,Altenow,DE-BB,,,,,,True,assault,accomodation,ROU;VNM,2,0,0,0,0,True
+82,1991-09-28,1991,Königs Wusterhausen,DE-BB,12061260,12061,Königs Wusterhausen,52.2994511,13.6244389,False,vandalism,accomodation,foreigner,0,0,0,0,0,True
+82,1991-09-28,1991,Steinhagen,DE-NW,13072101,13072,Steinhagen,53.8436425,11.929235,True,arson,accomodation,IDN,2,0,0,0,0,True
+82,1991-09-28,1991,Marl,DE-NW,05562024,05562,Marl,51.6485843,7.0829054,True,arson,accomodation,foreigner,2,0,0,0,0,True
+82,1991-09-28,1991,Datteln,DE-NW,05562008,05562,Datteln,51.651468,7.3385906,True,arson,other,foreigner,2,0,0,0,0,False
+83,1991-10-01,1991,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,arson,accomodation,foreigner,2,0,0,0,0,True
+83,1991-10-01,1991,Herford,DE-NW,05758012,05758,Herford,52.1152245,8.6711118,True,arson,accomodation,foreigner,2,0,0,0,0,True
+83,1991-10-01,1991,Dortmund,DE-NW,05913000,05913,Dortmund,51.5142273,7.4652789,True,assault,accomodation,foreigner,2,0,0,0,0,True
+83,1991-10-01,1991,Duisburg,DE-NW,05112000,05112,Duisburg,51.434999,6.759562,True,assault,accomodation,foreigner,2,0,0,0,0,True
+83,1991-10-01,1991,Frechen,DE-NW,05362024,05362,Frechen,50.9096219,6.8081935,True,assault,accomodation,foreigner,2,0,0,0,0,True
+83,1991-10-01,1991,Bad Honnef,DE-NW,05382008,05382,Bad Honnef,50.6448582,7.2272534,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+83,1991-10-01,1991,Recklinghausen,DE-NW,05562032,05562,Recklinghausen,51.6143815,7.1978546,True,arson,other,TUR,2,0,0,0,0,True
+83,1991-10-01,1991,Freiburg,DE-BW,08311000,08311,Freiburg im Breisgau,47.9960901,7.8494005,True,arson,accomodation,foreigner,2,0,0,0,0,True
+83,1991-10-01,1991,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,True,arson,accomodation,foreigner,2,0,0,0,0,True
+83,1991-10-01,1991,Ibbenbüren,DE-NW,05566028,05566,Ibbenbüren,52.2774772,7.7151417,True,shooting,person,foreigner,2,0,0,0,0,True
+84,1991-10-02,1991,Ahnatal,DE-HE,06633001,06633,Ahnatal,51.365326,9.4051218,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+84,1991-10-02,1991,Mönchengladbach,DE-NW,05116000,05116,Mönchengladbach,51.1947131,6.4353792,True,assault,person,TUR,1,0,0,1,0,True
+85,1991-10-03,1991,Hünxe,DE-NW,05170016,05170,Hünxe,51.6414581,6.7660319,True,arson,accomodation,LBN,2,0,2,0,0,True
+85,1991-10-03,1991,Krefeld,DE-NW,05114000,05114,Krefeld,51.3331205,6.5623343,True,assault,person,TUR,1,0,0,0,1,True
+85,1991-10-03,1991,Heusenstamm,DE-HE,06438005,06438,Heusenstamm,50.0537652,8.8236013,False,harassment,accomodation,foreigner,0,0,0,0,0,True
+85,1991-10-03,1991,Amminkeln,DE-NW,,,,,,True,assault,accomodation,foreigner,4,0,0,0,4,True
+85,1991-10-03,1991,Bergen auf Rügen,DE-MV,13073010,13073,Bergen auf Rügen,54.4172673,13.4305634,True,mob_attack,accomodation,foreigner,21,0,0,0,2,True
+85,1991-10-03,1991,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,accomodation,ROU,2,0,0,0,0,True
+85,1991-10-03,1991,Kühlungsborn,DE-MV,13072060,13072,Kühlungsborn,54.1483764,11.7441876,True,assault,accomodation,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Luckenwalde,DE-BB,12072232,12072,Luckenwalde,52.0902045,13.1741882,True,assault,accomodation,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Kassel,DE-HE,06611000,06611,Kassel,51.3157833,9.4978479,True,property_damage,accomodation,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Tornesch,DE-SH,01056048,01056,Tornesch,53.6959113,9.7114755,True,assault,person,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Lübbersdorf,DE-SH,13071037,13071,Galenbeck,53.6470801,13.6039686,True,assault,person,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Oststeinbek,DE-SH,01062053,01062,Oststeinbek,53.5492988,10.16935,True,assault,accomodation,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Preetz,DE-SH,01057062,01057,Preetz,54.2359233,10.2818352,True,assault,accomodation,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Görlitz,DE-SN,14626110,14626,Görlitz,51.1563185,14.991018,True,assault,person,POL,1,0,0,0,1,True
+85,1991-10-03,1991,Eberswalde,DE-BB,12060052,12060,Eberswalde,52.8350807,13.7996542,False,vandalism,residential,unknown,0,0,0,0,0,True
+85,1991-10-03,1991,Schwedt,DE-BB,12073532,12073,Schwedt/Oder,53.0586366,14.2840858,False,harassment,other,POL,0,0,0,0,0,True
+85,1991-10-03,1991,Bremen,DE-HB,04011000,04011,Bremen,53.0758196,8.8071646,True,arson,accomodation,foreigner,2,0,0,0,2,True
+85,1991-10-03,1991,Pielenhofen,DE-BY,09375184,09375,Pielenhofen,49.0723867,11.9563259,True,arson,accomodation,foreigner,2,0,0,0,0,False
+85,1991-10-03,1991,Norderstedt,DE-SH,01060063,01060,Norderstedt,53.7089898,9.9891914,True,arson,accomodation,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Karlsruhe,DE-BW,08212000,08212,Karlsruhe,49.0068705,8.4034195,True,arson,accomodation,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Pforzheim,DE-BW,08231000,08231,Pforzheim,48.890934,8.7025509,True,arson,accomodation,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Königsbach,DE-BW,08236076,08236,Königsbach-Stein,48.9665979,8.6080582,True,arson,accomodation,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Gelsenkirchen,DE-NW,05513000,05513,Gelsenkirchen,51.5110321,7.0960124,True,assault,person,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Issum,DE-NW,05154020,05154,Issum,51.5347321,6.4245085,True,assault,person,foreigner,2,0,0,0,0,True
+85,1991-10-03,1991,Straehlen,DE-NW,,,,,,True,assault,person,foreigner,2,0,0,0,0,True
+86,1991-10-10,1991,Kreis Herfeld-Rothenburg,,,,,,,False,threat,accomodation,RUS;POL,2,0,0,0,0,True
+86,1991-10-10,1991,Sontra,DE-HE,06636011,06636,Sontra,51.0831196,9.9542845,True,shooting,accomodation,unknown,2,0,0,0,0,True
+86,1991-10-10,1991,Kreis Lübben,DE-BB,12061316,12061,Lübben (Spreewald),51.9418987,13.8963805,True,assault,accomodation,foreigner,2,0,0,0,0,True
+86,1991-10-10,1991,Plattensee bei Hannover,DE-NI,15086055,15086,Gommern,52.0585413,11.8542507,True,arson,accomodation,foreigner,2,0,0,0,0,True
+86,1991-10-10,1991,Hochheim,DE-HE,06436006,06436,Hochheim am Main,50.0277,8.3587,False,harassment,accomodation,foreigner,2,0,0,0,0,True
+86,1991-10-10,1991,Naumburg,DE-ST,15084355,15084,Naumburg (Saale),51.1525648,11.8099186,True,arson,accomodation,foreigner,2,0,0,0,0,True
+86,1991-10-10,1991,Ense,DE-NW,05974012,05974,Ense,51.502011,7.9722118,True,arson,accomodation,foreigner,2,0,0,0,0,True
+86,1991-10-10,1991,Hürth-Fischenich,DE-NW,05362028,05362,Hürth,50.8576404,6.8929108,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+86,1991-10-10,1991,Bonn,DE-NW,05314000,05314,Bonn,50.7352621,7.1024635,True,arson,accomodation,foreigner,2,0,0,0,0,True
+86,1991-10-10,1991,Ernstebruch,DE-NW,,,,,,True,assault,accomodation,foreigner,2,0,0,0,0,True
+86,1991-10-10,1991,Künzell,DE-HE,06631017,06631,Künzell,50.5325269,9.7306148,True,arson,vehicle,foreigner,0,0,0,0,0,True
+87,1991-10-11,1991,Rangsdorf,DE-BB,12072340,12072,Rangsdorf,52.2914292,13.418888,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+87,1991-10-11,1991,Erlensee,DE-HE,06435007,06435,Erlensee,50.1624394,8.9846455,True,assault,person,foreigner,1,0,0,0,0,True
+87,1991-10-11,1991,Saarbrücken,DE-SL,10041100,10041,Saarbrücken,49.234362,6.996379,True,assault,person,NGA,1,0,0,0,1,True
+87,1991-10-11,1991,Saarbrücken,DE-SL,10041100,10041,Saarbrücken,49.234362,6.996379,True,attempted_murder,person,LKA,1,0,0,1,0,True
+88,1991-10-12,1991,Biebergemünd,DE-HE,06435003,06435,Biebergemünd,50.1801457,9.2918379,False,property_damage,accomodation,foreigner,2,0,0,0,0,False
+88,1991-10-12,1991,Kaufbeuren,DE-BY,09762000,09762,Kaufbeuren,47.8803788,10.622246,True,arson,residential,TUR,4,0,0,4,0,True
+88,1991-10-12,1991,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,arson,accomodation,VNM,2,0,0,0,0,True
+88,1991-10-12,1991,Geesthacht,DE-SH,01053032,01053,Geesthacht,53.4374683,10.3678235,True,mob_attack,person,TUR,2,0,0,0,2,True
+88,1991-10-12,1991,Brandenburg,DE-BB,12065198,12065,Löwenberger Land,52.8455492,13.2461296,True,assault,accomodation,foreigner,2,0,0,0,0,True
+89,1991-10-13,1991,Immenstadt,DE-BY,09780124,09780,Immenstadt i.Allgäu,47.55911,10.2137986,True,arson,accomodation,foreigner,2,0,0,2,0,True
+89,1991-10-13,1991,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,assault,person,URY,1,0,0,0,1,True
+89,1991-10-13,1991,Darmstadt,DE-HE,06411000,06411,Darmstadt,49.872775,8.651177,True,assault,person,foreigner,2,0,0,0,0,True
+89,1991-10-13,1991,Tornow,DE-MV,12065084,12065,Fürstenberg/Havel,53.0636616,13.2876771,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+89,1991-10-13,1991,Bad Karlshafen,DE-HE,06633002,06633,Bad Karlshafen,51.6253296,9.4431158,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+89,1991-10-13,1991,Welzow,DE-BB,12071408,12071,Welzow,51.5837853,14.1706028,True,shooting,person,unknown,2,0,0,0,0,True
+89,1991-10-13,1991,Drebkau,DE-BB,12071057,12071,Drebkau,51.6577353,14.2204983,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+90,1991-10-14,1991,Oberteuringen,DE-BW,08435045,08435,Oberteuringen,47.7253622,9.46998,True,assault,accomodation,AFG,2,0,0,0,1,True
+90,1991-10-14,1991,Nienburg,DE-NI,03256022,03256,Nienburg (Weser),52.6487771,9.2578103,True,arson,accomodation,foreigner,2,0,0,0,0,True
+90,1991-10-14,1991,Pforzheim,DE-BW,08231000,08231,Pforzheim,48.890934,8.7025509,True,arson,accomodation,foreigner,2,0,0,0,0,True
+90,1991-10-14,1991,Ziegenort (Trzebiez),,,,,,,True,assault,person,POL,2,0,0,0,0,True
+90,1991-10-14,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,VNM,1,0,1,0,0,True
+91,1991-10-15,1991,Ober-Mörlen,DE-HE,06440018,06440,Ober-Mörlen,50.3582661,8.6747014,True,assault,person,unknown,1,0,0,0,1,True
+91,1991-10-15,1991,Hückeswagen,DE-NW,05374016,05374,Hückeswagen,51.1504872,7.3413999,True,arson,accomodation,foreigner,2,0,0,0,0,True
+91,1991-10-15,1991,Bergkamen,DE-NW,05978004,05978,Bergkamen,51.6149389,7.6362876,True,arson,accomodation,foreigner,2,0,0,0,0,True
+91,1991-10-15,1991,Troisdorf,DE-NW,05382068,05382,Troisdorf,50.8153071,7.1593271,True,arson,accomodation,foreigner,2,0,0,0,0,True
+91,1991-10-15,1991,Bochum,DE-NW,05911000,05911,Bochum,51.4818111,7.2196635,True,arson,accomodation,foreigner,2,0,0,0,0,True
+92,1991-10-18,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,arson,residential,TUR,2,0,0,0,0,True
+92,1991-10-18,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,mob_attack,residential,foreigner,2,0,0,0,0,True
+93,1991-10-19,1991,Schwedt,DE-BB,12073532,12073,Schwedt/Oder,53.0586366,14.2840858,True,assault,person,POL,4,0,0,0,3,True
+93,1991-10-19,1991,Schwedt,DE-BB,12073532,12073,Schwedt/Oder,53.0586366,14.2840858,False,threat,person,TUR,1,0,0,0,0,False
+93,1991-10-19,1991,Burg auf Fehmarn,DE-SH,01055046,01055,Fehmarn,54.4394204,11.1969428,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+93,1991-10-19,1991,Lübeck,DE-SH,01003000,01003,Lübeck,53.866444,10.684738,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+93,1991-10-19,1991,Preek,DE-SH,06412000,06412,Frankfurt am Main,50.1769272,8.6295577,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+93,1991-10-19,1991,Mölln,DE-SH,01053090,01053,Mölln,53.62892,10.6880174,False,vandalism,accomodation,foreigner,2,0,0,0,0,True
+93,1991-10-19,1991,Pasewalk,DE-MV,13075105,13075,Pasewalk,53.5053677,13.9889049,True,arson,accomodation,foreigner,2,0,0,0,0,True
+94,1991-10-20,1991,Weißenburg,DE-BY,09577177,09577,Weißenburg i.Bay.,49.0305748,10.9718974,True,assault,accomodation,foreigner,2,0,0,0,0,True
+94,1991-10-20,1991,Magdeburg,DE-ST,15003000,15003,Magdeburg,52.1314783,11.6400789,True,assault,accomodation,foreigner,2,0,0,0,0,True
+94,1991-10-20,1991,Reiskirchen,DE-HE,06531016,06531,Reiskirchen,50.59569,8.84648,True,assault,accomodation,unknown,30,0,0,0,0,True
+94,1991-10-20,1991,Schwarzheide,DE-BB,12066296,12066,Schwarzheide,51.4858276,13.8306977,True,harassment,residential,HUN,2,0,0,0,0,True
+94,1991-10-20,1991,Jüterbog,DE-BB,12072169,12072,Jüterbog,51.9916493,13.0801128,True,harassment,accomodation,foreigner,2,0,0,0,0,True
+94,1991-10-20,1991,Schwedt,DE-BB,12073532,12073,Schwedt/Oder,53.0586366,14.2840858,True,assault,person,VNM,1,0,0,0,1,True
+94,1991-10-20,1991,Gütersloh,DE-NW,05754008,05754,Gütersloh,51.9166621,8.4043282,True,arson,accomodation,unknown,2,0,0,0,0,True
+95,1991-10-22,1991,Delmenhorst,DE-NI,03401000,03401,Delmenhorst,53.048095,8.6286066,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+95,1991-10-22,1991,Giesen,DE-NI,03254017,03254,Giesen,52.196308,9.8989104,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+95,1991-10-22,1991,Laatzen,DE-NI,03241009,03241,Laatzen,52.3077423,9.8132829,True,arson,accomodation,foreigner,2,0,0,0,0,True
+95,1991-10-22,1991,Trier,DE-RP,07211000,07211,Trier,49.7596208,6.6441878,True,assault,person,DEU,2,0,0,0,-1,True
+95,1991-10-22,1991,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,True,vandalism,accomodation,unknown,2,0,0,0,0,True
+95,1991-10-22,1991,Sandesneben,DE-SH,01053108,01053,Sandesneben,53.6862498,10.4974146,True,assault,person,BGR,2,0,0,0,-1,True
+95,1991-10-22,1991,Wächtersbach,DE-HE,06435029,06435,Wächtersbach,50.2724,9.2857,True,arson,accomodation,foreigner,2,0,0,0,0,False
+95,1991-10-22,1991,Hochheim,DE-HE,06436006,06436,Hochheim am Main,50.0277,8.3587,True,vandalism,residential,DEU,2,0,0,0,0,True
+96,1991-10-23,1991,Preetz,DE-SH,01057062,01057,Preetz,54.2359233,10.2818352,True,assault,person,ITA,1,0,0,0,0,True
+96,1991-10-23,1991,Glückstadt,DE-SH,01061029,01061,Glückstadt,53.787927,9.4238157,True,arson,mosque,TUR,2,0,0,0,0,True
+96,1991-10-23,1991,Kiel,DE-SH,01002000,01002,Kiel,54.3227085,10.135555,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+96,1991-10-23,1991,Unatten,DE-SH,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+96,1991-10-23,1991,Waldenbuch,DE-BW,08115048,08115,Waldenbuch,48.6374291,9.1312415,True,arson,accomodation,LBN,2,0,0,0,2,True
+97,1991-10-24,1991,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,True,assault,accomodation,ROU,2,0,0,0,1,True
+97,1991-10-24,1991,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,arson,accomodation,foreigner,0,0,0,0,0,False
+97,1991-10-24,1991,Kiel,DE-SH,01002000,01002,Kiel,54.3227085,10.135555,False,vandalism,accomodation,foreigner,0,0,0,0,0,True
+98,1991-10-26,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,TUR,1,0,1,0,0,True
+98,1991-10-26,1991,Koblenz,DE-RP,07111000,07111,Koblenz,50.3533278,7.5943951,True,assault,person,CHN,3,0,0,0,3,True
+101,1991-11-02,1991,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,mob_attack,other,foreigner,2,0,0,0,0,True
+101,1991-11-02,1991,Magdeburg,DE-ST,15003000,15003,Magdeburg,52.1314783,11.6400789,True,assault,accomodation,unknown,2,0,0,0,0,True
+102,1991-11-03,1991,Bad Honnef,DE-NW,05382008,05382,Bad Honnef,50.6448582,7.2272534,True,arson,accomodation,foreigner,10,0,0,0,10,True
+102,1991-11-03,1991,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+102,1991-11-03,1991,Heide,DE-SH,01051044,01051,Heide,54.1948848,9.0928251,True,assault,person,RUS,1,0,0,0,0,True
+102,1991-11-03,1991,Kiel,DE-SH,01002000,01002,Kiel,54.3227085,10.135555,True,assault,accomodation,foreigner,2,0,0,0,0,True
+102,1991-11-03,1991,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,person,foreigner,1,0,0,0,0,True
+102,1991-11-03,1991,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,False,vandalism,commercial,unknown,0,0,0,0,0,True
+103,1991-11-05,1991,Nürnberg,DE-BY,09564000,09564,Nürnberg,49.453872,11.077298,True,arson,residential,foreigner,21,0,0,0,7,True
+104,1991-11-06,1991,Düsseldorf,DE-NW,05111000,05111,Düsseldorf,51.2254018,6.7763137,False,mob_attack,accomodation,unknown,2,0,0,0,0,False
+105,1991-11-07,1991,Ladebow,DE-MV,13075039,13075,Greifswald,54.1002044,13.4371271,True,arson,accomodation,foreigner,2,0,0,0,0,True
+105,1991-11-07,1991,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,arson,accomodation,foreigner,2,0,0,0,0,True
+105,1991-11-07,1991,Kelkheim,DE-HE,06436008,06436,Kelkheim (Taunus),50.1344038,8.4531845,False,vandalism,accomodation,foreigner,2,0,0,0,0,True
+106,1991-11-09,1991,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,mob_attack,person,foreigner;DEU,70,0,0,0,-1,True
+106,1991-11-09,1991,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,arson,accomodation,foreigner,2,0,0,0,0,True
+106,1991-11-09,1991,Weimar,DE-TH,16055000,16055,Weimar,50.9793301,11.3297921,True,shooting,person,MOZ,1,0,0,1,0,True
+107,1991-11-10,1991,Seeheim-Jugenheim,DE-HE,06432022,06432,Seeheim-Jugenheim,49.7598,8.6632,True,assault,person,unknown,2,0,0,0,0,True
+108,1991-11-11,1991,Worms,DE-RP,07319000,07319,Worms,49.6302618,8.3620898,False,vandalism,vehicle,foreigner,0,0,0,0,0,True
+108,1991-11-11,1991,Bensheim,DE-HE,06431002,06431,Bensheim,49.6977,8.6288,True,arson,accomodation,foreigner,2,0,0,0,0,True
+109,1991-11-12,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,murder,person,unknown,1,1,0,0,0,True
+110,1991-11-13,1991,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,True,assault,residential,VNM,2,0,0,0,0,True
+110,1991-11-13,1991,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,True,assault,residential,VNM,2,0,0,1,0,True
+110,1991-11-13,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,other,other,foreigner,0,0,0,0,0,
+110,1991-11-13,1991,Stuttgart,DE-BW,08111000,08111,Stuttgart,48.7784485,9.1800132,False,other,other,BGR,0,0,0,0,0,
+111,1991-11-15,1991,Schierling,DE-BY,09375196,09375,Schierling,48.8374635,12.1379497,True,arson,accomodation,foreigner,2,0,0,0,0,True
+112,1991-11-16,1991,Salzgitter,DE-NI,03102000,03102,Salzgitter,52.1503721,10.3593147,True,mob_attack,person,unknown,2,0,0,1,0,True
+112,1991-11-16,1991,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,mob_attack,other,foreigner,2,0,0,0,0,True
+112,1991-11-16,1991,Stadthagen,DE-NI,03257035,03257,Stadthagen,52.3289688,9.2053496,True,arson,accomodation,foreigner,2,0,0,0,0,False
+113,1991-11-17,1991,Saßnitz,DE-MV,13073080,13073,Sassnitz,54.516728,13.644119,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+114,1991-11-18,1991,,DE-HE,,,,,,False,other,accomodation,foreigner,0,0,0,0,0,
+115,1991-11-20,1991,Hofheim,DE-HE,06436007,06436,Hofheim am Taunus,50.09494,8.42285,True,assault,accomodation,foreigner,2,0,0,0,0,True
+115,1991-11-20,1991,Bad Schwalbach,DE-HE,06439002,06439,Bad Schwalbach,50.13355,8.04872,False,vandalism,vehicle,foreigner,0,0,0,0,0,True
+115,1991-11-20,1991,Bad Schwalbach,DE-HE,06439002,06439,Bad Schwalbach,50.13355,8.04872,False,vandalism,other,foreigner,0,0,0,0,0,True
+116,1991-11-21,1991,Heidenrod-Kemel,DE-HE,06439005,06439,Heidenrod,50.1653146,8.0167964,False,vandalism,accomodation,foreigner,2,0,0,0,0,True
+118,1991-11-23,1991,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,unknown,2,0,1,0,0,True
+118,1991-11-23,1991,Wedel,DE-SH,01056050,01056,Wedel,53.5810226,9.7038772,True,arson,accomodation,foreigner,2,0,0,0,0,True
+118,1991-11-23,1991,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,False,property_damage,accomodation,unknown,0,0,0,0,0,True
+118,1991-11-23,1991,Heidenrod-Kemel,DE-HE,06439005,06439,Heidenrod,50.1653146,8.0167964,False,vandalism,residential,foreigner,2,0,0,0,0,True
+120,1991-11-26,1991,Bad Schwalbach,DE-HE,06439002,06439,Bad Schwalbach,50.13355,8.04872,True,assault,person,TUR,1,0,0,0,1,True
+122,1991-11-28,1991,,DE-BB,,,,,,True,assault,person,ISR,2,0,0,0,0,True
+122,1991-11-28,1991,Merzig,DE-SL,10042113,10042,Merzig,49.4427023,6.6374902,True,arson,mosque,TUR,0,0,0,0,0,True
+122,1991-11-28,1991,Egling an der Paar,DE-BY,09181116,09181,Egling a.d.Paar,48.1861394,10.9785079,True,property_damage,accomodation,unknown,2,0,0,0,0,True
+123,1991-12-02,1991,Bensheim,DE-HE,06431002,06431,Bensheim,49.6977,8.6288,False,vandalism,residential,foreigner,0,0,0,0,0,True
+123,1991-12-02,1991,,,,,,,,True,assault,person,foreigner,2,0,0,0,0,True
+124,1991-12-03,1991,Waldkirchen,DE-BY,09272151,09272,Waldkirchen,48.7300239,13.6015841,True,assault,accomodation,foreigner,2,0,0,0,1,True
+126,1991-12-06,1991,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,arson,accomodation,foreigner,2,0,0,0,0,True
+127,1991-12-09,1991,Fürstenstein,DE-BY,09275121,09275,Fürstenstein,48.7190844,13.3309687,True,arson,vehicle,CSK,0,0,0,0,0,True
+127,1991-12-09,1991,Fürstenstein,DE-BY,09275121,09275,Fürstenstein,48.7190844,13.3309687,False,vandalism,vehicle,CSK,0,0,0,0,0,True
+128,1991-12-10,1991,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,murder,person,ROU,1,1,1,0,0,True
+129,1991-12-13,1991,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+129,1991-12-13,1991,Taufkirchen,DE-BY,09184145,09184,Taufkirchen,48.0459958,11.6151899,True,arson,accomodation,foreigner,2,0,0,0,0,True
+130,1991-12-14,1991,Senftenberg,DE-BB,12066304,12066,Senftenberg,51.519201,14.0046541,True,mob_attack,other,unknown,2,0,0,0,0,True
+130,1991-12-14,1991,Eppstein,DE-HE,06436002,06436,Eppstein,50.155,8.3803,True,assault,person,foreigner;DEU,6,0,0,0,6,True
+130,1991-12-14,1991,Heidenrod,DE-HE,06439005,06439,Heidenrod,50.1672054,7.9678518,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+131,1991-12-21,1991,,,,,,,,True,arson,residential,DEU;VNM;USA,2,0,0,0,0,True
+134,1991-12-24,1991,Jüterbog,DE-BB,12072169,12072,Jüterbog,51.9916493,13.0801128,False,property_damage,accomodation,foreigner,2,0,0,0,0,True
+134,1991-12-24,1991,Jüterbog,DE-BB,12072169,12072,Jüterbog,51.9916493,13.0801128,True,arson,accomodation,foreigner,2,0,0,0,0,True
+134,1991-12-24,1991,Sömmerda,DE-TH,16068051,16068,Sömmerda,51.1618258,11.1174874,False,vandalism,accomodation,foreigner,2,0,0,0,0,True
+135,1991-12-25,1991,Sömmerda,DE-TH,16068051,16068,Sömmerda,51.1618258,11.1174874,True,assault,accomodation,foreigner,2,0,0,0,0,True
+136,1991-12-26,1991,Sömmerda,DE-TH,16068051,16068,Sömmerda,51.1618258,11.1174874,True,assault,accomodation,foreigner,2,0,0,0,0,True
+137,1991-12-27,1991,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,residential,DEU;TUR,2,0,0,0,0,False
+137,1991-12-27,1991,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,person,TUR,1,0,0,0,1,True
+138,1991-12-28,1991,Wartin,DE-BB,12073097,12073,Casekow,53.251609,14.1573205,True,arson,accomodation,foreigner,2,0,0,0,0,True
+139,1991-12-31,1991,Görlitz,DE-SN,14626110,14626,Görlitz,51.1563185,14.991018,False,harassment,person,foreigner,2,0,0,0,0,True
+139,1991-12-31,1991,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,True,assault,person,ZAR,3,0,0,0,0,True
+139,1991-12-31,1991,Sömmerda,DE-TH,16068051,16068,Sömmerda,51.1618258,11.1174874,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+139,1991-12-31,1991,Erlangen,DE-BY,09562000,09562,Erlangen,49.5891571,10.9812072,True,property_damage,accomodation,foreigner,43,0,0,0,3,True
+139,1991-12-31,1991,Haldensleben,DE-ST,15083270,15083,Haldensleben,52.2911243,11.4132719,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+140,1992-02-22,1992,Wolfeegg,DE-BW,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+140,1992-02-22,1992,Pfaffenhausen,DE-BY,09778187,09778,Pfaffenhausen,48.1197648,10.454465,False,harassment,residential,AFG,2,0,0,0,0,True
+141,1992-02-23,1992,Blankenfelde,DE-BB,12072017,12072,Blankenfelde-Mahlow,52.3371793,13.4160471,True,mob_attack,accomodation,foreigner,2,0,0,0,1,True
+144,1992-02-29,1992,Plankenstadt,DE-BW,,,,,,True,mob_attack,person,TUR,350,0,0,0,0,True
+145,1992-03-01,1992,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,person,unknown,2,0,0,2,0,True
+146,1992-03-03,1992,Kremmen,DE-BB,12065165,12065,Kremmen,52.7604941,13.0294822,False,harassment,person,foreigner,2,0,0,0,0,True
+150,1992-03-09,1992,Ahlten,DE-NI,03241011,03241,Lehrte,52.3650694,9.9119656,True,arson,accomodation,foreigner,2,0,0,0,0,True
+151,1992-03-10,1992,Altwarmbüchen,DE-NI,03241008,03241,Isernhagen,52.4347962,9.8483711,True,arson,accomodation,foreigner,2,0,0,0,0,True
+152,1992-03-12,1992,Marburg,DE-HE,06534014,06534,Marburg,50.8090106,8.7704695,False,desecration,memorial,unknown,0,0,0,0,0,True
+153,1992-03-13,1992,Petersdorf,DE-MV,13071164,13071,Woldegk,53.4806417,13.5120178,True,assault,person,DEU,2,0,0,0,1,True
+153,1992-03-13,1992,Saal,DE-MV,13073077,13073,Saal,54.3098719,12.4992041,False,threat,accomodation,ROU,2,0,0,0,0,True
+154,1992-03-14,1992,Saal,DE-MV,13073077,13073,Saal,54.3098719,12.4992041,True,murder,accomodation,ROU,2,1,0,0,0,True
+155,1992-03-15,1992,Essen,DE-NW,05113000,05113,Essen,51.4582235,7.0158171,False,arson,accomodation,foreigner,0,0,0,0,0,True
+155,1992-03-15,1992,Bayreuth,DE-BY,09462000,09462,Bayreuth,49.9446345,11.5743543,True,mob_attack,person,ALB,2,0,0,0,-1,True
+156,1992-03-28,1992,Worms,DE-RP,07319000,07319,Worms,49.6302618,8.3620898,True,assault,person,TUR,1,0,0,1,0,True
+157,1992-03-31,1992,Deggendorf,DE-BY,09271135,09271,Moos,48.7814115,13.0006423,True,shooting,vehicle,CZE,2,0,0,0,0,True
+158,1992-04-01,1992,Bremen,DE-HB,04011000,04011,Bremen,53.0758196,8.8071646,True,assault,person,unknown,1,0,0,1,0,True
+158,1992-04-01,1992,Bremen,DE-HB,04011000,04011,Bremen,53.0758196,8.8071646,True,assault,person,GMB,1,0,0,0,1,True
+159,1992-04-02,1992,Hungen,DE-HE,06531008,06531,Hungen,50.4696168,8.9171014,True,arson,accomodation,foreigner,2,0,0,0,0,True
+160,1992-04-03,1992,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,True,assault,person,CUB,1,0,0,0,1,True
+162,1992-04-06,1992,,DE-BB,,,,,,True,murder,person,BGR,1,1,0,0,0,True
+163,1992-04-07,1992,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,arson,commercial,IRN,2,0,0,0,0,True
+164,1992-04-08,1992,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,False,harassment,person,foreigner,2,0,0,0,0,True
+164,1992-04-08,1992,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,False,property_damage,vehicle,POL,0,0,0,0,0,True
+165,1992-04-09,1992,Ingolstadt,DE-BY,09161000,09161,Ingolstadt,48.7630165,11.4250395,False,arson,accomodation,foreigner,0,0,0,0,0,True
+166,1992-04-12,1992,Treuenbrietzen,DE-BB,12069632,12069,Treuenbrietzen,52.0966552,12.8734896,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+167,1992-04-14,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,VNM;TGO;SDN,3,0,0,0,3,True
+168,1992-04-17,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,MOZ,1,0,0,0,1,True
+168,1992-04-17,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,LBN,1,0,0,0,1,True
+169,1992-04-18,1992,Nördlingen,DE-BY,09779194,09779,Nördlingen,48.8516578,10.4885873,True,arson,accomodation,foreigner,2,0,0,0,0,True
+170,1992-04-24,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,murder,person,VNM,1,1,0,0,0,True
+171,1992-04-26,1992,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,assault,person,GHA,1,0,0,0,0,True
+171,1992-04-26,1992,Essen,DE-NW,05113000,05113,Essen,51.4582235,7.0158171,True,arson,accomodation,foreigner,2,0,0,0,0,True
+172,1992-05-02,1992,,,,,,,,False,property_damage,accomodation,unknown,3,0,0,3,0,True
+173,1992-05-04,1992,Jüterbog,DE-BB,12072169,12072,Jüterbog,51.9916493,13.0801128,True,arson,accomodation,foreigner,2,0,0,0,0,True
+173,1992-05-04,1992,Aarbergen,DE-HE,06439001,06439,Aarbergen,50.2516294,8.0801992,False,vandalism,accomodation,foreigner,0,0,0,0,0,True
+174,1992-05-05,1992,Pätz,DE-BB,12061020,12061,Bestensee,52.225299,13.6551493,True,arson,accomodation,foreigner,2,0,0,0,0,True
+176,1992-05-09,1992,Magdeburg,DE-ST,15003000,15003,Magdeburg,52.1314783,11.6400789,True,mob_attack,commercial,unknown,5,1,0,-1,-1,True
+176,1992-05-09,1992,Wendisch Rietz,DE-BB,12067520,12067,Wendisch Rietz,52.21303,14.0058861,True,assault,person,NGA,1,0,1,0,0,True
+177,1992-05-13,1992,Bremen,DE-HB,04011000,04011,Bremen,53.0758196,8.8071646,True,arson,accomodation,foreigner,2,0,0,0,0,True
+178,1992-05-19,1992,Bokholt-Hanredder,DE-SH,01056008,01056,Bokholt-Hanredder,53.7833,9.71667,False,property_damage,accomodation,foreigner,2,0,0,0,0,True
+179,1992-05-20,1992,Heidenrod,DE-HE,06439005,06439,Heidenrod,50.1672054,7.9678518,False,vandalism,accomodation,foreigner,0,0,0,0,0,True
+180,1992-05-23,1992,Quendlingen,DE-ST,,,,,,True,assault,person,ROU,2,0,0,0,0,True
+180,1992-05-23,1992,Baunatal,DE-HE,06633003,06633,Baunatal,51.2550775,9.4119007,True,arson,commercial,TUR,2,0,0,0,0,True
+181,1992-05-24,1992,Güstrow,DE-MV,13072043,13072,Güstrow,53.793587,12.1764906,True,mob_attack,accomodation,foreigner,2,0,0,0,2,True
+181,1992-05-24,1992,Seligenstadt,DE-HE,06438013,06438,Seligenstadt,50.0441737,8.9755128,False,harassment,other,unknown,0,0,0,0,0,True
+182,1992-05-25,1992,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,True,assault,person,SDN,1,0,0,1,0,True
+182,1992-05-25,1992,Wünsdorf,DE-BB,12072477,12072,Zossen,52.1630436,13.4771144,True,murder,person,RUS,1,1,0,0,0,True
+184,1992-05-27,1992,Maintal,DE-HE,06435019,06435,Maintal,50.1438711,8.8371266,False,harassment,other,unknown,2,0,0,0,0,True
+185,1992-05-28,1992,Mannheim,DE-BW,08222000,08222,Mannheim,49.4892913,8.4673098,False,harassment,accomodation,foreigner,2,0,0,0,0,True
+186,1992-05-29,1992,Pattensen,DE-NI,03241013,03241,Pattensen,52.2636263,9.7606529,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+187,1992-05-31,1992,Staufenberg,DE-HE,03159034,03159,Staufenberg,51.3496679,9.6344036,False,desecration,memorial,unknown,0,0,0,0,0,True
+188,1992-06-03,1992,Pfronten,DE-BY,09777159,09777,Pfronten,47.5813782,10.5579673,True,arson,accomodation,unknown,2,0,0,0,0,True
+188,1992-06-03,1992,Sonthofen,DE-BY,09780139,09780,Sonthofen,47.5135363,10.281931,True,arson,residential,foreigner,2,0,0,0,0,True
+189,1992-06-04,1992,Elsterwerda,DE-BB,12062124,12062,Elsterwerda,51.4614993,13.5204883,True,arson,accomodation,foreigner,2,0,0,0,0,True
+190,1992-06-07,1992,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,True,arson,accomodation,foreigner,2,0,0,0,0,True
+190,1992-06-07,1992,Eilenburg,DE-SN,14730110,14730,Eilenburg,51.4586736,12.6344389,False,mob_attack,accomodation,foreigner,0,0,0,0,0,False
+190,1992-06-07,1992,Elgersburg,DE-TH,16070011,16070,Elgersburg,50.7043089,10.8512043,True,assault,accomodation,foreigner,2,0,0,0,0,True
+191,1992-06-11,1992,Freiberg,DE-SN,14522180,14522,Freiberg,50.9169415,13.3428889,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+191,1992-06-11,1992,Kreis Flöhe,DE-SN,05366016,05366,Euskirchen,50.6633672,6.7995426,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+191,1992-06-11,1992,Frankenberg,DE-SN,14522150,14522,Frankenberg/Sa.,50.9110365,13.0331023,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+193,1992-06-15,1992,Weißenfels,DE-ST,15084550,15084,Weißenfels,51.1999793,11.9667857,True,assault,person,VNM,10,0,0,0,0,True
+194,1992-06-16,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,bombing,accomodation,foreigner,2,0,0,0,0,True
+196,1992-06-18,1992,Luckenwalde,DE-BB,12072232,12072,Luckenwalde,52.0902045,13.1741882,True,arson,accomodation,foreigner,2,0,0,0,0,True
+197,1992-06-20,1992,Gröden,DE-BB,12062196,12062,Gröden,51.4042122,13.5727815,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+197,1992-06-20,1992,Jessern,DE-BB,12061450,12061,Schwielochsee,52.0146871,14.2075344,True,assault,accomodation,foreigner,2,0,0,0,0,True
+197,1992-06-20,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,VNM,1,0,0,0,0,True
+198,1992-06-22,1992,Erding,DE-BY,09177117,09177,Erding,48.3064441,11.9076579,True,shooting,person,IND,1,0,0,0,1,True
+199,1992-06-27,1992,Werdau,DE-SN,14524300,14524,Werdau,50.7361377,12.3763847,True,assault,person,YUG,1,0,0,0,1,True
+200,1992-06-29,1992,Pasewalk,DE-MV,13075105,13075,Pasewalk,53.5053677,13.9889049,True,shooting,person,ROU,20,2,0,0,0,True
+201,1992-07-01,1992,Neuruppin,DE-BB,12068320,12068,Neuruppin,52.9243859,12.8092919,True,murder,person,unknown,1,1,0,0,0,True
+202,1992-07-03,1992,Neustadt,,07316000,07316,Neustadt an der Weinstraße,49.3539802,8.1350021,False,desecration,memorial,unknown,0,0,0,0,0,True
+203,1992-07-12,1992,Saarwellingen,DE-SL,10044116,10044,Saarwellingen,49.3527139,6.8063014,True,vandalism,accomodation,BIH,2,0,0,0,0,True
+204,1992-07-16,1992,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,True,assault,person,VNM,1,0,1,0,0,True
+205,1992-07-18,1992,Buchholz,DE-NI,13071020,13071,Buchholz,53.2759502,12.6459399,True,arson,accomodation,foreigner,2,0,0,0,0,True
+205,1992-07-18,1992,Bitterfeld,DE-ST,15082015,15082,Bitterfeld-Wolfen,51.6239124,12.3301466,True,assault,accomodation,foreigner,2,0,0,1,1,True
+206,1992-07-20,1992,Marburg,DE-HE,06534014,06534,Marburg,50.8090106,8.7704695,True,arson,accomodation,foreigner,2,0,0,0,0,False
+207,1992-07-25,1992,Woltersdorf,DE-NI,01053134,01053,Woltersdorf,53.5776994,10.6387716,True,arson,accomodation,foreigner,2,0,0,0,0,True
+208,1992-07-26,1992,Jena,DE-TH,16053000,16053,Jena,50.9281717,11.5879359,True,assault,person,foreigner,3,0,0,0,3,True
+208,1992-07-26,1992,Saalfeld,DE-TH,16073077,16073,Saalfeld/Saale,50.6479143,11.3610041,True,assault,person,foreigner,2,0,0,0,0,True
+208,1992-07-26,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,arson,accomodation,foreigner,2,0,0,0,0,True
+211,1992-07-30,1992,Griesheim,DE-HE,06432008,06432,Griesheim,49.8615899,8.5762043,True,arson,accomodation,foreigner,2,0,0,0,0,True
+213,1992-08-01,1992,Jessern,DE-BB,12061450,12061,Schwielochsee,52.0146871,14.2075344,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+213,1992-08-01,1992,Lübbenau,DE-BB,12066196,12066,Lübbenau/Spreewald,51.8680114,13.9689477,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+213,1992-08-01,1992,Bärenklau,DE-BB,12071337,12071,Schenkendöbern,51.9385872,14.567088,True,assault,accomodation,foreigner,2,0,0,0,0,True
+213,1992-08-01,1992,Pirna,DE-SN,14628270,14628,Pirna,50.9616923,13.9386643,True,arson,residential,foreigner,3,0,0,1,0,True
+213,1992-08-01,1992,Thiendorf,DE-SN,14627290,14627,Thiendorf,51.2932144,13.7419701,True,mob_attack,vehicle,DNK,3,0,0,0,3,True
+213,1992-08-01,1992,Bad Breisig,DE-RP,07131006,07131,Bad Breisig,50.5098164,7.2983807,True,murder,person,unknown,1,1,0,0,0,True
+214,1992-08-02,1992,Jessern,DE-BB,12061450,12061,Schwielochsee,52.0146871,14.2075344,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+214,1992-08-02,1992,Nürnberg,DE-BY,09564000,09564,Nürnberg,49.453872,11.077298,True,arson,accomodation,foreigner,2,0,0,0,0,True
+215,1992-08-03,1992,,DE-MV,,,,,,True,mob_attack,accomodation,foreigner,100,0,0,0,0,True
+215,1992-08-03,1992,Stotternheim,DE-TH,16051000,16051,Erfurt,51.0560722,11.0427557,True,murder,person,POL,1,1,0,0,0,True
+217,1992-08-06,1992,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,True,vandalism,residential,unknown,2,0,0,0,0,True
+217,1992-08-06,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,POL,1,0,0,1,0,True
+217,1992-08-06,1992,Dergentin,DE-BB,,,,,,True,mob_attack,accomodation,foreigner,10,0,0,1,9,True
+217,1992-08-06,1992,Pretsch,DE-ST,09271119,09271,Deggendorf,48.8488865,12.9634945,True,property_damage,accomodation,foreigner,2,0,0,0,0,True
+217,1992-08-06,1992,Markranstädt,DE-SN,14729270,14729,Markranstädt,51.3026177,12.2204644,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+217,1992-08-06,1992,Lücknwalde,DE-BB,,,,,,True,assault,person,GHA,1,0,0,0,1,True
+218,1992-08-12,1992,Griesheim,DE-HE,06432008,06432,Griesheim,49.8615899,8.5762043,True,assault,accomodation,foreigner,2,0,0,0,0,True
+218,1992-08-12,1992,Lahn-Dill-Kreis,DE-HE,06532020,06532,Sinn,50.6390064,8.3265327,True,mob_attack,person,TUR;DEU,80,0,0,3,0,True
+218,1992-08-12,1992,Oelixdorf,DE-SH,01061079,01061,Oelixdorf,53.9269241,9.5694781,False,harassment,accomodation,foreigner,2,0,0,0,0,True
+219,1992-08-18,1992,Köckte,DE-ST,15081135,15081,Gardelegen,52.524347,11.1307291,True,assault,accomodation,foreigner,2,0,0,0,0,True
+220,1992-08-19,1992,Spremberg,DE-BB,12071372,12071,Spremberg,51.5714513,14.3804302,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+220,1992-08-19,1992,Elsterwerda,DE-BB,12062124,12062,Elsterwerda,51.4614993,13.5204883,True,assault,accomodation,foreigner,2,0,0,0,0,True
+221,1992-08-21,1992,Spremberg,DE-BB,12071372,12071,Spremberg,51.5714513,14.3804302,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+222,1992-08-22,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+223,1992-08-23,1992,Köckte,DE-ST,15081135,15081,Gardelegen,52.524347,11.1307291,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+223,1992-08-23,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+224,1992-08-24,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,accomodation,VNM,2,0,0,0,0,True
+224,1992-08-24,1992,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,False,harassment,residential,POL,2,0,0,0,0,True
+225,1992-08-25,1992,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,arson,accomodation,foreigner,2,0,0,0,0,True
+225,1992-08-25,1992,Schwanewede,DE-NI,03356009,03356,Schwanewede,53.2254676,8.5943316,False,arson,accomodation,foreigner,0,0,0,0,0,False
+225,1992-08-25,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+225,1992-08-25,1992,Geldern,DE-NW,05154012,05154,Geldern,51.5169736,6.3228189,True,arson,accomodation,foreigner,2,0,0,0,0,True
+226,1992-08-26,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+226,1992-08-26,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,False,harassment,accomodation,foreigner,40,0,0,0,0,True
+226,1992-08-26,1992,Eberswalde,DE-BB,12060052,12060,Eberswalde,52.8350807,13.7996542,False,harassment,person,foreigner,0,0,0,0,0,True
+227,1992-08-27,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+227,1992-08-27,1992,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,arson,accomodation,foreigner,2,0,0,0,0,True
+227,1992-08-27,1992,Stendal,DE-ST,15090535,15090,Stendal,52.6050782,11.8594279,False,mob_attack,accomodation,foreigner,0,0,0,0,0,False
+227,1992-08-27,1992,Schwanefeld,DE-ST,15083411,15083,Oebisfelde-Weferlingen,52.2657737,11.0912171,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+228,1992-08-28,1992,Hinrichshagen,DE-MV,13075050,13075,Hinrichshagen,54.0676133,13.3340859,True,assault,accomodation,foreigner,2,0,0,0,0,True
+228,1992-08-28,1992,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,arson,vehicle,foreigner,0,0,0,0,0,True
+228,1992-08-28,1992,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,False,mob_attack,accomodation,foreigner,0,0,0,0,0,False
+228,1992-08-28,1992,Wolfsburg,DE-NI,03103000,03103,Wolfsburg,52.4205588,10.7861682,True,arson,accomodation,foreigner,2,0,0,0,0,True
+228,1992-08-28,1992,Oschersleben,DE-ST,15083415,15083,Oschersleben (Bode),52.0266526,11.227781,True,arson,accomodation,foreigner,2,0,0,0,0,True
+228,1992-08-28,1992,Lübbenau,DE-BB,12066196,12066,Lübbenau/Spreewald,51.8680114,13.9689477,True,assault,accomodation,foreigner,2,0,0,0,0,True
+228,1992-08-28,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,False,vandalism,accomodation,foreigner,0,0,0,0,0,True
+228,1992-08-28,1992,Stendal,DE-ST,15090535,15090,Stendal,52.6050782,11.8594279,False,mob_attack,accomodation,foreigner,0,0,0,0,0,False
+229,1992-08-29,1992,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+229,1992-08-29,1992,Sömmerda,DE-TH,16068051,16068,Sömmerda,51.1618258,11.1174874,False,arson,accomodation,foreigner,0,0,0,0,0,False
+229,1992-08-29,1992,Eisenach,DE-TH,16063105,16063,Eisenach,50.9747134,10.3193565,False,arson,accomodation,foreigner,0,0,0,0,0,False
+229,1992-08-29,1992,Wunsiedel,DE-BY,09479169,09479,Wunsiedel,50.0373241,12.0027278,True,assault,residential,POL,2,0,0,1,0,True
+229,1992-08-29,1992,Oschersleben,DE-ST,15083415,15083,Oschersleben (Bode),52.0266526,11.227781,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+229,1992-08-29,1992,Stendal,DE-ST,15090535,15090,Stendal,52.6050782,11.8594279,True,arson,accomodation,foreigner,2,0,0,0,0,True
+229,1992-08-29,1992,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,False,arson,accomodation,foreigner,0,0,0,0,0,False
+229,1992-08-29,1992,Bad Lauperberg,DE-NI,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+229,1992-08-29,1992,Spremberg,DE-BB,12071372,12071,Spremberg,51.5714513,14.3804302,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+229,1992-08-29,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,murder,person,unknown,1,1,0,0,0,True
+231,1992-08-31,1992,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+231,1992-08-31,1992,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,False,harassment,accomodation,foreigner,0,0,0,0,0,False
+232,1992-09-01,1992,Spremberg,DE-BB,12071372,12071,Spremberg,51.5714513,14.3804302,True,assault,accomodation,foreigner,2,0,0,0,0,True
+232,1992-09-01,1992,Vetschau,DE-BB,05334002,05334,Aachen,50.8151157,6.042218,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+232,1992-09-01,1992,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,False,mob_attack,accomodation,foreigner,0,0,0,0,0,False
+232,1992-09-01,1992,Lindenthal,DE-SN,05315000,05315,Köln,50.9359354,6.8712465,True,mob_attack,accomodation,ROU,2,0,0,0,0,True
+232,1992-09-01,1992,Lüdz,DE-MV,,,,,,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+234,1992-09-03,1992,Ketzin,DE-BB,12063148,12063,Ketzin/Havel,52.4769264,12.8443972,True,arson,accomodation,foreigner,2,0,0,0,0,True
+234,1992-09-03,1992,Oschersleben,DE-ST,15083415,15083,Oschersleben (Bode),52.0266526,11.227781,True,arson,accomodation,foreigner,2,0,0,0,0,True
+234,1992-09-03,1992,Bonn,DE-NW,05314000,05314,Bonn,50.7352621,7.1024635,True,arson,accomodation,unknown,2,0,0,0,0,True
+234,1992-09-03,1992,Düsseldorf,DE-NW,05111000,05111,Düsseldorf,51.2254018,6.7763137,True,arson,accomodation,unknown,2,0,0,0,0,True
+234,1992-09-03,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,arson,accomodation,VNM,2,0,0,0,0,True
+234,1992-09-03,1992,Nörten-Hardenberg,DE-NI,03155010,03155,Nörten-Hardenberg,51.6376934,9.9622042,True,vandalism,residential,TUR,1,0,0,0,0,True
+234,1992-09-03,1992,Bad Krozingen,DE-BW,08315006,08315,Bad Krozingen,47.9159087,7.6999845,True,arson,accomodation,foreigner,2,0,0,0,0,True
+234,1992-09-03,1992,Berndshof,DE-MV,13075136,13075,Ueckermünde,53.7335668,14.0964302,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+234,1992-09-03,1992,Erfurt,DE-TH,16051000,16051,Erfurt,50.9777974,11.0287364,True,assault,accomodation,VNM,2,0,0,0,0,True
+234,1992-09-03,1992,Blankenburg,DE-ST,15085055,15085,Blankenburg (Harz),51.7902676,10.9551991,True,arson,vehicle,foreigner,0,0,0,0,0,True
+234,1992-09-03,1992,Northeim,DE-NI,03155013,03155,Einbeck,51.7648548,9.858883,True,assault,accomodation,foreigner,2,0,0,0,0,True
+234,1992-09-03,1992,Northeim,DE-NI,03155013,03155,Einbeck,51.7648548,9.858883,True,assault,residential,TUR,1,0,0,0,0,True
+235,1992-09-04,1992,Biesenthal,DE-BB,12060024,12060,Biesenthal,52.7664978,13.6289589,True,arson,accomodation,foreigner,2,0,0,0,0,True
+235,1992-09-04,1992,Leverkusen,DE-NW,05316000,05316,Leverkusen,51.0324743,6.9881194,True,arson,accomodation,POL;unknown,2,0,0,0,0,True
+235,1992-09-04,1992,Lübben,DE-BB,12061316,12061,Lübben (Spreewald),51.9418987,13.8963805,True,arson,accomodation,foreigner,2,0,0,0,0,True
+235,1992-09-04,1992,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+237,1992-09-06,1992,Bretten,DE-BW,08215007,08215,Bretten,49.0366265,8.7068077,True,arson,accomodation,foreigner,2,0,0,0,0,False
+237,1992-09-06,1992,Essen,DE-NW,05113000,05113,Essen,51.4582235,7.0158171,True,arson,accomodation,foreigner,2,0,0,0,0,False
+237,1992-09-06,1992,Engelsberg,DE-BY,09189115,09189,Engelsberg,48.1156289,12.5435719,True,arson,accomodation,foreigner,3,0,0,0,3,True
+237,1992-09-06,1992,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+237,1992-09-06,1992,Alfter,DE-NW,05382004,05382,Alfter,50.7370665,7.0093699,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+237,1992-09-06,1992,Guben,DE-BB,12071160,12071,Guben,51.9503235,14.7153567,True,assault,accomodation,foreigner,2,0,0,0,0,True
+237,1992-09-06,1992,Lychen,DE-BB,12073384,12073,Lychen,53.2083284,13.3164795,True,assault,accomodation,foreigner,2,0,0,0,0,True
+237,1992-09-06,1992,Ueckermünde,DE-MV,13075136,13075,Ueckermünde,53.7371069,14.0458887,True,assault,accomodation,foreigner,2,0,0,0,0,True
+237,1992-09-06,1992,Prenzlau,DE-BB,12073452,12073,Prenzlau,53.3167,13.866575,True,assault,accomodation,foreigner,2,0,0,0,0,True
+237,1992-09-06,1992,Pritzier,DE-MV,13076116,13076,Pritzier,53.3795844,11.0798014,True,mob_attack,accomodation,foreigner,0,0,0,0,0,True
+237,1992-09-06,1992,Brahlstorf,DE-MV,13076016,13076,Brahlstorf,53.3640583,10.9501192,True,arson,residential,POL,2,0,0,0,0,True
+237,1992-09-06,1992,Neustadt,DE-SN,07316000,07316,Neustadt an der Weinstraße,49.3539802,8.1350021,True,mob_attack,person,VNM,2,0,0,0,0,True
+238,1992-09-07,1992,Halle,DE-ST,15002000,15002,Halle (Saale),51.4824354,11.9712985,True,arson,residential,VNM,9,0,0,0,9,True
+238,1992-09-07,1992,Fritschdorf,DE-MV,,,,,,True,assault,accomodation,foreigner,2,0,0,0,0,True
+238,1992-09-07,1992,Boizenburg,DE-MV,13076014,13076,Boizenburg/Elbe,53.375079,10.7232364,True,arson,accomodation,foreigner,0,0,0,0,0,False
+239,1992-09-08,1992,Rösrath,DE-NW,05378028,05378,Rösrath,50.8963758,7.1825445,True,arson,accomodation,foreigner,2,0,0,0,0,True
+239,1992-09-08,1992,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,arson,accomodation,foreigner,2,0,0,0,0,True
+239,1992-09-08,1992,Anklam,DE-MV,13075005,13075,Anklam,53.8560526,13.688091,True,arson,accomodation,foreigner,0,0,0,0,0,False
+239,1992-09-08,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,arson,vehicle,foreigner,0,0,0,0,0,True
+239,1992-09-08,1992,Mülheim an der Ruhr,DE-NW,05117000,05117,Mülheim an der Ruhr,51.4272925,6.8829192,True,bombing,accomodation,foreigner,2,0,0,0,0,True
+239,1992-09-08,1992,Quedlinburg,DE-ST,15085235,15085,Quedlinburg,51.7855428,11.1519933,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+239,1992-09-08,1992,Schulzendorf,DE-BB,12061444,12061,Schulzendorf,52.3643159,13.5960911,False,arson,vehicle,foreigner,0,0,0,0,0,True
+239,1992-09-08,1992,Waren,DE-MV,13071156,13071,Waren (Müritz),53.5156249,12.6850606,True,assault,accomodation,foreigner,2,0,0,0,0,True
+239,1992-09-08,1992,Düsseldorf,DE-NW,05111000,05111,Düsseldorf,51.2254018,6.7763137,False,vandalism,accomodation,foreigner,0,0,0,0,0,True
+239,1992-09-08,1992,Sebnitz,DE-SN,14628360,14628,Sebnitz,50.97098,14.2727203,False,arson,vehicle,foreigner,0,0,0,0,0,True
+240,1992-09-10,1992,Quedlinburg,DE-ST,15085235,15085,Quedlinburg,51.7855428,11.1519933,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+240,1992-09-10,1992,Güstrow,DE-MV,13072043,13072,Güstrow,53.793587,12.1764906,True,assault,accomodation,foreigner,2,0,0,0,0,True
+240,1992-09-10,1992,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,arson,accomodation,foreigner,2,0,0,0,0,True
+241,1992-09-11,1992,Quedlinburg,DE-ST,15085235,15085,Quedlinburg,51.7855428,11.1519933,True,assault,accomodation,foreigner,2,0,0,0,0,True
+242,1992-09-12,1992,Güstrow,DE-MV,13072043,13072,Güstrow,53.793587,12.1764906,True,assault,accomodation,foreigner,2,0,0,0,0,True
+242,1992-09-12,1992,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,False,harassment,accomodation,foreigner,0,0,0,0,0,True
+242,1992-09-12,1992,Quedlinburg,DE-ST,15085235,15085,Quedlinburg,51.7855428,11.1519933,True,assault,accomodation,unknown,3,0,0,0,3,True
+242,1992-09-12,1992,Stahnsdorf,DE-BB,12069604,12069,Stahnsdorf,52.3869675,13.2077118,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+242,1992-09-12,1992,Jüterbog,DE-BB,12072169,12072,Jüterbog,51.9916493,13.0801128,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+242,1992-09-12,1992,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+242,1992-09-12,1992,Dippoldiswalde,DE-SN,14628060,14628,Dippoldiswalde,50.8950479,13.6633335,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+242,1992-09-12,1992,Heidelberg,DE-BW,08221000,08221,Heidelberg,49.4093582,8.694724,True,arson,accomodation,foreigner,2,0,0,0,2,True
+244,1992-09-14,1992,Saarlouis,DE-SL,10044115,10044,Saarlouis,49.3164661,6.749846,True,bombing,accomodation,foreigner,2,0,0,0,0,False
+244,1992-09-14,1992,Waldgassen,DE-SL,,,,,,True,arson,residential,RUS,2,0,0,0,0,True
+244,1992-09-14,1992,Hannover,DE-NI,03241001,03241,Hannover,52.3744779,9.7385532,True,assault,accomodation,foreigner,2,0,0,0,0,True
+244,1992-09-14,1992,Neustadt-Eilwese,DE-NI,,,,,,False,arson,commercial,unknown,0,0,0,0,0,True
+244,1992-09-14,1992,Emden,DE-NI,03402000,03402,Emden,53.3670541,7.2058304,True,arson,accomodation,foreigner,2,0,0,0,0,True
+244,1992-09-14,1992,Garbsen,DE-NI,03241005,03241,Garbsen,52.4276606,9.6005102,True,arson,accomodation,foreigner,2,0,0,0,0,True
+244,1992-09-14,1992,Osnabrück,DE-NI,03404000,03404,Osnabrück,52.2719595,8.047635,True,arson,accomodation,foreigner,2,0,0,0,0,True
+244,1992-09-14,1992,Neu Wulmstorf,DE-NI,03353026,03353,Neu Wulmstorf,53.4682413,9.7916569,True,arson,accomodation,foreigner,2,0,0,0,0,True
+245,1992-09-15,1992,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,arson,accomodation,foreigner,2,0,0,0,0,True
+245,1992-09-15,1992,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,arson,accomodation,foreigner,300,0,0,0,0,True
+245,1992-09-15,1992,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+245,1992-09-15,1992,Mückeln,DE-ST,07233046,07233,Mückeln,50.0863418,6.9226336,True,assault,residential,YUG,3,0,0,0,3,True
+246,1992-09-16,1992,Bad Waldsee,DE-BW,08436009,08436,Bad Waldsee,47.9209556,9.7542772,True,bombing,accomodation,foreigner,2,0,0,0,0,True
+246,1992-09-16,1992,Gerstungen,DE-TH,16063097,16063,Gerstungen,50.9364322,10.2024159,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+246,1992-09-16,1992,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+247,1992-09-17,1992,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,assault,accomodation,foreigner,2,0,0,0,0,True
+247,1992-09-17,1992,Zenitz,DE-MV,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+247,1992-09-17,1992,Gerstungen,DE-TH,16063097,16063,Gerstungen,50.9364322,10.2024159,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+248,1992-09-18,1992,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+248,1992-09-18,1992,Nußloch,DE-BW,08226060,08226,Nußloch,49.3228653,8.6959385,True,arson,accomodation,foreigner,2,0,0,0,0,True
+249,1992-09-19,1992,Bremerhaven,DE-HB,04012000,04012,Bremerhaven,53.5505392,8.5851945,True,assault,person,AFG,2,0,0,0,2,True
+249,1992-09-19,1992,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+249,1992-09-19,1992,Zittau,DE-SN,14626610,14626,Zittau,50.8960964,14.8064807,True,arson,accomodation,foreigner,2,0,0,0,0,True
+249,1992-09-19,1992,Altlandsberg,DE-BB,12064029,12064,Altlandsberg,52.5936006,13.7760013,True,arson,commercial,TUR,1,0,0,1,0,True
+250,1992-09-20,1992,Lychen,DE-BB,12073384,12073,Lychen,53.2083284,13.3164795,True,assault,accomodation,foreigner,2,0,0,0,0,True
+250,1992-09-20,1992,Geisenheim,DE-HE,06439004,06439,Geisenheim,50.0392213,7.9414537,True,arson,accomodation,foreigner,2,0,0,0,0,True
+250,1992-09-20,1992,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,False,arson,accomodation,foreigner,0,0,0,0,0,True
+250,1992-09-20,1992,Rödermark,DE-HE,06438012,06438,Rödermark,49.9798913,8.8088274,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+251,1992-09-21,1992,Rödermark,DE-HE,06438012,06438,Rödermark,49.9798913,8.8088274,True,arson,accomodation,foreigner,2,0,0,0,0,True
+251,1992-09-21,1992,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,mob_attack,other,foreigner,2,0,0,0,-1,True
+251,1992-09-21,1992,Güstrow,DE-MV,13072043,13072,Güstrow,53.793587,12.1764906,True,assault,accomodation,foreigner,2,0,0,0,0,True
+251,1992-09-21,1992,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,False,vandalism,accomodation,foreigner,0,0,0,0,0,True
+251,1992-09-21,1992,Brandenburg,DE-BB,12065198,12065,Löwenberger Land,52.8455492,13.2461296,True,mob_attack,person,unknown,2,0,0,0,-1,True
+251,1992-09-21,1992,Lübbenau,DE-BB,12066196,12066,Lübbenau/Spreewald,51.8680114,13.9689477,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+251,1992-09-21,1992,Herborn-Seelbach,DE-HE,06532012,06532,Herborn,50.7017086,8.3417664,True,assault,person,TUR;DEU,2,0,0,0,-1,True
+251,1992-09-21,1992,Geisenheim,DE-HE,06439004,06439,Geisenheim,50.0392213,7.9414537,True,arson,accomodation,foreigner,2,0,0,0,0,True
+253,1992-09-23,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,arson,accomodation,foreigner,2,0,0,0,0,True
+253,1992-09-23,1992,Saarwellingen,DE-SL,10044116,10044,Saarwellingen,49.3527139,6.8063014,True,arson,accomodation,foreigner,2,0,0,0,0,True
+254,1992-09-24,1992,Pocking,DE-BY,09275141,09275,Pocking,48.4015189,13.3107683,True,arson,accomodation,foreigner,2,0,0,0,0,True
+254,1992-09-24,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,murder,person,ISR,1,1,0,0,0,True
+254,1992-09-24,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,harassment,person,YUG,4,0,0,0,0,True
+255,1992-09-26,1992,Kröpelin,DE-MV,13072058,13072,Kröpelin,54.0720121,11.7936085,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+255,1992-09-26,1992,Ziegendorf,DE-MV,13076160,13076,Ziegendorf,53.2965831,11.8172103,False,property_damage,accomodation,foreigner,0,0,0,0,0,True
+255,1992-09-26,1992,Eichberg,DE-MV,08417022,08417,Geislingen,48.3017588,8.7869768,True,arson,accomodation,foreigner,2,0,0,0,0,True
+255,1992-09-26,1992,Beeskow,DE-BB,12067036,12067,Beeskow,52.1721569,14.2471058,True,mob_attack,vehicle,POL,2,0,0,0,0,True
+255,1992-09-26,1992,Karow,DE-MV,11000000,11000,Berlin,52.6150868,13.4862758,False,vandalism,accomodation,unknown,0,0,0,0,0,True
+255,1992-09-26,1992,Lübben,DE-BB,12061316,12061,Lübben (Spreewald),51.9418987,13.8963805,False,desecration,memorial,unknown,0,0,0,0,0,True
+256,1992-09-27,1992,Henning,DE-ST,09277111,09277,Arnstorf,48.5453923,12.8440787,True,arson,accomodation,foreigner,2,0,0,0,0,True
+256,1992-09-27,1992,Gersthofen,DE-BY,09772147,09772,Gersthofen,48.4248151,10.8778564,True,mob_attack,accomodation,VNM,30,0,0,0,0,True
+256,1992-09-27,1992,Obernkirchen,DE-NI,03257028,03257,Obernkirchen,52.270117,9.1286948,True,assault,accomodation,ROU,2,0,0,0,1,True
+256,1992-09-27,1992,Langenhagen,DE-NI,03241010,03241,Langenhagen,52.443118,9.738994,True,arson,accomodation,foreigner,2,0,0,0,0,True
+257,1992-09-28,1992,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,True,arson,other,foreigner,2,0,0,0,0,True
+257,1992-09-28,1992,Mannheim,DE-BW,08222000,08222,Mannheim,49.4892913,8.4673098,True,arson,accomodation,foreigner,2,0,0,0,0,True
+258,1992-09-29,1992,Bornim,DE-BB,12054000,12054,Potsdam,52.4236893,13.0072531,True,arson,other,unknown,2,0,0,0,0,True
+258,1992-09-29,1992,Eberswalde,DE-BB,12060052,12060,Eberswalde,52.8350807,13.7996542,False,threat,accomodation,foreigner,0,0,0,0,0,False
+258,1992-09-29,1992,Maintal-Bischofsheim,DE-HE,06435019,06435,Maintal,50.1442257,8.8053305,True,assault,accomodation,foreigner,2,0,0,0,0,True
+258,1992-09-29,1992,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,True,assault,person,BGD,1,0,0,0,0,True
+259,1992-09-30,1992,Oranienburg,DE-BB,12065256,12065,Oranienburg,52.7529379,13.2457591,False,arson,memorial,unknown,0,0,0,0,0,True
+259,1992-09-30,1992,Emden,DE-NI,03402000,03402,Emden,53.3670541,7.2058304,False,desecration,memorial,unknown,0,0,0,0,0,True
+260,1992-10-01,1992,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,True,mob_attack,residential,unknown,2,0,0,0,0,True
+261,1992-10-03,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,property_damage,other,foreigner,2,0,0,0,0,True
+261,1992-10-03,1992,Erzhausen,DE-HE,06432006,06432,Erzhausen,49.9524332,8.6389953,True,arson,accomodation,foreigner,2,0,0,0,0,True
+261,1992-10-03,1992,Wixhausen,DE-HE,06411000,06411,Darmstadt,49.9370678,8.6824904,True,arson,vehicle,POL,2,0,0,0,0,True
+262,1992-10-04,1992,Hohnstedt,DE-ST,03155011,03155,Northeim,51.7641034,9.9599459,True,vandalism,residential,POL,50,0,0,0,0,True
+262,1992-10-04,1992,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,arson,accomodation,foreigner,2,0,0,0,0,True
+262,1992-10-04,1992,Bad Brückenau,DE-BY,09672113,09672,Bad Brückenau,50.3101441,9.7912176,True,arson,accomodation,foreigner,2,0,0,0,0,True
+262,1992-10-04,1992,Zehdenick,DE-BB,12065356,12065,Zehdenick,52.9794838,13.3348959,True,arson,accomodation,foreigner,2,0,0,0,0,True
+262,1992-10-04,1992,Zehdenick,DE-BB,12065356,12065,Zehdenick,52.9794838,13.3348959,False,arson,vehicle,foreigner,0,0,0,0,0,True
+263,1992-10-05,1992,Keez,DE-MV,13076020,13076,Brüel,53.732521,11.6440963,True,assault,accomodation,ROU,2,0,0,0,1,True
+263,1992-10-05,1992,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,arson,accomodation,foreigner,2,0,0,0,0,True
+263,1992-10-05,1992,Iserlohn,DE-NW,05962024,05962,Iserlohn,51.3746778,7.6999713,True,arson,accomodation,foreigner,2,0,0,0,0,True
+263,1992-10-05,1992,Wuppertal,DE-NW,05124000,05124,Wuppertal,51.264018,7.1780374,False,vandalism,other,GRC,0,0,0,0,0,True
+263,1992-10-05,1992,Vettelschloß,DE-RP,,,,,,False,threat,accomodation,foreigner,0,0,0,0,0,False
+264,1992-10-06,1992,Waldheim,DE-SN,14522570,14522,Waldheim,51.0770643,13.0157798,False,desecration,memorial,unknown,0,0,0,0,0,True
+265,1992-10-07,1992,Köthen,DE-ST,15082180,15082,Köthen (Anhalt),51.751033,11.973698,True,assault,person,DEU,1,0,0,0,1,True
+265,1992-10-07,1992,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,person,MAR,1,0,0,0,1,True
+265,1992-10-07,1992,Karlsruhe,DE-BW,08212000,08212,Karlsruhe,49.0068705,8.4034195,False,desecration,memorial,unknown,0,0,0,0,0,True
+267,1992-10-09,1992,Mellendorf,DE-NI,03241019,03241,Wedemark,52.5470675,9.7299326,True,arson,accomodation,foreigner,2,0,0,0,0,True
+267,1992-10-09,1992,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,True,assault,person,unknown,1,0,0,0,1,True
+267,1992-10-09,1992,Jüterbog,DE-BB,12072169,12072,Jüterbog,51.9916493,13.0801128,True,assault,accomodation,foreigner,2,0,0,0,0,True
+267,1992-10-09,1992,Elgersburg,DE-TH,16070011,16070,Elgersburg,50.7043089,10.8512043,True,assault,accomodation,foreigner,2,0,0,0,0,True
+268,1992-10-11,1992,Remplin,DE-MV,13071092,13071,Malchin,53.7524926,12.693837,True,arson,accomodation,foreigner,2,0,0,0,0,True
+268,1992-10-11,1992,Hinrichsfelde,DE-MV,13071039,13071,Gielow,53.6753826,12.7522872,False,vandalism,accomodation,foreigner,2,0,0,0,0,True
+268,1992-10-11,1992,Friedland,DE-MV,13071035,13071,Friedland,53.6716022,13.5487647,True,assault,accomodation,foreigner,2,0,0,0,0,True
+268,1992-10-11,1992,Großräschken,DE-BB,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+268,1992-10-11,1992,Grebertwolknitz,DE-SN,,,,,,True,assault,accomodation,foreigner,2,0,0,0,0,True
+268,1992-10-11,1992,Meißen,DE-SN,14627140,14627,Meißen,51.1630871,13.4704939,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+268,1992-10-11,1992,Wiebelskirchen,DE-SL,10043114,10043,Neunkirchen,49.3722236,7.1870921,True,arson,accomodation,foreigner,2,0,0,0,0,True
+268,1992-10-11,1992,Köln,DE-NW,05315000,05315,Köln,50.938361,6.959974,True,assault,person,IRN,1,0,0,0,1,True
+268,1992-10-11,1992,Olbernhau,DE-SN,14521460,14521,Olbernhau,50.6564031,13.345242,True,mob_attack,accomodation,foreigner,2,0,0,0,-1,True
+269,1992-10-12,1992,Kolbermoor,DE-BY,09187150,09187,Kolbermoor,47.8556623,12.0595795,True,bombing,accomodation,foreigner,2,0,0,0,0,True
+269,1992-10-12,1992,Ortrand,DE-BB,12066240,12066,Ortrand,51.3761283,13.7576971,True,assault,person,POL,2,0,0,2,0,True
+269,1992-10-12,1992,Remplin,DE-MV,13071092,13071,Malchin,53.7524926,12.693837,True,arson,accomodation,foreigner,2,0,0,0,0,True
+270,1992-10-14,1992,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,person,POL,2,0,0,0,0,True
+271,1992-10-15,1992,Friedland,DE-MV,13071035,13071,Friedland,53.6716022,13.5487647,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+273,1992-10-17,1992,Thale,DE-ST,15085330,15085,Thale,51.7527606,11.037722,True,mob_attack,accomodation,VNM;foreigner,3,0,0,0,3,True
+273,1992-10-17,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,murder,person,PER,1,1,0,0,0,True
+274,1992-10-18,1992,Plankstadt,DE-BW,08226063,08226,Plankstadt,49.3927294,8.5930329,True,assault,person,ITA,1,0,0,1,0,True
+274,1992-10-18,1992,Ketzin,DE-BB,12063148,12063,Ketzin/Havel,52.4769264,12.8443972,True,arson,accomodation,foreigner,2,0,0,0,0,True
+274,1992-10-18,1992,,,,,,,,True,assault,person,POL,2,0,1,0,-1,True
+275,1992-10-19,1992,Erlensee,DE-HE,06435007,06435,Erlensee,50.1624394,8.9846455,False,vandalism,other,foreigner,0,0,0,0,0,True
+276,1992-10-20,1992,Goldberg,DE-MV,13076048,13076,Goldberg,53.5902655,12.0883101,False,harassment,accomodation,foreigner,0,0,0,0,0,True
+277,1992-10-21,1992,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,mob_attack,person,foreigner,20,0,0,0,0,True
+277,1992-10-21,1992,Offenbach,DE-HE,06413000,06413,Offenbach am Main,50.1055002,8.7610698,False,harassment,person,foreigner,0,0,0,0,0,True
+277,1992-10-21,1992,Gelnhausen,DE-HE,06435010,06435,Gelnhausen,50.1995532,9.1713202,True,assault,residential,foreigner,1,0,0,0,0,True
+277,1992-10-21,1992,Ravensbrück,DE-MV,12065084,12065,Fürstenberg/Havel,53.1944796,13.1478107,False,arson,memorial,unknown,0,0,0,0,0,True
+278,1992-10-22,1992,Adenstedt,DE-NI,03254045,03254,Sibbesse,51.9999059,9.9362947,True,arson,accomodation,LBN,2,0,0,0,2,True
+278,1992-10-22,1992,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,False,harassment,other,foreigner,0,0,0,0,0,True
+278,1992-10-22,1992,Ueckermünde,DE-MV,13075136,13075,Ueckermünde,53.7371069,14.0458887,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+278,1992-10-22,1992,Hameln,DE-NI,03252006,03252,Hameln,52.1039941,9.3561569,True,arson,commercial,foreigner,10,0,0,0,10,True
+279,1992-10-23,1992,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,mob_attack,residential,foreigner,2,0,0,0,0,True
+281,1992-10-25,1992,Norderstedt,DE-SH,01060063,01060,Norderstedt,53.7089898,9.9891914,False,arson,accomodation,foreigner,0,0,0,0,0,True
+285,1992-10-29,1992,Neckarstein,DE-HE,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+287,1992-10-31,1992,Erlensee,DE-HE,06435007,06435,Erlensee,50.1624394,8.9846455,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+289,1992-11-02,1992,Hattersheim,DE-HE,06436005,06436,Hattersheim am Main,50.056,8.4819,True,assault,accomodation,foreigner,2,0,0,0,0,True
+289,1992-11-02,1992,Wolgast,DE-MV,13075144,13075,Wolgast,54.0536473,13.7757809,True,arson,accomodation,foreigner,2,0,0,0,0,True
+289,1992-11-02,1992,Zülpich,DE-NW,05366044,05366,Zülpich,50.6922459,6.6472694,True,bombing,accomodation,foreigner,2,0,0,0,1,True
+290,1992-11-03,1992,,,,,,,,False,threat,person,unknown,1,0,0,0,0,True
+291,1992-11-04,1992,Elversberg,DE-SL,10043117,10043,Spiesen-Elversberg,49.31539,7.1268184,True,assault,person,DZA,3,0,0,0,3,True
+291,1992-11-04,1992,Wuppertal,DE-NW,05124000,05124,Wuppertal,51.264018,7.1780374,False,vandalism,memorial,unknown,0,0,0,0,0,True
+291,1992-11-04,1992,Michelstadt,DE-HE,06437011,06437,Michelstadt,49.68841,9.05647,False,vandalism,memorial,unknown,0,0,0,0,0,True
+292,1992-11-05,1992,Wolgast,DE-MV,13075144,13075,Wolgast,54.0536473,13.7757809,True,assault,person,ZAF,1,0,0,1,0,True
+292,1992-11-05,1992,Neubrandenburg,DE-MV,13071107,13071,Neubrandenburg,53.5574458,13.2602781,True,assault,person,unknown,1,0,0,0,-1,True
+292,1992-11-05,1992,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,True,arson,residential,unknown,2,0,0,0,0,True
+294,1992-11-07,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,arson,accomodation,foreigner,0,0,0,0,0,True
+294,1992-11-07,1992,Kolpinsee,,13071069,13071,Jabel,53.5012371,12.5724937,True,murder,person,unknown,1,1,0,0,0,True
+295,1992-11-09,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,False,harassment,person,foreigner,2,0,0,0,0,True
+295,1992-11-09,1992,Mainz-Kastel,DE-HE,06414000,06414,Wiesbaden,50.0083449,8.2844378,False,vandalism,residential,DEU;foreigner,0,0,0,0,0,True
+295,1992-11-09,1992,Gelsenkirchen,DE-NW,05513000,05513,Gelsenkirchen,51.5110321,7.0960124,False,desecration,memorial,unknown,0,0,0,0,0,True
+295,1992-11-09,1992,Gelsenkirchen,DE-NW,05513000,05513,Gelsenkirchen,51.5110321,7.0960124,True,arson,other,unknown,0,0,0,0,0,True
+296,1992-11-10,1992,Kiel,DE-SH,01002000,01002,Kiel,54.3227085,10.135555,True,bombing,accomodation,foreigner,2,0,0,0,0,True
+300,1992-11-14,1992,Balingen,DE-BW,08417002,08417,Balingen,48.2737512,8.8557862,True,assault,accomodation,foreigner,2,0,0,0,0,True
+300,1992-11-14,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,unknown,1,0,0,1,0,True
+300,1992-11-14,1992,Langenau,DE-BW,08425072,08425,Langenau,48.4995693,10.1210951,False,arson,accomodation,foreigner,0,0,0,0,0,True
+300,1992-11-14,1992,Kassel,DE-HE,06611000,06611,Kassel,51.3157833,9.4978479,True,arson,mosque,unknown,2,0,0,0,0,True
+300,1992-11-14,1992,Offenbach,DE-HE,06413000,06413,Offenbach am Main,50.1055002,8.7610698,False,desecration,memorial,unknown,0,0,0,0,0,True
+302,1992-11-17,1992,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,assault,person,unknown;foreigner,1,0,0,0,-1,True
+302,1992-11-17,1992,,,,,,,,True,property_damage,other,unknown,0,0,0,0,0,True
+302,1992-11-17,1992,Emden,DE-NI,03402000,03402,Emden,53.3670541,7.2058304,False,threat,person,unknown,1,0,0,0,0,True
+303,1992-11-18,1992,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,False,vandalism,accomodation,foreigner,2,0,0,0,0,True
+303,1992-11-18,1992,Hungen,DE-HE,06531008,06531,Hungen,50.4696168,8.9171014,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+303,1992-11-18,1992,Münzenberg,DE-HE,06440015,06440,Münzenberg,50.4621597,8.744142,False,desecration,memorial,unknown,0,0,0,0,0,True
+304,1992-11-19,1992,Duisburg,DE-NW,05112000,05112,Duisburg,51.434999,6.759562,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+305,1992-11-20,1992,Kassel,DE-HE,06611000,06611,Kassel,51.3157833,9.4978479,True,arson,accomodation,foreigner,3,0,0,0,3,True
+305,1992-11-20,1992,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,False,desecration,memorial,unknown,0,0,0,0,0,True
+306,1992-11-21,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,murder,person,unknown,3,1,0,2,0,True
+306,1992-11-21,1992,Stralsund,DE-MV,13073088,13073,Stralsund,54.3096314,13.0820846,False,harassment,person,YUG,2,0,0,0,0,True
+306,1992-11-21,1992,Stralsund,DE-MV,13073088,13073,Stralsund,54.3096314,13.0820846,True,assault,person,unknown,2,0,0,0,-1,True
+306,1992-11-21,1992,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,bombing,accomodation,foreigner,2,0,0,0,0,True
+307,1992-11-22,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,assault,person,unknown,2,0,0,0,-1,True
+307,1992-11-22,1992,Schöningen,DE-NI,03154019,03154,Schöningen,52.1388507,10.9671073,True,arson,accomodation,foreigner,2,0,0,0,0,True
+307,1992-11-22,1992,Helmstedt,DE-NI,03154028,03154,Helmstedt,52.2087491,11.0030275,True,,accomodation,foreigner,2,0,0,0,0,True
+307,1992-11-22,1992,Konstanz,DE-BW,08335043,08335,Konstanz,47.659216,9.1750718,True,assault,accomodation,foreigner,2,0,0,0,1,True
+308,1992-11-23,1992,Mölln,DE-SH,01053090,01053,Mölln,53.62892,10.6880174,True,arson,residential,TUR,12,3,0,0,9,True
+308,1992-11-23,1992,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,True,assault,person,TUR,1,0,0,0,1,True
+308,1992-11-23,1992,Schotten,DE-HE,06535016,06535,Schotten,50.48726,9.16192,False,arson,vehicle,foreigner,0,0,0,0,0,True
+308,1992-11-23,1992,Wetzlar,DE-HE,06532023,06532,Wetzlar,50.570561,8.531245,True,shooting,person,TUR,2,0,0,0,1,True
+308,1992-11-23,1992,Leichlingen,DE-NW,05378016,05378,Leichlingen (Rhld.),51.1059639,7.0140304,True,assault,person,LBN,2,0,0,0,0,True
+309,1992-11-24,1992,Garmisch-Partenkirchen,DE-BY,09180117,09180,Garmisch-Partenkirchen,47.4923741,11.0962815,True,arson,accomodation,foreigner,2,0,0,0,0,True
+309,1992-11-24,1992,Bad Salzuflen,DE-NW,05766008,05766,Bad Salzuflen,52.0771518,8.7554739,True,assault,person,TUR,1,0,0,0,1,True
+310,1992-11-25,1992,Weisenheim,DE-RP,07332050,07332,Weisenheim am Sand,49.5138641,8.2501356,True,assault,accomodation,foreigner,36,0,0,0,0,True
+310,1992-11-25,1992,Neustadt,DE-NI,07316000,07316,Neustadt an der Weinstraße,49.3539802,8.1350021,True,arson,accomodation,foreigner,2,0,0,0,0,True
+311,1992-11-26,1992,Neuburg,DE-BY,09185149,09185,Neuburg a.d.Donau,48.7268726,11.1776316,False,threat,accomodation,foreigner,2,0,0,0,0,False
+311,1992-11-26,1992,Gelsenkirchen,DE-NW,05513000,05513,Gelsenkirchen,51.5110321,7.0960124,True,arson,accomodation,YUG,2,0,0,0,0,True
+311,1992-11-26,1992,Stuttgart,DE-BW,08111000,08111,Stuttgart,48.7784485,9.1800132,True,assault,person,KOR,1,0,0,0,1,True
+312,1992-11-27,1992,Vreden,DE-NW,05554068,05554,Vreden,52.035862,6.8236481,True,arson,accomodation,foreigner,35,0,0,0,0,True
+312,1992-11-27,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,arson,commercial,TUR,2,0,0,0,0,True
+312,1992-11-27,1992,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,False,vandalism,residential,unknown,1,0,0,0,0,True
+313,1992-11-29,1992,Eberswalde,DE-BB,12060052,12060,Eberswalde,52.8350807,13.7996542,True,arson,accomodation,foreigner,2,0,0,0,0,True
+313,1992-11-29,1992,Winsen,DE-NI,03353040,03353,Winsen (Luhe),53.3636474,10.2059206,True,arson,accomodation,foreigner,2,0,0,0,0,True
+313,1992-11-29,1992,Köln,DE-NW,05315000,05315,Köln,50.938361,6.959974,True,murder,person,TUR,1,1,0,0,0,True
+313,1992-11-29,1992,Hannover,DE-NI,03241001,03241,Hannover,52.3744779,9.7385532,True,shooting,person,LBN,2,0,0,0,0,True
+313,1992-11-29,1992,Lingen,DE-NI,03454032,03454,Lingen (Ems),52.5224659,7.316584,True,arson,accomodation,foreigner,2,0,0,0,0,True
+313,1992-11-29,1992,Marktredwitz,DE-BY,09479136,09479,Marktredwitz,50.0009915,12.0856433,True,attempted_murder,person,TUR,1,0,0,0,1,True
+313,1992-11-29,1992,Northeim,DE-NI,03155013,03155,Einbeck,51.7648548,9.858883,True,assault,person,unknown,2,0,0,2,0,True
+314,1992-11-30,1992,Mainz-Kastel,DE-HE,06414000,06414,Wiesbaden,50.0083449,8.2844378,True,assault,person,TUR;MAR,2,0,0,0,0,True
+314,1992-11-30,1992,Würzburg,DE-BY,09663000,09663,Würzburg,49.7780356,9.9434769,True,arson,accomodation,foreigner,2,0,0,0,0,True
+314,1992-11-30,1992,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,False,desecration,memorial,RUS,0,0,0,0,0,True
+314,1992-11-30,1992,Langenfeld,DE-NW,05158020,05158,Langenfeld (Rhld.),51.1008952,6.9459377,True,arson,residential,TUR,5,0,0,0,0,True
+314,1992-11-30,1992,Steinau,DE-HE,03352051,03352,Steinau,53.6833,8.88333,True,assault,person,foreigner,1,0,0,0,0,True
+314,1992-11-30,1992,Butzbach,DE-HE,06440005,06440,Butzbach,50.41768,8.63873,True,vandalism,accomodation,foreigner,2,0,0,0,0,True
+314,1992-11-30,1992,,,,,,,,False,threat,person,unknown,1,0,0,0,0,False
+315,1992-12-01,1992,Magdeburg,DE-ST,15003000,15003,Magdeburg,52.1314783,11.6400789,True,arson,accomodation,foreigner,2,0,0,0,0,True
+316,1992-12-02,1992,Idstein,DE-HE,06439008,06439,Idstein,50.2147,8.2902,False,threat,residential,TUR,2,0,0,0,0,False
+316,1992-12-02,1992,Welzow,DE-BB,12071408,12071,Welzow,51.5837853,14.1706028,True,arson,accomodation,foreigner,2,0,0,0,0,True
+316,1992-12-02,1992,Hungen,DE-HE,06531008,06531,Hungen,50.4696168,8.9171014,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+316,1992-12-02,1992,Gemünden,DE-HE,07143224,07143,Gemünden,50.5599325,8.0176918,True,bombing,accomodation,unknown,2,0,0,0,0,True
+317,1992-12-03,1992,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,True,assault,person,ROU,2,0,0,2,0,True
+317,1992-12-03,1992,Treuenbrietzen,DE-BB,12069632,12069,Treuenbrietzen,52.0966552,12.8734896,True,property_damage,accomodation,foreigner,2,0,0,0,0,True
+317,1992-12-03,1992,Urberach,DE-HE,06438012,06438,Rödermark,49.973352,8.7981281,True,arson,residential,foreigner,2,0,0,0,0,True
+317,1992-12-03,1992,Bromberg,DE-HE,08115002,08115,Altdorf,48.5968828,8.9925008,False,harassment,person,foreigner,2,0,0,0,0,True
+317,1992-12-03,1992,Bromberg,DE-HE,08115002,08115,Altdorf,48.5968828,8.9925008,True,assault,person,unknown,2,0,0,0,2,True
+319,1992-12-05,1992,Westerkappeln,DE-NW,05566092,05566,Westerkappeln,52.3141716,7.8772237,True,arson,accomodation,YUG,39,0,0,0,0,True
+319,1992-12-05,1992,Königslutter-Blienrode,DE-NI,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+319,1992-12-05,1992,Augsburg,DE-BY,09761000,09761,Augsburg,48.3690341,10.8979522,True,assault,person,unknown,1,0,0,0,1,True
+319,1992-12-05,1992,Hohenleipisch,DE-BB,12062240,12062,Hohenleipisch,51.4971034,13.5549931,True,assault,person,unknown,1,0,0,0,1,True
+319,1992-12-05,1992,Hohenleipisch,DE-BB,12062240,12062,Hohenleipisch,51.4971034,13.5549931,False,harassment,accomodation,foreigner,2,0,0,0,0,True
+319,1992-12-05,1992,Neuss,DE-NW,05162024,05162,Neuss,51.1981778,6.6916476,True,arson,accomodation,unknown,2,0,0,0,0,True
+319,1992-12-05,1992,Sindelfingen,DE-BW,08115045,08115,Sindelfingen,48.7084162,9.0035455,True,arson,residential,foreigner,4,0,0,0,4,True
+320,1992-12-06,1992,Großkayna,DE-ST,15088065,15088,Braunsbedra,51.29128,11.9361757,True,assault,person,DEU;ROU,12,0,0,0,12,True
+320,1992-12-06,1992,Jänschwalde,DE-BB,12071193,12071,Jänschwalde,51.8616812,14.4984867,False,property_damage,residential,HRV,2,1,0,0,0,True
+320,1992-12-06,1992,Fredersdorf,DE-BB,12064136,12064,Fredersdorf-Vogelsdorf,52.5262465,13.7604458,True,mob_attack,person,unknown,3,0,0,0,3,True
+321,1992-12-07,1992,Lübbenau,DE-BB,12066196,12066,Lübbenau/Spreewald,51.8680114,13.9689477,False,threat,person,unknown,2,0,0,0,0,True
+321,1992-12-07,1992,Guben,DE-BB,12071160,12071,Guben,51.9503235,14.7153567,False,desecration,memorial,unknown,0,0,0,0,0,True
+323,1992-12-09,1992,Treuchtlingen,DE-BY,09577173,09577,Treuchtlingen,48.9554435,10.9089888,True,assault,person,SYR,1,0,0,1,0,True
+324,1992-12-10,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,TUR,1,0,0,0,0,True
+324,1992-12-10,1992,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,False,harassment,residential,unknown,0,0,0,0,0,True
+324,1992-12-10,1992,Erkner,DE-BB,12067124,12067,Erkner,52.4259804,13.7542811,False,desecration,memorial,unknown,0,0,0,0,0,True
+325,1992-12-11,1992,Klötze,DE-ST,15081280,15081,Klötze,52.6276465,11.165058,True,assault,accomodation,foreigner,2,0,0,0,0,True
+326,1992-12-12,1992,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,arson,accomodation,ALB,2,0,0,0,0,True
+326,1992-12-12,1992,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,True,assault,person,TUR,1,0,0,0,1,True
+326,1992-12-12,1992,Kaufbeuren,DE-BY,09762000,09762,Kaufbeuren,47.8803788,10.622246,True,arson,residential,foreigner,2,0,0,0,0,True
+327,1992-12-13,1992,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,person,unknown,2,0,0,0,0,True
+327,1992-12-13,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,desecration,memorial,unknown,0,0,0,0,0,True
+328,1992-12-14,1992,Schulzendorf,DE-BB,12061444,12061,Schulzendorf,52.3643159,13.5960911,True,assault,person,TUR,1,0,0,0,-1,True
+328,1992-12-14,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,shooting,person,TUR,1,0,0,1,0,True
+328,1992-12-14,1992,Magdeburg,DE-ST,15003000,15003,Magdeburg,52.1314783,11.6400789,True,murder,commercial,unknown,9,1,0,8,0,True
+330,1992-12-17,1992,Düsseldorf,DE-NW,05111000,05111,Düsseldorf,51.2254018,6.7763137,True,assault,person,GRC,1,0,0,0,1,True
+330,1992-12-17,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,murder,person,EGY,1,1,0,0,0,True
+330,1992-12-17,1992,Aachen,DE-NW,05334002,05334,Aachen,50.776351,6.083862,False,harassment,person,unknown,2,0,0,0,0,True
+330,1992-12-17,1992,Kaufbeuren,DE-BY,09762000,09762,Kaufbeuren,47.8803788,10.622246,True,arson,residential,unknown,2,0,0,0,0,True
+330,1992-12-17,1992,Eberswalde,DE-BB,12060052,12060,Eberswalde,52.8350807,13.7996542,True,arson,accomodation,foreigner,2,0,0,0,0,True
+330,1992-12-17,1992,,,,,,,,False,desecration,memorial,unknown,0,0,0,0,0,True
+332,1992-12-20,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,ROU,2,0,0,2,0,True
+332,1992-12-20,1992,Greifswald,DE-MV,13075039,13075,Greifswald,54.095791,13.3815238,True,arson,accomodation,foreigner,25,0,0,0,0,True
+334,1992-12-22,1992,Köln,DE-NW,05315000,05315,Köln,50.938361,6.959974,True,bombing,person,TUR,2,0,0,0,2,True
+335,1992-12-23,1992,Spremberg,DE-BB,12071372,12071,Spremberg,51.5714513,14.3804302,False,vandalism,accomodation,unknown,0,0,0,0,0,True
+335,1992-12-23,1992,Dielmissen,DE-NI,03255010,03255,Dielmissen,51.9702417,9.6063003,True,arson,accomodation,foreigner,2,0,0,0,0,True
+335,1992-12-23,1992,Fürstenberg,DE-BB,03255014,03255,Fürstenberg,51.7311597,9.4028388,True,mob_attack,other,unknown,2,0,0,0,0,True
+335,1992-12-23,1992,Kaiserslautern,DE-RP,07312000,07312,Kaiserslautern,49.4432174,7.7689951,True,mob_attack,person,unknown,50,0,0,-1,10,True
+336,1992-12-25,1992,Essen,DE-NW,05113000,05113,Essen,51.4582235,7.0158171,True,arson,accomodation,foreigner,2,0,0,0,0,True
+337,1992-12-26,1992,Bohmte,DE-NI,03459013,03459,Bohmte,52.3666812,8.3135426,True,arson,commercial,TUR,2,0,0,0,0,True
+338,1992-12-27,1992,Remlin,DE-MV,13072096,13072,Schwasdorf,53.9067882,12.6649342,True,assault,accomodation,foreigner,2,0,0,0,0,True
+338,1992-12-27,1992,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,person,unknown,1,0,0,1,0,True
+338,1992-12-27,1992,Friedrichshain,DE-BB,12071074,12071,Felixsee,51.6012138,14.5718866,True,mob_attack,commercial,unknown,2,0,0,0,0,True
+339,1992-12-29,1992,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,residential,unknown,2,0,0,0,2,True
+340,1992-12-30,1992,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,murder,person,LBN,1,1,0,0,0,True
+340,1992-12-30,1992,Taunusstein,DE-HE,06439015,06439,Taunusstein,50.1390989,8.1503316,False,harassment,vehicle,foreigner,0,0,0,0,0,True
+340,1992-12-30,1992,Detmold,DE-NW,05766020,05766,Detmold,51.936284,8.8791526,True,shooting,accomodation,unknown,2,0,0,0,0,True
+341,1993-01-01,1993,Bietigheim-Bissingen,DE-BW,08118079,08118,Bietigheim-Bissingen,48.9493243,9.1364229,True,arson,accomodation,foreigner,2,2,0,0,0,True
+341,1993-01-01,1993,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,arson,accomodation,foreigner,4,0,0,0,4,True
+343,1993-01-03,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,unknown,1,0,0,0,1,True
+343,1993-01-03,1993,Malchow,DE-MV,13071093,13071,Malchow,53.4775641,12.4245172,True,arson,accomodation,foreigner,2,0,0,0,0,True
+344,1993-01-05,1993,Neustadt,DE-BY,07316000,07316,Neustadt an der Weinstraße,49.3539802,8.1350021,True,assault,accomodation,foreigner,2,0,0,0,0,True
+344,1993-01-05,1993,Flörsheim,DE-HE,06436004,06436,Flörsheim am Main,50.0296,8.4265,False,desecration,memorial,unknown,0,0,0,0,0,True
+344,1993-01-05,1993,Schleusingen,DE-TH,16069043,16069,Schleusingen,50.5098447,10.7525581,False,desecration,memorial,unknown,0,0,0,0,0,True
+345,1993-01-06,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,murder,person,TUR,1,1,0,0,0,True
+345,1993-01-06,1993,Erfurt,DE-TH,16051000,16051,Erfurt,50.9777974,11.0287364,True,assault,person,SVK,1,0,0,0,1,True
+346,1993-01-07,1993,Darmstadt,DE-HE,06411000,06411,Darmstadt,49.872775,8.651177,True,arson,accomodation,foreigner,2,0,0,0,0,True
+346,1993-01-07,1993,Borken,DE-HE,05554012,05554,Borken,51.8444777,6.8583277,True,assault,accomodation,foreigner,5,0,0,0,5,True
+346,1993-01-07,1993,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,murder,person,foreigner,1,1,0,0,0,True
+346,1993-01-07,1993,Hochheim,DE-HE,06436006,06436,Hochheim am Main,50.0277,8.3587,False,desecration,memorial,unknown,0,0,0,0,0,True
+347,1993-01-08,1993,Rudolstadt,DE-TH,16073076,16073,Rudolstadt,50.7206063,11.3401985,True,assault,person,VNM,4,0,0,0,4,True
+348,1993-01-09,1993,Hirschberg,DE-TH,07141057,07141,Hirschberg,50.3781716,7.9223613,True,assault,person,unknown,1,0,0,0,1,True
+348,1993-01-09,1993,Klosterfelde-Trattendorf,DE-BB,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+348,1993-01-09,1993,Eisenberg,DE-TH,16074018,16074,Eisenberg,50.9691346,11.8961116,True,assault,person,MOZ,1,0,0,0,1,True
+349,1993-01-10,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,assault,person,ALB,1,0,0,1,0,True
+349,1993-01-10,1993,Mühlberg,DE-BB,16067089,16067,Drei Gleichen,50.8681704,10.8245247,False,vandalism,accomodation,foreigner,2,0,0,0,0,True
+349,1993-01-10,1993,Fischersdorf,DE-TH,16073038,16073,Kaulsdorf,50.6184014,11.403379,True,mob_attack,person,unknown,4,0,0,0,4,True
+349,1993-01-10,1993,Frankfurt am Main,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,assault,person,unknown,3,0,1,0,2,True
+349,1993-01-10,1993,Jettingen-Scheppach,DE-BY,09774144,09774,Jettingen-Scheppach,48.3954927,10.4409763,True,mob_attack,person,unknown,60,0,0,-1,10,True
+350,1993-01-11,1993,Aschaffenburg,DE-BY,09661000,09661,Aschaffenburg,49.9706701,9.1384857,True,arson,accomodation,foreigner,2,0,0,0,0,True
+350,1993-01-11,1993,Limburg,DE-HE,06533009,06533,Limburg a.d.Lahn,50.3880447,8.063531,True,arson,vehicle,foreigner,2,0,0,0,0,True
+353,1993-01-14,1993,Bad Schwalbach,DE-HE,06439002,06439,Bad Schwalbach,50.13355,8.04872,True,arson,accomodation,foreigner,39,0,0,0,0,True
+354,1993-01-16,1993,Garbsen,DE-NI,03241005,03241,Garbsen,52.4276606,9.6005102,True,arson,accomodation,foreigner,2,0,0,0,0,True
+354,1993-01-16,1993,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,False,desecration,memorial,RUS,0,0,0,0,0,True
+355,1993-01-17,1993,Nürnberg,DE-BY,09564000,09564,Nürnberg,49.453872,11.077298,True,bombing,residential,DEU;foreigner,2,0,0,0,0,True
+355,1993-01-17,1993,Arnstadt,DE-TH,16070004,16070,Arnstadt,50.8013272,10.9556318,True,murder,person,unknown,1,1,0,0,0,True
+355,1993-01-17,1993,Westernröpfeld,DE-SH,,,,,,True,arson,accomodation,foreigner,2,0,0,0,1,True
+356,1993-01-18,1993,Rathenow,DE-BB,12063252,12063,Rathenow,52.6063703,12.3382259,True,assault,person,VNM,1,0,0,0,1,True
+356,1993-01-18,1993,Offenbach,DE-HE,06413000,06413,Offenbach am Main,50.1055002,8.7610698,True,shooting,person,ITA,1,0,0,0,1,True
+359,1993-01-22,1993,Staßfurt,DE-ST,15089310,15089,Staßfurt,51.8514515,11.5929455,True,shooting,person,ROU,1,1,0,0,0,True
+360,1993-01-23,1993,Augsburg,DE-BY,09761000,09761,Augsburg,48.3690341,10.8979522,True,shooting,commercial,TUR,60,0,0,0,0,True
+360,1993-01-23,1993,Eisenhüttenstadt,DE-BB,12067120,12067,Eisenhüttenstadt,52.1448863,14.6294413,False,desecration,memorial,unknown,0,0,0,0,0,True
+361,1993-01-24,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,assault,person,foreigner,1,0,0,0,0,True
+361,1993-01-24,1993,Immenhausen,DE-HE,06633014,06633,Immenhausen,51.4194918,9.5093272,True,arson,accomodation,foreigner,2,0,0,0,0,True
+362,1993-01-25,1993,Speyer,DE-RP,07318000,07318,Speyer,49.3165553,8.433615,True,arson,accomodation,foreigner,2,0,0,0,0,True
+362,1993-01-25,1993,Hanau,DE-HE,06435014,06435,Hanau,50.132881,8.9169797,True,murder,person,DEU,1,1,0,0,0,True
+363,1993-01-26,1993,Duisburg,DE-NW,05112000,05112,Duisburg,51.434999,6.759562,True,arson,accomodation,foreigner,5,0,0,0,5,True
+364,1993-01-27,1993,Plau,DE-MV,13076114,13076,Plau am See,53.4600943,12.2631689,True,arson,accomodation,foreigner,2,0,0,0,0,True
+364,1993-01-27,1993,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,arson,accomodation,foreigner,2,0,0,0,0,True
+364,1993-01-27,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,threat,person,unknown,2,0,0,0,0,True
+365,1993-01-28,1993,Münster,DE-NW,05515000,05515,Münster,51.9625101,7.6251879,True,arson,other,TUR,2,0,0,0,0,True
+366,1993-01-29,1993,Boitzenburg,DE-MV,12073069,12073,Boitzenburger Land,53.2633401,13.6057588,True,assault,accomodation,foreigner,2,0,0,0,0,True
+367,1993-01-30,1993,Renningen,DE-BW,08115041,08115,Renningen,48.7648163,8.9347008,True,bombing,person,ITA;unknown,3,0,0,1,2,True
+370,1993-02-03,1993,Drüsewitz,DE-MV,13072097,13072,Selpin,53.9879419,12.4626611,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+373,1993-02-07,1993,Bassum,DE-NI,03251007,03251,Bassum,52.8495881,8.728382,True,mob_attack,person,unknown,13,0,0,0,13,True
+373,1993-02-07,1993,Oebisfelde,DE-ST,15083411,15083,Oebisfelde-Weferlingen,52.4294974,10.9872643,True,arson,accomodation,foreigner,4,0,0,0,0,True
+374,1993-02-08,1993,Müllheim,DE-BW,08315074,08315,Müllheim,47.810102,7.5995606,True,arson,residential,TUR,2,0,0,0,1,True
+375,1993-02-09,1993,Osnabrück,DE-NI,03404000,03404,Osnabrück,52.2719595,8.047635,True,arson,residential,TUR,2,0,0,0,0,True
+376,1993-02-10,1993,Stahlbrode,DE-MV,13073090,13073,Sundhagen,54.2325706,13.2854334,True,assault,person,IND,1,0,1,0,0,True
+377,1993-02-11,1993,Wrangelsburg,DE-MV,13075145,13075,Wrangelsburg,54.016375,13.5944793,True,arson,accomodation,foreigner,2,0,0,0,0,True
+377,1993-02-11,1993,Schwerte,DE-NW,05978028,05978,Schwerte,51.445525,7.5674652,True,arson,accomodation,foreigner,50,0,0,0,0,True
+377,1993-02-11,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,MNG,1,0,0,1,0,True
+379,1993-02-13,1993,Wust,DE-ST,15090631,15090,Wust-Fischbeck,52.5515673,12.1135318,False,vandalism,commercial,foreigner,2,0,0,0,0,True
+379,1993-02-13,1993,Wernigerode,DE-ST,15085370,15085,Wernigerode,51.8344172,10.7862526,True,assault,commercial,unknown,2,0,0,0,1,True
+381,1993-02-15,1993,Essen,DE-NW,05113000,05113,Essen,51.4582235,7.0158171,True,property_damage,accomodation,foreigner,80,0,0,0,0,True
+383,1993-02-17,1993,Freiburg,DE-BW,08311000,08311,Freiburg im Breisgau,47.9960901,7.8494005,True,assault,person,DZA,2,0,0,1,1,True
+383,1993-02-17,1993,Hadegsen,DE-NI,,,,,,True,arson,residential,DEU,2,0,0,0,0,True
+383,1993-02-17,1993,Mannheim,DE-BW,08222000,08222,Mannheim,49.4892913,8.4673098,False,harassment,person,foreigner,2,0,0,0,0,True
+384,1993-02-20,1993,Apolda,DE-TH,16071001,16071,Apolda,51.0227878,11.5129742,True,mob_attack,person,foreigner,2,0,0,0,1,True
+384,1993-02-20,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,IRN,1,0,0,0,0,True
+384,1993-02-20,1993,Hoyerswerda,DE-SN,14625240,14625,Hoyerswerda,51.4333103,14.250083,True,mob_attack,other,unknown,3,0,1,0,-1,True
+384,1993-02-20,1993,Bad Hersfeld,DE-HE,06632002,06632,Bad Hersfeld,50.8604177,9.6767709,False,vandalism,other,unknown,0,0,0,0,0,True
+385,1993-02-21,1993,Klötze,DE-ST,15081280,15081,Klötze,52.6276465,11.165058,True,mob_attack,person,unknown,26,0,0,0,0,True
+386,1993-02-22,1993,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,True,assault,person,POL,1,0,0,0,1,True
+388,1993-02-24,1993,Friedberg,DE-HE,06440008,06440,Friedberg (Hessen),50.328272,8.747636,False,property_damage,accomodation,foreigner,0,0,0,0,0,True
+389,1993-02-25,1993,Taunusstein,DE-HE,06439015,06439,Taunusstein,50.1390989,8.1503316,True,arson,accomodation,foreigner,2,0,0,0,0,True
+389,1993-02-25,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,POL,1,0,0,0,1,True
+389,1993-02-25,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,harassment,person,TUR,1,0,0,0,0,True
+389,1993-02-25,1993,Kirchheim,DE-HE,09679153,09679,Kirchheim,49.6560775,9.8585464,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+389,1993-02-25,1993,Halle,DE-ST,15002000,15002,Halle (Saale),51.4824354,11.9712985,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+390,1993-03-04,1993,Obersendlingen,DE-BY,,,,,,True,arson,accomodation,foreigner,453,0,0,0,0,True
+390,1993-03-04,1993,,,,,,,,True,assault,person,EGY,1,0,0,1,0,True
+390,1993-03-04,1993,Coswig,DE-ST,14627010,14627,Coswig,51.1267305,13.5783983,False,assault,other,unknown,0,0,0,0,0,False
+390,1993-03-04,1993,Köln,DE-NW,05315000,05315,Köln,50.938361,6.959974,False,harassment,person,foreigner,1,0,0,0,0,True
+391,1993-03-07,1993,Essen,DE-NW,05113000,05113,Essen,51.4582235,7.0158171,True,assault,person,YUG,1,0,0,1,0,True
+391,1993-03-07,1993,Hoyerswerda,DE-SN,14625240,14625,Hoyerswerda,51.4333103,14.250083,True,mob_attack,other,unknown,2,0,0,0,0,True
+392,1993-03-08,1993,Reilingen,DE-BW,08226068,08226,Reilingen,49.2945507,8.5739147,True,arson,accomodation,foreigner,2,0,0,0,0,True
+392,1993-03-08,1993,Norderstedt,DE-SH,01060063,01060,Norderstedt,53.7089898,9.9891914,True,arson,other,foreigner,2,0,0,0,0,True
+392,1993-03-08,1993,Hünxe,DE-NW,05170016,05170,Hünxe,51.6414581,6.7660319,True,assault,person,LBN,2,0,0,2,0,True
+392,1993-03-08,1993,,,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+393,1993-03-09,1993,Mülheim,DE-NW,05117000,05117,Mülheim an der Ruhr,51.4272925,6.8829192,True,murder,person,TUR,1,1,0,0,0,True
+393,1993-03-09,1993,Gladenbach,DE-HE,06534010,06534,Gladenbach,50.78141,8.57886,True,arson,accomodation,foreigner,2,0,0,0,0,True
+393,1993-03-09,1993,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,False,desecration,memorial,unknown,0,0,0,0,0,True
+394,1993-03-11,1993,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,True,assault,person,IRN,1,0,0,0,1,True
+395,1993-03-12,1993,Grimmen,DE-MV,13073035,13073,Grimmen,54.1127844,13.0429152,False,threat,person,unknown,2,0,0,0,0,True
+397,1993-03-14,1993,Güstrow,DE-MV,13072043,13072,Güstrow,53.793587,12.1764906,True,assault,person,TUR,1,0,0,1,0,True
+398,1993-03-15,1993,Erfurt,DE-TH,16051000,16051,Erfurt,50.9777974,11.0287364,True,assault,person,unknown,1,0,0,0,1,True
+398,1993-03-15,1993,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,False,desecration,memorial,unknown,0,0,0,0,0,True
+399,1993-03-16,1993,,DE-BB,,,,,,True,assault,person,unknown,1,0,0,0,1,True
+400,1993-03-17,1993,Höhr-Grenzhausen,DE-RP,07143032,07143,Höhr-Grenzhausen,50.438904,7.6703879,True,arson,commercial,TUR,2,0,0,0,1,True
+400,1993-03-17,1993,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,False,desecration,memorial,unknown,0,0,0,0,0,True
+401,1993-03-19,1993,Mölln,DE-SH,01053090,01053,Mölln,53.62892,10.6880174,True,arson,accomodation,foreigner,2,0,0,0,0,True
+401,1993-03-19,1993,Sarstedt,DE-NI,03254028,03254,Sarstedt,52.2340379,9.8534254,True,bombing,accomodation,foreigner,2,0,0,0,0,True
+403,1993-03-22,1993,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,True,assault,person,unknown,1,0,0,0,1,True
+403,1993-03-22,1993,,,,,,,,False,arson,commercial,unknown,0,0,0,0,0,True
+404,1993-03-23,1993,Teltow,DE-BB,12069616,12069,Teltow,52.3805562,13.2685278,True,assault,person,VNM,1,0,0,0,1,True
+407,1993-03-26,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,AGO,1,0,0,0,1,True
+408,1993-03-27,1993,Großräschen,DE-BB,12066112,12066,Großräschen,51.5883265,14.0123136,False,desecration,memorial,RUS,0,0,0,0,0,True
+409,1993-03-28,1993,Ballenstedt,DE-ST,15085040,15085,Ballenstedt,51.722527,11.2290268,True,mob_attack,commercial,unknown,2,0,0,0,0,True
+409,1993-03-28,1993,Eberswalde,DE-BB,12060052,12060,Eberswalde,52.8350807,13.7996542,True,murder,person,AGO,1,1,0,0,0,True
+409,1993-03-28,1993,Oranienburg,DE-BB,12065256,12065,Oranienburg,52.7529379,13.2457591,False,desecration,memorial,unknown,0,0,0,0,0,True
+411,1993-03-30,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,shooting,person,unknown,2,0,0,0,0,True
+411,1993-03-30,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,arson,other,unknown,2,0,0,0,0,True
+415,1993-04-06,1993,Anklam,DE-MV,13075005,13075,Anklam,53.8560526,13.688091,True,assault,person,unknown,2,0,0,0,-1,True
+415,1993-04-06,1993,Göttingen,DE-NI,03159016,03159,Göttingen,51.5328328,9.9351811,True,assault,person,foreigner,5,0,0,0,2,True
+415,1993-04-06,1993,Bretwisch,DE-MV,13073089,13073,Süderholz,54.0322235,13.0026858,True,arson,accomodation,foreigner,2,0,0,0,0,True
+416,1993-04-09,1993,Neu-Anspach,DE-HE,06434007,06434,Neu-Anspach,50.2914408,8.509287,True,mob_attack,other,TUR,2,0,0,0,0,True
+416,1993-04-09,1993,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,murder,accomodation,POL,1,1,0,0,0,True
+416,1993-04-09,1993,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,assault,person,unknown,3,0,0,0,3,True
+416,1993-04-09,1993,Nauen,DE-BB,12063208,12063,Nauen,52.6061065,12.8772599,False,desecration,memorial,unknown,0,0,0,0,0,True
+417,1993-04-11,1993,Grünberg,DE-HE,06531006,06531,Grünberg,50.6137167,8.945947,False,harassment,accomodation,foreigner,4,0,0,4,0,False
+419,1993-04-14,1993,Tharmhausen,DE-BY,,,,,,True,arson,accomodation,foreigner,2,0,0,0,0,True
+419,1993-04-14,1993,Seligenstadt,DE-HE,06438013,06438,Seligenstadt,50.0441737,8.9755128,True,assault,person,DZA,1,0,0,0,-1,True
+422,1993-04-17,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,arson,accomodation,foreigner,11,0,0,3,8,True
+422,1993-04-17,1993,Kirkel,DE-SL,10045115,10045,Kirkel,49.2833031,7.2333295,True,arson,accomodation,LKA,5,0,0,0,0,True
+423,1993-04-19,1993,Flensburg,DE-SH,01001000,01001,Flensburg,54.7833021,9.4333264,True,murder,person,unknown,1,1,0,0,0,True
+423,1993-04-19,1993,Erzhausen,DE-HE,06432006,06432,Erzhausen,49.9524332,8.6389953,True,arson,accomodation,foreigner,2,0,0,0,0,True
+423,1993-04-19,1993,Erzhausen,DE-HE,06432006,06432,Erzhausen,49.9524332,8.6389953,False,arson,vehicle,POL,0,0,0,0,0,True
+423,1993-04-19,1993,,,,,,,,True,assault,person,unknown,1,0,0,0,1,True
+424,1993-04-20,1993,Hochheim,DE-HE,06436006,06436,Hochheim am Main,50.0277,8.3587,True,assault,person,DZA,1,0,0,0,0,True
+424,1993-04-20,1993,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,True,assault,person,MNG,5,0,0,0,5,True
+425,1993-04-21,1993,Frankfurt,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,False,desecration,memorial,unknown,0,0,0,0,0,True
+426,1993-04-22,1993,Bramsche,DE-NI,03459014,03459,Bramsche,52.4075184,7.9791742,True,arson,accomodation,foreigner,13,0,0,0,0,True
+426,1993-04-22,1993,Weinheim,DE-BW,08226096,08226,Weinheim,49.5462349,8.6717458,True,attempted_murder,person,TUR,1,0,1,0,0,True
+428,1993-04-24,1993,Idstein,DE-HE,06439008,06439,Idstein,50.2147,8.2902,False,property_damage,commercial,unknown,0,0,0,0,0,True
+429,1993-04-26,1993,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,arson,accomodation,foreigner,30,0,0,0,0,True
+430,1993-04-29,1993,Ahrensfelde,DE-BB,12060005,12060,Ahrensfelde,52.5782258,13.5739094,True,assault,person,TUR,12,0,0,0,2,True
+431,1993-04-30,1993,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,mob_attack,person,ETH,1,0,0,0,1,True
+432,1993-05-01,1993,Kirchmöser,DE-BB,12051000,12051,Brandenburg an der Havel,52.3758454,12.4228308,True,assault,person,DEU,1,0,0,0,1,True
+432,1993-05-01,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,arson,residential,TUR,3,0,0,3,0,True
+432,1993-05-01,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,arson,residential,DEU;KEN,2,0,0,0,0,True
+433,1993-05-02,1993,Oschersleben,DE-ST,15083415,15083,Oschersleben (Bode),52.0266526,11.227781,True,mob_attack,person,unknown,3,0,0,0,3,True
+433,1993-05-02,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,harassment,other,unknown,0,0,0,0,0,True
+434,1993-05-04,1993,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,other,unknown,2,0,0,0,0,True
+435,1993-05-05,1993,Taunusstein,DE-HE,06439015,06439,Taunusstein,50.1390989,8.1503316,True,assault,person,ETH,1,0,0,0,1,True
+437,1993-05-08,1993,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,True,murder,person,foreigner,2,1,0,1,0,True
+437,1993-05-08,1993,Aurich,DE-NI,03452023,03452,Südbrookmerland,53.5094623,7.3583406,True,mob_attack,other,unknown,2,0,0,0,-1,True
+437,1993-05-08,1993,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,False,desecration,memorial,unknown,0,0,0,0,0,True
+437,1993-05-08,1993,Remlin,DE-MV,13072096,13072,Schwasdorf,53.9067882,12.6649342,True,arson,accomodation,foreigner,0,0,0,0,0,False
+440,1993-05-13,1993,Ostfildern,DE-BW,08116080,08116,Ostfildern,48.7178603,9.2630693,True,murder,accomodation,foreigner,2,1,0,0,0,True
+440,1993-05-13,1993,Templin,DE-BB,12073572,12073,Templin,53.1193496,13.5005559,False,harassment,person,unknown,1,0,0,0,0,True
+441,1993-05-14,1993,Hofbieber,DE-HE,06631013,06631,Hofbieber,50.5932038,9.8708724,True,arson,accomodation,foreigner,2,0,0,0,0,False
+444,1993-05-18,1993,Dolgenbrodt,DE-BB,12061217,12061,Heidesee,52.2431288,13.7662304,False,arson,accomodation,foreigner,0,0,0,0,0,True
+445,1993-05-19,1993,Weißwasser,DE-SN,14626600,14626,Weißwasser/O.L.,51.5054285,14.6381818,True,assault,person,foreigner,3,0,0,0,-1,True
+446,1993-05-20,1993,Hannoversch Münden,DE-NI,03159017,03159,Hann.Münden,51.4570402,9.6671219,True,mob_attack,person,unknown,180,0,0,0,0,True
+446,1993-05-20,1993,Hannoversch Münden,DE-NI,03159017,03159,Hann.Münden,51.4570402,9.6671219,True,assault,person,unknown,3,0,0,0,3,True
+446,1993-05-20,1993,Fürstenwalde,DE-BB,14628010,14628,Altenberg,50.76058,13.8681537,True,mob_attack,person,foreigner;DEU,3,0,0,0,3,True
+446,1993-05-20,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,mob_attack,person,foreigner,2,0,0,0,2,True
+446,1993-05-20,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,attempted_murder,person,DEU,2,0,2,0,0,True
+446,1993-05-20,1993,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,True,assault,person,DEU,1,0,0,1,0,True
+446,1993-05-20,1993,Rathenow,DE-BB,12063252,12063,Rathenow,52.6063703,12.3382259,True,mob_attack,residential,unknown,2,0,0,0,0,True
+446,1993-05-20,1993,Coburg,DE-BY,09463000,09463,Coburg,50.2582226,10.964561,True,arson,residential,TUR;DEU,5,1,0,0,4,True
+447,1993-05-25,1993,Sigmaringen,DE-BW,08437104,08437,Sigmaringen,48.0869139,9.2165039,True,shooting,accomodation,YUG,2,0,0,0,1,True
+447,1993-05-25,1993,Gera,DE-TH,16052000,16052,Gera,50.8765528,12.0832674,True,assault,person,MOZ,1,0,0,1,0,True
+448,1993-05-26,1993,Eberswalde,DE-BB,12060052,12060,Eberswalde,52.8350807,13.7996542,True,attempted_murder,person,RUS,1,0,0,1,0,True
+450,1993-05-28,1993,Fuldatal,DE-HE,06633009,06633,Fuldatal,51.3781639,9.533699,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+451,1993-05-29,1993,Isernhagen,DE-NI,03241008,03241,Isernhagen,52.4526275,9.8602096,False,vandalism,accomodation,foreigner,2,0,0,0,0,True
+451,1993-05-29,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,arson,residential,foreigner,18,0,0,0,8,True
+451,1993-05-29,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,arson,accomodation,POL;SRB;BIH;DEU,400,0,2,0,14,True
+453,1993-05-31,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,arson,accomodation,GRC;YUG;HUN;POL;ROU;TUR,2,0,0,0,0,True
+454,1993-06-01,1993,Magdeburg,DE-ST,15003000,15003,Magdeburg,52.1314783,11.6400789,True,arson,residential,RUS,1,0,0,0,0,True
+454,1993-06-01,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,assault,person,IRN,2,0,0,0,0,True
+454,1993-06-01,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,arson,accomodation,foreigner,2,0,0,0,0,True
+454,1993-06-01,1993,Solingen,DE-NW,05122000,05122,Solingen,51.1721629,7.0845893,True,assault,person,TUR,200,0,0,0,1,True
+455,1993-06-02,1993,Groß Brütz,DE-MV,13074012,13074,Brüsewitz,53.6506266,11.2535617,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+455,1993-06-02,1993,Köln,DE-NW,05315000,05315,Köln,50.938361,6.959974,False,harassment,person,BIH,1,0,0,0,0,True
+456,1993-06-03,1993,Hannover,DE-NI,03241001,03241,Hannover,52.3744779,9.7385532,False,vandalism,residential,unknown,1,0,0,0,0,True
+456,1993-06-03,1993,Aalen,DE-BW,08136088,08136,Aalen,48.8375607,10.0929593,True,arson,commercial,TUR,2,0,0,0,0,False
+456,1993-06-03,1993,Illingen,,08236028,08236,Illingen,48.9557335,8.9200047,True,assault,commercial,unknown,2,0,0,0,0,True
+456,1993-06-03,1993,Koblenz,DE-RP,07111000,07111,Koblenz,50.3533278,7.5943951,True,shooting,person,unknown,5,1,0,-1,-1,True
+457,1993-06-04,1993,Trauchgau,DE-BY,09777173,09777,Halblech,47.6413744,10.8275033,True,arson,residential,ROU;PHL,2,0,0,0,0,True
+457,1993-06-04,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,unknown,2,0,0,0,1,True
+457,1993-06-04,1993,Ladenburg,DE-BW,08226038,08226,Ladenburg,49.4724349,8.6106455,True,assault,person,CMR,1,0,0,1,0,True
+458,1993-06-05,1993,Hattingen,DE-NW,05954016,05954,Hattingen,51.4007175,7.1862486,True,arson,residential,TUR,6,0,0,0,0,True
+458,1993-06-05,1993,Konstanz,DE-BW,08335043,08335,Konstanz,47.659216,9.1750718,False,arson,commercial,TUR,0,0,0,0,0,True
+459,1993-06-06,1993,Bad Oldesloe,DE-SH,01062004,01062,Bad Oldesloe,53.8096562,10.3733692,True,arson,residential,TUR;DEU,15,0,0,0,0,True
+459,1993-06-06,1993,Großkrotzenburg,DE-HE,06435011,06435,Großkrotzenburg,50.0826406,8.9837384,False,arson,vehicle,foreigner,0,0,0,0,0,True
+461,1993-06-09,1993,Dietzenbach,DE-HE,06438001,06438,Dietzenbach,50.0171926,8.784277,True,property_damage,residential,TUR,2,0,0,0,1,True
+462,1993-06-10,1993,Singen,DE-BW,08335075,08335,Singen (Hohentwiel),47.7617515,8.8348709,True,arson,accomodation,foreigner,9,0,0,0,0,True
+462,1993-06-10,1993,Wachtendonk,DE-NW,05154060,05154,Wachtendonk,51.4065422,6.3352922,True,arson,accomodation,foreigner,2,0,0,0,0,True
+462,1993-06-10,1993,Freiburg,DE-BW,08311000,08311,Freiburg im Breisgau,47.9960901,7.8494005,True,arson,accomodation,foreigner,2,0,0,0,0,True
+462,1993-06-10,1993,Freiburg,DE-BW,08311000,08311,Freiburg im Breisgau,47.9960901,7.8494005,False,arson,vehicle,foreigner,0,0,0,0,0,True
+462,1993-06-10,1993,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,False,property_damage,accomodation,MOZ,5,1,0,0,4,True
+462,1993-06-10,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,arson,residential,TUR,0,0,0,0,0,True
+462,1993-06-10,1993,Frankfurt,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,False,threat,residential,TUR,2,0,0,0,0,False
+463,1993-06-11,1993,Modautal,DE-HE,06432013,06432,Modautal,49.75572,8.74308,True,arson,accomodation,foreigner,24,0,0,0,0,True
+463,1993-06-11,1993,Waibstadt,DE-BW,08226091,08226,Waibstadt,49.2978738,8.9205595,True,arson,residential,TUR,16,0,0,0,1,True
+463,1993-06-11,1993,Baden-Baden,DE-BW,08211000,08211,Baden-Baden,48.7610716,8.239959,True,assault,person,unknown,1,0,1,0,0,True
+463,1993-06-11,1993,Illingen,DE-SL,08236028,08236,Illingen,48.9557335,8.9200047,True,arson,residential,unknown,2,0,0,0,0,True
+464,1993-06-12,1993,Bergisch Gladbach,DE-NW,05378004,05378,Bergisch Gladbach,50.9929303,7.1277379,True,arson,residential,TUR,2,0,0,0,2,True
+465,1993-06-13,1993,Oberhausen,DE-BW,05119000,05119,Oberhausen,51.4696137,6.8514435,True,assault,person,TUR,1,0,0,0,-1,True
+465,1993-06-13,1993,Steinfeld,DE-BY,01059080,01059,Steinfeld,54.5994644,9.7449274,False,arson,residential,TUR,0,0,0,0,0,True
+465,1993-06-13,1993,Meersburg,DE-BW,08435036,08435,Meersburg,47.6955538,9.2719656,False,arson,accomodation,foreigner,0,0,0,0,0,False
+465,1993-06-13,1993,Frankfurt,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,shooting,residential,TUR,2,0,0,0,0,True
+467,1993-06-15,1993,Wegberg,DE-NW,05370040,05370,Wegberg,51.1423588,6.2776865,True,arson,residential,MAR,6,0,0,0,0,True
+467,1993-06-15,1993,Falkensee,DE-BB,12063080,12063,Falkensee,52.5606426,13.08824,True,assault,person,LBN,1,0,0,0,0,True
+467,1993-06-15,1993,Regensburg,DE-BY,09362000,09362,Regensburg,49.0195333,12.0974869,True,assault,person,unknown,1,0,0,0,1,True
+467,1993-06-15,1993,,,,,,,,True,arson,residential,ITA;DEU;YUG,24,0,0,0,0,True
+468,1993-06-16,1993,Achim,DE-NI,03361001,03361,Achim,53.020744,9.0247073,True,arson,accomodation,foreigner,0,0,0,0,0,False
+468,1993-06-16,1993,Essen,DE-NW,05113000,05113,Essen,51.4582235,7.0158171,True,arson,accomodation,TUR,2,0,0,0,0,True
+468,1993-06-16,1993,Marsberg,DE-NW,05958024,05958,Marsberg,51.4602168,8.8552071,True,arson,accomodation,foreigner,2,0,0,0,0,True
+471,1993-06-19,1993,Raisdorf,DE-SH,01057091,01057,Schwentinental,54.2841069,10.2410745,True,arson,accomodation,foreigner,2,0,0,0,2,True
+471,1993-06-19,1993,Rüsselsheim,DE-HE,06433012,06433,Rüsselsheim am Main,49.991701,8.4138251,False,arson,accomodation,foreigner,0,0,0,0,0,True
+471,1993-06-19,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,arson,residential,DEU,2,2,0,0,0,True
+472,1993-06-20,1993,Premnitz,DE-BB,12063244,12063,Premnitz,52.528092,12.3394514,True,assault,commercial,TUR,1,0,0,0,1,True
+472,1993-06-20,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,murder,person,VNM,1,1,0,0,0,True
+473,1993-06-21,1993,Wismar,DE-MV,13074087,13074,Wismar,53.8909832,11.4647932,True,assault,accomodation,foreigner,1,0,0,0,1,True
+473,1993-06-21,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,VNM,1,0,0,1,0,True
+474,1993-06-22,1993,Brückeberg,DE-NI,06533013,06533,Runkel,50.406544,8.1600439,False,property_damage,accomodation,foreigner,20,0,0,0,0,True
+475,1993-06-24,1993,Hadamar,DE-HE,06533007,06533,Hadamar,50.4587,8.05793,True,arson,residential,TUR,7,0,0,0,3,True
+475,1993-06-24,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,assault,person,YUG,1,0,0,1,0,True
+476,1993-06-25,1993,Solingen,DE-NW,05122000,05122,Solingen,51.1721629,7.0845893,False,vandalism,other,unknown,0,0,0,0,0,True
+477,1993-06-26,1993,Parchim,DE-MV,13076108,13076,Parchim,53.4258455,11.8475244,True,arson,accomodation,foreigner,2,0,0,0,0,True
+478,1993-06-27,1993,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,mob_attack,residential,unknown,2,0,0,0,0,True
+478,1993-06-27,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,unknown;JPN,2,0,0,0,-1,True
+479,1993-06-28,1993,Wegberg,DE-NW,05370040,05370,Wegberg,51.1423588,6.2776865,True,arson,residential,MAR,6,0,1,0,0,True
+479,1993-06-28,1993,Mühlhausen,DE-TH,16064046,16064,Mühlhausen/Thüringen,51.2094255,10.4589044,True,murder,person,ROU,1,1,0,0,0,True
+480,1993-06-29,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,mob_attack,person,TUR,2,0,0,0,0,True
+481,1993-06-30,1993,Erbendorf,DE-BY,09377116,09377,Erbendorf,49.837847,12.0481655,True,arson,residential,TUR,2,0,0,0,2,True
+481,1993-06-30,1993,Köln,DE-NW,05315000,05315,Köln,50.938361,6.959974,True,arson,residential,TUR,2,0,0,0,0,True
+481,1993-06-30,1993,Ludwigshafen,DE-RP,07314000,07314,Ludwigshafen am Rhein,49.4704113,8.4381568,True,arson,commercial,TUR,2,0,0,0,0,True
+483,1993-07-02,1993,Gütersloh,DE-NW,05754008,05754,Gütersloh,51.9166621,8.4043282,True,arson,residential,TUR,2,0,0,0,0,True
+484,1993-07-03,1993,Borkheide,DE-BB,12069052,12069,Borkheide,52.2269301,12.863707,True,attempted_murder,person,unknown,1,0,1,0,0,True
+485,1993-07-04,1993,Göttingen,DE-NI,03159016,03159,Göttingen,51.5328328,9.9351811,True,arson,accomodation,YUG,74,0,0,0,0,True
+485,1993-07-04,1993,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,True,assault,person,TUR,3,0,0,0,3,True
+486,1993-07-05,1993,Augsburg,DE-BY,09761000,09761,Augsburg,48.3690341,10.8979522,False,arson,commercial,TUR,0,0,0,0,0,True
+487,1993-07-06,1993,Schwerin,DE-MV,13004000,13004,Schwerin,53.6288297,11.4148038,True,arson,residential,VNM,2,0,0,0,0,True
+488,1993-07-07,1993,Schwedt,DE-BB,12073532,12073,Schwedt/Oder,53.0586366,14.2840858,True,assault,person,POL,2,0,0,0,-1,True
+489,1993-07-08,1993,Göttingen,DE-NI,03159016,03159,Göttingen,51.5328328,9.9351811,True,arson,residential,TUR;ESP;DEU,7,0,0,0,0,True
+490,1993-07-09,1993,Gransee,DE-BB,12065100,12065,Gransee,53.0618234,13.166625,False,vandalism,other,unknown,0,0,0,0,0,True
+491,1993-07-10,1993,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,assault,person,NOR,2,0,0,1,0,True
+491,1993-07-10,1993,Ilsenburg,DE-ST,15085190,15085,Ilsenburg (Harz),51.8667349,10.6831785,True,mob_attack,person,unknown,2,0,0,1,0,True
+492,1993-07-11,1993,Herzogenrath,DE-NW,05334016,05334,Herzogenrath,50.8684545,6.0950514,True,arson,residential,LBN,5,0,0,0,5,True
+492,1993-07-11,1993,Kempten,DE-BY,09763000,09763,Kempten (Allgäu),47.7267063,10.3168835,True,arson,residential,foreigner,13,0,0,1,12,True
+492,1993-07-11,1993,Bad Tölz,DE-BY,09173112,09173,Bad Tölz,47.7610013,11.559607,True,arson,residential,unknown,3,0,0,0,3,True
+492,1993-07-11,1993,Solingen,DE-NW,05122000,05122,Solingen,51.1721629,7.0845893,True,arson,other,unknown,1,0,0,0,1,True
+492,1993-07-11,1993,Solingen,DE-NW,05122000,05122,Solingen,51.1721629,7.0845893,True,arson,accomodation,foreigner,2,0,0,0,0,True
+492,1993-07-11,1993,Solingen,DE-NW,05122000,05122,Solingen,51.1721629,7.0845893,True,arson,vehicle,foreigner,0,0,0,0,0,True
+493,1993-07-12,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,assault,person,HRV,3,0,0,0,-1,True
+493,1993-07-12,1993,Bonndorf,DE-BW,08435059,08435,Überlingen,47.8294472,9.0967421,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+493,1993-07-12,1993,Bonndorf,DE-BW,08435059,08435,Überlingen,47.8294472,9.0967421,True,arson,accomodation,foreigner,2,0,0,0,0,True
+494,1993-07-13,1993,Strausberg,DE-BB,12064472,12064,Strausberg,52.5588942,13.9042481,True,assault,person,GHA,1,0,0,0,1,True
+496,1993-07-15,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,arson,commercial,TUR,2,0,0,0,0,True
+497,1993-07-16,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,harassment,person,unknown,1,0,0,0,0,True
+498,1993-07-17,1993,Borken,DE-NW,05554012,05554,Borken,51.8444777,6.8583277,True,arson,accomodation,foreigner,2,0,0,0,1,True
+498,1993-07-17,1993,Oehna,DE-BB,14625020,14625,Bautzen,51.1992202,14.4426019,True,assault,person,unknown,1,0,0,0,1,True
+499,1993-07-18,1993,Walbeck,DE-ST,15083411,15083,Oebisfelde-Weferlingen,52.2810818,11.064786,True,assault,person,unknown,1,0,0,1,0,True
+499,1993-07-18,1993,Hannover,DE-NI,03241001,03241,Hannover,52.3744779,9.7385532,True,assault,person,TUR,1,0,0,0,1,True
+499,1993-07-18,1993,Prenzlau,DE-BB,12073452,12073,Prenzlau,53.3167,13.866575,True,shooting,accomodation,foreigner,2,0,0,0,0,True
+500,1993-07-19,1993,Weil im Schönbuch,DE-BW,08115051,08115,Weil im Schönbuch,48.621209,9.0609731,True,arson,residential,TUR,2,0,0,0,0,True
+502,1993-07-21,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,bombing,accomodation,BIH,280,0,0,0,0,True
+504,1993-07-23,1993,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,False,vandalism,residential,unknown,0,0,0,0,0,True
+504,1993-07-23,1993,Lohr am Main,DE-BY,09677155,09677,Lohr a.Main,49.9947528,9.573777,True,arson,commercial,TUR;ITA,2,0,0,0,0,True
+504,1993-07-23,1993,Solingen,DE-NW,05122000,05122,Solingen,51.1721629,7.0845893,False,threat,person,unknown,2,0,0,0,0,True
+506,1993-07-25,1993,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,True,assault,person,unknown,2,0,0,1,1,True
+506,1993-07-25,1993,Below,DE-BB,13076135,13076,Techentin,53.6121028,11.9871547,False,desecration,memorial,unknown,0,0,0,0,0,True
+508,1993-07-27,1993,Hechingen,DE-BW,08417031,08417,Hechingen,48.3525529,8.9642047,False,desecration,memorial,unknown,0,0,0,0,0,True
+509,1993-07-28,1993,Neubrunn,DE-BY,09679164,09679,Neubrunn,49.7307037,9.6723536,True,arson,accomodation,foreigner,3,0,0,0,3,True
+509,1993-07-28,1993,Ruhlsdorf,DE-BB,12072312,12072,Nuthe-Urstromtal,52.1275232,13.1677145,True,assault,person,unknown,2,0,0,0,0,True
+511,1993-07-30,1993,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,False,vandalism,other,unknown,0,0,0,0,0,True
+512,1993-08-03,1993,Schwedt,DE-BB,12073532,12073,Schwedt/Oder,53.0586366,14.2840858,True,assault,person,unknown,2,0,0,0,-1,True
+514,1993-08-05,1993,,DE-BB,,,,,,True,assault,person,POL,3,0,0,0,0,True
+514,1993-08-05,1993,Wegberg,DE-NW,05370040,05370,Wegberg,51.1423588,6.2776865,True,arson,residential,MAR,2,0,0,0,0,True
+515,1993-08-08,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,TUR,1,0,0,1,0,True
+515,1993-08-08,1993,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,True,assault,person,POL,2,0,0,0,2,True
+515,1993-08-08,1993,,,,,,,,True,assault,vehicle,POL,1,0,0,0,1,True
+515,1993-08-08,1993,Hardegsen,DE-NI,03155005,03155,Hardegsen,51.6528043,9.8322034,True,arson,accomodation,foreigner,2,0,0,0,0,True
+516,1993-08-09,1993,Bad Camberg,DE-HE,06533003,06533,Bad Camberg,50.305569,8.280525,True,arson,accomodation,foreigner,2,0,0,0,0,True
+518,1993-08-11,1993,Hoyerswerda,DE-SN,14625240,14625,Hoyerswerda,51.4333103,14.250083,True,assault,person,GRC,3,0,0,3,0,True
+518,1993-08-11,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,False,arson,vehicle,BIH,0,0,0,0,0,True
+520,1993-08-13,1993,Gera,DE-TH,16052000,16052,Gera,50.8765528,12.0832674,True,assault,person,CHE,1,0,0,1,0,True
+520,1993-08-13,1993,Eschborn,DE-HE,06436003,06436,Eschborn,50.1504737,8.5607767,False,arson,accomodation,foreigner,0,0,0,0,0,True
+521,1993-08-14,1993,Fulda,DE-HE,06631009,06631,Fulda,50.5542328,9.6770448,False,harassment,other,unknown,0,0,0,0,0,True
+524,1993-08-18,1993,Metzingen,DE-BW,08415050,08415,Metzingen,48.5397247,9.2831201,True,arson,accomodation,foreigner,2,0,0,0,0,True
+525,1993-08-19,1993,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,True,shooting,person,ROU,1,0,0,0,0,True
+525,1993-08-19,1993,Ravensbrück,DE-BB,12065084,12065,Fürstenberg/Havel,53.1944796,13.1478107,True,assault,person,RUS,1,0,0,1,0,True
+526,1993-08-20,1993,Solingen,DE-NW,05122000,05122,Solingen,51.1721629,7.0845893,True,arson,residential,TUR,2,0,0,0,0,True
+527,1993-08-21,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,unknown,2,0,0,0,0,True
+528,1993-08-22,1993,Augsburg,DE-BY,09761000,09761,Augsburg,48.3690341,10.8979522,True,arson,commercial,unknown,2,0,0,0,0,True
+528,1993-08-22,1993,Eisenach,DE-TH,16063105,16063,Eisenach,50.9747134,10.3193565,True,assault,person,unknown,3,0,0,0,3,True
+529,1993-08-23,1993,Hardegsen,DE-NI,03155005,03155,Hardegsen,51.6528043,9.8322034,True,arson,residential,unknown,2,0,0,0,0,True
+530,1993-08-24,1993,Wegberg,DE-NW,05370040,05370,Wegberg,51.1423588,6.2776865,True,arson,residential,MAR,2,0,0,0,0,True
+530,1993-08-24,1993,Dolgenbrodt,DE-BB,12061217,12061,Heidesee,52.2431288,13.7662304,False,arson,accomodation,foreigner,0,0,0,0,0,True
+531,1993-08-25,1993,Dolgenbrodt,,12061217,12061,Heidesee,52.2431288,13.7662304,False,harassment,accomodation,foreigner,2,0,0,0,0,True
+533,1993-08-27,1993,Lotte,DE-NW,05566048,05566,Lotte,52.2752188,7.9159335,True,assault,person,TUR,1,0,0,1,0,True
+533,1993-08-27,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,False,vandalism,other,unknown,0,0,0,0,0,True
+534,1993-08-28,1993,Oranienburg,DE-BB,12065256,12065,Oranienburg,52.7529379,13.2457591,False,desecration,memorial,unknown,0,0,0,0,0,True
+535,1993-08-29,1993,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,False,vandalism,other,foreigner,0,0,0,0,0,True
+535,1993-08-29,1993,Worms,DE-RP,07319000,07319,Worms,49.6302618,8.3620898,False,desecration,memorial,unknown,0,0,0,0,0,True
+536,1993-08-30,1993,Idar-Oberstein,DE-RP,07134045,07134,Idar-Oberstein,49.7107134,7.3136563,True,arson,residential,AFG,2,0,0,0,1,True
+536,1993-08-30,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,arson,commercial,TUR,1,0,0,0,0,True
+537,1993-08-31,1993,Detmold,DE-NW,05766020,05766,Detmold,51.936284,8.8791526,True,arson,accomodation,foreigner,4,0,0,0,4,True
+537,1993-08-31,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,attempted_murder,person,TUR,1,0,1,0,0,True
+540,1993-09-03,1993,Kyritz,DE-BB,12068264,12068,Kyritz,52.9430648,12.3966896,True,shooting,person,ROU,4,0,0,0,4,True
+541,1993-09-06,1993,Steinsberg,DE-BY,07141130,07141,Steinsberg,50.3233221,7.9441574,False,arson,accomodation,foreigner,0,0,0,0,0,True
+542,1993-09-08,1993,Naumburg,DE-HE,15084355,15084,Naumburg (Saale),51.1525648,11.8099186,False,harassment,accomodation,foreigner,2,0,0,0,0,True
+542,1993-09-08,1993,Brandenburg,DE-BB,12065198,12065,Löwenberger Land,52.8455492,13.2461296,False,vandalism,other,unknown,0,0,0,0,0,True
+542,1993-09-08,1993,Wriezen,DE-BB,12064512,12064,Wriezen,52.7167845,14.1365723,False,desecration,memorial,unknown,0,0,0,0,0,True
+543,1993-09-10,1993,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,False,vandalism,other,unknown,0,0,0,0,0,True
+544,1993-09-12,1993,Cottbus,DE-BB,12052000,12052,Cottbus,51.7567447,14.3357307,False,desecration,memorial,SUN,0,0,0,0,0,True
+544,1993-09-12,1993,Alt-Ruppin,DE-BB,12068320,12068,Neuruppin,52.9461467,12.8499055,False,desecration,memorial,SUN,0,0,0,0,0,True
+544,1993-09-12,1993,Gräbendorf,DE-BB,12061217,12061,Heidesee,52.241085,13.7075349,False,desecration,memorial,SUN,0,0,0,0,0,True
+545,1993-09-15,1993,Idar-Oberstein,DE-RP,07134045,07134,Idar-Oberstein,49.7107134,7.3136563,True,attempted_murder,commercial,unknown,2,0,0,0,0,True
+545,1993-09-15,1993,Oranienburg,DE-BB,12065256,12065,Oranienburg,52.7529379,13.2457591,False,desecration,memorial,unknown,0,0,0,0,0,True
+546,1993-09-17,1993,Gräbendorf,DE-BB,12061217,12061,Heidesee,52.241085,13.7075349,False,desecration,memorial,unknown,0,0,0,0,0,True
+547,1993-09-19,1993,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,arson,accomodation,foreigner,2,0,0,0,0,True
+547,1993-09-19,1993,Oberhausen,DE-RP,05119000,05119,Oberhausen,51.4696137,6.8514435,True,arson,residential,unknown,2,0,0,0,0,True
+549,1993-09-21,1993,Reichenau,DE-BY,08335066,08335,Reichenau,47.6956373,9.0592022,True,shooting,person,foreigner,2,0,0,0,1,True
+550,1993-09-22,1993,Oranienburg,DE-BB,12065256,12065,Oranienburg,52.7529379,13.2457591,False,harassment,other,unknown,0,0,0,0,0,False
+551,1993-09-23,1993,Weiden,DE-BY,07134091,07134,Weiden,49.8068258,7.3007004,True,shooting,person,ROU,1,0,0,0,1,True
+552,1993-09-24,1993,Petershagen,DE-BB,05770028,05770,Petershagen,52.3756616,8.9668368,True,assault,person,POL,1,0,0,0,1,True
+552,1993-09-24,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,JPN,1,0,0,0,1,True
+552,1993-09-24,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,unknown,1,0,0,0,1,True
+553,1993-09-25,1993,Strausberg,DE-BB,12064472,12064,Strausberg,52.5588942,13.9042481,True,assault,person,POL,1,0,0,0,0,True
+553,1993-09-25,1993,Großderschau,DE-BB,12063112,12063,Großderschau,52.7897614,12.3665016,True,mob_attack,commercial,unknown,7,0,0,0,7,True
+554,1993-09-26,1993,Köln,DE-NW,05315000,05315,Köln,50.938361,6.959974,True,arson,other,unknown,0,0,0,0,0,True
+554,1993-09-26,1993,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,False,desecration,memorial,unknown,0,0,0,0,0,True
+556,1993-09-28,1993,Frankfurt (Oder),DE-BB,12053000,12053,Frankfurt (Oder),52.3412273,14.549452,True,assault,person,POL,1,0,0,0,0,True
+556,1993-09-28,1993,Cham,DE-BY,09372116,09372,Cham,49.2178194,12.6663832,True,arson,accomodation,foreigner,2,0,0,0,0,True
+557,1993-09-29,1993,Münster,DE-HE,05515000,05515,Münster,51.9625101,7.6251879,True,arson,accomodation,foreigner,2,0,0,0,0,True
+558,1993-09-30,1993,Eppertshausen,DE-HE,06432005,06432,Eppertshausen,49.9490921,8.8473667,True,assault,person,ETH,2,0,0,1,1,True
+560,1993-10-02,1993,Premnitz,DE-BB,12063244,12063,Premnitz,52.528092,12.3394514,True,assault,person,unknown,40,0,0,0,0,True
+560,1993-10-02,1993,Suhl,DE-TH,16054000,16054,Suhl,50.6086518,10.6926437,True,assault,person,AGO,26,0,0,3,0,True
+560,1993-10-02,1993,Fürstenwalde,DE-BB,14628010,14628,Altenberg,50.76058,13.8681537,False,harassment,person,foreigner,2,0,0,0,0,True
+560,1993-10-02,1993,Ravensbrück,DE-MV,12065084,12065,Fürstenberg/Havel,53.1944796,13.1478107,False,desecration,memorial,unknown,1,0,0,0,0,True
+561,1993-10-03,1993,,,,,,,,True,assault,person,MAR,1,0,0,0,1,True
+561,1993-10-03,1993,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,assault,person,IND,9,0,0,2,0,True
+562,1993-10-04,1993,Elsterwerda,DE-BB,12062124,12062,Elsterwerda,51.4614993,13.5204883,False,desecration,memorial,unknown,0,0,0,0,0,True
+562,1993-10-04,1993,Bernau,DE-BB,12060020,12060,Bernau bei Berlin,52.6787254,13.5881114,False,desecration,memorial,unknown,0,0,0,0,0,True
+563,1993-10-05,1993,Bad Wildungen,DE-HE,06635003,06635,Bad Wildungen,51.1029078,9.0940685,True,arson,residential,LKA;DEU,4,4,0,0,0,True
+564,1993-10-06,1993,Hechingen,DE-BW,08417031,08417,Hechingen,48.3525529,8.9642047,True,arson,accomodation,foreigner,2,0,0,0,0,True
+564,1993-10-06,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,vandalism,other,unknown,0,0,0,0,0,True
+565,1993-10-08,1993,Magdeburg,DE-ST,15003000,15003,Magdeburg,52.1314783,11.6400789,True,assault,person,KHM,1,0,0,0,1,True
+565,1993-10-08,1993,Magdeburg,DE-ST,15003000,15003,Magdeburg,52.1314783,11.6400789,False,harassment,person,DZA,3,0,0,0,0,True
+565,1993-10-08,1993,Magdeburg,DE-ST,15003000,15003,Magdeburg,52.1314783,11.6400789,True,mob_attack,person,unknown,9,1,0,8,0,True
+568,1993-10-16,1993,Köln,DE-NW,05315000,05315,Köln,50.938361,6.959974,True,arson,commercial,unknown,0,0,0,0,0,True
+568,1993-10-16,1993,Stötten,DE-BY,09777171,09777,Stötten a.Auerberg,47.73843,10.6886604,True,assault,person,unknown,2,0,0,0,1,True
+569,1993-10-17,1993,Groß-Glienicke,DE-BB,12054000,12054,Potsdam,52.4665981,13.1045109,True,mob_attack,commercial,unknown,2,0,0,0,-1,True
+569,1993-10-17,1993,Götz,DE-BB,12069249,12069,Groß Kreutz (Havel),52.4200967,12.7186919,True,mob_attack,commercial,unknown,2,0,0,0,0,True
+569,1993-10-17,1993,Götz,DE-BB,12069249,12069,Groß Kreutz (Havel),52.4200967,12.7186919,True,mob_attack,commercial,unknown,2,0,0,0,2,True
+571,1993-10-19,1993,Bahlen,DE-MV,03460003,03460,Dinklage,52.6896152,8.1311974,True,mob_attack,accomodation,foreigner,2,0,0,0,0,True
+571,1993-10-19,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,desecration,memorial,unknown,0,0,0,0,0,True
+572,1993-10-20,1993,Dortmund,DE-NW,05913000,05913,Dortmund,51.5142273,7.4652789,True,assault,person,IRN;TUR,2,0,0,1,0,True
+573,1993-10-21,1993,Kassel,DE-HE,06611000,06611,Kassel,51.3157833,9.4978479,True,assault,person,foreigner,1,0,0,0,0,True
+575,1993-10-24,1993,Lüneburg,DE-NI,03355022,03355,Lüneburg,53.248706,10.407855,True,shooting,person,LBN;foreigner,2,0,1,0,0,True
+575,1993-10-24,1993,Wernigerode,DE-ST,15085370,15085,Wernigerode,51.8344172,10.7862526,True,mob_attack,person,unknown,2,0,0,0,0,True
+575,1993-10-24,1993,Körle,DE-HE,06634012,06634,Körle,51.1738197,9.5307657,True,arson,accomodation,foreigner,2,0,0,0,0,True
+578,1993-10-27,1993,Klarenthal,DE-SL,10041100,10041,Saarbrücken,49.2307214,6.8973574,True,arson,residential,TUR,5,0,0,0,5,True
+581,1993-10-30,1993,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,True,arson,accomodation,YUG,9,0,0,0,0,True
+581,1993-10-30,1993,Oberhof,DE-TH,16066047,16066,Oberhof,50.7067756,10.7257435,True,mob_attack,person,USA,2,0,0,0,1,True
+581,1993-10-30,1993,Bremen,DE-HB,04011000,04011,Bremen,53.0758196,8.8071646,False,arson,other,TUR;DEU,0,0,0,0,0,True
+581,1993-10-30,1993,Fehrbellin,DE-BB,12068117,12068,Fehrbellin,52.8142217,12.7652143,True,mob_attack,commercial,unknown,2,0,0,0,-1,True
+581,1993-10-30,1993,Ainring,DE-BY,09172111,09172,Ainring,47.8156196,12.9429053,True,arson,residential,DEU,2,0,0,0,0,True
+583,1993-11-02,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,threat,other,unknown,2,0,0,0,0,False
+584,1993-11-03,1993,Lustadt,DE-RP,07334018,07334,Lustadt,49.2450598,8.2765847,False,desecration,memorial,unknown,0,0,0,0,0,True
+585,1993-11-04,1993,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,True,property_damage,accomodation,foreigner,2,0,0,0,0,True
+586,1993-11-05,1993,Freital,DE-SN,14628110,14628,Freital,51.016265,13.6530329,True,arson,residential,TUR,2,0,0,0,0,True
+586,1993-11-05,1993,Bad Waldsee,DE-BW,08436009,08436,Bad Waldsee,47.9209556,9.7542772,True,arson,accomodation,YUG,2,0,1,0,0,True
+587,1993-11-06,1993,Storkow,DE-BB,12067481,12067,Storkow (Mark),52.2058093,13.9049798,False,desecration,memorial,unknown,0,0,0,0,0,True
+587,1993-11-06,1993,Erfurt,DE-TH,16051000,16051,Erfurt,50.9777974,11.0287364,True,assault,accomodation,unknown,2,0,0,0,1,True
+588,1993-11-07,1993,Küssaberg,DE-BW,08337125,08337,Küssaberg,47.601678,8.3212852,True,arson,accomodation,foreigner,14,0,0,0,0,True
+588,1993-11-07,1993,Hochheim,DE-HE,06436006,06436,Hochheim am Main,50.0277,8.3587,False,harassment,person,unknown,2,0,0,0,0,True
+591,1993-11-11,1993,,DE-BB,,,,,,True,assault,person,VNM,1,0,0,0,0,True
+593,1993-11-15,1993,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,assault,person,TUR,1,0,1,0,0,True
+596,1993-11-22,1993,Solingen,DE-NW,05122000,05122,Solingen,51.1721629,7.0845893,True,arson,residential,unknown,5,5,0,0,0,True
+598,1993-11-24,1993,Nürnberg,DE-BY,09564000,09564,Nürnberg,49.453872,11.077298,True,arson,accomodation,foreigner,2,0,0,0,2,True
+599,1993-11-25,1993,Biedenkopf,DE-HE,06534004,06534,Biedenkopf,50.91958,8.53771,True,arson,accomodation,TUR;AFG;VNM,28,0,0,0,0,True
+600,1993-11-26,1993,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,True,assault,other,unknown,3,0,0,0,3,True
+600,1993-11-26,1993,Erlangen,DE-BY,09562000,09562,Erlangen,49.5891571,10.9812072,False,harassment,accomodation,foreigner,2,0,0,0,0,True
+600,1993-11-26,1993,Erlangen,DE-BY,09562000,09562,Erlangen,49.5891571,10.9812072,False,harassment,person,unknown,2,0,0,0,0,True
+601,1993-11-30,1993,Wittenberge,DE-BB,12070424,12070,Wittenberge,52.9983723,11.7507204,False,desecration,memorial,SUN,0,0,0,0,0,True
+603,1993-12-02,1993,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,commercial,unknown,2,0,0,0,-1,True
+604,1993-12-04,1993,Rostock,DE-MV,13003000,13003,Rostock,54.0886707,12.1400211,True,mob_attack,person,unknown,2,0,0,0,2,True
+605,1993-12-05,1993,Aurich,DE-NI,03452023,03452,Südbrookmerland,53.5094623,7.3583406,True,assault,person,unknown,2,0,0,0,-1,True
+605,1993-12-05,1993,Hamburg,DE-HH,02000000,02000,Hamburg,53.550341,10.000654,True,murder,person,TUR,1,1,0,0,0,True
+606,1993-12-06,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,False,vandalism,other,unknown,0,0,0,0,0,True
+606,1993-12-06,1993,Griesheim,DE-HE,06432008,06432,Griesheim,49.8615899,8.5762043,True,assault,accomodation,foreigner,2,0,0,0,0,True
+607,1993-12-07,1993,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,False,desecration,memorial,RUS,0,0,0,0,0,True
+607,1993-12-07,1993,Leipzig,DE-SN,14713000,14713,Leipzig,51.3406321,12.3747329,False,desecration,memorial,RUS,0,0,0,0,0,True
+607,1993-12-07,1993,Wiesbaden,DE-HE,06414000,06414,Wiesbaden,50.0820384,8.2416556,False,desecration,memorial,unknown,0,0,0,0,0,True
+607,1993-12-07,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,LBR,1,0,0,0,0,True
+608,1993-12-08,1993,Sonnewalde,DE-BB,12062469,12062,Sonnewalde,51.6950885,13.6451223,False,threat,person,unknown,1,0,0,0,0,True
+609,1993-12-09,1993,Dachau,DE-BY,09174115,09174,Dachau,48.2592477,11.4354419,False,threat,person,unknown,1,0,0,0,0,True
+609,1993-12-09,1993,Hofheim,DE-HE,06436007,06436,Hofheim am Taunus,50.09494,8.42285,True,arson,commercial,DEU;foreigner,2,0,0,0,0,True
+610,1993-12-10,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,property_damage,accomodation,foreigner,3,0,0,0,3,True
+611,1993-12-11,1993,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,assault,person,unknown,1,0,0,0,1,True
+611,1993-12-11,1993,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,True,mob_attack,person,unknown,2,0,0,0,0,True
+611,1993-12-11,1993,Dresden,DE-SN,14612000,14612,Dresden,51.0493286,13.7381437,False,property_damage,commercial,unknown,0,0,0,0,0,True
+612,1993-12-12,1993,Schwiesau,DE-ST,15081280,15081,Klötze,52.5968442,11.259255,True,shooting,commercial,unknown,4,0,0,1,3,True
+613,1993-12-13,1993,Berlin,DE-BE,11000000,11000,Berlin,52.5173885,13.3951309,True,assault,person,TUR,1,0,0,0,-1,True
+616,1993-12-17,1993,Ennepetal,DE-NW,05954008,05954,Ennepetal,51.2967192,7.3693335,True,arson,accomodation,foreigner,5,0,0,1,4,True
+616,1993-12-17,1993,Frankfurt,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,arson,residential,TUR,2,0,0,0,1,True
+617,1993-12-18,1993,Melle,DE-NI,03459024,03459,Melle,52.1950352,8.3474835,True,bombing,person,foreigner,4,0,1,0,3,True
+617,1993-12-18,1993,Wustrau,DE-BB,12068117,12068,Fehrbellin,52.8485669,12.8653586,True,mob_attack,commercial,unknown,3,0,0,0,3,True
+617,1993-12-18,1993,Groß Leuthen,DE-BB,12061329,12061,Märkische Heide,52.0391919,14.0374522,False,desecration,memorial,unknown,0,0,0,0,0,True
+619,1993-12-20,1993,Griesheim,DE-HE,06432008,06432,Griesheim,49.8615899,8.5762043,True,arson,accomodation,foreigner,2,0,0,0,0,True
+620,1993-12-21,1993,Borgstedt,DE-SH,01058024,01058,Borgstedt,54.3333048,9.7100898,True,arson,accomodation,unknown,2,0,0,0,0,True
+620,1993-12-21,1993,Duisburg,DE-NW,05112000,05112,Duisburg,51.434999,6.759562,False,threat,person,foreigner,2,0,0,0,0,True
+621,1993-12-22,1993,Wendisch Rietz,DE-BB,12067520,12067,Wendisch Rietz,52.21303,14.0058861,True,attempted_murder,person,NGA,1,0,1,0,0,True
+622,1993-12-23,1993,Hohenstein-Steckenroth,DE-HE,06439006,06439,Hohenstein,50.1887378,8.124409,True,bombing,accomodation,foreigner,2,0,0,0,0,True
+623,1993-12-24,1993,Werbig,DE-BB,12072298,12072,Niederer Fläming,51.9321392,13.1948695,True,arson,accomodation,unknown,2,0,0,0,0,True
+624,1993-12-25,1993,Oranienburg,DE-BB,12065256,12065,Oranienburg,52.7529379,13.2457591,False,harassment,commercial,unknown,0,0,0,0,0,True
+624,1993-12-25,1993,Kaltenkirchen,DE-SH,01060044,01060,Kaltenkirchen,53.8371714,9.9614889,True,arson,commercial,TUR,2,0,0,0,0,True
+625,1993-12-28,1993,Potsdam,DE-BB,12054000,12054,Potsdam,52.4009309,13.0591397,True,arson,residential,unknown,2,0,0,0,0,True
+625,1993-12-28,1993,Essen,DE-NW,05113000,05113,Essen,51.4582235,7.0158171,False,desecration,memorial,unknown,0,0,0,0,0,True
+625,1993-12-28,1993,Wittstock,DE-BB,12068468,12068,Wittstock/Dosse,53.1604863,12.4792939,False,vandalism,other,unknown,0,0,0,0,0,True
+626,1993-12-29,1993,Melle,DE-NI,03459024,03459,Melle,52.1950352,8.3474835,True,bombing,residential,ALB,2,0,0,0,0,True
+626,1993-12-29,1993,Frankfurt,DE-HE,06412000,06412,Frankfurt am Main,50.1106444,8.6820917,True,arson,other,MAR,7,0,0,0,7,True
+627,1993-12-30,1993,München,DE-BY,09162000,09162,München,48.1371079,11.5753822,True,arson,commercial,foreigner,2,0,0,0,0,True
+628,1993-12-31,1993,Calbe,DE-ST,15089055,15089,Calbe (Saale),51.9034006,11.7761208,True,assault,accomodation,unknown,2,0,0,0,2,True
+628,1993-12-31,1993,Oranienburg,DE-BB,12065256,12065,Oranienburg,52.7529379,13.2457591,False,harassment,commercial,unknown,0,0,0,0,0,False
