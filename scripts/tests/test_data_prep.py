@@ -6,7 +6,7 @@ Checks:
 3. Common Stata syntax issues in .do files
 
 Usage:
-    /Users/yogamtchokni/envs/sandbox/bin/python Code/tests/test_data_prep.py
+    python scripts/tests/test_data_prep.py
 """
 
 import os
@@ -19,10 +19,10 @@ import sys
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-DTA_DIR_PRIMARY   = os.path.join(PROJECT_ROOT, "Code", "azr-testdaten-2023", "data")
-DTA_DIR_FALLBACK  = os.path.join(PROJECT_ROOT, "Code", "azr-testdaten-2023")
-TRANSFER_IN_DIR   = os.path.join(PROJECT_ROOT, "Code", "transfer_in", "transfer_in_20260113")
-DO_DIR            = os.path.join(PROJECT_ROOT, "Code", "logs", "next_transfer_out", "prog")
+DTA_DIR_PRIMARY   = os.path.join(PROJECT_ROOT, "scripts", "azr-testdaten-2023", "data")
+DTA_DIR_FALLBACK  = os.path.join(PROJECT_ROOT, "scripts", "azr-testdaten-2023")
+TRANSFER_IN_DIR   = os.path.join(PROJECT_ROOT, "scripts", "transfer_in", "transfer_in_20260113")
+DO_DIR            = os.path.join(PROJECT_ROOT, "scripts", "logs", "next_transfer_out", "prog")
 
 # ---------------------------------------------------------------------------
 # Expected schemas

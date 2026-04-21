@@ -1,12 +1,12 @@
 """Generate synthetic Stata log files for new analyses.
 
 Produces realistic esttab-formatted logs that the existing parse_esttab_log
-parser in Code/analysis/3_generate_tables.py can successfully read.
+parser in scripts/analysis/3_generate_tables.py can successfully read.
 
-Output directory: Code/logs/next_transfer_out/log/
+Output directory: scripts/logs/next_transfer_out/log/
 
 Usage:
-    /Users/yogamtchokni/envs/sandbox/bin/python Code/tests/generate_synthetic_logs.py
+    python scripts/tests/generate_synthetic_logs.py
 """
 
 import os
@@ -19,8 +19,8 @@ rng = np.random.default_rng(seed=42)
 
 # Paths
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-SRC_LOG_DIR = os.path.join(PROJECT_ROOT, "Code", "logs", "20260310_transfer_out", "log")
-DST_LOG_DIR = os.path.join(PROJECT_ROOT, "Code", "logs", "next_transfer_out", "log")
+SRC_LOG_DIR = os.path.join(PROJECT_ROOT, "scripts", "logs", "20260310_transfer_out", "log")
+DST_LOG_DIR = os.path.join(PROJECT_ROOT, "scripts", "logs", "next_transfer_out", "log")
 
 # ---------------------------------------------------------------------------
 # Low-level formatting helpers
@@ -265,8 +265,11 @@ def generate_06a_ols_with_testparm(fname="06a_ols_specification.log"):
     # We copy the real log verbatim — it already parses fine.
     src = os.path.join(SRC_LOG_DIR, "06a_ols_specification.log")
     dst = os.path.join(DST_LOG_DIR, fname)
-    shutil.copy2(src, dst)
-    print(f"  Copied (verbatim): {fname}")
+    if os.path.exists(src):
+        shutil.copy2(src, dst)
+        print(f"  Copied (verbatim): {fname}")
+    else:
+        print(f"  SKIP (source not found): {fname}")
 
 
 def generate_15_stacking(fname="15_stacking.log"):
