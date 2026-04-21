@@ -1,26 +1,23 @@
 
-    \begin{tabular}{lrrrrr}
+    \begin{tabular}{lrr}
         \toprule
-        Variable & Mean & SD & Min & Max & N \\
+                                                                  & Person-months & Unique persons \\
         \midrule
-        \textbf{Timing}\\
-        Year 2016 & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        Year 2017 & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        Year 2018 & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        Year 2019 & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        \\
-        \textbf{Demographics}\\
-        Male & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        Female & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        Other & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        Age & [TBD] & [TBD] & [TBD] & [TBD] & [TBD] \\
-        Under-18 & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        Muslim-majority country & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        \\
-        \textbf{Application outcomes}\\
-        Accepted & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        - Subsidiary protection & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        - Refugee status & [TBD] & [TBD] & 0 & 1 & [TBD] \\
-        - Asylum & [TBD] & [TBD] & 0 & 1 & [TBD] \\
+        \multicolumn{3}{l}{\textit{Panel A: Sample construction}} \\
+        Raw panel                                                 & 5{,}057{,}154 &   210{,}715 \\
+        After duration restriction ($\tau \leq 12$ months)        & 2{,}528{,}568 &   210{,}714 \\
+        After decision-year restriction (2016--2018)              & 2{,}077{,}182 &   207{,}438 \\
+        After event window $[-5,+10]$ or never-treated            & 1{,}187{,}918 &   159{,}213 \\
+        Estimation sample: at-risk for first positive decision    &   920{,}341 &   148{,}405 \\
+        \\[0.25em]
+        \multicolumn{3}{l}{\textit{Panel B: Treatment assignment in estimation sample}} \\
+        Never-treated (comparison, all periods)                   &   449{,}957 &    55{,}758 \\
+        Not-yet-treated (comparison, pre-treatment periods)       &    46{,}254 &    16{,}420 \\
+        Treated (post first arson within 25\,km)                  &   407{,}955 &    85{,}717 \\
+        \\[0.25em]
+        \multicolumn{3}{l}{\textit{Panel C: Branch offices}} \\
+        Ever treated within sample window                         &            \multicolumn{2}{c}{30} \\
+        Never treated within sample window                        &            \multicolumn{2}{c}{18} \\
+        Total branch offices                                      &            \multicolumn{2}{c}{48} \\
         \bottomrule
     \end{tabular}
