@@ -5,26 +5,31 @@ This script parses Stata log files containing event study regression results
 and exports them to CSV format for easier analysis and manipulation.
 """
 
-import os
-import sys
+from __future__ import annotations
+
 import csv
-import importlib.util
+import logging
+import pathlib
+import re
+import sys
+
 import pandas as pd
 
-# Import from 3_generate_tables.py (numeric prefix prevents normal import)
-_script_dir = os.path.dirname(os.path.abspath(__file__))
-_spec = importlib.util.spec_from_file_location(
-    "generate_tables", os.path.join(_script_dir, "3_generate_tables.py")
-)
-_gt = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(_gt)
+# Make parsers importable when running this script directly (its filename
+# starts with a digit, which blocks package-style imports).
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-parse_stata_log = _gt.parse_stata_log
-parse_esttab_log = _gt.parse_esttab_log
-parse_esttab_with_interactions = _gt.parse_esttab_with_interactions
-parse_did_model_log = _gt.parse_did_model_log
-parse_balancing_log = _gt.parse_balancing_log
-get_time_map = _gt.get_time_map
+from parsers import (  # noqa: E402
+    parse_stata_log,
+    parse_esttab_log,
+    parse_esttab_with_interactions,
+    parse_did_model_log,
+    parse_balancing_log,
+    get_time_map,
+)
+from _paths import LOGS_DIR, RESULTS_DIR, ensure_dirs, configure_logging  # noqa: E402
+
+logger = logging.getLogger(__name__)
 
 
 def parse_bootstrap_log(filepath):
@@ -54,7 +59,6 @@ def parse_bootstrap_log(filepath):
 
 def parse_descriptive_log(filepath):
     """Parse descriptive treatment log for key statistics."""
-    import re
     stats = {}
     with open(filepath, 'r') as f:
         content = f.read()
